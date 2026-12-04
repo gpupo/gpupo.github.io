@@ -56,6 +56,39 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-04T00:00:00-03:00">
+              04/12/2026
+            </time>
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#agentes-de-ia">Agentes de IA</a>
+              
+              <a class="article-tag" href="/posts/tags/#segurança">Segurança</a>
+              
+              <a class="article-tag" href="/posts/tags/#engenharia-de-software">Engenharia de software</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/">Quando o atacante também tem um agente de IA</a></h4>
+          
+          <p class="post-archive-summary">A IA está alterando a economia dos ataques cibernéticos. Para quem mantém sistemas, descobrir vulnerabilidades precisa vir acompanhado da capacidade de corrigi-las.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-11-24T00:00:00-03:00">
               24/11/2026
             </time>
