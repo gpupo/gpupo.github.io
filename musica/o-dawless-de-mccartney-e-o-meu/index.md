@@ -23,6 +23,13 @@ Pelo que encontrei, posso experimentar um processo parecido: gravar instrumentos
 
 No final de 1969, enquanto os Beatles atravessavam seus últimos meses como grupo, McCartney instalou um gravador Studer J37 em sua casa, em Londres. O [registro das sessões domésticas no The Paul McCartney Project](https://www.the-paulmccartney-project.com/session/home-recordings-december-1969-january-1970-mccartney-session/) identifica a máquina e descreve esse começo.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Studer_J37_4-track_tape_recorder_(1964-1972),_Abbey_Road_Studios.jpg">
+    <img src="/assets/images/referencias-wikipedia/studer-j37.jpg" alt="Gravador Studer J37 com dois pratos de fita, controles de transporte e quatro medidores na parte frontal." width="1400" height="1082" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Studer J37 de quatro pistas fotografado em Abbey Road. É um exemplar do modelo, não uma fotografia do aparelho instalado na casa de McCartney. Autoria: Josephenus P. Riley. <a href="https://commons.wikimedia.org/wiki/File:Studer_J37_4-track_tape_recorder_(1964-1972),_Abbey_Road_Studios.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 Era um gravador profissional de fita magnética. Mas a configuração doméstica de Paul estava longe de ser um estúdio completo.
 
 Na [entrevista que acompanhou o lançamento do álbum](https://www.the-paulmccartney-project.com/interview/mccartney-press-release-qa/), ele contou que tinha um único microfone e trabalhava sem mesa de mixagem nem medidores VU. Quando perguntaram sobre seu equipamento, resumiu:
@@ -51,6 +58,13 @@ O álbum também passou pelos estúdios EMI e Morgan, onde houve gravações e m
 Aqui entra o meu Zoom H5 original.
 
 Comparado ao Studer de McCartney, é um equipamento minúsculo. Funciona com pilhas, grava em cartão SD, possui microfones integrados e cabe facilmente em uma mochila.
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Zoom_H5.jpg">
+    <img src="/assets/images/referencias-wikipedia/zoom-h5.jpg" alt="Gravador portátil Zoom H5 original, com cápsula de microfones XY, visor e entradas de áudio na base." width="1400" height="934" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Zoom H5 original, com cápsula XY e entradas na base. Foto ilustrativa do equipamento, não um registro do experimento proposto no texto. Autoria: SkywalkerPL. <a href="https://commons.wikimedia.org/wiki/File:Zoom_H5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Cópia otimizada.</figcaption>
+</figure>
 
 Não tenho o caráter sonoro da fita magnética, mas também não preciso lidar com seu desgaste e manutenção. A qualidade digital não me parece ser o obstáculo para começar essa experiência.
 

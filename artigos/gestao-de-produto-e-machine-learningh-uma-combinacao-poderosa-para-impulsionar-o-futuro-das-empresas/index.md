@@ -85,6 +85,13 @@ Por isso, separe:
 - **contramétricas:** dano, desigualdade entre grupos, reclamações, custo e carga de revisão;
 - **métricas do sistema:** latência, disponibilidade, custo e atualização dos dados.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Confusion_Matrix_Metrics.png">
+    <img src="/assets/images/referencias-wikipedia/matriz-confusao.png" alt="Quatro matrizes de confusão distinguem valores reais e previstos e destacam acurácia, precisão, recall e especificidade." width="481" height="483" loading="lazy" decoding="async">
+  </a>
+  <figcaption>A matriz de confusão separa a classe real da prevista. FP identifica um falso positivo: o sistema prevê a classe positiva quando ela é falsa. Os quatro quadros destacam métricas diferentes, sem apresentar resultados de um detector específico. Autoria: Hssiqueira. <a href="https://commons.wikimedia.org/wiki/File:Confusion_Matrix_Metrics.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## Desenhe a experiência para incerteza e erro
 
 Modelos não precisam decidir sozinhos. O produto pode usar a previsão para ordenar trabalho, sugerir opções ou encaminhar casos ambíguos a uma pessoa.

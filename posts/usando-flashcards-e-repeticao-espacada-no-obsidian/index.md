@@ -141,6 +141,13 @@ de flashcards informa em qual fila de revisão aquele conteúdo deve aparecer.
 Não preciso mover as notas de inglês para uma árvore de pastas criada apenas
 para o plugin.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Forgetting_curve_and_work_of_Ebbinghaus.png">
+    <img src="/assets/images/referencias-wikipedia/repeticao-espacada.png" alt="Gráfico esquemático de retenção de informação ao longo do tempo, com revisões sucessivas e curvas de esquecimento pontilhadas." width="1280" height="835" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Esquema de revisões distribuídas no tempo. As curvas e os intervalos ilustram o conceito; não são medições do meu aprendizado nem uma agenda prescrita para o plugin. Autoria: Productive.Fish. <a href="https://commons.wikimedia.org/wiki/File:Forgetting_curve_and_work_of_Ebbinghaus.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## O agendamento aparece no próprio Markdown
 
 Depois de uma revisão, o plugin acrescenta um comentário como este:

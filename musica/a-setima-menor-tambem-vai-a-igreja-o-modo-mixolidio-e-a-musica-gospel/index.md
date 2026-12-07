@@ -21,6 +21,13 @@ Em Dó mixolídio:
 
 Trocamos o Si pelo Si bemol. Essa comparação entre os modos paralelos aparece no capítulo sobre [modos diatônicos do Open Music Theory](https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/).
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Mixolydian_mode_C.png">
+    <img src="/assets/images/referencias-wikipedia/do-mixolidio.png" alt="Partitura de Dó mixolídio: Dó, Ré, Mi, Fá, Sol, Lá, Si bemol e Dó, em notas ascendentes na clave de sol." width="555" height="162" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Dó mixolídio na pauta. O bemol junto ao Si torna visível a alteração do sétimo grau. Autoria: Hyacinth. <a href="https://commons.wikimedia.org/wiki/File:Mixolydian_mode_C.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 A terça continua maior, mas o sétimo grau deixa de estar a um semitom da tônica: o Si bemol está um tom abaixo de Dó. A mudança enfraquece aquela sensação de que a sétima precisa subir imediatamente para a tônica.
 
 O resultado me lembra sonoridades do blues, do rock, do soul e de algumas vertentes da música gospel. A questão que me interessa é como essa nota atravessa músicas que costumo colocar em categorias bastante diferentes. Para continuar essa comparação, reuni também dez faixas de rock e as análises que quero usar como ponto de partida para o estudo.

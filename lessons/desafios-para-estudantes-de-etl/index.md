@@ -20,6 +20,13 @@ explícitas as três decisões de um pequeno processo de ETL:
   definidas;
 - **carga:** onde os CSVs serão gravados e como evitar sobrescritas.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">
+    <img src="/assets/images/referencias-wikipedia/etl-processo.svg" alt="Diagrama de ETL em três etapas: sistemas de origem, transformação dos dados e sistema de destino, unidos por setas." width="744" height="337" loading="lazy" decoding="async">
+  </a>
+  <figcaption>As três etapas de ETL: extração, transformação e carga. Tradução dos rótulos para o português e ajuste de alinhamento; o fluxo do diagrama original foi preservado. Autoria: JakobVoss, a partir de Clemens Kynast. <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 Use este conteúdo em `dados.json`:
 
 ```json

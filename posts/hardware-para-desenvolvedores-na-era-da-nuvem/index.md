@@ -17,6 +17,13 @@ Hoje, um servidor pode nascer com um comando ou uma chamada de API. A abstraçã
 
 Uma nuvem não elimina a infraestrutura física. Ela centraliza recursos e oferece abstrações sobre servidores, rede, armazenamento e virtualização. O usuário troca o trabalho de operar cada componente pela responsabilidade de escolher um serviço, pagar por ele e entender seus limites.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">
+    <img src="/assets/images/referencias-wikipedia/data-center.jpg" alt="Servidores e um técnico no data center do observatório Gemini Sul, vistos com lente olho de peixe através de uma grade." width="1100" height="1100" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Data center do observatório Gemini Sul, no Chile, fotografado com lente olho de peixe. Um exemplo da infraestrutura física por trás de serviços computacionais; não é o homelab do autor. Autoria: International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 Quando uma aplicação precisa de mais memória, a interface pode oferecer um novo tamanho de máquina. Ainda assim, continuam existindo custo de memória, largura de banda, latência, I/O, compartilhamento de recursos e falhas de hardware.
 
 Ignorar esses fatores costuma ser confortável até a primeira fatura inesperada ou a primeira interrupção causada por um recurso compartilhado.

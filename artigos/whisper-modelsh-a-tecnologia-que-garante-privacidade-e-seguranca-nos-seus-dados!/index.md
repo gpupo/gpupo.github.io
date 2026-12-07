@@ -28,6 +28,13 @@ As tarefas documentadas incluem:
 
 Essas capacidades tratam de áudio e linguagem. Elas não garantem confidencialidade, controle de acesso ou conformidade com uma legislação de proteção de dados.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Spectrogram_of_I_owe_you.png">
+    <img src="/assets/images/referencias-wikipedia/fala-espectrograma.png" alt="Espectrograma da frase em inglês I owe you, com o tempo no eixo horizontal e a frequência no eixo vertical." width="436" height="227" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Espectrograma da frase I owe you: uma forma de visualizar como as frequências da voz variam no tempo. Ilustração de análise de áudio, não uma captura de execução do Whisper. Autoria: Jonas.kluk. <a href="https://commons.wikimedia.org/wiki/File:Spectrogram_of_I_owe_you.png">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Spectrogram_of_I_owe_you.png#Licensing">domínio público</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## Por que executar localmente muda o risco
 
 Quando a transcrição roda na própria máquina, o aplicativo pode processar o arquivo sem enviá-lo a uma API externa. Isso reduz a quantidade de sistemas e organizações que precisam receber o áudio.

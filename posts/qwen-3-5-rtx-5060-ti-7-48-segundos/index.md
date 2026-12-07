@@ -31,6 +31,13 @@ avaliação qualitativa. Neste texto, comparo esse resultado com as rodadas
 anteriores e com outros modelos, sem tratá-lo como uma comparação controlada de
 GPUs.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg">
+    <img src="/assets/images/referencias-wikipedia/rtx-5060-ti.jpg" alt="Placa de vídeo Nvidia GeForce RTX 5060 Ti da PNY, com dois ventiladores e conector PCIe, sobre fundo claro." width="1400" height="933" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Um exemplar da GeForce RTX 5060 Ti de 16 GB, na versão PNY. Foto de referência do hardware, não um registro da máquina usada no benchmark. Autoria: FreeMediaKid!. <a href="https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## A rodada de 7,48 segundos
 
 O modelo processou 271 tokens de entrada e produziu 354 tokens de resposta.

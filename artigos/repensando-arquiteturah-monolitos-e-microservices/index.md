@@ -56,6 +56,13 @@ Serverless descreve um modelo de execução e operação de infraestrutura. Uma 
 
 Misturar essas dimensões leva a conclusões ruins. O caso do Prime Video não foi apenas “microsserviços contra monólito”: envolveu granularidade, coordenação, transferência de dados, modelo de cobrança e padrão de escala.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Microservices_app_example_v0.4.png">
+    <img src="/assets/images/referencias-wikipedia/microsservicos-exemplo.png" alt="Diagrama de uma aplicação com navegador, serviço de interface e serviços separados de busca, pagamento e avaliações." width="982" height="912" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Exemplo genérico de uma aplicação dividida em serviços de interface, busca, pagamento e avaliações. As setas mostram comunicação entre componentes; este não é o desenho do sistema do Prime Video. Autoria: Igabriel85. <a href="https://commons.wikimedia.org/wiki/File:Microservices_app_example_v0.4.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## Quando a separação pode pagar seu custo
 
 Extrair um serviço tende a fazer mais sentido quando existe uma necessidade observável de independência, como:

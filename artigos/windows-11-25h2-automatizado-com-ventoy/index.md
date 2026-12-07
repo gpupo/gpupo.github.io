@@ -41,6 +41,13 @@ Esse erro mudou a decisão. Em vez de insistir em modificar a ISO, passei a sepa
 
 O Ventoy já era responsável pelo menu de inicialização do pendrive. O plugin `auto_install` permitia associar cada ISO a um arquivo de resposta sem alterar o conteúdo original da imagem.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">
+    <img src="/assets/images/referencias-wikipedia/ventoy-menu.png" alt="Menu do Ventoy 1.0.54 com uma lista de imagens ISO e uma delas selecionada para inicialização." width="1024" height="768" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Menu histórico do Ventoy 1.0.54, de 2021. A captura ilustra a seleção de ISOs; não mostra o pendrive nem as imagens do Windows 11 usados neste relato. Autoria: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Cópia otimizada.</figcaption>
+</figure>
+
 A configuração ficou dividida em três partes:
 
 1. as ISOs oficiais, mantidas sem alterações;

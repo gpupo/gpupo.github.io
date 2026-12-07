@@ -23,6 +23,13 @@ LazyGit, `n` abre o Neovim, `f` abre o Yazi e `?` mostra a ajuda.
 Não são atalhos globais independentes como `Ctrl+Shift+Alt+alguma-coisa`. São
 tabelas temporárias de teclas do próprio tmux.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">
+    <img src="/assets/images/referencias-wikipedia/tmux-paineis.webp" alt="Terminal Rio com uma sessão do tmux, o Vim aberto em duas áreas e uma barra verde de estado na parte inferior." width="1000" height="711" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Uma sessão do tmux no terminal Rio, com o Vim aberto. Captura de referência; os atalhos e a configuração deste artigo não estão representados. Autoria: Avelino0. <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## O vocabulário muda por uma tecla
 
 A [documentação oficial do

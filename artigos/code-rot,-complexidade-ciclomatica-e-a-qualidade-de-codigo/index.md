@@ -27,6 +27,13 @@ O valor inicial representa o caminho básico. Condições e laços acrescentam a
 
 Por isso, eu usaria sempre a mesma ferramenta para acompanhar a evolução de um projeto, em vez de comparar números produzidos por analisadores diferentes.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Control_flow_graph_of_function_with_loop_and_an_if_statement.svg">
+    <img src="/assets/images/referencias-wikipedia/fluxo-controle.svg" alt="Grafo de fluxo de controle com nós circulares, ramificações, um laço e uma ligação do nó final azul ao inicial vermelho." width="400" height="500" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Um grafo de fluxo de controle torna visíveis laços e ramificações. A ligação do nó final ao inicial é um artifício de representação usado no cálculo da complexidade, não uma instrução adicional do programa. O desenho não corresponde à função Python apresentada a seguir. Autoria: JulesH. <a href="https://commons.wikimedia.org/wiki/File:Control_flow_graph_of_function_with_loop_and_an_if_statement.svg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Control_flow_graph_of_function_with_loop_and_an_if_statement.svg#Licensing">domínio público</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## Corrigindo um exemplo simples
 
 Considere esta função em Python:

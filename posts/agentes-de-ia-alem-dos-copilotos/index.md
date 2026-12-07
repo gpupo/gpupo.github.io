@@ -13,6 +13,13 @@ Um copiloto costuma esperar a próxima instrução. Um agente recebe um objetivo
 
 O erro é chamar qualquer integração com um LLM de agente. Uma aplicação que envia um prompt e exibe a resposta pode ser útil sem possuir autonomia. Eu usaria o termo agente quando existe um ciclo explícito de percepção, decisão e ação.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:An_agent_in_its_environment._The_agent_takes_sensory_input_from_the_environment,_and_produces_as_output_actions_that_affect_it._The_interaction_is_usually_an_ongoing,_non-terminating_one..PNG">
+    <img src="/assets/images/referencias-wikipedia/agente-ambiente.png" alt="Duas caixas, agente e ambiente, conectadas por setas de entrada sensorial e saída de ações." width="312" height="196" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Esquema conceitual de interação entre agente e ambiente: recebe informação e produz ações. O desenho ajuda a visualizar o ciclo, sem especificar uma arquitetura de LLM. Autoria: Lyesice. <a href="https://commons.wikimedia.org/wiki/File:An_agent_in_its_environment._The_agent_takes_sensory_input_from_the_environment,_and_produces_as_output_actions_that_affect_it._The_interaction_is_usually_an_ongoing,_non-terminating_one..PNG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 ## Um modelo simples
 
 Para analisar um agente, começo por quatro partes.

@@ -19,6 +19,13 @@ dividido, volume e tone. Pouca coisa para mexer. Mas basta procurar quem tocou
 esse baixo e em quais discos esses músicos aparecem para a história ficar muito
 maior.
 
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Fender_us_precision_bass.jpg">
+    <img src="/assets/images/referencias-wikipedia/precision-bass.jpg" alt="Fender Precision Bass verde com quatro cordas, captador dividido, escudo branco e dois controles cromados." width="1280" height="359" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Um Fender Precision Bass com captador dividido e dois controles, configuração que serve de ponto de partida para a conversa. A foto não identifica o instrumento usado nas gravações citadas. Autoria: Cormac Parle. <a href="https://commons.wikimedia.org/wiki/File:Fender_us_precision_bass.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Cópia otimizada.</figcaption>
+</figure>
+
 O [Precision Bass foi lançado em
 1951](https://www.fender.com/pages/precision-bass). A configuração também
 mudou ao longo do tempo — o captador dividido que hoje associo ao modelo não
