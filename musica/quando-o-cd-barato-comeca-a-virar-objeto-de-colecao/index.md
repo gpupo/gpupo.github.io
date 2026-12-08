@@ -14,6 +14,11 @@ Há poucos dias, [voltei de um sebo com CDs que custaram entre R$ 5 e R$
 entrar em algumas lojas, procurar com calma e sair carregando bastante música
 sem gastar muito.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/quando-o-cd-barato-comeca-a-virar-objeto-de-colecao-capa.webp" alt="Mão escolhe um CD entre caixas acrílicas numa loja de usados, com discos de vinil ao fundo." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Depois vi [*My Biggest Fear Is Coming True*, do Skylabs
 Audio](https://www.youtube.com/watch?v=qfPmtQAHWEQ), um vídeo que parte de uma
 preocupação curiosa: o CD pode estar começando a seguir o caminho do vinil.

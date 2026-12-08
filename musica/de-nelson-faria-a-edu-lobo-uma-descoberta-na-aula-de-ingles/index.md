@@ -11,6 +11,11 @@ Tags: Música, Nelson Faria, Edu Lobo, Tom Jobim, Aprendizagem
 
 Hoje, na aula de inglês, mostrei ao meu professor, Marcel Pilatti, a ficha de [*Talking Standards, Vol. 2*](https://www.bobostudios.net/nelson-faria-sandro-haick-2/), de Nelson Faria e Sandro Haick.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/de-nelson-faria-a-edu-lobo-uma-descoberta-na-aula-de-ingles-capa.webp" alt="Caderno, fones, violão e piano conectados por uma faixa de notas musicais entre capas de discos abstratas." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Eu estava falando de Nelson quando Marcel comentou que achava que o conhecia de uma entrevista com Edu Lobo.
 
 A conversa podia ter parado ali. Mas eu não conhecia Edu Lobo.

@@ -13,6 +13,11 @@ Quando comecei a organizar meus presets para guitarra e contrabaixo na Hotone
 Ampero One, apareceu uma questão bastante prática: onde exatamente vou ouvir
 isso em casa?
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/nem-cubo-nem-frfr-tocando-com-o-home-theater-capa.webp" alt="Guitarra e pedaleira numa sala de estar com receiver, caixas de som, subwoofer e televisão apagada." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 A resposta mais óbvia seria comprar um amplificador.
 
 A segunda, talvez mais coerente com uma pedaleira digital, seria comprar uma

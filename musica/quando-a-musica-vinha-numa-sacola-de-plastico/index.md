@@ -11,6 +11,11 @@ Tags: Música, Memória, CDs, Fita cassete
 
 Em 1994, descobrir música dava mais trabalho.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/quando-a-musica-vinha-numa-sacola-de-plastico-capa.webp" alt="Sacola plástica com quatro caixas de CD, uma fita cassete e um tape deck iluminados pela luz da janela." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 E talvez por isso algumas descobertas tenham ficado tão marcadas.
 
 Em Cascavel, a gente ia até uma locadora de CDs. Não lembro de todos os

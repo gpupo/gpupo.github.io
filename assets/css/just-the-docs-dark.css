@@ -9007,6 +9007,85 @@ img.rounded {
   padding-top: 1.25rem;
 }
 
+.editorial-index--musica .music-index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.editorial-index--musica .music-index-list > li {
+  padding: 1.75rem 0;
+}
+.editorial-index--musica .music-index-list > li::before {
+  content: none;
+  display: none;
+}
+.editorial-index--musica .music-index-item {
+  display: grid;
+  gap: 0.65rem 1rem;
+  grid-template-areas: "title" "summary" "date";
+  grid-template-columns: minmax(0, 1fr);
+}
+.editorial-index--musica .music-index-item--with-cover {
+  grid-template-areas: "title title" "summary cover" "date date";
+  grid-template-columns: minmax(0, 1fr) 56px;
+}
+.editorial-index--musica .music-index-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  grid-area: title;
+  line-height: 1.35;
+  margin: 0;
+  min-width: 0;
+}
+.editorial-index--musica .music-index-summary {
+  color: #425b6b;
+  font-size: 0.95rem;
+  grid-area: summary;
+  line-height: 1.65;
+  margin: 0;
+  min-width: 0;
+}
+.editorial-index--musica .music-index-cover {
+  align-self: start;
+  aspect-ratio: 1;
+  border-radius: 4px;
+  display: block;
+  grid-area: cover;
+  height: 56px;
+  justify-self: end;
+  object-fit: cover;
+  width: 56px;
+}
+.editorial-index--musica .music-index-date {
+  color: #647782;
+  font-size: 0.8rem;
+  grid-area: date;
+  justify-self: start;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+@media (min-width: 48rem) {
+  .editorial-index--musica .music-index-item {
+    column-gap: 1.5rem;
+    grid-template-areas: "title date" "summary summary";
+    grid-template-columns: minmax(0, 1fr) 6rem;
+  }
+  .editorial-index--musica .music-index-item--with-cover {
+    grid-template-areas: "title date" "summary cover";
+  }
+  .editorial-index--musica .music-index-title {
+    font-size: 1.5rem;
+  }
+  .editorial-index--musica .music-index-cover {
+    height: 88px;
+    width: 88px;
+  }
+  .editorial-index--musica .music-index-date {
+    justify-self: end;
+    padding-top: 0.3rem;
+  }
+}
 .editorial-writing-header .eyebrow a {
   text-decoration: none;
 }

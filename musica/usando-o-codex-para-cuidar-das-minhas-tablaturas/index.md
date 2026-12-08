@@ -11,6 +11,11 @@ Tags: Música, Codex, MuseScore, Tablatura, Partitura, Git
 
 Partituras digitais parecem simples até a biblioteca começar a crescer.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/usando-o-codex-para-cuidar-das-minhas-tablaturas-capa.webp" alt="Notebook com pastas de partituras, guitarra e uma mão revisando uma folha musical a lápis." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Um arquivo fica em `Downloads`, outro recebe um nome como
 `versao-final-2.mscz`, uma tablatura existe apenas em PDF e eu já não lembro se
 a última alteração foi musical ou apenas de layout. Quando o MuseScore salva o

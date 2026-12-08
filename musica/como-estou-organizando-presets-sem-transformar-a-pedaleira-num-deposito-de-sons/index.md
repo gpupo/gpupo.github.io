@@ -12,6 +12,11 @@ Tags: Música, Ampero One, Pedaleira, Timbres, Guitarra, Baixo
 Tenho uma Hotone Ampero One e, como acontece com muitas pedaleiras digitais,
 ela me oferece possibilidades demais.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/como-estou-organizando-presets-sem-transformar-a-pedaleira-num-deposito-de-sons-capa.webp" alt="Pedaleira digital com três chaves de pé, cartões de configuração e uma guitarra ao fundo." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Amplificadores, caixas, compressores, drives, modulações, delays, reverbs, IRs,
 clones de amplificadores e dezenas de parâmetros.
 

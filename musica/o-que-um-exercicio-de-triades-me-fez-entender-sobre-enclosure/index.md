@@ -13,6 +13,11 @@ Meu professor, André Machado, me enviou uma folha chamada **“Enclosures em
 tríades”**. Era um exercício em partitura e tablatura, daqueles que primeiro
 parecem apenas uma sequência de notas para executar no instrumento.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/o-que-um-exercicio-de-triades-me-fez-entender-sobre-enclosure-capa.webp" alt="Mão no braço de um contrabaixo e uma folha com pontos que convergem para uma nota destacada." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Mas a palavra *enclosure* ficou na minha cabeça.
 
 Eu já vinha estudando tríades, aproximações cromáticas e um pouco de *walking

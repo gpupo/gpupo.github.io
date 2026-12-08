@@ -12,6 +12,11 @@ Tags: Música, 45trio, Jorge Ben, Rod Stewart, Jazz japonês, Música brasileira
 Eu estava ouvindo uma coletânea de jazz da cena japonesa quando uma música
 começou a soar estranhamente familiar.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/de-toquio-a-jorge-ben-e-de-jorge-ben-a-rod-stewart-capa.webp" alt="Um trio de jazz, um microfone e um violão ligados por uma faixa musical, entre referências ao Japão e ao Brasil." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Não era aquela sensação de reconhecer imediatamente uma gravação. Era mais
 vaga: eu conhecia aquilo de algum lugar. A melodia, o movimento, alguma coisa já
 estava guardada na memória.

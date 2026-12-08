@@ -241,7 +241,7 @@ Depois, com a guitarra nas mãos, investigar o que está acontecendo.
 
 É esse o aspecto que mais me interessa no estudo dos modos gregos: não aprender mais sete desenhos no braço, mas **ampliar o vocabulário de sons que consigo reconhecer**.
 
-O mixolídio é um bom exemplo. Apenas uma nota o separa da escala maior de mesmo centro. No dórico, a comparação parte de um centro menor e da mudança no sexto grau. Estou começando a perceber como essa diferença participa de músicas que já me eram familiares — e como ela explica apenas uma parte do que ouço.
+O mixolídio é um bom exemplo. Apenas uma nota o separa da escala maior de mesmo centro. No [texto sobre o dórico](/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/), a comparação parte de um centro menor e da mudança no sexto grau. Estou começando a perceber como essa diferença participa de músicas que já me eram familiares — e como ela explica apenas uma parte do que ouço.
 
 ### Audições para continuar o estudo
 

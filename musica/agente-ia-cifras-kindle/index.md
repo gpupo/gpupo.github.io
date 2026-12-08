@@ -12,6 +12,11 @@ Tags: Música, Harpa Cristã, Kindle, Cifras, Inteligência Artificial, Estudo m
 Meu Kindle ganhou uma função nova: virou um pequeno caderno de cifras da
 Harpa Cristã.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/agente-ia-cifras-kindle-capa.webp" alt="Leitor digital num suporte de partituras, ao lado de um violão e de um notebook conectado por cabo." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 A ideia surgiu enquanto eu organizava um [repertório de 25 hinos para estudar
 e tocar](/musica/harpa-crista-repertorio-estudo-cifras/).
 Já tinha preparado versões com acordes, cifras em graus e algumas propostas

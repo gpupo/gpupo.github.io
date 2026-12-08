@@ -12,6 +12,11 @@ Tags: Música, Repertório, Improvisação, Escuta ativa
 Hoje fui a um workshop com Ivan Castro na bateria, Daniel D’Alcântara no
 trompete, Milton Pellegrini no baixo e Michel Limma no piano.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/musica-repertorio-e-o-tal-do-ego-off-capa.webp" alt="Quatro músicos com bateria, trompete, contrabaixo e piano tocam juntos numa sala de workshop." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 A proposta original, segundo Ivan, seria um workshop de bateria. Aquela coisa
 de tocar com playback, demonstrar algumas ideias e conversar com o público.
 

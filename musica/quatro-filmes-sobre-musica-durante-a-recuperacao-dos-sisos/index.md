@@ -12,6 +12,11 @@ Tags: Música, Cinema, Documentários, K-pop, Piano
 Passei parte desta semana me recuperando da extração dos sisos. Enquanto ficava
 mais quieto, assisti a quatro filmes sobre música.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/quatro-filmes-sobre-musica-durante-a-recuperacao-dos-sisos-capa.webp" alt="Sofá com manta e controle remoto diante de uma tela, com uma fita de cinema reunindo violão, piano e palco musical." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Não quero transformar este registro em quatro resenhas. O que ficou foi um
 pequeno percurso por aprendizagem musical, indústria, memória e composição.
 

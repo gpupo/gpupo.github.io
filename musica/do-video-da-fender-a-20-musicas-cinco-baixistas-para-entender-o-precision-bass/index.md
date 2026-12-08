@@ -14,6 +14,11 @@ Bass](https://www.youtube.com/watch?v=68wpb6zXqic) e aconteceu uma coisa que
 costuma acontecer comigo diante desse tipo de conteúdo: o vídeo terminou, mas
 a pesquisa estava apenas começando.
 
+<figure class="editorial-photo">
+  <img src="/assets/images/musica/do-video-da-fender-a-20-musicas-cinco-baixistas-para-entender-o-precision-bass-capa.webp" alt="Contrabaixo elétrico ao centro, cercado por cinco detalhes de mãos tocando e diferentes formas rítmicas." width="1536" height="864" loading="lazy" decoding="async">
+  <figcaption>Ilustração gerada por IA para este artigo.</figcaption>
+</figure>
+
 Visto de fora, o P-Bass atual parece simples. Quatro cordas, um captador
 dividido, volume e tone. Pouca coisa para mexer. Mas basta procurar quem tocou
 esse baixo e em quais discos esses músicos aparecem para a história ficar muito
