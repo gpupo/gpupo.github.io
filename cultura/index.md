@@ -22,7 +22,47 @@ escuto, estudo, uso e escrevo.
 
 <div class="culture-archive"><section class="culture-archive-group" aria-labelledby="culture-archive-2026-12">
       <h2 id="culture-archive-2026-12">Dezembro de 2026</h2>
-      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-07" data-editorial="musica">
+      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="equipamento">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
+              <h3 class="no_anchor"><a href="/equipamento-musical/familias-de-instrumentos-eletronicos/">Seis famílias de instrumentos eletrônicos: do Hammond B3 ao Yamaha DX7</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/">A mesma nota não é sempre a mesma nota</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="escrita">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
+              <h3 class="no_anchor"><a href="/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/">Por que é tão difícil escrever uma letra simples?</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="escrita">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
+              <h3 class="no_anchor"><a href="/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/">Inteligência artificial, arte e o valor da caminhada</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-07" data-editorial="musica">
           <article>
             <time datetime="2026-12-07T00:00:00-03:00">7 dez</time>
             <div class="culture-archive-entry-content">

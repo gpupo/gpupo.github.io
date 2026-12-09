@@ -14,6 +14,34 @@ blues, jazz e algumas descobertas pelo caminho.
 <ul class="editorial-list music-index-list" role="list">
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h2>
+      
+      <p class="music-index-summary">Uma conversa com Eduardo Hayashi sobre polirritmia no piano, a dificuldade de manter o pulso e a vontade de estudar sem transformar o aprendizado em corrida.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/o-segredo-para-tocar-rapido-e-tocar-devagar.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-09T00:00:00-03:00">09/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/">A mesma nota não é sempre a mesma nota</a></h2>
+      
+      <p class="music-index-summary">Uma passagem no baixo, na igreja, me fez ouvir como uma nota sustentada muda de papel quando a harmonia muda ao redor dela.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/a-mesma-nota-nao-e-sempre-a-mesma-nota.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-09T00:00:00-03:00">09/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
       <h2 class="music-index-title no_anchor"><a href="/musica/um-ano-descobrindo-musica-atraves-do-cinema-2026/">Um ano descobrindo música através do cinema</a></h2>
       
       <p class="music-index-summary">Uma retrospectiva pessoal de 14 produções cinematográficas sobre música, passando pelo rock, blues, gospel, jazz, piano clássico e produção musical.</p>

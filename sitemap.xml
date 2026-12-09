@@ -54,6 +54,8 @@
   
   
   
+  
+  
   <url>
     <loc>https://www.gpupo.com/ficcao/</loc>
   </url>
@@ -116,10 +118,56 @@
   
   
   
+  
+  
+  
+  
   <url>
     <loc>https://www.gpupo.com/updates/</loc>
   </url>
   
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/o-teatro-da-seguranca-na-era-dos-agentes-de-ia/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/meu-primeiro-dia-usando-o-muse/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/fazer-software-ficou-facil-manter-software-continua-dificil/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/quando-o-golpe-comeca-com-um-convite-para-o-conselho/</loc>
+    <lastmod>2026-12-08T00:00:00-03:00</lastmod>
+  </url>
   
   
   
@@ -1322,6 +1370,20 @@
   
   
   
+  <url>
+    <loc>https://www.gpupo.com/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
   
   <url>
     <loc>https://www.gpupo.com/musica/musica-repertorio-e-o-tal-do-ego-off/</loc>
@@ -1561,6 +1623,20 @@
   
   
   
+  <url>
+    <loc>https://www.gpupo.com/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
   
   <url>
     <loc>https://www.gpupo.com/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/</loc>
@@ -1600,6 +1676,13 @@
   <url>
     <loc>https://www.gpupo.com/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/</loc>
     <lastmod>2026-11-14T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/equipamento-musical/familias-de-instrumentos-eletronicos/</loc>
+    <lastmod>2026-12-09T00:00:00-03:00</lastmod>
   </url>
   
   

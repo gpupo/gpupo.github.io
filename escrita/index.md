@@ -17,6 +17,42 @@ Ensaios sobre leitura, processo criativo e o trabalho de escrever.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-09T00:00:00-03:00">
+        
+        09/12/2026
+        
+      </time>
+      
+      <div>
+        <h2 class="no_anchor"><a href="/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/">Por que é tão difícil escrever uma letra simples?</a></h2>
+        
+        <p>Ao tentar transformar uma frase em dois versos, comecei a perceber quanto ainda preciso aprender sobre escolher palavras, ouvir a melodia e deixar espaço numa canção.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
+      <time datetime="2026-12-09T00:00:00-03:00">
+        
+        09/12/2026
+        
+      </time>
+      
+      <div>
+        <h2 class="no_anchor"><a href="/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/">Inteligência artificial, arte e o valor da caminhada</a></h2>
+        
+        <p>Uma conversa com Eduardo Hayashi me fez repensar o lugar da inteligência artificial nos meus rascunhos de letras e no que ainda quero aprender ao piano.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-09-29T00:00:00-03:00">
         
         29/09/2026

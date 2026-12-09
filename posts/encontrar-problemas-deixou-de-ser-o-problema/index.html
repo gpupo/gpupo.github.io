@@ -1,0 +1,4232 @@
+
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Encontrar problemas deixou de ser o problema | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Encontrar problemas deixou de ser o problema" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="description" content="Agentes podem ampliar o diagnóstico mais rapidamente do que a capacidade de intervenção. Como aproximar descoberta, decisão, execução e verificação sem criar uma fábrica de pendências." />
+<meta property="og:description" content="Agentes podem ampliar o diagnóstico mais rapidamente do que a capacidade de intervenção. Como aproximar descoberta, decisão, execução e verificação sem criar uma fábrica de pendências." />
+<link rel="canonical" href="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/" />
+<meta property="og:url" content="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" />
+<meta property="og:image:height" content="900" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:alt" content="Uma lupa amplia fichas de uma pilha alta. À direita, uma folha com marca de conferência está ao lado de uma caixa de ferramentas." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-09T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" />
+<meta name="twitter:image:alt" content="Uma lupa amplia fichas de uma pilha alta. À direita, uma folha com marca de conferência está ao lado de uma caixa de ferramentas." />
+<meta property="twitter:title" content="Encontrar problemas deixou de ser o problema" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-12-09T00:00:00-03:00","datePublished":"2026-12-09T00:00:00-03:00","description":"Agentes podem ampliar o diagnóstico mais rapidamente do que a capacidade de intervenção. Como aproximar descoberta, decisão, execução e verificação sem criar uma fábrica de pendências.","headline":"Encontrar problemas deixou de ser o problema","image":{"alt":"Uma lupa amplia fichas de uma pilha alta. À direita, uma folha com marca de conferência está ao lado de uma caixa de ferramentas.","width":1600,"height":900,"url":"https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/"},"url":"https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+
+
+<link rel="alternate" type="text/markdown" href="/posts/encontrar-problemas-deixou-de-ser-o-problema/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tecnologia">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tecnologia">
+
+
+
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=6adcb85" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  <nav aria-label="Main" id="site-nav" class="site-nav">
+  
+  
+    <ul class="nav-list"><li class="nav-list-item"><a href="/" class="nav-list-link">Início</a></li><li class="nav-list-item"><a href="/posts/" class="nav-list-link">Posts</a></li><li class="nav-list-item nav-list-item--always-open"><a href="/cultura/" class="nav-list-link">Cultura</a><ul class="nav-list"><li class="nav-list-item"><a href="/escrita/" class="nav-list-link">Escrita</a></li><li class="nav-list-item"><a href="/musica/" class="nav-list-link">Música</a></li><li class="nav-list-item"><a href="/equipamento-musical/" class="nav-list-link">Equipamento Musical</a></li><li class="nav-list-item"><a href="/ficcao/" class="nav-list-link">Ficção</a></li></ul>
+</li><li class="nav-list-item"><a href="/biblioteca/" class="nav-list-link">Biblioteca comentada</a></li><li class="nav-list-item"><a href="/about/" class="nav-list-link">Sobre</a></li></ul>
+
+  <ul class="nav-list nav-list--social" aria-label="Redes sociais e assinaturas"><li class="nav-list-item external">
+          <a href="https://github.com/gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="noopener noreferrer"
+            
+          >
+            
+              
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+              <span class="sr-only">GitHub</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/in/gpupo/" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+              <span class="sr-only">LinkedIn</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://mastodon.social/@gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+              <span class="sr-only">Mastodon</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.threads.com/@g1mar" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+              <span class="sr-only">Threads</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://bsky.app/profile/g1mar.bsky.social" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+              <span class="sr-only">Bluesky</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.gpupo.com/feed.xml" class="nav-list-link external"
+            
+            
+          >
+            
+              
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+              <span class="sr-only">RSS</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+              <span class="sr-only">Subscribe my newsletter on LinkedIn</span>
+            
+          </a>
+        </li></ul>
+    
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+  
+</nav>
+
+
+<div class="d-md-block d-none site-footer">
+  
+  
+    <nav class="sidebar-periods" aria-label="Arquivo">
+  <p class="sidebar-periods-title">Arquivo</p>
+  <ul class="sidebar-period-list">
+    <li>
+      <a href="/notas/">Notas</a>
+    </li>
+  </ul>
+  
+  <p class="sidebar-periods-subtitle">Posts por trimestre</p>
+  <ul class="sidebar-period-list sidebar-period-list--nested">
+    
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q3">2026 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q2">2026 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q1">2026 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q3">2025 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q2">2025 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2024-q2">2024 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q2">2023 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q1">2023 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2015-q3">2015 Q3</a>
+      </li>
+      
+      
+    
+  </ul>
+  
+</nav>
+
+  
+  </div>
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search Gilmar Pupo" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search Gilmar Pupo</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting"><header class="post-header">
+    <p class="eyebrow">Post</p>
+<h1 itemprop="headline">
+  
+  
+    Encontrar problemas deixou de ser o problema
+  
+  
+</h1>
+    
+    
+    <p class="post-meta">
+      <time datetime="2026-12-09T00:00:00-03:00" itemprop="datePublished">
+        09/12/2026
+      </time>
+      
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+        · <span itemprop="name">Gilmar Pupo</span>
+      </span>
+      
+    </p>
+    
+    
+
+
+<div class="post-tldr">
+  <em>
+    Se preferir começar por um resumo, peça um TL;DR ao
+    
+
+
+
+
+
+<a href="https://chatgpt.com/?q=Por+favor%2C+abra+esta+URL+com+busca+na+web+e+leia+o+artigo+completo%3A%0Ahttps%3A%2F%2Fwww.gpupo.com%2Fposts%2Fencontrar-problemas-deixou-de-ser-o-problema%2F%0A%0ADepois+de+ler+o+conte%C3%BAdo+real+do+artigo%3A%0A1%29+Resuma+os+cinco+pontos+mais+importantes+e+a+conclus%C3%A3o.%0A2%29+Explique+quais+detalhes%2C+dados+e+insights+o+leitor+perde+por+n%C3%A3o+ler+o+artigo+completo.%0A3%29+Sugira+uma+boa+pergunta+de+follow-up+para+continuar+a+conversa+sobre+o+artigo." target="_blank" rel="noopener noreferrer">ChatGPT</a> ou ao <a href="https://claude.ai/new?q=Por+favor%2C+abra+esta+URL+com+busca+na+web+e+leia+o+artigo+completo%3A%0Ahttps%3A%2F%2Fwww.gpupo.com%2Fposts%2Fencontrar-problemas-deixou-de-ser-o-problema%2F%0A%0ADepois+de+ler+o+conte%C3%BAdo+real+do+artigo%3A%0A1%29+Resuma+os+cinco+pontos+mais+importantes+e+a+conclus%C3%A3o.%0A2%29+Explique+quais+detalhes%2C+dados+e+insights+o+leitor+perde+por+n%C3%A3o+ler+o+artigo+completo.%0A3%29+Sugira+uma+boa+pergunta+de+follow-up+para+continuar+a+conversa+sobre+o+artigo." target="_blank" rel="noopener noreferrer">Claude</a>
+
+.
+  </em>
+</div>
+
+    
+    <p class="post-deck">Agentes podem ampliar o diagnóstico mais rapidamente do que a capacidade de intervenção. Como aproximar descoberta, decisão, execução e verificação sem criar uma fábrica de pendências.</p>
+    
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Neste post
+  
+  
+</h2>
+    
+    <ul><li><a href="#o-problema-começa-depois-do-diagnóstico">O problema começa depois do diagnóstico</a></li><li><a href="#a-economia-do-diagnóstico-está-mudando">A economia do diagnóstico está mudando</a></li><li><a href="#a-dívida-de-diagnóstico">A dívida de diagnóstico</a></li><li><a href="#o-paradoxo-da-observabilidade">O paradoxo da observabilidade</a></li><li><a href="#uma-fábrica-de-pendências">Uma fábrica de pendências</a></li><li><a href="#o-relatório-como-produto-da-consultoria">O relatório como produto da consultoria</a></li><li><a href="#aproximar-a-descoberta-da-resolução">Aproximar a descoberta da resolução</a></li><li><a href="#o-ambiente-de-investigação-também-precisa-de-engenharia">O ambiente de investigação também precisa de engenharia</a></li><li><a href="#agentes-que-produzem-trabalho-para-outros-agentes">Agentes que produzem trabalho para outros agentes</a></li><li><a href="#a-importância-de-limitar-o-trabalho-em-andamento">A importância de limitar o trabalho em andamento</a></li><li><a href="#nem-tudo-que-pode-ser-melhorado-precisa-ser-melhorado-agora">Nem tudo que pode ser melhorado precisa ser melhorado agora</a></li><li><a href="#a-resolução-também-precisa-ser-comprovada">A resolução também precisa ser comprovada</a></li><li><a href="#medir-resolução-não-apenas-descoberta">Medir resolução, não apenas descoberta</a></li><li><a href="#o-dilema-da-automação">O dilema da automação</a></li><li><a href="#o-futuro-da-consultoria-técnica">O futuro da consultoria técnica</a></li><li><a href="#da-abundância-de-descobertas-à-capacidade-de-transformação">Da abundância de descobertas à capacidade de transformação</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p><strong>Quando a capacidade de diagnosticar cresce mais rapidamente do que a capacidade de resolver, a inteligência artificial pode se transformar em uma fábrica de pendências.</strong></p>
+
+<p>Durante boa parte da minha carreira, encontrar problemas em sistemas exigia esforço considerável: investigar comportamentos, compreender arquiteturas, analisar registros, reproduzir falhas e estudar dependências. Parte do valor de uma consultoria estava em identificar aquilo que a organização ainda não conseguia enxergar.</p>
+
+<p>Esse trabalho continua relevante. Mas a possibilidade de ampliar a investigação com agentes me leva a outra pergunta: o que acontece quando descobrir se torna mais rápido do que tratar?</p>
+
+<p>Não estou afirmando que todo diagnóstico ficou fácil ou que agentes substituem uma avaliação especializada. Minha hipótese é mais delimitada: em determinadas situações, o gargalo pode migrar da investigação para a decisão e a execução.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="Uma lupa amplia fichas de uma pilha alta. À direita, uma folha com marca de conferência está ao lado de uma caixa de ferramentas." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>Ilustração editorial gerada por IA para este artigo.</figcaption>
+</figure>
+<h2 id="o-problema-começa-depois-do-diagnóstico">
+  
+  
+    <a href="#o-problema-começa-depois-do-diagnóstico" class="anchor-heading" aria-labelledby="o-problema-começa-depois-do-diagnóstico"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O problema começa depois do diagnóstico
+  
+  
+</h2>
+    
+
+<p>Em uma conversa recente de consultoria sobre segurança, discutimos incorporar agentes de testes à rotina de desenvolvimento. Avaliávamos o ARTEX como instrumento de investigação automatizada num ambiente separado da operação real.</p>
+
+<p>O ARTEX é uma plataforma de testes de intrusão orientada por IA. A conversa ficou na avaliação da proposta, sem uma execução ou medição que eu possa relatar. <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" title="Microsoft Security — análise da plataforma ARTEX">Análise técnica da Microsoft</a>.</p>
+
+<p>Durante a conversa, surgiu uma observação: executar a ferramenta talvez fosse a parte mais simples. Cada descoberta exigiria análise e decisão. Algumas poderiam demandar mudanças de arquitetura; outras, alterações de código, dependências ou infraestrutura.</p>
+
+<p>Uma investigação poderia produzir mais trabalho do que a equipe conseguiria absorver no mesmo intervalo. Essa possibilidade, ainda sem medição no caso, é o ponto de partida da reflexão.</p>
+
+<p>A capacidade de identificar não produz automaticamente capacidade de resolver.</p>
+<h2 id="a-economia-do-diagnóstico-está-mudando">
+  
+  
+    <a href="#a-economia-do-diagnóstico-está-mudando" class="anchor-heading" aria-labelledby="a-economia-do-diagnóstico-está-mudando"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A economia do diagnóstico está mudando
+  
+  
+</h2>
+    
+
+<p>Podemos usar agentes para explorar mais componentes, repetir avaliações e organizar evidências. O ganho efetivo depende da ferramenta, do ambiente e da verificação dos achados; não disponho aqui de uma comparação de custo ou produtividade.</p>
+
+<p>Mesmo quando a análise se acelera, modificar um sistema pode continuar exigindo:</p>
+
+<ul>
+  <li>compreender regras de negócio;</li>
+  <li>revisar decisões arquiteturais;</li>
+  <li>preservar compatibilidade e dados históricos;</li>
+  <li>coordenar equipes;</li>
+  <li>testar consequências;</li>
+  <li>preparar implantação e recuperação.</li>
+</ul>
+
+<p>A descoberta produz conhecimento. A resolução altera um sistema que já possui compromissos. Esses compromissos não desaparecem porque a ferramenta de análise melhorou.</p>
+<h2 id="a-dívida-de-diagnóstico">
+  
+  
+    <a href="#a-dívida-de-diagnóstico" class="anchor-heading" aria-labelledby="a-dívida-de-diagnóstico"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A dívida de diagnóstico
+  
+  
+</h2>
+    
+
+<p>Chamo de dívida operacional o acúmulo de atividades adiadas que dificultam a conclusão de um processo.</p>
+
+<p>Uso aqui <strong>dívida de diagnóstico</strong> para outro recorte: problemas identificados que ainda não receberam decisão ou tratamento compatível com sua relevância. É uma analogia deste texto, não uma métrica padronizada.</p>
+
+<p>Uma vulnerabilidade potencial, uma inconsistência documental e uma sugestão de arquitetura acrescentam conhecimento, mas não têm a mesma natureza ou urgência. Cada descoberta precisa ser examinada: existe de fato? Qual o impacto? Exige intervenção? Quem pode decidir?</p>
+
+<p>Corrigir imediatamente não é o único desfecho legítimo. Podemos descartar um falso positivo, aceitar um risco por autoridade competente, mitigar sua consequência ou postergar o tratamento com condições de revisão.</p>
+
+<p>A dívida aparece quando a decisão não acontece ou quando uma ação necessária permanece pendente sem responsável e sem acompanhamento. Não considero o simples conhecimento de uma limitação uma obrigação automática de eliminá-la.</p>
+<h2 id="o-paradoxo-da-observabilidade">
+  
+  
+    <a href="#o-paradoxo-da-observabilidade" class="anchor-heading" aria-labelledby="o-paradoxo-da-observabilidade"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O paradoxo da observabilidade
+  
+  
+</h2>
+    
+
+<p>A mesma pergunta pode ser feita à observabilidade. Identificar consultas ineficientes, operações redundantes ou padrões incomuns ajuda a compreender o sistema. Mas um painel não realiza, por si só, as mudanças que sua leitura sugere.</p>
+
+<p>Uma organização pode ampliar a visibilidade sem ampliar a resposta. Terá mais evidências, talvez até interpretações produzidas por agentes, enquanto as decisões continuam aguardando espaço na equipe.</p>
+
+<p>Não vejo nisso um argumento para observar menos. Vejo uma razão para conectar cada achado relevante a um processo de decisão, sem transformar todo desvio num pedido imediato de alteração.</p>
+<h2 id="uma-fábrica-de-pendências">
+  
+  
+    <a href="#uma-fábrica-de-pendências" class="anchor-heading" aria-labelledby="uma-fábrica-de-pendências"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Uma fábrica de pendências
+  
+  
+</h2>
+    
+
+<p>Considere duas situações hipotéticas, com taxas mensais constantes e contagem de achados únicos, sem duplicatas:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Indicador mensal</th>
+      <th style="text-align: right">Antes</th>
+      <th style="text-align: right">Depois</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Problemas identificados e validados</td>
+      <td style="text-align: right">20</td>
+      <td style="text-align: right">100</td>
+    </tr>
+    <tr>
+      <td>Problemas resolvidos</td>
+      <td style="text-align: right">15</td>
+      <td style="text-align: right">30</td>
+    </tr>
+    <tr>
+      <td>Acréscimo líquido à fila</td>
+      <td style="text-align: right">5</td>
+      <td style="text-align: right">70</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Nesse modelo, não há outros encerramentos, como aceitação de risco ou descarte. O saldo mensal é a diferença entre os problemas validados e os resolvidos: <strong>20 − 15 = 5</strong> e <strong>100 − 30 = 70</strong>. Os números não são resultados da consultoria.</p>
+
+<p>A capacidade de resolução dobrou, mas a de descoberta aumentou cinco vezes. A equipe resolve mais e acumula pendências mais rapidamente.</p>
+
+<p>Isso não demonstra que o sistema ficou menos seguro. Parte dos problemas pode ser antiga e só agora ter sido descoberta. O aumento da fila revela uma necessidade de administrar conhecimento, não necessariamente um aumento equivalente da exposição.</p>
+
+<p>Sem priorização, responsáveis e decisões de tratamento, o agente passa a produzir trabalho mais rapidamente do que a organização consegue encaminhá-lo.</p>
+<h2 id="o-relatório-como-produto-da-consultoria">
+  
+  
+    <a href="#o-relatório-como-produto-da-consultoria" class="anchor-heading" aria-labelledby="o-relatório-como-produto-da-consultoria"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O relatório como produto da consultoria
+  
+  
+</h2>
+    
+
+<p>Um diagnóstico independente pode ser exatamente o que a organização precisa. Não considero que toda consultoria deva assumir a implementação, nem que um relatório sem execução imediata deixe de ter valor.</p>
+
+<p>Mas, quando o objetivo é modificar o sistema, a qualidade da análise não basta para demonstrar resultado. Alguém precisa decidir, organizar capacidade e verificar a intervenção.</p>
+
+<p>Minha hipótese é que a abundância de diagnósticos pode aumentar a relevância relativa desse acompanhamento:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Dimensão</th>
+      <th>Ênfase diagnóstica</th>
+      <th>Ênfase na execução</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Objetivo</td>
+      <td>Compreender a situação</td>
+      <td>Produzir uma mudança definida</td>
+    </tr>
+    <tr>
+      <td>Entrega</td>
+      <td>Evidências e recomendações</td>
+      <td>Intervenção acompanhada e verificada</td>
+    </tr>
+    <tr>
+      <td>Unidade de trabalho</td>
+      <td>Achado analisado</td>
+      <td>Problema tratado ou decisão formalizada</td>
+    </tr>
+    <tr>
+      <td>Priorização</td>
+      <td>Classificar descobertas</td>
+      <td>Organizar a capacidade de intervenção</td>
+    </tr>
+    <tr>
+      <td>Resultado a avaliar</td>
+      <td>Qualidade e utilidade do diagnóstico</td>
+      <td>Efeito e consequências da mudança</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Essas ênfases podem coexistir, com responsabilidades contratuais distintas. Aproximar investigação e execução não deveria comprometer a independência de uma avaliação que precise ser independente.</p>
+<h2 id="aproximar-a-descoberta-da-resolução">
+  
+  
+    <a href="#aproximar-a-descoberta-da-resolução" class="anchor-heading" aria-labelledby="aproximar-a-descoberta-da-resolução"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Aproximar a descoberta da resolução
+  
+  
+</h2>
+    
+
+<p>Na conversa, discutimos um fluxo incremental: investigar o ambiente autorizado e encaminhar descobertas relevantes para validação e tratamento antes de esperar por um relatório final com todos os achados.</p>
+
+<p>Depois de uma alteração revisada, o ambiente de avaliação seria atualizado e o teste repetido. A proposta pode ser representada assim:</p>
+
+<ol>
+  <li>Investigar o ambiente autorizado e identificar um achado.</li>
+  <li>Validar suas evidências e seu impacto.</li>
+  <li>Definir o tratamento: corrigir, mitigar, aceitar, postergar ou descartar.</li>
+  <li>Quando houver intervenção, preparar, revisar e testar a alteração.</li>
+  <li>Atualizar o ambiente de avaliação e verificar o resultado e possíveis regressões.</li>
+  <li>Se o resultado não for confirmado, retomar o tratamento; se for, registrar evidências e riscos residuais.</li>
+  <li>Continuar a investigação, preservando a referência da versão avaliada.</li>
+</ol>
+
+<p>Aceitação e postergação precisam registrar responsável e condições de revisão. Descartes precisam de justificativa. Esses desfechos também alimentam a continuidade do fluxo, sem passar pela implementação de uma correção.</p>
+
+<p>É um fluxo proposto, não a descrição de um sistema já implementado. A descoberta passa a alimentar um processo de decisão e mudança.</p>
+
+<p>Isso não exige parar toda investigação a cada inconsistência. Cobertura, criticidade, qualidade da evidência e capacidade de intervenção precisam orientar os encaminhamentos. Também é necessário preservar qual versão foi avaliada: mudar continuamente o alvo sem registrar sua configuração pode dificultar a reprodução dos achados.</p>
+<h2 id="o-ambiente-de-investigação-também-precisa-de-engenharia">
+  
+  
+    <a href="#o-ambiente-de-investigação-também-precisa-de-engenharia" class="anchor-heading" aria-labelledby="o-ambiente-de-investigação-também-precisa-de-engenharia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O ambiente de investigação também precisa de engenharia
+  
+  
+</h2>
+    
+
+<p>No caso da segurança, o ambiente de avaliação precisa ter escopo autorizado e limites explícitos. A separação da operação real é parte da proposta discutida, não uma garantia automática de ausência de risco.</p>
+
+<p>Eu definiria alvos, credenciais, conectividade, dados de teste e recuperação. Um ambiente isolado que mantém acessos de produção ou pode alcançar sistemas externos continua tendo efeitos além de suas máquinas.</p>
+
+<p>A representação também precisa ser adequada à pergunta. Configurações e dependências diferentes podem tornar um teste pouco representativo; copiar dados e segredos indiscriminadamente cria outra exposição.</p>
+
+<p>A ferramenta é um componente. Construir condições para investigar, interpretar o que o teste representa e registrar suas limitações também exige engenharia.</p>
+<h2 id="agentes-que-produzem-trabalho-para-outros-agentes">
+  
+  
+    <a href="#agentes-que-produzem-trabalho-para-outros-agentes" class="anchor-heading" aria-labelledby="agentes-que-produzem-trabalho-para-outros-agentes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Agentes que produzem trabalho para outros agentes
+  
+  
+</h2>
+    
+
+<p>Podemos distribuir funções entre agentes ou etapas de um fluxo:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Função</th>
+      <th>Responsabilidade proposta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Investigação</td>
+      <td>Produzir hipóteses e evidências iniciais</td>
+    </tr>
+    <tr>
+      <td>Validação</td>
+      <td>Examinar evidências e reduzir falsos positivos</td>
+    </tr>
+    <tr>
+      <td>Análise de impacto</td>
+      <td>Identificar consequências e dependências</td>
+    </tr>
+    <tr>
+      <td>Implementação</td>
+      <td>Preparar uma proposta de alteração</td>
+    </tr>
+    <tr>
+      <td>Revisão</td>
+      <td>Avaliar o código e possíveis efeitos colaterais</td>
+    </tr>
+    <tr>
+      <td>Verificação</td>
+      <td>Repetir os testes e examinar o resultado</td>
+    </tr>
+    <tr>
+      <td>Coordenação</td>
+      <td>Acompanhar estados, responsáveis e prioridades</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>São responsabilidades lógicas, não a exigência de executar sete agentes. Um investigador pode criar centenas de achados; um implementador pode criar dezenas de mudanças; o revisor pode gerar novos problemas para tratar.</p>
+
+<p>Multiplicar agentes não resolve a capacidade de conclusão. Também não garante independência: modelos diferentes podem repetir a mesma interpretação equivocada.</p>
+
+<p>Eu separaria permissões, preservaria evidências e definiria critérios externos ao agente executor para as ações que exigem aprovação. Registros de auditoria e resultados verificáveis precisam sustentar o encerramento, em vez de depender apenas da declaração do agente que realizou a mudança.</p>
+<h2 id="a-importância-de-limitar-o-trabalho-em-andamento">
+  
+  
+    <a href="#a-importância-de-limitar-o-trabalho-em-andamento" class="anchor-heading" aria-labelledby="a-importância-de-limitar-o-trabalho-em-andamento"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A importância de limitar o trabalho em andamento
+  
+  
+</h2>
+    
+
+<p>O <a href="https://kanbanguides.org/the-kanban-guide" title="The Kanban Guide — definição e controle do trabalho em andamento">Kanban Guide</a> trata do controle de trabalho iniciado e ainda não concluído, dentro de limites de fluxo definidos. Aplico essa perspectiva às filas entre descoberta, triagem e correção.</p>
+
+<p>Não basta limitar a quantidade de alterações de código se continuam chegando descobertas sem análise. Precisamos enxergar as filas separadamente e decidir quais atividades podem começar com a capacidade disponível.</p>
+
+<p>Se a fila de revisão estiver cheia, eu reservaria capacidade para verificar as correções que já estão em andamento. Se o acúmulo estiver na triagem, ajustaria a frequência das avaliações que podem ser reagendadas.</p>
+
+<p>Isso não deveria suspender monitoramento essencial nem impedir o encaminhamento de um risco urgente. Controles precisam prever exceções e distinguir detecção contínua de avaliações que podem ser agendadas.</p>
+
+<p>O objetivo é preservar capacidade de terminar e evitar que a prioridade mude a cada novo relatório.</p>
+<h2 id="nem-tudo-que-pode-ser-melhorado-precisa-ser-melhorado-agora">
+  
+  
+    <a href="#nem-tudo-que-pode-ser-melhorado-precisa-ser-melhorado-agora" class="anchor-heading" aria-labelledby="nem-tudo-que-pode-ser-melhorado-precisa-ser-melhorado-agora"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Nem tudo que pode ser melhorado precisa ser melhorado agora
+  
+  
+</h2>
+    
+
+<p>Uma recomendação tecnicamente correta não é necessariamente a melhor intervenção naquele momento. A organização precisa considerar impacto, exploração possível ou observada, dependências, custo de mudança e capacidade de recuperação.</p>
+
+<p>A <a href="https://www.cisa.gov/sites/default/files/publications/cisa-ssvc-guide%20508c.pdf" title="CISA — Stakeholder-Specific Vulnerability Categorization Guide">metodologia SSVC da CISA</a> oferece uma referência para priorizar respostas a vulnerabilidades segundo critérios explícitos. Não é um modelo para todas as melhorias de software, mas exemplifica a diferença entre encontrar uma falha e decidir sua resposta no contexto.</p>
+
+<p>Eu distinguiria risco inaceitável, impacto sobre objetivos atuais, oportunidade relevante, postergação justificável e mudanças cujo custo ainda não se sustenta.</p>
+
+<p>Aceitação de risco precisa ter responsável autorizado e condições de revisão. “Não cabe agora” não deveria virar uma classificação permanente que ninguém reexamina.</p>
+
+<p>Agentes podem organizar alternativas. Os critérios de relevância devem vir da organização, não apenas da preferência técnica do modelo.</p>
+<h2 id="a-resolução-também-precisa-ser-comprovada">
+  
+  
+    <a href="#a-resolução-também-precisa-ser-comprovada" class="anchor-heading" aria-labelledby="a-resolução-também-precisa-ser-comprovada"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A resolução também precisa ser comprovada
+  
+  
+</h2>
+    
+
+<p>Produzir uma alteração não demonstra que o problema desapareceu. Uma falha pode continuar por outro caminho, ou a intervenção pode introduzir regressões.</p>
+
+<p>Eu manteria estados distintos:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Estado</th>
+      <th>Significado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Identificada</td>
+      <td>Existe uma hipótese ou evidência inicial</td>
+    </tr>
+    <tr>
+      <td>Validada</td>
+      <td>A existência foi confirmada dentro do escopo avaliado</td>
+    </tr>
+    <tr>
+      <td>Priorizada</td>
+      <td>Há relevância e encaminhamento definidos</td>
+    </tr>
+    <tr>
+      <td>Em tratamento</td>
+      <td>Uma intervenção está sendo preparada ou executada</td>
+    </tr>
+    <tr>
+      <td>Alteração aplicada</td>
+      <td>Uma mudança foi realizada com intenção de tratar o problema</td>
+    </tr>
+    <tr>
+      <td>Verificada</td>
+      <td>Existem evidências do resultado e dos limites da verificação</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Prefiro “alteração aplicada” a “corrigida” antes da verificação, para não antecipar a conclusão. Aceitação, mitigação, postergação e falso positivo precisam de registros próprios.</p>
+
+<p>Uma verificação no laboratório não comprova que a mesma versão foi implantada em produção. O acompanhamento precisa distinguir os ambientes e confirmar a configuração efetivamente utilizada, conforme as autorizações do processo.</p>
+<h2 id="medir-resolução-não-apenas-descoberta">
+  
+  
+    <a href="#medir-resolução-não-apenas-descoberta" class="anchor-heading" aria-labelledby="medir-resolução-não-apenas-descoberta"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Medir resolução, não apenas descoberta
+  
+  
+</h2>
+    
+
+<p>Contar achados, relatórios ou alterações ajuda a conhecer a atividade. Para avaliar o resultado, eu acrescentaria:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Indicador</th>
+      <th>O que permite investigar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Taxa de validação</td>
+      <td>Quais achados únicos se confirmam</td>
+    </tr>
+    <tr>
+      <td>Tempo até a decisão</td>
+      <td>Espera entre descoberta e encaminhamento</td>
+    </tr>
+    <tr>
+      <td>Estoque e idade das pendências</td>
+      <td>Acúmulo e permanência sem tratamento</td>
+    </tr>
+    <tr>
+      <td>Tempo de resolução</td>
+      <td>Duração da intervenção até seu resultado verificado</td>
+    </tr>
+    <tr>
+      <td>Taxa de verificação</td>
+      <td>Quais alterações tiveram sua efetividade examinada</td>
+    </tr>
+    <tr>
+      <td>Reincidência</td>
+      <td>Reaparecimento de problemas tratados</td>
+    </tr>
+    <tr>
+      <td>Regressões</td>
+      <td>Novos problemas associados às intervenções</td>
+    </tr>
+    <tr>
+      <td>Risco residual</td>
+      <td>Exposição que permanece, com suas incertezas</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>As definições precisam ser consistentes: duplicatas não são problemas novos, uma mudança de status não é resolução e risco residual não se reduz necessariamente a uma contagem.</p>
+
+<p>Também é possível melhorar números encerrando itens sem evidência ou escolhendo apenas os mais fáceis. Eu examinaria impacto e qualidade dos encerramentos, não apenas sua quantidade.</p>
+<h2 id="o-dilema-da-automação">
+  
+  
+    <a href="#o-dilema-da-automação" class="anchor-heading" aria-labelledby="o-dilema-da-automação"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O dilema da automação
+  
+  
+</h2>
+    
+
+<p>Automatizar a investigação pode deslocar esforço para interpretação, priorização, coordenação e supervisão. Esse é o padrão que procuro compreender: a execução de uma etapa se acelera, enquanto suas consequências continuam exigindo trabalho nas etapas seguintes.</p>
+
+<p>Em <a href="/posts/fazer-software-ficou-facil-manter-software-continua-dificil/">Fazer software ficou fácil. Manter software continua difícil.</a>, discuto a responsabilidade que permanece depois da criação. Em <a href="/posts/o-teatro-da-seguranca-na-era-dos-agentes-de-ia/">O teatro da segurança na era dos agentes de IA</a>, examino o limite de tratar aprovações repetidas como supervisão suficiente.</p>
+
+<p>Aqui, a pergunta é como impedir que uma capacidade maior de diagnosticar apenas mude o lugar do gargalo. Não considero essa consequência inevitável; ela depende de como organizamos o processo completo.</p>
+<h2 id="o-futuro-da-consultoria-técnica">
+  
+  
+    <a href="#o-futuro-da-consultoria-técnica" class="anchor-heading" aria-labelledby="o-futuro-da-consultoria-técnica"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O futuro da consultoria técnica
+  
+  
+</h2>
+    
+
+<p>Acredito que parte do valor da consultoria pode se deslocar para compreender o contexto, avaliar alternativas e acompanhar mudanças. É uma hipótese sobre o serviço, não uma previsão demonstrada por uma ferramenta ou conversa.</p>
+
+<p>Uma organização pode precisar apenas de uma avaliação independente. Outra pode precisar de ajuda para transformar o diagnóstico em um conjunto pequeno de intervenções viáveis. Reconhecer essa diferença ajuda a definir escopo e responsabilidade.</p>
+
+<p>Para um trabalho orientado à execução, eu procuraria uma entrega que relacione achados a decisões, responsáveis, intervenções e evidências do resultado. Nem toda descoberta precisa virar correção, mas nenhuma descoberta relevante deveria ficar sem encaminhamento apenas porque o relatório foi entregue.</p>
+<h2 id="da-abundância-de-descobertas-à-capacidade-de-transformação">
+  
+  
+    <a href="#da-abundância-de-descobertas-à-capacidade-de-transformação" class="anchor-heading" aria-labelledby="da-abundância-de-descobertas-à-capacidade-de-transformação"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Da abundância de descobertas à capacidade de transformação
+  
+  
+</h2>
+    
+
+<p>Antes de aumentar a frequência das avaliações, eu examinaria a fila que já existe. Quais achados ainda aguardam decisão? Quem pode encaminhá-los? Que evidência será suficiente para confirmar que o tratamento funcionou?</p>
+
+
+  </div>
+
+  
+
+
+
+<aside class="post-ai-share" aria-labelledby="post-ai-share-title">
+<h2 id="post-ai-share-title">
+  
+  
+    <a href="#post-ai-share-title" class="anchor-heading" aria-labelledby="post-ai-share-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Gostou? Compartilhe com suas palavras — com uma pequena ajuda da IA.
+  
+  
+</h2>
+    
+  <p>
+    Peça ao <strong>ChatGPT</strong> ou ao <strong>Claude</strong> três sugestões de texto prontas para compartilhar este post nas suas redes. O modelo lê o artigo, cria variações com abordagens diferentes e já inclui o link para esta página.
+  </p>
+  
+
+
+
+
+
+<div class="ai-prompt-actions">
+  <a class="btn" href="https://chatgpt.com/?q=Por+favor%2C+abra+esta+URL+com+busca+na+web+e+leia+o+artigo+completo%3A%0A%0Ahttps%3A%2F%2Fwww.gpupo.com%2Fposts%2Fencontrar-problemas-deixou-de-ser-o-problema%2F%0A%0ADepois+de+ler+o+conte%C3%BAdo+real+do+artigo%2C+crie+3+op%C3%A7%C3%B5es+diferentes+de+texto+para+eu+compartilhar+este+post+em+redes+digitais.%0A%0AAs+tr%C3%AAs+op%C3%A7%C3%B5es+devem%3A%0A-+parecer+escritas+por+uma+pessoa+que+realmente+leu+o+artigo%3B%0A-+destacar+uma+ideia+interessante+do+texto+sem+inventar+informa%C3%A7%C3%B5es%3B%0A-+ter+abordagens+diferentes+entre+si%3B%0A-+ser+concisas+e+naturais%3B%0A-+evitar+tom+promocional+ou+exagerado%3B%0A-+incluir+a+URL+original+do+artigo+ao+final.%0A%0AFa%C3%A7a%3A%0A1%29+uma+vers%C3%A3o+direta%3B%0A2%29+uma+vers%C3%A3o+mais+pessoal+e+conversacional%3B%0A3%29+uma+vers%C3%A3o+que+provoque+reflex%C3%A3o.%0A%0AEntregue+apenas+os+tr%C3%AAs+textos+prontos+para+copiar+e+publicar." target="_blank" rel="noopener noreferrer">
+    Criar 3 opções com ChatGPT
+  </a>
+  <a class="btn" href="https://claude.ai/new?q=Por+favor%2C+abra+esta+URL+com+busca+na+web+e+leia+o+artigo+completo%3A%0A%0Ahttps%3A%2F%2Fwww.gpupo.com%2Fposts%2Fencontrar-problemas-deixou-de-ser-o-problema%2F%0A%0ADepois+de+ler+o+conte%C3%BAdo+real+do+artigo%2C+crie+3+op%C3%A7%C3%B5es+diferentes+de+texto+para+eu+compartilhar+este+post+em+redes+digitais.%0A%0AAs+tr%C3%AAs+op%C3%A7%C3%B5es+devem%3A%0A-+parecer+escritas+por+uma+pessoa+que+realmente+leu+o+artigo%3B%0A-+destacar+uma+ideia+interessante+do+texto+sem+inventar+informa%C3%A7%C3%B5es%3B%0A-+ter+abordagens+diferentes+entre+si%3B%0A-+ser+concisas+e+naturais%3B%0A-+evitar+tom+promocional+ou+exagerado%3B%0A-+incluir+a+URL+original+do+artigo+ao+final.%0A%0AFa%C3%A7a%3A%0A1%29+uma+vers%C3%A3o+direta%3B%0A2%29+uma+vers%C3%A3o+mais+pessoal+e+conversacional%3B%0A3%29+uma+vers%C3%A3o+que+provoque+reflex%C3%A3o.%0A%0AEntregue+apenas+os+tr%C3%AAs+textos+prontos+para+copiar+e+publicar." target="_blank" rel="noopener noreferrer">
+    Criar 3 opções com Claude
+  </a>
+</div>
+
+
+</aside>
+
+
+  
+
+
+
+
+
+
+<section
+  class="ask-my-texts"
+  data-ask-my-texts
+  data-ask-context="site-corpus"
+  
+  
+  
+  aria-labelledby="ask-my-texts-post-title"
+><header class="ask-my-texts-header">
+<h2 id="ask-my-texts-post-title">
+  
+  
+    <a href="#ask-my-texts-post-title" class="anchor-heading" aria-labelledby="ask-my-texts-post-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 
+      Pergunte aos meus textos
+    
+  
+  
+</h2>
+    
+    <p>
+      
+      Faça uma pergunta. O ChatGPT usará os textos publicados neste site como
+      referência para responder.
+      
+    </p>
+  </header>
+
+  <form
+    class="ask-my-texts-form"
+    action="https://chatgpt.com/"
+    method="get"
+    target="_blank"
+    data-ask-my-texts-form
+  >
+    <label for="ask-my-texts-post-question">Sua pergunta</label>
+    <textarea
+      id="ask-my-texts-post-question"
+      name="q"
+      rows="4"
+      placeholder="O que você pensa sobre software agêntico?"
+      required
+      data-ask-my-texts-question
+    ></textarea>
+
+    <div class="ask-my-texts-actions">
+      <button class="btn btn-primary" type="submit" data-ask-my-texts-submit>
+        Perguntar no ChatGPT
+      </button>
+    </div>
+  </form>
+
+  <p class="ask-my-texts-feedback" data-ask-my-texts-feedback aria-live="polite" hidden></p>
+
+  <div class="ask-my-texts-fallback" data-ask-my-texts-fallback hidden>
+    <label for="ask-my-texts-post-prompt">Prompt completo para cópia manual</label>
+    <textarea
+      id="ask-my-texts-post-prompt"
+      rows="10"
+      readonly
+      data-ask-my-texts-prompt
+    ></textarea>
+  </div>
+
+  <p class="ask-my-texts-privacy">
+    Sua pergunta não é enviada para este site. O texto é preparado localmente no
+    navegador e a conversa acontece no ChatGPT.
+  </p>
+
+  <noscript>
+    <p class="ask-my-texts-noscript">
+      Com JavaScript desabilitado, a pergunta será aberta diretamente no ChatGPT
+      sem o contexto preparado.
+    </p>
+  </noscript>
+</section>
+
+
+  
+  <footer class="post-tags" aria-label="Tags do post">
+    <span>Tags:</span>
+    
+    <a href="/posts/tags/#agentes-de-ia" rel="tag">Agentes de IA</a>, 
+    
+    <a href="/posts/tags/#consultoria" rel="tag">Consultoria</a>, 
+    
+    <a href="/posts/tags/#engenharia-de-software" rel="tag">Engenharia de software</a>, 
+    
+    <a href="/posts/tags/#segurança-da-informação" rel="tag">Segurança da informação</a>, 
+    
+    <a href="/posts/tags/#gestão-de-fluxo" rel="tag">Gestão de fluxo</a>
+    
+  </footer>
+  
+
+  
+  
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Posts relacionados
+  
+  
+</h2>
+    
+    <ul>
+      
+    
+      
+        
+          
+          
+            <li><a href="/posts/o-teatro-da-seguranca-na-era-dos-agentes-de-ia/">O teatro da segurança na era dos agentes de IA</a></li>
+            
+            
+          
+        
+      
+        
+          
+          
+            <li><a href="/posts/meu-primeiro-dia-usando-o-muse/">Meu primeiro dia usando o Muse</a></li>
+            
+            
+          
+        
+      
+        
+      
+        
+          
+          
+        
+      
+        
+      
+        
+          
+          
+            <li><a href="/posts/quando-o-golpe-comeca-com-um-convite-para-o-conselho/">Quando o golpe começa com um convite para o conselho</a></li>
+            
+            
+          
+        
+      
+        
+          
+          
+            <li><a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/">Quando o atacante também tem um agente de IA</a></li>
+            
+            
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+  
+    </ul>
+  </aside>
+  
+  
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+<p class="editorial-transparency">
+  Este site é meu arquivo editorial. Escrevo, reviso e respondo pelo que publico. Para organizar o material e manter o site, uso Obsidian, Jekyll, bibliotecas de software e, quando faz sentido, ferramentas de IA em tarefas como pesquisa, estruturação, revisão e automação.
+</p>
+<p class="text-small mb-0">
+  <a href="/contact/">Contato</a> ·
+  <a href="/privacy/">Privacidade</a> ·
+  <a href="/imagens/">MOC de imagens</a>
+</p>
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/" rel="canonical">https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <nav class="sidebar-periods" aria-label="Arquivo">
+  <p class="sidebar-periods-title">Arquivo</p>
+  <ul class="sidebar-period-list">
+    <li>
+      <a href="/notas/">Notas</a>
+    </li>
+  </ul>
+  
+  <p class="sidebar-periods-subtitle">Posts por trimestre</p>
+  <ul class="sidebar-period-list sidebar-period-list--nested">
+    
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q3">2026 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q2">2026 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q1">2026 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q3">2025 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q2">2025 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2024-q2">2024 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q2">2023 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q1">2023 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2015-q3">2015 Q3</a>
+      </li>
+      
+      
+    
+  </ul>
+  
+</nav>
+
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+

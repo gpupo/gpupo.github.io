@@ -8351,6 +8351,24 @@ img.rounded {
   text-align: center;
 }
 
+.editorial-audio {
+  margin: 2rem 0;
+}
+.editorial-audio audio {
+  display: block;
+  margin-top: 0.75rem;
+  width: 100%;
+}
+.editorial-audio figcaption,
+.editorial-audio p {
+  color: #647782;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.editorial-audio p {
+  margin-top: 0.5rem;
+}
+
 .editorial-photo--reference {
   overflow: hidden;
   position: relative;

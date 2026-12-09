@@ -28,6 +28,24 @@ essas coisas.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-09T00:00:00-03:00">
+        
+        09/12/2026
+        
+      </time>
+      
+      <div>
+        <h2 class="no_anchor"><a href="/equipamento-musical/familias-de-instrumentos-eletronicos/">Seis famílias de instrumentos eletrônicos: do Hammond B3 ao Yamaha DX7</a></h2>
+        
+        <p>Eletromecânicos, analógicos mono e polifônicos, digitais FM, máquinas de cordas e de ritmo: um roteiro de estudo e escuta a partir do fm1-dock.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-11-14T00:00:00-03:00">
         
         14/11/2026
