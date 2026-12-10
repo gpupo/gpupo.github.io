@@ -38,6 +38,14 @@ escuto, estudo, uso e escrevo.
               <h3 class="no_anchor"><a href="/musica/o-que-ouvi-em-2026/">O que ouvi em 2026</a></h3>
             </div>
           </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-10T00:00:00-03:00">10 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/">Como descobrir música fora dos algoritmos de popularidade</a></h3>
+            </div>
+          </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="equipamento">
           <article>
             <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>

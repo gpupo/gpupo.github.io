@@ -89,6 +89,39 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-10T00:00:00-03:00">
+              10/12/2026
+            </time>
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#agentes-de-ia">Agentes de IA</a>
+              
+              <a class="article-tag" href="/posts/tags/#web-agêntica">Web agêntica</a>
+              
+              <a class="article-tag" href="/posts/tags/#arquitetura-web">Arquitetura Web</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/2026-foi-o-ano-do-website-agentico/">2026 foi o ano do website agêntico</a></h4>
+          
+          <p class="post-archive-summary">Como preparei o gpupo.com para que agentes encontrem, leiam e citem meus textos, com HTML canônico, Markdown no build do Jekyll e conversas que começam no arquivo editorial.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-12-09T00:00:00-03:00">
               09/12/2026
             </time>

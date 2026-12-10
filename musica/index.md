@@ -28,6 +28,20 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/">Como descobrir música fora dos algoritmos de popularidade</a></h2>
+      
+      <p class="music-index-summary">Uma faixa do Dromia na seleção de Rick Beato me levou a pensar em como descobrir música por sonoridade, apresentações ao vivo e créditos de gravação.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/como-descobrir-musica-fora-dos-algoritmos-de-popularidade.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-10T00:00:00-03:00">10/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
       <h2 class="music-index-title no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h2>
       
       <p class="music-index-summary">Uma conversa com Eduardo Hayashi sobre polirritmia no piano, a dificuldade de manter o pulso e a vontade de estudar sem transformar o aprendizado em corrida.</p>

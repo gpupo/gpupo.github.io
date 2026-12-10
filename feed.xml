@@ -1,4 +1,76 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-10T12:09:49-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Como configurei a Mira, minha agente no Muse</title><link href="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/" rel="alternate" type="text/html" title="Como configurei a Mira, minha agente no Muse" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/como-configurei-a-mira-no-muse</id><content type="html" xml:base="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/"><![CDATA[<p>No meu primeiro dia com o Muse, deleguei a triagem de um inventário de aplicativos, uma pesquisa sobre um teclado e a preparação de publicações para o Instagram. Ao configurar o agente, eu queria registrar também o que espero quando a tarefa ainda está mal definida. Se chego com uma pergunta ou uma premissa para investigar, quero que ele examine o que já temos, mostre o que pode conferir e diga onde há motivo para discordar. <a href="/posts/meu-primeiro-dia-usando-o-muse/">Meu primeiro dia usando o Muse</a></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-10T19:06:35-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">2026 foi o ano do website agêntico</title><link href="https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico/" rel="alternate" type="text/html" title="2026 foi o ano do website agêntico" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico</id><content type="html" xml:base="https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico/"><![CDATA[<p>Quem chega ao gpupo.com com uma pergunta sobre como eu dou continuidade ao trabalho com um agente pode procurar um artigo no arquivo ou usar o formulário da página inicial. O formulário leva a pergunta ao ChatGPT com instruções para encontrar os textos relevantes e responder a partir deles. É uma maneira de entrar no site por uma pergunta que pode atravessar vários artigos. <a href="/#ask-my-texts-home-title">Pergunte aos meus textos</a></p>
+
+<p>Na minha retrospectiva, 2026 foi o ano do website agêntico. Foi o ano em que passei a tratar a leitura por agentes como parte do projeto do meu site. Em fevereiro, a Cloudflare apresentou um recurso para entregar Markdown a quem o pedisse na requisição HTTP. No mesmo mês, a equipe do Chrome abriu uma prévia do WebMCP para que sites pudessem expor ferramentas que agentes conseguem acionar. São dois problemas concretos que agora entram no projeto de um website. Um é tornar o conteúdo legível em uma tarefa de pesquisa. O outro é oferecer ações que um agente possa executar. <a href="https://blog.cloudflare.com/markdown-for-agents/">Markdown for Agents, da Cloudflare</a> · <a href="https://developer.chrome.com/blog/webmcp-epp">Prévia do WebMCP, da equipe do Chrome</a></p>
+
+<p>No meu caso, o trabalho começa pela leitura. Quero que um agente encontre no arquivo o que publiquei, entenda que tipo de texto abriu e consiga levar o leitor de volta à fonte. Continuo fazendo o site em Jekyll e publicando os arquivos do build no GitHub Pages. As mudanças estão nos endereços, no conteúdo que o build gera e na forma de encaminhar a pergunta. <a href="/posts/jekyll-para-agentes-markdown-no-build/">O build do gpupo.com para agentes</a></p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/2026-foi-o-ano-do-website-agentico.webp" alt="Uma folha de rascunho ligada a uma janela marcada HTML e a um arquivo index.md. Um balão de pergunta aparece sobre a janela." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>Ilustração editorial gerada por IA.</figcaption>
+</figure>
+
+<h2 id="a-primeira-mudança-foi-fazer-o-agente-chegar-ao-artigo">A primeira mudança foi fazer o agente chegar ao artigo</h2>
+
+<p>Em agosto, uma auditoria automatizada deu 2 de 100 ao gpupo.com. A ferramenta interpretava o acesso como se o conteúdo dependesse de JavaScript. O Jekyll já gerava HTML pronto para leitura. O agente recebia antes uma página de verificação da Cloudflare, causada pela regra que eu mantinha para restringir acessos internacionais. Ao remover a regra, a nota subiu para 55 na mesma auditoria. O dado que orientou a correção foi a resposta que chegava a quem tentava ler o site. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Relato da auditoria de agosto</a></p>
+
+<p>Também corrigi o redirecionamento do domínio sem <code class="language-plaintext highlighter-rouge">www</code>. Ele mandava o visitante à página inicial e descartava o endereço do artigo. Agora, o redirecionamento preserva o caminho e a query string. Um caminho inexistente recebe <code class="language-plaintext highlighter-rouge">404</code> no host canônico. Conferi os dois casos em dezembro. Assim, um agente que segue um link consegue distinguir o artigo que procurava de uma rota ausente. <a href="https://gpupo.com/posts/jekyll-para-agentes-markdown-no-build/?origem=blog">Endereço de exemplo no domínio sem <code class="language-plaintext highlighter-rouge">www</code></a></p>
+
+<h2 id="o-jekyll-gera-html-e-markdown-da-mesma-fonte">O Jekyll gera HTML e Markdown da mesma fonte</h2>
+
+<p>Escrevo o artigo em um arquivo Markdown no repositório. O Jekyll gera a página HTML. Um plugin Ruby do build também captura o conteúdo, resolve os trechos em Liquid, retira comentários internos e acrescenta metadados públicos como autoria, data e endereço canônico. Desse trabalho saem dois arquivos estáticos. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Exemplo em HTML</a> · <a href="/posts/jekyll-para-agentes-markdown-no-build/index.md">O mesmo artigo em Markdown</a></p>
+
+<p>O HTML é a versão que uso para citação, compartilhamento e indexação. No cabeçalho, uma linha anuncia onde está a versão alternativa. Este é o caminho que o próprio artigo sobre o build publica.</p>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre><span class="nt">&lt;link</span> <span class="na">rel=</span><span class="s">"alternate"</span> <span class="na">type=</span><span class="s">"text/markdown"</span>
+      <span class="na">href=</span><span class="s">"/posts/jekyll-para-agentes-markdown-no-build/index.md"</span><span class="nt">&gt;</span>
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Na checagem de dezembro, a URL canônica respondeu com <code class="language-plaintext highlighter-rouge">text/html</code> mesmo quando pedi <code class="language-plaintext highlighter-rouge">Accept: text/markdown</code>. A URL do <code class="language-plaintext highlighter-rouge">index.md</code> respondeu com <code class="language-plaintext highlighter-rouge">text/markdown</code>. A escolha de publicar em dois endereços permite que os dois formatos sejam servidos como arquivos estáticos. É o detalhe que me poupou uma camada de negociação de conteúdo no caminho da requisição. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Endereço canônico</a> · <a href="/posts/jekyll-para-agentes-markdown-no-build/index.md">Endereço do Markdown</a></p>
+
+<p>O sitemap e o feed dão caminhos para o conteúdo publicado. O <code class="language-plaintext highlighter-rouge">llms.txt</code> é o meu “leia isto primeiro”. Ele indica ao agente onde procurar os textos e qual endereço citar para que o leitor possa conferir a fonte. <a href="/llms.txt">O <code class="language-plaintext highlighter-rouge">llms.txt</code> do gpupo.com</a> · <a href="https://llmstxt.org/">A proposta do formato</a></p>
+
+<h2 id="a-pergunta-define-por-onde-começar">A pergunta define por onde começar</h2>
+
+<p>Em <strong>Pergunte aos meus textos</strong>, um script monta o prompt no navegador e abre o ChatGPT com a pergunta e as instruções na URL. Ele também tenta copiar o prompt para a área de transferência e, se a cópia automática falhar, mostra o texto para cópia manual. É no ChatGPT que a pessoa inicia a conversa. <a href="/posts/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/">Como funciona Pergunte aos meus textos</a></p>
+
+<p>O contexto de partida muda conforme a página em que a pessoa começa a pesquisa.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Onde começa a pergunta</th>
+      <th>Fonte indicada no prompt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Página inicial</td>
+      <td>O <code class="language-plaintext highlighter-rouge">llms.txt</code>, que aponta para os índices e para os textos relevantes</td>
+    </tr>
+    <tr>
+      <td>Uma editoria, como Música</td>
+      <td>O índice Markdown da editoria e as páginas do seu próprio caminho de URL</td>
+    </tr>
+    <tr>
+      <td>Um item da Biblioteca comentada</td>
+      <td>A página HTML do dossiê e o link para a fonte externa, quando a consulta a ela for necessária</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Por exemplo, para perguntar como preservo as decisões de uma sessão com IA, dois textos do arquivo dão pontos de partida. Um trata do contexto que o agente precisa recuperar. O outro passa pelos registros que me permitem retomar um trabalho. Uma boa resposta precisa mostrar de quais páginas tirou cada ideia e onde está fazendo uma síntese própria. <a href="/posts/todo-agente-acorda-com-amnesia/">Todo agente acorda com amnésia</a> · <a href="/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/">O trabalho do agente precisa sobreviver à conversa</a></p>
+
+<p>Em Ficção, o Markdown e o prompt identificam narradores e personagens como parte da obra. Na Biblioteca comentada, a página distingue o comentário que publiquei do vídeo ou documento original. Esses sinais importam porque uma afirmação pode vir de mim, de uma fonte externa ou de um personagem. O prompt orienta o agente a respeitar essas diferenças e a dizer quando faltou evidência. Seguir essas instruções e sustentar a resposta com as fontes depende do agente que recebe a pergunta. <a href="/ficcao/">Ficção</a> · <a href="/biblioteca/praticar-nao-e-estudar-a-licao-que-salvou-nelson-faria/">Exemplo da Biblioteca comentada</a></p>
+
+<h2 id="o-que-confiro-antes-de-publicar">O que confiro antes de publicar</h2>
+
+<p>No build, verifico se cada artigo elegível tem seu Markdown, se a alternativa anunciada no HTML existe e se os dois apontam para o mesmo endereço canônico. As verificações também exercitam o <code class="language-plaintext highlighter-rouge">404</code>, a exclusão de rascunhos e a retirada de metadados internos. Um teste do formulário confere se a instrução enviada em cada contexto aponta para o índice ou para o item correto. Posso repetir essas checagens toda vez que publico um artigo. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Como o build verifica as representações públicas</a></p>
+
+<p>Se eu estivesse montando outro site editorial, começaria por um artigo e testaria o caminho completo. Abriria o HTML pelo endereço público, seguiria a alternativa Markdown anunciada e conferiria se ela dá informação suficiente para citar o texto. O índice ajuda quando há vários caminhos a percorrer. O formulário faz sentido quando quero dar ao visitante a opção de começar por uma pergunta.</p>
+
+<p>No gpupo.com, a pergunta pode passar por um agente e atravessar vários textos. Quando uma resposta atribuir algo a mim, quero que o leitor consiga abrir a página de onde a afirmação saiu e conferir o que escrevi.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Web agêntica" /><category term="Arquitetura Web" /><category term="Jekyll" /><category term="Markdown" /><category term="GitHub Pages" /><summary type="html"><![CDATA[Como preparei o gpupo.com para que agentes encontrem, leiam e citem meus textos, com HTML canônico, Markdown no build do Jekyll e conversas que começam no arquivo editorial.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/2026-foi-o-ano-do-website-agentico.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/2026-foi-o-ano-do-website-agentico.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Como configurei a Mira, minha agente no Muse</title><link href="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/" rel="alternate" type="text/html" title="Como configurei a Mira, minha agente no Muse" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/como-configurei-a-mira-no-muse</id><content type="html" xml:base="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/"><![CDATA[<p>No meu primeiro dia com o Muse, deleguei a triagem de um inventário de aplicativos, uma pesquisa sobre um teclado e a preparação de publicações para o Instagram. Ao configurar o agente, eu queria registrar também o que espero quando a tarefa ainda está mal definida. Se chego com uma pergunta ou uma premissa para investigar, quero que ele examine o que já temos, mostre o que pode conferir e diga onde há motivo para discordar. <a href="/posts/meu-primeiro-dia-usando-o-muse/">Meu primeiro dia usando o Muse</a></p>
 
 <h2 id="por-que-mira">Por que Mira</h2>
 
@@ -1749,101 +1821,4 @@ Anotações de uso e avaliação.
   <li>
     <p><a href="https://obsidian.md/help/bases/syntax">Sintaxe das Bases — documentação do Obsidian</a></p>
   </li>
-</ul>]]></content><author><name>Gilmar Pupo</name></author><category term="Obsidian" /><category term="Gestão do conhecimento" /><category term="Inteligência Artificial" /><summary type="html"><![CDATA[Como uso fichas Markdown, propriedades e visualizações para consultar meu acervo de softwares e preparar arquivos que agentes de IA podem ajudar a organizar.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/android-chrome-512x512.png" /><media:content medium="image" url="https://www.gpupo.com/android-chrome-512x512.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Janela de contexto e a superfície da mesa de trabalho</title><link href="https://www.gpupo.com/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/" rel="alternate" type="text/html" title="Janela de contexto e a superfície da mesa de trabalho" /><published>2026-11-24T00:00:00-03:00</published><updated>2026-11-24T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho</id><content type="html" xml:base="https://www.gpupo.com/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/"><![CDATA[<p>A janela de contexto limita quanto material um modelo consegue considerar em uma execução. Durante uma aula sobre agentes de IA, usei uma mesa de trabalho para explicar esse limite.</p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" alt="Mesa vista de cima com livros, documentos e um notebook fechado à esquerda, deixando espaço livre para um caderno aberto e uma caneta à direita." width="1200" height="800" loading="eager" decoding="async" />
-</figure>
-
-<p>Imagine uma mesa pequena. Você coloca o notebook, abre um caderno e já precisa procurar onde apoiar o resto. Numa mesa maior, consegue espalhar documentos, consultar referências e manter o trabalho em andamento à vista.</p>
-
-<p>A janela de contexto tem uma relação parecida com essa superfície. Isso muda a maneira como preparo tarefas, escolho modelos e organizo conversas com agentes.</p>
-
-<h2 id="o-que-ocupa-essa-mesa">O que ocupa essa mesa</h2>
-
-<p>Quando entrego uma tarefa a um agente, a pergunta que acabei de escrever é apenas parte do material que ele recebe.</p>
-
-<p>Também podem estar sobre a mesa as instruções de funcionamento, o histórico da conversa, trechos de documentos, resultados de buscas e respostas de ferramentas. Aquilo que o agente produziu antes pode voltar como material de consulta na próxima etapa.</p>
-
-<p>Esse espaço é medido em tokens, unidades em que o conteúdo é representado para o modelo. Para usar a analogia, basta entender que cada material ocupa uma parte da superfície disponível.</p>
-
-<p>E a mesa precisa acomodar o trabalho que ainda será produzido. Entrada e saída compartilham o limite da janela; em modelos de raciocínio, tokens usados nesse processamento também podem entrar nessa conta. Existe ainda um limite próprio para a saída. Uma mesa grande, portanto, não significa uma resposta de tamanho ilimitado. A documentação da OpenAI detalha essa <a href="https://developers.openai.com/api/docs/guides/conversation-state#managing-the-context-window">contagem de entrada, saída e raciocínio</a>.</p>
-
-<h2 id="precisa-sobrar-espaço-para-trabalhar">Precisa sobrar espaço para trabalhar</h2>
-
-<p>Na aula, desenhei uma entrada crescendo até deixar pouco espaço para a saída. É uma maneira de visualizar um limite concreto: se eu ocupar quase toda a janela com material de entrada, reduzo a capacidade disponível para a continuação.</p>
-
-<p>Isso não significa que toda pergunta longa receberá uma resposta curta ou ruim. Enquanto houver capacidade suficiente, uma entrada extensa pode ser justamente o que a tarefa exige. Ao se aproximar do limite, o comportamento depende da ferramenta: ela pode impedir a execução, reduzir o contexto, compactar o histórico ou limitar a continuação.</p>
-
-<p>Na mesa física, é a diferença entre ter os documentos necessários abertos e empilhar tantos papéis que já não há onde escrever.</p>
-
-<p>Por isso, antes de acrescentar mais um arquivo, gosto de perguntar: <strong>esse material ajuda a executar a tarefa atual?</strong></p>
-
-<h2 id="o-arquivo-pode-continuar-no-armário">O arquivo pode continuar no armário</h2>
-
-<p>Um ponto dessa comparação merece atenção: ter um documento disponível e estar usando seu conteúdo naquele momento são situações diferentes.</p>
-
-<p>Posso ter uma pasta com centenas de arquivos e colocar apenas três documentos sobre a mesa. Os demais continuam guardados e podem ser consultados quando necessário.</p>
-
-<p>Com um agente que dispõe de ferramentas de leitura e busca, posso organizar o trabalho da mesma maneira: localizar os arquivos relevantes, ler os trechos necessários e voltar às fontes quando surgir uma dúvida.</p>
-
-<p>A existência do arquivo no computador não garante que seu conteúdo esteja no contexto. Da mesma forma, retirar seu conteúdo da conversa não precisa significar apagar o arquivo.</p>
-
-<p>Essa distinção ajuda a separar o que está guardado do que está sendo considerado agora. As <a href="/posts/bases-obsidian-organizar-notas-agentes-ia/">fichas organizadas com Bases do Obsidian</a> são um exemplo de material que posso manter em arquivos e consultar conforme a tarefa.</p>
-
-<h2 id="uma-mesa-maior-não-resolve-tudo">Uma mesa maior não resolve tudo</h2>
-
-<p>Na escolha de um modelo, o tamanho da janela é uma característica importante. Mas ele precisa ser avaliado junto com a capacidade de executar a tarefa.</p>
-
-<p>Uma pessoa pode ter uma mesa enorme e ainda assim não saber analisar os documentos que recebeu. A analogia também tem esse limite: espaço disponível e competência para trabalhar são dimensões diferentes.</p>
-
-<p>Por isso, não deduzo o tamanho da janela apenas pelo preço, pelo nome ou pela posição de um modelo numa família. Também não trato uma configuração de maior esforço de raciocínio como se ela aumentasse a mesa.</p>
-
-<p>Eu preciso observar se o modelo comporta o material necessário e se consegue produzir um resultado adequado. E preciso revisar esse resultado.</p>
-
-<h2 id="compactar-é-reorganizar-o-material">Compactar é reorganizar o material</h2>
-
-<p>Conforme a conversa avança, novos papéis chegam à mesa. Algumas ferramentas usam compactação para continuar trabalhando: reduzem a representação do histórico e preservam informações para as próximas etapas.</p>
-
-<p>Na analogia, é como substituir parte da pilha por fichas de continuidade. A implementação pode ir além de um resumo legível, mas a ideia prática é liberar espaço carregando adiante o estado necessário. A <a href="https://developers.openai.com/api/docs/guides/compaction">compactação da OpenAI</a>, por exemplo, pode produzir um item opaco que transporta estado e raciocínio com menos tokens.</p>
-
-<p>A compactação é útil. O cuidado está em verificar se aquilo que importa para a próxima tarefa continua disponível: decisões, restrições, exceções e referências.</p>
-
-<p>Uma decisão registrada apenas no meio da conversa fica dependente de como esse histórico será tratado. Prefiro transformar decisões importantes em registros que eu possa revisar e que o agente possa consultar novamente.</p>
-
-<h2 id="antes-de-limpar-a-mesa-guarde-o-trabalho">Antes de limpar a mesa, guarde o trabalho</h2>
-
-<p>Na aula, minha orientação foi limpar a mesa quando houver uma troca de atividade.</p>
-
-<p>Isso exige preparar a continuidade. Se passei uma hora definindo regras com o agente e inicio outra sessão sem registrar essas regras, posso precisar reconstruir parte do trabalho.</p>
-
-<p>Antes de encerrar uma etapa, posso pedir:</p>
-
-<blockquote>
-  <p>Registre o objetivo atual, as decisões aprovadas, as restrições, os arquivos produzidos, as pendências e o próximo passo. Indique onde estão as fontes que precisaremos consultar novamente.</p>
-</blockquote>
-
-<p>Reviso esse registro e o guardo junto ao projeto. Na próxima sessão, ele serve como ponto de partida, acompanhado das instruções e dos documentos necessários.</p>
-
-<p>O arquivo só ajuda se for carregado ou consultado. Guardá-lo faz parte do trabalho; preparar sua recuperação também. Detalho esse cuidado em <a href="/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/">O trabalho do agente precisa sobreviver à conversa</a>.</p>
-
-<h2 id="organizar-o-contexto-faz-parte-da-execução">Organizar o contexto faz parte da execução</h2>
-
-<p>No exemplo da aula, estávamos criando um agente para apoiar a preparação de encontros de uma célula da igreja. Havia uma etapa de pesquisa e definição das orientações, seguida da produção do material da semana.</p>
-
-<p>Depois de registrar as orientações aprovadas, a etapa de produção poderia começar com essas regras e com a mensagem que serviria de base para o encontro. Os documentos da pesquisa continuariam disponíveis para consulta.</p>
-
-<p>É assim que procuro organizar o trabalho com agentes: definir o que precisa estar sobre a mesa agora, registrar o que foi decidido e preparar a próxima etapa.</p>
-
-<p>Antes de procurar uma mesa maior, vale olhar para os papéis que deixei espalhados.</p>
-
-<h2 id="referências-técnicas">Referências técnicas</h2>
-
-<ul>
-  <li>
-    <p><a href="https://developers.openai.com/api/docs/guides/conversation-state">OpenAI — Conversation state</a>: limites da janela, entrada, saída e tokens de raciocínio.</p>
-  </li>
-  <li>
-    <p><a href="https://developers.openai.com/api/docs/guides/compaction">OpenAI — Compaction</a>: redução do contexto e continuidade de estado.</p>
-  </li>
-</ul>]]></content><author><name>Gilmar Pupo</name></author><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Janela de contexto" /><summary type="html"><![CDATA[A analogia da mesa de trabalho para entender o que ocupa a janela de contexto, os limites da compactação e a preparação da próxima sessão com um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name>Gilmar Pupo</name></author><category term="Obsidian" /><category term="Gestão do conhecimento" /><category term="Inteligência Artificial" /><summary type="html"><![CDATA[Como uso fichas Markdown, propriedades e visualizações para consultar meu acervo de softwares e preparar arquivos que agentes de IA podem ajudar a organizar.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/android-chrome-512x512.png" /><media:content medium="image" url="https://www.gpupo.com/android-chrome-512x512.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
