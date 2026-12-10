@@ -22,7 +22,23 @@ escuto, estudo, uso e escrevo.
 
 <div class="culture-archive"><section class="culture-archive-group" aria-labelledby="culture-archive-2026-12">
       <h2 id="culture-archive-2026-12">Dezembro de 2026</h2>
-      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="equipamento">
+      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="equipamento">
+          <article>
+            <time datetime="2026-12-10T00:00:00-03:00">10 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
+              <h3 class="no_anchor"><a href="/equipamento-musical/inventario-firmwares-smk37-seis-familias/">156 firmwares para o SMK-37 e um roteiro de escuta</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-10T00:00:00-03:00">10 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/o-que-ouvi-em-2026/">O que ouvi em 2026</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="equipamento">
           <article>
             <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
             <div class="culture-archive-entry-content">
@@ -36,6 +52,14 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h3>
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-09T00:00:00-03:00">9 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/">Aprender a música pelo ouvido e explicá-la pela teoria</a></h3>
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">

@@ -14,12 +14,40 @@ blues, jazz e algumas descobertas pelo caminho.
 <ul class="editorial-list music-index-list" role="list">
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/o-que-ouvi-em-2026/">O que ouvi em 2026</a></h2>
+      
+      <p class="music-index-summary">Meu ano no Apple Music passou por temas do Studio Ghibli, pelos noturnos de John Field, pelo jazz japonês e pela guitarra de Larry Carlton.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/o-que-ouvi-em-2026.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-10T00:00:00-03:00">10/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
       <h2 class="music-index-title no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h2>
       
       <p class="music-index-summary">Uma conversa com Eduardo Hayashi sobre polirritmia no piano, a dificuldade de manter o pulso e a vontade de estudar sem transformar o aprendizado em corrida.</p>
       
       
       <img class="music-index-cover" src="/assets/images/o-segredo-para-tocar-rapido-e-tocar-devagar.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-09T00:00:00-03:00">09/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/">Aprender a música pelo ouvido e explicá-la pela teoria</a></h2>
+      
+      <p class="music-index-summary">Uma conversa com Eduardo Hayashi e um exercício ao teclado me ajudaram a pensar em como aproximar a escuta, a prática e o vocabulário da harmonia.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
       
       
       <time class="music-index-date" datetime="2026-12-09T00:00:00-03:00">09/12/2026</time>

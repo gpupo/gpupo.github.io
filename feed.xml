@@ -1,4 +1,36 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-09T18:09:39-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">A liquidez da informação na era da inteligência artificial</title><link href="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/" rel="alternate" type="text/html" title="A liquidez da informação na era da inteligência artificial" /><published>2026-12-09T00:00:00-03:00</published><updated>2026-12-09T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial</id><content type="html" xml:base="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/"><![CDATA[<p><strong>E se a informação não precisasse nascer organizada para terminar organizada?</strong></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-10T12:09:49-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Como configurei a Mira, minha agente no Muse</title><link href="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/" rel="alternate" type="text/html" title="Como configurei a Mira, minha agente no Muse" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/como-configurei-a-mira-no-muse</id><content type="html" xml:base="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/"><![CDATA[<p>No meu primeiro dia com o Muse, deleguei a triagem de um inventário de aplicativos, uma pesquisa sobre um teclado e a preparação de publicações para o Instagram. Ao configurar o agente, eu queria registrar também o que espero quando a tarefa ainda está mal definida. Se chego com uma pergunta ou uma premissa para investigar, quero que ele examine o que já temos, mostre o que pode conferir e diga onde há motivo para discordar. <a href="/posts/meu-primeiro-dia-usando-o-muse/">Meu primeiro dia usando o Muse</a></p>
+
+<h2 id="por-que-mira">Por que Mira</h2>
+
+<p>Considerei nomes como Ada, Clio e Lyra. Fiquei com Mira pela associação com olhar, precisão e direção. Queria que o nome me lembrasse de observar antes de responder. A bússola ficou como símbolo. 🧭</p>
+
+<p>Na configuração, resumi os papéis das duas assistentes em duas frases. “Rosie ajuda a fazer. Mira ajuda a pensar, descobrir e compreender.” Com a Mira, quero poder passar de uma questão de engenharia a uma de música ou escrita, preservando as perguntas e as fontes que surgem no caminho.</p>
+
+<h2 id="o-que-coloquei-nos-arquivos">O que coloquei nos arquivos</h2>
+
+<p>O Muse, agente pessoal da Meta, permite ajustar a personalidade em conversa e editar os arquivos de configuração na área <em>Identity</em>. Usei <code class="language-plaintext highlighter-rouge">Soul.md</code> para registrar princípios de comportamento e <code class="language-plaintext highlighter-rouge">Identity.md</code> para guardar o nome, o símbolo e os traços que queria reconhecer nas respostas. <a href="https://www.meta.com/help/superintelligence/1331373868832401/">Personalização no Muse</a> · <a href="https://www.meta.com/help/superintelligence/2225571704857152/">Arquivos de identidade e memória</a></p>
+
+<p>Para a investigação, pedi que a Mira consulte o material disponível, procure fontes e diga o que sustenta suas conclusões. Numa pesquisa sobre firmware, por exemplo, um relato de usuário pode sugerir onde procurar. Se a questão é saber se o firmware serve para meu teclado, ainda importa conferir o modelo e a versão. Quando uma informação ausente puder mudar o resultado, espero uma pergunta que diga exatamente o que falta.</p>
+
+<p>Para o tom, escolhi uma conversa serena e direta. Quero que a Mira faça objeções quando houver razões para isso e consiga dizer o que é fato, interpretação ou hipótese. Também pedi que leve a sério os assuntos que atravessam essas conversas, como música, fé e escrita. Em tarefas com mensagens, arquivos ou agenda, a iniciativa precisa acompanhar a autorização que dei.</p>
+
+<p>Posso revisar esses critérios no próprio texto. Se eu alterar uma orientação no <code class="language-plaintext highlighter-rouge">Soul.md</code>, aviso a Mira do que mudei na conversa. Assim consigo apontar um ajuste concreto, como pedir a fonte de uma afirmação ou esclarecer quando vale interromper uma pesquisa para me perguntar alguma coisa.</p>
+
+<h2 id="o-que-deixei-na-memória">O que deixei na memória</h2>
+
+<p>Uso a memória para preferências e decisões que preciso recuperar entre conversas. Na publicação, por exemplo, escrevo em português, publico primeiro no gpupo.com e uso o Instagram para distribuição. Prefiro ilustrações com traço de caderno e quero ver e aprovar cada imagem antes de agendar. A Meta também oferece edição direta do arquivo <code class="language-plaintext highlighter-rouge">Memory.md</code>. <a href="https://www.meta.com/help/superintelligence/2225571704857152/">Como gerenciar a memória do Muse</a></p>
+
+<p>Projetos em andamento e decisões já tomadas também entram ali. Para o conteúdo do trabalho, procuro guardar notas que eu possa consultar, com fonte e data. Um inventário de firmwares, uma planilha de projetos ou o roteiro de um carrossel precisa ser recuperável quando eu quiser retomar o assunto. A nota me dá o que ler, e a memória ajuda a lembrar por que aquilo importava.</p>
+
+<p>A configuração da Mira continua sendo uma conversa. Eu explico como quero investigar uma questão, leio o que ficou registrado e ajusto a orientação quando percebo que ela saiu ampla demais. Quero poder voltar a uma decisão, encontrar o material que a sustentava e continuar pensando a partir dali.</p>
+
+<h2 id="muse-no-whatsapp-sem-instalar-nada-no-iphone">Muse no WhatsApp, sem instalar nada no iPhone</h2>
+
+<p>Consegui conectar a Mira ao WhatsApp — e o caminho foi mais simples do que eu esperava.</p>
+
+<p>Não instalei aplicativo nenhum no iOS. Abri a versão web do Muse no navegador do computador e autorizei a conexão pelo aplicativo do WhatsApp no iPhone. Foi só isso.</p>
+
+<p>Agora consigo falar com ela direto pelo WhatsApp. As conversas de lá ficam num chat separado, e o que eu peço por lá volta por lá mesmo.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Muse" /><category term="Memória" /><category term="Personalização" /><summary type="html"><![CDATA[Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/android-chrome-512x512.png" /><media:content medium="image" url="https://www.gpupo.com/android-chrome-512x512.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A liquidez da informação na era da inteligência artificial</title><link href="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/" rel="alternate" type="text/html" title="A liquidez da informação na era da inteligência artificial" /><published>2026-12-09T00:00:00-03:00</published><updated>2026-12-09T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial</id><content type="html" xml:base="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/"><![CDATA[<p><strong>E se a informação não precisasse nascer organizada para terminar organizada?</strong></p>
 
 <p>Em muitos sistemas de informação, começamos identificando os dados necessários, definimos estruturas para armazená-los e construímos interfaces para que as pessoas alimentem essas estruturas. O formulário representa essa lógica: antes de entregar a informação ao computador, o usuário precisa distribuí-la entre os campos esperados.</p>
 
@@ -1814,139 +1846,4 @@ Anotações de uso e avaliação.
   <li>
     <p><a href="https://developers.openai.com/api/docs/guides/compaction">OpenAI — Compaction</a>: redução do contexto e continuidade de estado.</p>
   </li>
-</ul>]]></content><author><name>Gilmar Pupo</name></author><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Janela de contexto" /><summary type="html"><![CDATA[A analogia da mesa de trabalho para entender o que ocupa a janela de contexto, os limites da compactação e a preparação da próxima sessão com um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">O trabalho do agente precisa sobreviver à conversa</title><link href="https://www.gpupo.com/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/" rel="alternate" type="text/html" title="O trabalho do agente precisa sobreviver à conversa" /><published>2026-11-24T00:00:00-03:00</published><updated>2026-11-24T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa</id><content type="html" xml:base="https://www.gpupo.com/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/"><![CDATA[<p>Quando encerro uma sessão com um agente, quero conseguir continuar o trabalho no dia seguinte sem reconstruir as orientações que já definimos. Durante uma aula sobre agentes de IA, chegamos a essa pergunta: o que acontece com o trabalho quando limpamos a sessão?</p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/o-trabalho-do-agente-precisa-sobreviver-a-conversa.webp" alt="Desenho em azul de um organizador com fichas de decisões, documentos e tarefas, ao lado de um notebook com balões de conversa e de um caderno aberto." width="1200" height="800" loading="eager" decoding="async" />
-</figure>
-
-<p>Naquele momento, estávamos criando um agente para ajudar na preparação dos encontros de uma célula da igreja. Ele havia recebido orientações, pesquisado materiais e começado a produzir arquivos. A conversa já tinha acumulado informações úteis.</p>
-
-<p>Mas quanto daquilo estava registrado de uma forma que permitiria continuar no dia seguinte?</p>
-
-<p>Essa pergunta faz parte da construção de um agente. Conseguir um bom resultado em uma sessão é uma etapa. Preparar a continuidade exige guardar as decisões, organizar os arquivos e estabelecer como recuperar o que será necessário depois.</p>
-
-<h2 id="a-conversa-também-contém-o-caminho-percorrido">A conversa também contém o caminho percorrido</h2>
-
-<p>Durante uma sessão, vou ajustando o trabalho com o agente. Explico o objetivo, corrijo uma interpretação, aprovo um formato e descarto uma alternativa. O resultado vai ficando mais próximo do que preciso.</p>
-
-<p>Uma parte dessas intervenções serve apenas para chegar à entrega atual. Outra parte define como o trabalho deverá funcionar dali em diante.</p>
-
-<p>“Esse trecho ficou longo” pode ser uma observação sobre um único parágrafo. “Os encontros têm este tempo disponível e o roteiro precisa respeitá-lo” estabelece uma restrição para as próximas entregas.</p>
-
-<p>Se as duas coisas ficarem apenas no histórico, a continuidade dependerá de quais partes dessa conversa estarão disponíveis e serão consideradas na próxima execução.</p>
-
-<p>É por isso que, quando uma decisão deve valer novamente, procuro transformá-la em registro.</p>
-
-<h2 id="guardar-o-resultado-e-guardar-a-decisão">Guardar o resultado e guardar a decisão</h2>
-
-<p>Um roteiro pronto permite consultar o que foi produzido. Para produzir o próximo roteiro, também preciso saber quais orientações levaram àquele formato.</p>
-
-<p>No exemplo da aula, o agente pesquisou materiais de apoio para entender como preparar o encontro. Depois, recebeu a transcrição de uma mensagem para elaborar o material da semana.</p>
-
-<p>Há pelo menos três coisas diferentes para preservar nesse fluxo: as fontes consultadas, as orientações aprovadas e o roteiro produzido.</p>
-
-<p>Se eu guardar apenas o roteiro, a próxima sessão pode acabar tentando deduzir as regras a partir de uma entrega. Isso deixa espaço para tratar uma escolha pontual como padrão ou deixar passar uma restrição importante.</p>
-
-<p>Prefiro registrar a orientação diretamente. Quando o motivo influencia decisões futuras, registro também o motivo.</p>
-
-<p>Uma instrução como “o roteiro deve caber no tempo disponível para o encontro” fica mais útil quando esse tempo está definido e quando o agente sabe quais partes precisam ser preservadas em caso de redução.</p>
-
-<h2 id="cada-informação-precisa-de-um-lugar">Cada informação precisa de um lugar</h2>
-
-<p>Não quero transformar toda a transcrição da conversa em instrução permanente. O histórico contém perguntas, hipóteses, tentativas e ideias que podem ter sido abandonadas.</p>
-
-<p>Para organizar a continuidade, separo o conteúdo pelo uso que terá depois:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Informação</th>
-      <th>Onde guardar</th>
-      <th>Para que serve</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Orientações que se repetem</td>
-      <td>Instruções do agente ou guia do projeto</td>
-      <td>Definir como executar as próximas tarefas</td>
-    </tr>
-    <tr>
-      <td>Decisões aprovadas e seus motivos</td>
-      <td>Registro de decisões</td>
-      <td>Preservar escolhas e permitir sua revisão</td>
-    </tr>
-    <tr>
-      <td>Material consultado</td>
-      <td>Arquivos de referência ou links identificados</td>
-      <td>Sustentar verificações e novas consultas</td>
-    </tr>
-    <tr>
-      <td>Entregas concluídas</td>
-      <td>Arquivos de saída do projeto</td>
-      <td>Permitir leitura, revisão e uso</td>
-    </tr>
-    <tr>
-      <td>Pendências e próximo passo</td>
-      <td>Registro de continuidade</td>
-      <td>Informar de onde o trabalho deve ser retomado</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Esses registros podem começar em poucos arquivos Markdown. Não é preciso construir uma estrutura complexa para uma tarefa pequena. No texto sobre <a href="/posts/bases-obsidian-organizar-notas-agentes-ia/">Bases do Obsidian</a>, mostro como organizo fichas que posso consultar e fornecer a um agente.</p>
-
-<p>O critério é conseguir encontrar a informação e entender sua função. Quem retomar o projeto precisa distinguir uma regra aprovada de uma possibilidade ainda em discussão.</p>
-
-<h2 id="o-arquivo-precisa-ser-consultado">O arquivo precisa ser consultado</h2>
-
-<p>Salvar um arquivo resolve a preservação do conteúdo. A retomada ainda depende de levar esse conteúdo ao agente quando ele for necessário.</p>
-
-<p>Um arquivo pode continuar na pasta do projeto sem que seu conteúdo esteja disponível na sessão atual. Preciso indicar onde estão as orientações, quais documentos sustentam a tarefa e qual registro descreve o ponto em que paramos.</p>
-
-<p>Por isso, procuro deixar um ponto de entrada para o projeto. Pode ser um arquivo curto que apresente o objetivo, indique as instruções de trabalho e aponte para o registro de continuidade.</p>
-
-<p>Ele funciona como uma orientação para quem está chegando: leia isto primeiro; depois, consulte estes materiais para executar a tarefa.</p>
-
-<p>Esse cuidado também ajuda uma pessoa a assumir o trabalho. A organização fica menos dependente de quem participou da conversa original.</p>
-
-<h2 id="antes-de-encerrar-prepare-a-próxima-sessão">Antes de encerrar, prepare a próxima sessão</h2>
-
-<p>Na aula, comentei que às vezes precisamos interromper o fluxo e pedir ao agente que registre aquilo que foi aprendido ou decidido.</p>
-
-<p>Uma instrução prática para esse momento é:</p>
-
-<blockquote>
-  <p>Atualize o registro de continuidade do projeto com o objetivo atual, as decisões aprovadas e seus motivos relevantes, as restrições, os arquivos produzidos, as pendências e o próximo passo. Indique as fontes necessárias para retomar. Separe decisões de hipóteses e marque o que ainda depende de validação.</p>
-</blockquote>
-
-<p>Depois, reviso o registro.</p>
-
-<p>Confiro se o agente preservou as decisões, se apontou para os arquivos corretos e se deixou explícito o que continua pendente. Uma sugestão feita durante a conversa não pode aparecer como uma regra aprovada apenas porque foi incluída no resumo.</p>
-
-<p>Também verifico se o próximo passo é concreto. “Continuar o projeto” diz pouco. “Revisar o roteiro produzido e conferir sua aderência às orientações aprovadas” já permite retomar com uma ação definida.</p>
-
-<h2 id="uma-retomada-no-exemplo-da-célula">Uma retomada no exemplo da célula</h2>
-
-<p>Para continuar o trabalho iniciado na aula, eu poderia abrir outra sessão e dar uma orientação como esta:</p>
-
-<blockquote>
-  <p>Leia as instruções do projeto e o registro de continuidade. Consulte as orientações aprovadas para os encontros. Use a transcrição da mensagem desta semana para preparar um novo roteiro e salve a entrega para revisão. Se faltar alguma informação necessária, indique a pendência.</p>
-</blockquote>
-
-<p>Isso depende de os registros existirem, estarem atualizados e serem acessíveis ao agente. Com essa preparação, a nova tarefa tem um ponto de partida verificável.</p>
-
-<p>Também posso conferir a retomada antes de pedir uma entrega maior: quais regras ele identificou? Qual é a fonte da semana? O que ainda precisa ser validado?</p>
-
-<p>Essas respostas ajudam a perceber uma falha de continuidade enquanto ainda é simples corrigi-la.</p>
-
-<h2 id="o-próximo-encontro-começa-no-encerramento-deste">O próximo encontro começa no encerramento deste</h2>
-
-<p>A <a href="/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/">janela de contexto tem limite</a>. A sessão pode ser encerrada, o histórico pode ser compactado e o trabalho pode passar para outro agente ou outra pessoa. Organizar a continuidade torna o projeto menos dependente dessas condições.</p>
-
-<p>Na prática, encerrar uma etapa inclui salvar a entrega, registrar as decisões e deixar o próximo passo compreensível.</p>
-
-<p>Se eu preciso reconstruir as mesmas orientações a cada sessão, tenho um sinal de que falta registrar alguma coisa ou preparar melhor sua recuperação.</p>
-
-<p>Quero conseguir abrir o projeto, entender onde paramos e continuar. Esse é o resultado que procuro quando digo que o trabalho do agente precisa sobreviver à conversa.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Gestão do conhecimento" /><summary type="html"><![CDATA[Como registro orientações, decisões, fontes e próximos passos para retomar o trabalho com um agente sem depender apenas do histórico da sessão.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/o-trabalho-do-agente-precisa-sobreviver-a-conversa.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/o-trabalho-do-agente-precisa-sobreviver-a-conversa.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name>Gilmar Pupo</name></author><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Janela de contexto" /><summary type="html"><![CDATA[A analogia da mesa de trabalho para entender o que ocupa a janela de contexto, os limites da compactação e a preparação da próxima sessão com um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

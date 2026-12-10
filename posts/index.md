@@ -56,6 +56,39 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-10T00:00:00-03:00">
+              10/12/2026
+            </time>
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#agentes-de-ia">Agentes de IA</a>
+              
+              <a class="article-tag" href="/posts/tags/#muse">Muse</a>
+              
+              <a class="article-tag" href="/posts/tags/#memória">Memória</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/como-configurei-a-mira-no-muse/">Como configurei a Mira, minha agente no Muse</a></h4>
+          
+          <p class="post-archive-summary">Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-12-09T00:00:00-03:00">
               09/12/2026
             </time>

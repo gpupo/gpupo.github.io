@@ -28,6 +28,24 @@ essas coisas.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-10T00:00:00-03:00">
+        
+        10/12/2026
+        
+      </time>
+      
+      <div>
+        <h2 class="no_anchor"><a href="/equipamento-musical/inventario-firmwares-smk37-seis-familias/">156 firmwares para o SMK-37 e um roteiro de escuta</a></h2>
+        
+        <p>Do órgão de rodas tonais à caixa de ritmos, uma seleção de firmwares para o M-VAVE SMK-37 pelas seis famílias de instrumentos eletrônicos que estou estudando.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-12-09T00:00:00-03:00">
         
         09/12/2026
