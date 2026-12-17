@@ -1,0 +1,1394 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>When the attacker also has an AI agent | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="When the attacker also has an AI agent" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="AI is changing the economics of cyberattacks. For those who maintain systems, discovering vulnerabilities needs to be accompanied by the ability to fix them." />
+<meta property="og:description" content="AI is changing the economics of cyberattacks. For those who maintain systems, discovering vulnerabilities needs to be accompanied by the ability to fix them." />
+<link rel="canonical" href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/" />
+<meta property="og:url" content="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/quando-o-atacante-tambem-tem-um-agente-de-ia.webp" />
+<meta property="og:image:height" content="800" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:alt" content="Simple drawing in blue pen of a notebook with three connected alerts, a magnifying glass and review cards with a check mark, next to a pen." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-04T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/quando-o-atacante-tambem-tem-um-agente-de-ia.webp" />
+<meta name="twitter:image:alt" content="Simple drawing in blue pen of a notebook with three connected alerts, a magnifying glass and review cards with a check mark, next to a pen." />
+<meta property="twitter:title" content="When the attacker also has an AI agent" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-12-04T00:00:00-03:00","datePublished":"2026-12-04T00:00:00-03:00","description":"AI is changing the economics of cyberattacks. For those who maintain systems, discovering vulnerabilities needs to be accompanied by the ability to fix them.","headline":"When the attacker also has an AI agent","image":{"alt":"Simple drawing in blue pen of a notebook with three connected alerts, a magnifying glass and review cards with a check mark, next to a pen.","width":1200,"height":800,"url":"https://www.gpupo.com/assets/images/quando-o-atacante-tambem-tem-um-agente-de-ia.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/"},"url":"https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — English" href="https://www.gpupo.com/feed-en.xml">
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Technology" href="https://www.gpupo.com/en/tech/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/en/tech/when-the-attacker-also-has-an-ai-agent/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_en">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_en">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/#editorial-work",
+  "url": "https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/",
+  "name": "When the attacker also has an AI agent",
+  "headline": "When the attacker also has an AI agent",
+  "description": "AI is changing the economics of cyberattacks. For those who maintain systems, discovering vulnerabilities needs to be accompanied by the ability to fix them.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-04T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Technology",
+    "url": "https://www.gpupo.com/en/tech/"
+  },
+  "genre": "Technology",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_en"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=b6d20a0" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "I help companies turn technology and AI challenges into decisions, systems, and products that work in practice.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/en/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="English edition" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/en/" class="nav-list-link">Home</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/tech/" class="nav-list-link active" aria-current="location">Technology</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/music/" class="nav-list-link">Music</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/gear/" class="nav-list-link">Musical Gear</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/writing/" class="nav-list-link">Writing</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/en/archive/" class="nav-list-link">All publications</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/en/about/" class="nav-list-link">About</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-en.xml" class="nav-list-link">Subscribe via RSS</a></li>
+    </ul>
+  <ul class="nav-list nav-list--social" aria-label="Social links and subscriptions"><li class="nav-list-item external">
+          <a href="https://github.com/gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="noopener noreferrer"
+            
+          >
+            
+              
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+              <span class="sr-only">GitHub</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/in/gpupo/" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+              <span class="sr-only">LinkedIn</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://mastodon.social/@gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+              <span class="sr-only">Mastodon</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.threads.com/@g1mar" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+              <span class="sr-only">Threads</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://bsky.app/profile/g1mar.bsky.social" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+              <span class="sr-only">Bluesky</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.gpupo.com/feed-en.xml" class="nav-list-link external"
+            
+            
+          >
+            
+              
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+              <span class="sr-only">English RSS feed</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+              <span class="sr-only">Subscribe my newsletter on LinkedIn</span>
+            
+          </a>
+        </li></ul>
+    
+    <ul class="nav-list" aria-label="Site language">
+      <li class="nav-list-item">
+        <a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/" class="nav-list-link" hreflang="pt-BR">Read in Portuguese</a>
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_en" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/en/tech/">Technology</a> </p>
+<h1 itemprop="headline">
+  
+  
+    When the attacker also has an AI agent
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-12-04T00:00:00-03:00" itemprop="datePublished">December 4, 2026</time>
+      · <span itemprop="author">Gilmar Pupo</span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/" lang="pt-BR" hreflang="pt-BR">Ler em português</a> · Translated on 2026-12-13</p>
+  
+    <p class="post-deck" itemprop="description">AI is changing the economics of cyberattacks. For those who maintain systems, discovering vulnerabilities needs to be accompanied by the ability to fix them.</p>
+    <p class="post-meta">Translated with machine assistance. <a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> In this article
+  
+  
+</h2>
+    
+    <ul><li><a href="#the-changing-economics-of-attacks">The changing economics of attacks</a></li><li><a href="#when-being-small-stops-helping-you-go-unnoticed">When being small stops helping you go unnoticed</a></li><li><a href="#artex-the-problem-is-no-longer-hypothetical">ARTEX: the problem is no longer hypothetical</a></li><li><a href="#the-agents-work-must-survive-the-investigation">The agent’s work must survive the investigation</a></li><li><a href="#what-happened-in-akitas-laboratory">What happened in Akita’s laboratory</a><ul><li><a href="#budget-also-limits-coverage">Budget also limits coverage</a></li></ul></li><li><a href="#three-different-situations-one-problem">Three different situations, one problem</a><ul><li><a href="#organizations-that-encounter-more-problems-than-they-can-solve">Organizations that encounter more problems than they can solve</a></li><li><a href="#organizations-that-use-models-also-available-to-attackers">Organizations that use models also available to attackers</a></li><li><a href="#organizations-dependent-on-traditional-tools">Organizations dependent on traditional tools</a></li></ul></li><li><a href="#find-reproduce-fix-and-verify">Find, reproduce, fix and verify</a></li><li><a href="#the-bottleneck-displacement">The bottleneck displacement</a></li><li><a href="#when-the-security-tool-also-becomes-a-target">When the security tool also becomes a target</a></li><li><a href="#who-controls-the-agent-that-tests-security">Who controls the agent that tests security?</a></li><li><a href="#local-models-and-operational-dependency">Local models and operational dependency</a></li><li><a href="#prepare-the-organization-before-installing-the-tool">Prepare the organization before installing the tool</a></li><li><a href="#the-automation-dilemma">The automation dilemma</a></li><li><a href="#references">References</a></li><li><a href="#further-reading">Further reading</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>We are discussing a lot how artificial intelligence agents can increase the productivity of software development teams.</p>
+
+<p>Those looking for vulnerabilities in the systems we develop are also interested in the same capabilities of these tools.</p>
+
+<p>Working continuously, interpreting results, formulating hypotheses, using tools and deciding the next steps in an investigation are useful characteristics for both a software engineer and an attacker.</p>
+
+<p>A post by Fabio Akita about ARTEX led me to investigate this scenario and a proposal presented by Chainguard in November 2026. In <a href="https://akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/">Checking the security of your web apps with ARTEX</a>, published on December 3, Akita reports experiments in his own laboratory.</p>
+
+<p>The two sources offer different perspectives: one describes a commercial service; the other presents tests with results and operational difficulties. What interests me is how to organize the work to transform discoveries into corrections that reach the systems in operation.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/quando-o-atacante-tambem-tem-um-agente-de-ia.webp" alt="Simple drawing in blue pen of a notebook with three connected alerts, a magnifying glass and review cards with a check mark, next to a pen." width="1200" height="800" loading="eager" decoding="async" />
+  <figcaption>Illustration generated by AI.</figcaption>
+</figure>
+<h2 id="the-changing-economics-of-attacks">
+  
+  
+    <a href="#the-changing-economics-of-attacks" class="anchor-heading" aria-labelledby="the-changing-economics-of-attacks"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The changing economics of attacks
+  
+  
+</h2>
+    
+
+<p>A penetration test involves activities that require technical knowledge, interpretation and decision making. Tools have been automating parts of this work for decades, but conducting investigations still requires human labor.</p>
+
+<p>AI agents are beginning to occupy precisely this space: they use the results of a step to decide what to investigate next.</p>
+
+<p>An apparently harmless configuration can gain importance when analyzed together with other configurations. Investigating these relationships takes time.</p>
+
+<p><a href="https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">CERT-EU alert on ARTEX</a> highlights this difference: the tool can investigate configurations that a professional would notice but would not have time to verify, in addition to persisting in long attack chains.</p>
+
+<p>For a professional working with limited resources, exploring all these possibilities may not be economically justifiable. For an agent, this cost relationship is different.</p>
+
+<p>Models make mistakes, consume resources and can insist on paths without results. The change is in the cost structure of work previously limited by human availability.</p>
+
+<p>My interpretation is that this change also requires reviewing the priority of seemingly small failures. An excessive permission and an exposed administrative service can have different consequences when one can systematically investigate the relationships between them.</p>
+
+<p>A technology does not need to invent attack techniques to change this balance. Making the application of existing techniques cheaper can now expand the set of targets and paths worth investigating.</p>
+<h2 id="when-being-small-stops-helping-you-go-unnoticed">
+  
+  
+    <a href="#when-being-small-stops-helping-you-go-unnoticed" class="anchor-heading" aria-labelledby="when-being-small-stops-helping-you-go-unnoticed"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When being small stops helping you go unnoticed
+  
+  
+</h2>
+    
+
+<p>Akita questions the expectation that a small company would have little interest to justify an in-depth investigation. I would avoid treating low visibility as protection you can count on: automated and indiscriminate attacks are already part of this scenario.</p>
+
+<p>The change discussed here is the possibility of also automating contextualized investigation. An organization can have its particularities examined without receiving the ongoing dedication of an expert.</p>
+
+<p>My interpretation is that this undermines an implicit justification for delaying corrections: the expectation that exploiting our small oversights would require more work than the payoff would be worth.</p>
+
+<p>I would treat it as a premise to review when prioritizing security debt, especially in proprietary applications, APIs and services exposed to the internet.</p>
+<h2 id="artex-the-problem-is-no-longer-hypothetical">
+  
+  
+    <a href="#artex-the-problem-is-no-longer-hypothetical" class="anchor-heading" aria-labelledby="artex-the-problem-is-no-longer-hypothetical"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ARTEX: the problem is no longer hypothetical
+  
+  
+</h2>
+    
+
+<p>ARTEX is an intrusion testing framework based on artificial intelligence agents. It combines language models, security tools and investigation coordination mechanisms. It is an agent execution structure, an <em>agent harness</em>, that uses external models.</p>
+
+<p>On November 5, 2026, <a href="https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">CERT-EU published an alert</a> about its use in malicious campaigns. The document states that the original repository was taken offline in October, following reports of misuse, and that derived versions continued to be available.</p>
+
+<p>On November 25, <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">Microsoft published a technical analysis</a> reporting the use of the framework by financially motivated groups and state-sponsored actors. According to the analysis, ARTEX automates already known techniques and tools, without introducing new attack techniques.</p>
+
+<p>The offensive use of these agents already appears in investigations of real threats.</p>
+
+<p>Regardless of the continuity of ARTEX as a project, the architecture it represents does not depend exclusively on it.</p>
+<h2 id="the-agents-work-must-survive-the-investigation">
+  
+  
+    <a href="#the-agents-work-must-survive-the-investigation" class="anchor-heading" aria-labelledby="the-agents-work-must-survive-the-investigation"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The agent’s work must survive the investigation
+  
+  
+</h2>
+    
+
+<p>In the architecture described by <a href="https://akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/">Akita</a>, ARTEX uses two graphs: one records the target’s assets; the other, the objectives, intentions and findings of the investigation. Planning consults this state to guide executing agents.</p>
+
+<p>The relationship I see with <a href="/en/tech/the-agent-s-work-needs-to-survive-the-conversation/">Agent work needs to survive conversation</a> is the removal of some of the context from the model window. Accumulated knowledge can support later steps, rather than relying solely on the history of a conversation.</p>
+
+<p>This does not automatically make the registry trustworthy. It is necessary to distinguish hypotheses from confirmed facts, preserve the origin of evidence and prevent an instruction received from a target from being incorporated as legitimate guidance. Persisting on an error can also take you through several stages of the investigation.</p>
+<h2 id="what-happened-in-akitas-laboratory">
+  
+  
+    <a href="#what-happened-in-akitas-laboratory" class="anchor-heading" aria-labelledby="what-happened-in-akitas-laboratory"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What happened in Akita’s laboratory
+  
+  
+</h2>
+    
+
+<p>In his <a href="https://akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/">December 3 report</a>, Akita presents three isolated local targets. The table summarizes the findings as reported by him:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Application and configuration</th>
+      <th>Result reported</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Newsletter application in Rails 8.1</td>
+      <td>No vulnerabilities found.</td>
+    </tr>
+    <tr>
+      <td>WordPress 7.1.5, default installation with debugging enabled</td>
+      <td>Six findings classified as vulnerabilities: four medium and two low.</td>
+    </tr>
+    <tr>
+      <td>Vaultwarden 1.37.5</td>
+      <td>No exploitable vulnerabilities found and two informative observations.</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>These are tests of specific applications and configurations, not a controlled comparison between frameworks or products. The classification of findings belongs to the report; I didn’t reproduce the tests. The contrast suggests points to investigate in the configurations, but does not allow us to attribute the results to a single architectural decision or declare one platform more secure than another.</p>
+<h3 id="budget-also-limits-coverage">
+  
+  
+    <a href="#budget-also-limits-coverage" class="anchor-heading" aria-labelledby="budget-also-limits-coverage"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Budget also limits coverage
+  
+  
+</h3>
+    
+
+<p>Akita reports consumption between 480 thousand and 1.09 million tokens per target in rounds with Opus 4.8. The limit was reached before formally ending all automatic retests.</p>
+
+<p>This data helps to make the economic discussion concrete. The investigation has a budget and interruption criteria; the report needs to record what was outstanding when resources ran out.</p>
+
+<p>The total number of tokens alone does not inform the monetary cost: this depends on the model, prices and composition of use. It also does not measure coverage. An investigation can be very consuming, insisting on the same path and leaving others unevaluated.</p>
+
+<p>I would require the result to separate the tests performed, the findings reproduced, and the hypotheses not verified. “No vulnerabilities found” describes the result of that investigation, it does not prove the absence of vulnerabilities.</p>
+<h2 id="three-different-situations-one-problem">
+  
+  
+    <a href="#three-different-situations-one-problem" class="anchor-heading" aria-labelledby="three-different-situations-one-problem"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Three different situations, one problem
+  
+  
+</h2>
+    
+
+<p>On November 18, 2026, Patrick Donahue, senior vice president of product at Chainguard, published <a href="https://www.chainguard.dev/unchained/how-chainguards-frontier-ai-harness-keeps-your-code-safe">an article about the company’s harness</a>. It organizes difficulties reported in conversations with security and engineering leaders in three situations.</p>
+
+<p>It’s a commercial presentation, and I read your statements in that context. The division, however, helps to examine where discoverability can separate from responsiveness.</p>
+<h3 id="organizations-that-encounter-more-problems-than-they-can-solve">
+  
+  
+    <a href="#organizations-that-encounter-more-problems-than-they-can-solve" class="anchor-heading" aria-labelledby="organizations-that-encounter-more-problems-than-they-can-solve"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Organizations that encounter more problems than they can solve
+  
+  
+</h3>
+    
+
+<p>Some teams already use advanced models to investigate their applications and receive more findings than they can evaluate.</p>
+
+<p>Which ones are actually exploitable? What are false positives? Who will write the corrections? How to check that they do not introduce other problems?</p>
+
+<p>Donahue reports organizations hiring hundreds of professionals to work on this accumulated volume. It is a report from the supplier, without an independent measurement presented in the article that allows it to be generalized to the market.</p>
+
+<p>The operational problem described is a familiar one: increasing the capacity of one step does not automatically increase the capacity of the entire process.</p>
+<h3 id="organizations-that-use-models-also-available-to-attackers">
+  
+  
+    <a href="#organizations-that-use-models-also-available-to-attackers" class="anchor-heading" aria-labelledby="organizations-that-use-models-also-available-to-attackers"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Organizations that use models also available to attackers
+  
+  
+</h3>
+    
+
+<p>Other teams use publicly accessible models, including models with open weights. The concern raised by Chainguard is that attackers can also use these tools.</p>
+
+<p>Access to the same model, however, does not imply equality of capacity between attack and defense.</p>
+
+<p>Whoever maintains a system can have source code, documentation, architectural knowledge, telemetry, change history and reproducible environments. This information can help guide the investigation and verify its results.</p>
+
+<p>My hypothesis is that there is a defensive advantage in organizing and using this information. It needs to be built: outdated documentation, inaccessible logs and environments that no one can reproduce do little to help an agent or a person.</p>
+<h3 id="organizations-dependent-on-traditional-tools">
+  
+  
+    <a href="#organizations-dependent-on-traditional-tools" class="anchor-heading" aria-labelledby="organizations-dependent-on-traditional-tools"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Organizations dependent on traditional tools
+  
+  
+</h3>
+    
+
+<p>The third situation described by Chainguard involves conventional security analysis tools.</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Technique</th>
+      <th>Approach</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SCA — Software Composition Analysis</td>
+      <td>Relates dependencies to known vulnerabilities.</td>
+    </tr>
+    <tr>
+      <td>SAST — Static Application Security Testing</td>
+      <td>Analyzes software without running it to look for possible flaws.</td>
+    </tr>
+    <tr>
+      <td>DAST — Dynamic Application Security Testing</td>
+      <td>Tests the running application to look for possible failures.</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>These approaches cover different parts of the problem. Identifying a dependency with a known vulnerability, for example, still requires evaluating whether the vulnerable path is accessible in that application.</p>
+
+<p>Chainguard’s proposal is to combine code analysis and investigation of the running application to look for exploitable flaws, including combinations between problems in the code itself and in dependencies.</p>
+
+<p>I consider this combination a possibility to make better use of the available information. Its usefulness needs to be judged by coverage, the quality of the evidence, and the work required to arrive at a fix.</p>
+<h2 id="find-reproduce-fix-and-verify">
+  
+  
+    <a href="#find-reproduce-fix-and-verify" class="anchor-heading" aria-labelledby="find-reproduce-fix-and-verify"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Find, reproduce, fix and verify
+  
+  
+</h2>
+    
+
+<p>The aspect of Chainguard’s proposal that interests me most is the organization of the process. According to <a href="https://www.chainguard.dev/unchained/how-chainguards-frontier-ai-harness-keeps-your-code-safe">description published by the company</a>, the harness:</p>
+
+<ol>
+  <li>Builds the application from source code and runs it in an isolated microVM, with no credentials and no network output.</li>
+  <li>Use models from Anthropic, OpenAI and Google to investigate the running application.</li>
+  <li>Try to reproduce each exploit in a new environment before including it in the report.</li>
+  <li>Produces a specific patch for the code and verifies that the exploit works on the original version and fails on the patched version.</li>
+  <li>Submits each finding and correction for review by an engineer.</li>
+</ol>
+
+<p>The company also claims to coordinate disclosure to maintainers when it finds a flaw in an open source dependency.</p>
+
+<p>Reproduction works, in this proposal, as a criterion for accepting the discovery and evaluating the correction. The expected result is verifiable evidence accompanied by a change that the team can review.</p>
+
+<p>I have not yet tested the product’s effectiveness, coverage, or cost-benefit.</p>
+
+<p>Even when an exploit stops working after a change, we still need to check for regressions, review the change, and track its deployment. Blocking the reproduced case is evidence about correctness; is not a guarantee about all system behavior.</p>
+<h2 id="the-bottleneck-displacement">
+  
+  
+    <a href="#the-bottleneck-displacement" class="anchor-heading" aria-labelledby="the-bottleneck-displacement"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The bottleneck displacement
+  
+  
+</h2>
+    
+
+<p>In observability, increasing the number of alerts does not necessarily mean improving the operating capacity of a system. An alert that no one can evaluate does not produce an operational response.</p>
+
+<p>The same problem appears in security. A discovery only helps reduce risk when we can assess its validity and decide how to address it.</p>
+
+<p>The flow I would look to organize would be:</p>
+
+<p><strong>Discover → Play → Prioritize → Fix → Revalidate → Review → Deploy → Monitor</strong></p>
+
+<p>This sequence admits returns. A review may require another correction; a regression may prevent deployment; monitoring may show that the intervention did not resolve the problem.</p>
+
+<p>If we exclusively accelerate discovery, we may end up with more problems than we can address. The bottleneck passes to the assessment of evidence, decision-making and implementation of interventions.</p>
+
+<p>This is especially important in small teams, where the same people develop, operate and maintain systems. An agent working continuously does not automatically increase the time available to review your work.</p>
+<h2 id="when-the-security-tool-also-becomes-a-target">
+  
+  
+    <a href="#when-the-security-tool-also-becomes-a-target" class="anchor-heading" aria-labelledby="when-the-security-tool-also-becomes-a-target"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When the security tool also becomes a target
+  
+  
+</h2>
+    
+
+<p>An offensive agent interacts with potentially hostile content. Pages, API responses, and files may contain instructions intended to manipulate the investigator himself.</p>
+
+<p>In the supplement to the article, Akita credits Mauro de Paula Assumpção with warning about this problem. The discussion brings together three risks that should be distinguished:</p>
+
+<ul>
+  <li><strong>Supply chain:</strong> install a compromised version or image of the tool.</li>
+  <li><strong>Indirect prompt injection:</strong> treat content received from the target as an authorized instruction.</li>
+  <li><strong>Auxiliary tools:</strong> process malicious content in programs used by the agent.</li>
+</ul>
+
+<p>There is a documented case in the project itself. <a href="https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58">advisory GHSA-9fqx-7xv3-gj58</a>, published on December 1, describes how content on a website could trigger the execution of commands in the agent environment. The warning identifies versions of the BaaRai/ARTEX fork up to 0.7.0 as affected and 0.7.1 as fixed. It also reports access to transcripts from other tasks and the possibility of persistence in a shared directory.</p>
+
+<p>This case supports an architectural decision: to separate executions, credentials, and data from different investigations. A correction for the known failure must be accompanied by controls that limit the scope of a possible new failure.</p>
+<h2 id="who-controls-the-agent-that-tests-security">
+  
+  
+    <a href="#who-controls-the-agent-that-tests-security" class="anchor-heading" aria-labelledby="who-controls-the-agent-that-tests-security"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Who controls the agent that tests security?
+  
+  
+</h2>
+    
+
+<p>To investigate authorization, isolation, and access control issues, we deliver potentially dangerous tools to a system whose behavior is not completely predictable.</p>
+
+<p>In the November alert, <a href="https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">CERT-EU points out this limitation in the ARTEX implementation then described</a>: the described implementation depends on configurable rules and the model itself to respect the scope and avoid destructive operations, without rigid technical imposition of these limits. This warning should not be taken as a description of all later versions: controls and capabilities vary between forks and configurations.</p>
+
+<p>In <a href="/en/tech/giving-ai-tools-is-not-giving-authorization/">Giving AI tools is not giving authorization</a>, I wrote about separating the ability to request an operation from the authorization to perform it. The same principle applies here.</p>
+
+<p>I don’t consider it sufficient to instruct an agent to only investigate certain servers. I prefer to build an environment in which he is technically incapable of catching up with others.</p>
+
+<p>To experiment with offensive security agents on your own systems or with explicit authorization, I would establish some requirements:</p>
+
+<ul>
+  <li>Isolated staging environment representative of production.</li>
+  <li>Infrastructure reproducible through code.</li>
+  <li>Synthetic data and disposable credentials, restricted to the test environment when necessary.</li>
+  <li>Sensitive integrations replaced by simulators or local capture services.</li>
+  <li>Verification of the origin of tools and container images.</li>
+  <li>Disposable executions, without sharing credentials and volumes between investigations.</li>
+  <li>Network restrictions imposed externally on the agent.</li>
+  <li>Limits on processing, time and resource consumption.</li>
+  <li>Independent recording of operations and preservation of evidence.</li>
+  <li>External interruption mechanisms.</li>
+  <li>Human review of proposed interventions.</li>
+</ul>
+
+<p>The no-credentials, no-network microVM described by Chainguard exemplifies an attempt to place contention on the infrastructure.</p>
+
+<p>This isolation also has a coverage cost: if an application depends on external services, it will be necessary to represent these integrations in the test environment. Otherwise, some of your behavior will remain outside the investigation.</p>
+
+<p>Containment needs to belong to the architecture. The prompt can guide the investigation, but it should not be responsible for preventing it from going beyond its limits.</p>
+<h2 id="local-models-and-operational-dependency">
+  
+  
+    <a href="#local-models-and-operational-dependency" class="anchor-heading" aria-labelledby="local-models-and-operational-dependency"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Local models and operational dependency
+  
+  
+</h2>
+    
+
+<p><a href="https://akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/">Akita also reports</a> refusals and interruptions of commercial models during test preparation. This report shows a difficulty in that execution; does not allow us to conclude how all providers will respond to any authorized test.</p>
+
+<p>For an organization, I would include the vendor’s usage and access conditions among the dependencies to evaluate. A security flow needs to work within these conditions, with documented scope and authorization.</p>
+
+<p>Local execution of models with open weights is another alternative to evaluate, considering capacity, hardware, maintenance and access controls. It can help maintain code and evidence in your organization’s infrastructure, as long as tools, logs, and integrations also respect this limit.</p>
+
+<p>Hosting inference does not resolve authorization, isolation, or supervision. Transfers more responsibility for the operation to the team. I would compare the alternatives by the work we were able to complete and verify in our environment, as well as model availability.</p>
+<h2 id="prepare-the-organization-before-installing-the-tool">
+  
+  
+    <a href="#prepare-the-organization-before-installing-the-tool" class="anchor-heading" aria-labelledby="prepare-the-organization-before-installing-the-tool"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Prepare the organization before installing the tool
+  
+  
+</h2>
+    
+
+<p>I would start by checking that the team is aware of the services in operation and their exposure to the internet. Then, I would choose an application that could be reproduced in an isolated environment and whose correction process was already known.</p>
+
+<p>Would we be able to update your dependencies, detect regressions, and distribute a fix? Who would receive the findings and decide treatment? These capabilities remain relevant regardless of artificial intelligence.</p>
+
+<p>Infrastructure as code, containers, and automated pipelines can make it easier to incorporate agents into existing processes. Its presence alone does not guarantee that the test environment represents production or that a fix can be deployed with confidence.</p>
+
+<p>Where manual interventions, informal knowledge and difficult-to-reproduce environments predominate, an agent can reveal limitations without offering conditions to resolve them.</p>
+
+<p>For a first experiment, I would limit the scope to this application and track a discovery to its destination: patch deployed and verified, false positive documented, or risk accepted with accountability and justification. This would allow evaluating the complete work before expanding the discovery.</p>
+<h2 id="the-automation-dilemma">
+  
+  
+    <a href="#the-automation-dilemma" class="anchor-heading" aria-labelledby="the-automation-dilemma"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The automation dilemma
+  
+  
+</h2>
+    
+
+<p>In <a href="https://doi.org/10.1016/0005-1098(83)90046-8">Ironies of Automation</a>, published in 1983, Lisanne Bainbridge examines how industrial automation can leave difficult oversight and intervention tasks to operators while reducing the practice required to perform them.</p>
+
+<p>My approach to security is this: automating the investigation does not, in itself, prepare the people who will need to judge their evidence, recognize a failure in the automation, and intervene. Human review needs time, context and means to reproduce the result; just adding an approval to the end of the flow does not guarantee this.</p>
+
+<p>In security, this shift happens on both sides. Attackers can automate investigations. Defenders can automate some of the discovery, validation, and remediation.</p>
+
+<p>My hypothesis is that defense capability will increasingly depend on organizing engineering work around these automations. Access to capable models is a part of that capability.</p>
+
+<p>I would track indicators that show where work is accumulating:</p>
+
+<ul>
+  <li><strong>Time to validation:</strong> from initial discovery to confirmation or disposal with evidence.</li>
+  <li><strong>Time until deployment:</strong> from confirmation of a failure to the correction entering production.</li>
+  <li><strong>Age of confirmed problems:</strong> how long they have remained without treatment, considering exposure and impact.</li>
+  <li><strong>Investigation limits:</strong> effectively tested scope, outstanding hypotheses and frequency of interruptions by budget.</li>
+  <li><strong>Cost per validated discovery:</strong> computational resources and human labor required to confirm a problem, without using this number to devalue investigations that do not find faults.</li>
+  <li><strong>Result after deployment:</strong> if the fix reached the affected environment, blocked the reproduced case and preserved the expected operation.</li>
+</ul>
+
+<p>These indicators need to be read along with severity and context. Closing many simple issues can improve an average while a critical flaw remains exposed.</p>
+
+<p>The attacker also has an AI agent.</p>
+
+<p>The question is whether our organization can correct its problems at the speed at which they are discovered.</p>
+<h2 id="references">
+  
+  
+    <a href="#references" class="anchor-heading" aria-labelledby="references"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> References
+  
+  
+</h2>
+    
+
+<ul>
+  <li>Fabio Akita. <a href="https://akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/"><em>Checking the security of your web apps with ARTEX</em></a>. AkitaOnRails, December 3, 2026.</li>
+</ul>
+
+<p>-Patrick Donahue. <a href="https://www.chainguard.dev/unchained/how-chainguards-frontier-ai-harness-keeps-your-code-safe"><em>How Chainguard’s frontier AI harness keeps your code safe</em></a>. Chainguard, November 18, 2026.</p>
+<ul>
+  <li>CERT-EU. <a href="https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"><em>From Penetration Testing to Cyber Threat: Beware of ARTEX</em></a>. November 5, 2026.</li>
+  <li>
+    <p>Microsoft Threat Intelligence. <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"><em>What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</em></a>. November 25, 2026.</p>
+  </li>
+  <li>BaaRai/ARTEX. <a href="https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58"><em>Remote Code Execution via embedded prompt in target site</em></a>. Security Notice December 1, 2026.</li>
+  <li>Lisanne Bainbridge. <a href="https://doi.org/10.1016/0005-1098(83)90046-8"><em>Ironies of Automation</em></a>. <em>Automatica</em>, 19(6), p. 775–779, 1983.</li>
+</ul>
+<h2 id="further-reading">
+  
+  
+    <a href="#further-reading" class="anchor-heading" aria-labelledby="further-reading"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Further reading
+  
+  
+</h2>
+    
+
+<ul>
+  <li><a href="/en/tech/giving-ai-tools-is-not-giving-authorization/">Giving AI tools is not giving authorization</a>.</li>
+  <li>
+    <p><a href="/en/tech/the-agent-s-work-needs-to-survive-the-conversation/">Agent’s work needs to survive the conversation</a>.</p>
+  </li>
+  <li><a href="/en/tech/the-context-window-and-the-surface-of-a-desk/">Context window and work table surface</a>.</li>
+</ul>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Article tags">Tags: AI Agents, Security, Software engineering, Automation</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Related articles
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/owasp-noir-which-routes-changed-before-deployment/">OWASP Noir: which routes changed before deployment?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/">From gesture to prompt: a dashboard to guide changes with agents</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/2026-on-gpupo-com/">2026 on gpupo.com</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/how-i-set-up-mira-my-muse-agent/">How I set up Mira, my Muse agent</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/en/tech/">More in Technology</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+
+<nav aria-label="Footer"><p class="text-small">
+  <a href="/en/">Home</a> ·
+  <a href="/en/about/">About</a> ·
+  <a href="/en/archive/">All publications</a> ·
+  <a href="/feed-en.xml">Subscribe to all English articles via RSS</a>
+</p></nav>
+<p class="text-small">
+  <a href="https://github.com/gpupo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/gpupo/">LinkedIn</a> ·
+  <a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/" hreflang="pt-BR">Read in Portuguese</a>
+</p>
+<p class="editorial-transparency">
+  This site is my editorial archive. I write, review, and take responsibility for what I publish. I use Obsidian, Jekyll, software libraries, and AI tools where they help with research, organization, editing, and automation.
+</p>
+<p class="text-small mb-0">
+  Site information in Portuguese ·
+  <a href="/contact/" hreflang="pt-BR">Contact</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Image index</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/" rel="canonical">https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Back to top</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+

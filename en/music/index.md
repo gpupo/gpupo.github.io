@@ -1,0 +1,60 @@
+# Music
+
+Author: Gilmar Pupo
+Editorial: music_en
+Content type: collection
+Canonical: https://www.gpupo.com/en/music/
+Language: en
+
+---
+
+I write as an amateur musician about what I listen to, study, and try to play: discoveries, questions, and impressions from practice and listening.
+
+
+- 2026-12-12 · Music · [If AI composed with you, what exactly is yours?](https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/) — A question about registering music led me to separate authorship, evidence, royalty collection, and distribution, and consider what to keep when using AI creatively.
+- 2026-12-12 · Music · [Highly Classified: groove, horns, and studio curiosity](https://www.gpupo.com/en/music/highly-classified-groove-horns-and-studio-curiosity/) — Returning to Lou Marini and Misha Segal’s record led me to bassist credits and stories of programming, speech, and arrangement becoming compositions.
+- 2026-12-10 · Music · [What I listened to in 2026](https://www.gpupo.com/en/music/what-i-listened-to-in-2026/) — My Apple Music year moved through Studio Ghibli themes, John Field’s nocturnes, Japanese jazz, and Larry Carlton’s guitar.
+- 2026-12-10 · Music · [Discovering music beyond popularity algorithms](https://www.gpupo.com/en/music/discovering-music-beyond-popularity-algorithms/) — A Dromia track in Rick Beato’s selection made me consider discovering music through sound, live performances, and recording credits.
+- 2026-12-09 · Music · [The secret to playing fast is playing slowly](https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/) — A conversation with Eduardo Hayashi about piano polyrhythm, keeping the pulse, and studying without turning learning into a race.
+- 2026-12-09 · Music · [The same note is not always the same note](https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/) — A passage I played on bass at church made me hear how a sustained note changes its role when the harmony moves around it.
+- 2026-12-09 · Music · [Learning music by ear and explaining it through theory](https://www.gpupo.com/en/music/learning-music-by-ear-and-explaining-it-through-theory/) — A conversation with Eduardo Hayashi and a keyboard exercise helped me consider how to connect listening, practice, and the vocabulary of harmony.
+- 2026-12-07 · Music · [Playlist — Technology and musical creativity](https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/) — Fifty songs exploring Auto-Tune, sampling, reverb, synthesizers, drum machines, and distortion, with a YouTube Music playlist.
+- 2026-12-07 · Music · [A year discovering music through cinema](https://www.gpupo.com/en/music/a-year-discovering-music-through-cinema/) — A personal look back at fourteen music films and series, through rock, blues, gospel, jazz, classical piano, and music production.
+- 2026-12-06 · Music · [Technology changes the creator](https://www.gpupo.com/en/music/technology-changes-the-creator/) — A reflection on how instruments, interfaces, environments, and technologies change the perception, skills, and behavior of the person creating.
+- 2026-12-05 · Music · [The interface is part of the instrument](https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/) — How musical instrument interfaces influence behavior, sound exploration, and creativity, starting from Robert Moog’s and Don Buchla’s different approaches.
+- 2026-12-04 · Music · [Before composing, learn to listen](https://www.gpupo.com/en/music/before-composing-learn-to-listen/) — What sampling culture can teach us about listening, creativity, musical research, and discovering possibilities in sounds that already exist.
+- 2026-12-03 · Music · [When the musician learns from the machine](https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/) — How drum machines changed human performance, through Questlove, Roger Linn, and J Dilla’s stories of technology and creativity.
+- 2026-12-02 · Music · [The studio also composes](https://www.gpupo.com/en/music/the-studio-also-composes/) — How studio organization, equipment, and technological limitations influence composing and discovering sounds.
+- 2026-12-01 · Music · [Grateful Dead: improvisation, technology, and creative freedom](https://www.gpupo.com/en/music/grateful-dead-improvisation-technology-creative-freedom/) — Reflections on collective improvisation, audio engineering, communities, and autonomy after the documentary Long Strange Trip.
+- 2026-12-01 · Music · [Distortion: when a fault becomes musical language](https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/) — Reflections on distortion, sonic experimentation, and imperfections through interviews in Watch the Sound with Mark Ronson’s final episode.
+- 2026-11-30 · Music · [When technology also makes music](https://www.gpupo.com/en/music/when-technology-also-makes-music/) — Five episodes of Watch the Sound with Mark Ronson and discoveries about engineering, experimentation, and musical creativity.
+- 2026-11-20 · Music · [Using my AI agent to send chord charts to my Kindle](https://www.gpupo.com/en/music/using-my-ai-agent-to-send-chord-charts-to-my-kindle/) — How testing on the Kindle changed the layout of a 25-hymn Harpa Cristã repertoire until each hymn fit on one page, with scale degrees above the lyrics.
+- 2026-11-19 · Music · [Harpa Cristã: familiar hymns and fresh attention to chord charts](https://www.gpupo.com/en/music/harpa-crista-repertoire-study-chord-charts/) — A selection of 25 hymns for studying scale degrees, accompanying singing, and reviewing charts without turning likely readings into certainties.
+- 2026-10-21 · Music · [From Mateus Asato to Tori Kelly: another way into gospel](https://www.gpupo.com/en/music/from-mateus-asato-to-tori-kelly-hiding-place/) — A Mateus Asato interview led me to Tori Kelly’s Hiding Place. Never Alone and Psalm 42 drew my attention to harmonic progressions and songwriting.
+- 2026-10-14 · Music · [The flat seventh goes to church too: Mixolydian and gospel music](https://www.gpupo.com/en/music/the-flat-seventh-mixolydian-and-gospel/) — From Sister Rosetta Tharpe’s guitar to ten rock tracks: studying the minor seventh with a playlist and listening exercises, without reducing songs to one scale.
+- 2026-10-14 · Music · [The minor mode that is not so sad: Dorian and gospel music](https://www.gpupo.com/en/music/dorian-the-minor-mode-that-is-not-so-sad/) — Dorian’s major sixth changed how I hear a minor center and led me to compare guitar exercises, gospel vamps, and modal jazz.
+- 2026-10-11 · Music · [Thread, buttons, sheep, and ordinary life](https://www.gpupo.com/en/music/thread-buttons-sheep-and-ordinary-life/) — A memory of my sister-in-law, Paul McCartney learning to shear sheep, and a Jeff Buckley remark about everyday life and art.
+- 2026-10-11 · Music · [McCartney’s DAWless and mine](https://www.gpupo.com/en/music/mccartneys-dawless-and-mine/) — Paul McCartney’s home four-track recorder made me reconsider my Zoom H5 and imagine recording a song without a computer.
+- 2026-10-07 · Music · [Jimi Hendrix’s broom and Woodstock at nine in the morning](https://www.gpupo.com/en/music/jimi-hendrixs-broom-and-woodstock-at-nine-in-the-morning/) — Charles R. Cross’s biography left me with two Hendrix scenes: childhood before his first guitar, and a Woodstock very different from the crowd I usually imagine.
+- 2026-10-03 · Music · [Impressions and Manhattan: a story told across different times](https://www.gpupo.com/en/music/impressions-manhattan-a-story-across-different-times/) — A lesson recommendation, Wes Montgomery’s guitar, and a secondhand Coltrane record brought 1961, 1962, 1965, and 1996 into one listening experience.
+- 2026-10-02 · Music · [When cheap CDs begin to become collectibles](https://www.gpupo.com/en/music/when-cheap-cds-become-collectibles/) — A Skylabs Audio video made me consider when an old medium stops being a simple way to hear music and becomes an object of desire.
+- 2026-09-29 · Music · [From Tokyo to Jorge Ben, and from Jorge Ben to Rod Stewart](https://www.gpupo.com/en/music/from-tokyo-to-jorge-ben-and-rod-stewart/) — 45trio’s version of Taj Mahal took me back to Jorge Ben; a conversation during English class added Rod Stewart to the path.
+- 2026-09-27 · Music · [The dead pianist appeared to me in Japan](https://www.gpupo.com/en/music/the-dead-pianist-appeared-to-me-in-japan/) — After discovering Tenório Jr. through They Shot the Piano Player, I encountered his music again in a tribute by Japan’s 45trio.
+- 2026-09-25 · Music · [What a triad exercise taught me about enclosure](https://www.gpupo.com/en/music/what-a-triad-exercise-taught-me-about-enclosure/) — A sheet from my teacher led me from chromatic approaches to the question that now guides my practice: which note do I want to reach?
+- 2026-09-25 · Music · [From Chihiro Yamanaka to Carla Bley: discovering Sextet and the jazz that comforts me](https://www.gpupo.com/en/music/from-chihiro-yamanaka-to-carla-bley-sextet/) — A recording of Lawns opened a path to Carla Bley’s Sextet and the names the streaming interface left off screen.
+- 2026-09-25 · Music · [Billy Joel came home with me along Padre Anchieta](https://www.gpupo.com/en/music/billy-joel-came-home-with-me-along-padre-anchieta/) — On my third day of medication for labyrinthitis, I walked slowly to the neighborhood secondhand shop and returned with CDs, DVDs, pastries, and the feeling of inhabiting my streets again.
+- 2026-09-21 · Music · [From a Fender video to 20 songs: five bassists to understand the Precision Bass](https://www.gpupo.com/en/music/five-bassists-twenty-songs-precision-bass/) — A P-Bass anniversary video led me to James Jamerson, Lee Sklar, Freddie Washington, Bob Glaub, Geezer Butler, and a study playlist.
+- 2026-09-20 · Music · [When music came in a plastic bag](https://www.gpupo.com/en/music/when-music-came-in-a-plastic-bag/) — In 1994, four rented CDs, a tape deck, and a cassette were my music discovery system.
+- 2026-09-15 · Music · [From Nelson Faria to Edu Lobo: a discovery in English class](https://www.gpupo.com/en/music/from-nelson-faria-to-edu-lobo-an-english-lesson-discovery/) — An entry for Talking Standards, Vol. 2 led to a conversation with my English teacher and introduced me to Edu Lobo’s record with Tom Jobim.
+- 2026-09-11 · Music · [Four music films while recovering from wisdom teeth removal](https://www.gpupo.com/en/music/four-music-films-while-recovering-from-wisdom-teeth-removal/) — A record of the four music films I watched while recovering from wisdom teeth removal.
+- 2026-09-08 · Music · [Using Codex to look after my tablature](https://www.gpupo.com/en/music/using-codex-to-look-after-my-tablature/) — What I am learning from using Codex to organize and review scores while keeping musical decisions with me.
+- 2026-09-07 · Music · [Neither combo nor FRFR: playing through the home theater](https://www.gpupo.com/en/music/neither-combo-nor-frfr-playing-through-the-home-theater/) — Why I am trying the Ampero One through my living-room home theater before buying an FRFR speaker, and what I still need to evaluate.
+- 2026-09-06 · Music · [Organizing presets without turning my pedalboard into a warehouse of sounds](https://www.gpupo.com/en/music/organizing-presets-without-a-warehouse-of-sounds/) — What I am learning from organizing Ampero One banks and building an app to see what each preset contains.
+- 2026-09-03 · Music · [Perfect Harmony and the layers of gospel music](https://www.gpupo.com/en/music/perfect-harmony-and-the-layers-of-gospel/) — A memory of Perfect Harmony and the layers of tradition, resistance, and community in gospel music.
+- 2026-08-29 · Music · [Music, repertoire, and “Ego Off”](https://www.gpupo.com/en/music/music-repertoire-and-ego-off/) — A workshop about repertoire, improvisation, musical identity, and the maturity of playing exactly what the music asks for.
+
+
+
+
+
+[Home](/en/) · [Subscribe to Music RSS](/en/music/feed.xml) · [All English articles RSS](/feed-en.xml)

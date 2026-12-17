@@ -1,0 +1,1856 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Why Samba came back without reappearing in Windows 11 | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Why Samba came back without reappearing in Windows 11" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="A guest share blocked by the parent directory and an invisible server without WS-Discovery seemed like a single failure. They were different problems, with different tests." />
+<meta property="og:description" content="A guest share blocked by the parent directory and an invisible server without WS-Discovery seemed like a single failure. They were different problems, with different tests." />
+<link rel="canonical" href="https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/" />
+<meta property="og:url" content="https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp" />
+<meta property="og:image:height" content="178" />
+<meta property="og:image:width" content="868" />
+<meta property="og:image:alt" content="Two rows of network ports span the front panel of a device." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-18T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp" />
+<meta name="twitter:image:alt" content="Two rows of network ports span the front panel of a device." />
+<meta property="twitter:title" content="Why Samba came back without reappearing in Windows 11" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-08-18T00:00:00-03:00","datePublished":"2026-08-18T00:00:00-03:00","description":"A guest share blocked by the parent directory and an invisible server without WS-Discovery seemed like a single failure. They were different problems, with different tests.","headline":"Why Samba came back without reappearing in Windows 11","image":{"alt":"Two rows of network ports span the front panel of a device.","width":868,"height":178,"url":"https://www.gpupo.com/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/"},"url":"https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — English" href="https://www.gpupo.com/feed-en.xml">
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Technology" href="https://www.gpupo.com/en/tech/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/en/tech/why-samba-came-back-without-reappearing-in-windows-11/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_en">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_en">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/#editorial-work",
+  "url": "https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/",
+  "name": "Why Samba came back without reappearing in Windows 11",
+  "headline": "Why Samba came back without reappearing in Windows 11",
+  "description": "A guest share blocked by the parent directory and an invisible server without WS-Discovery seemed like a single failure. They were different problems, with different tests.",
+  "inLanguage": "en",
+  "datePublished": "2026-08-18T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Technology",
+    "url": "https://www.gpupo.com/en/tech/"
+  },
+  "genre": "Technology",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_en"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=b6d20a0" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "I help companies turn technology and AI challenges into decisions, systems, and products that work in practice.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/en/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="English edition" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/en/" class="nav-list-link">Home</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/tech/" class="nav-list-link active" aria-current="location">Technology</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/music/" class="nav-list-link">Music</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/gear/" class="nav-list-link">Musical Gear</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/writing/" class="nav-list-link">Writing</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/en/archive/" class="nav-list-link">All publications</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/en/about/" class="nav-list-link">About</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-en.xml" class="nav-list-link">Subscribe via RSS</a></li>
+    </ul>
+  <ul class="nav-list nav-list--social" aria-label="Social links and subscriptions"><li class="nav-list-item external">
+          <a href="https://github.com/gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="noopener noreferrer"
+            
+          >
+            
+              
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+              <span class="sr-only">GitHub</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/in/gpupo/" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+              <span class="sr-only">LinkedIn</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://mastodon.social/@gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+              <span class="sr-only">Mastodon</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.threads.com/@g1mar" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+              <span class="sr-only">Threads</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://bsky.app/profile/g1mar.bsky.social" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+              <span class="sr-only">Bluesky</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.gpupo.com/feed-en.xml" class="nav-list-link external"
+            
+            
+          >
+            
+              
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+              <span class="sr-only">English RSS feed</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+              <span class="sr-only">Subscribe my newsletter on LinkedIn</span>
+            
+          </a>
+        </li></ul>
+    
+    <ul class="nav-list" aria-label="Site language">
+      <li class="nav-list-item">
+        <a href="/posts/samba-funciona-mas-desaparece-windows-explorer/" class="nav-list-link" hreflang="pt-BR">Read in Portuguese</a>
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_en" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/en/tech/">Technology</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Why Samba came back without reappearing in Windows 11
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-18T00:00:00-03:00" itemprop="datePublished">August 18, 2026</time>
+      · <span itemprop="author">Gilmar Pupo</span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/samba-funciona-mas-desaparece-windows-explorer/" lang="pt-BR" hreflang="pt-BR">Ler em português</a> · Translated on 2026-12-13</p>
+  
+    <p class="post-deck" itemprop="description">A guest share blocked by the parent directory and an invisible server without WS-Discovery seemed like a single failure. They were different problems, with different tests.</p>
+    <p class="post-meta">Translated with machine assistance. <a href="/posts/samba-funciona-mas-desaparece-windows-explorer/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> In this article
+  
+  
+</h2>
+    
+    <ul><li><a href="#what-i-needed-to-distinguish">What I needed to distinguish</a></li><li><a href="#the-port-responded-but-guest-access-failed">The port responded, but guest access failed</a></li><li><a href="#the-problematic-permission-was-one-level-higher">The problematic permission was one level higher</a></li><li><a href="#0711-opened-the-traverse-not-the-listing">0711 opened the traverse, not the listing</a></li><li><a href="#the-playbook-needed-to-prove-more-than-the-configuration">The playbook needed to prove more than the configuration</a></li><li><a href="#unc-access-and-discovery-are-different-capabilities">UNC access and discovery are different capabilities</a></li><li><a href="#the-server-started-responding-via-ws-discovery">The server started responding via WS-Discovery</a></li><li><a href="#i-also-normalized-the-windows-side">I also normalized the Windows side</a></li><li><a href="#the-explorer-interface-was-not-my-main-test">The Explorer interface was not my main test</a></li><li><a href="#two-false-paths-were-also-part-of-the-diagnosis">Two false paths were also part of the diagnosis</a></li><li><a href="#the-state-i-can-sustain">The state I can sustain</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Six Windows shortcuts pointed to shares that appeared to have disappeared:</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp" alt="Two rows of network ports span the front panel of a device." width="868" height="178" loading="lazy" decoding="async" />
+  <figcaption>An Ethernet switch. Geek2003 / <a href="https://commons.wikimedia.org/wiki/File:2550T-PWR-Front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
+</figure>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>\\192.168.0.140\common-shared
+\\192.168.0.140\inbox-empresa
+\\192.168.0.140\inbox-geral
+\\192.168.0.140\inbox-pessoal
+\\192.168.0.140\public-shared
+\\192.168.0.140\work-shared
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The SMB ports responded, but Explorer did not show the directories. After direct access returned, a second strangeness emerged: the server was still missing in <strong>Network</strong> on Windows 11.</p>
+
+<p>The two symptoms seemed part of the same fault. The diagnosis showed two independent causes:</p>
+
+<ul>
+  <li>a Unix permission on the parent directory blocked one of the guest accesses;</li>
+  <li>Samba did not publish the server through the mechanism used by modern Explorer.</li>
+</ul>
+
+<p>The difference matters because each layer requires its own test. An open port 445 does not demonstrate that the share accepts a certain identity. A share accessible via UNC path also does not demonstrate that the server will be discovered on the <strong>Network</strong> screen.</p>
+<h2 id="what-i-needed-to-distinguish">
+  
+  
+    <a href="#what-i-needed-to-distinguish" class="anchor-heading" aria-labelledby="what-i-needed-to-distinguish"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I needed to distinguish
+  
+  
+</h2>
+    
+
+<p>The server was an LXC with Debian 13 on Proxmox, available at <code class="language-plaintext highlighter-rouge">192.168.0.140</code>. Samba, managed by Ansible, offered six areas:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Share</th>
+      <th>Politics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">inbox-geral</code></td>
+      <td>private, reading and writing by <code class="language-plaintext highlighter-rouge">gpupo</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">inbox-empresa</code></td>
+      <td>private, reading and writing by <code class="language-plaintext highlighter-rouge">gpupo</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">inbox-pessoal</code></td>
+      <td>private, reading and writing by <code class="language-plaintext highlighter-rouge">gpupo</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">work-shared</code></td>
+      <td>written by <code class="language-plaintext highlighter-rouge">gpupo</code> and the group <code class="language-plaintext highlighter-rouge">sambashare</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">common-shared</code></td>
+      <td>guest reading and authenticated writing</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">public-shared</code></td>
+      <td>reading and writing guest</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>The client used in the diagnosis was <code class="language-plaintext highlighter-rouge">node6</code>, a Windows 11 on <code class="language-plaintext highlighter-rouge">192.168.0.56</code>.</p>
+
+<p>Before changing the configuration, I asked three questions:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>TCP 445 responde?
+        ↓
+o share aceita a identidade usada?
+        ↓
+o servidor é descoberto pelo Explorer?
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>This sequence ended up being more useful than treating “Samba doesn’t work” as a single state.</p>
+<h2 id="the-port-responded-but-guest-access-failed">
+  
+  
+    <a href="#the-port-responded-but-guest-access-failed" class="anchor-heading" aria-labelledby="the-port-responded-but-guest-access-failed"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The port responded, but guest access failed
+  
+  
+</h2>
+    
+
+<p>I started with the server, without restarting services:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre>systemctl is-active smbd nmbd
+testparm <span class="nt">-s</span>
+ss <span class="nt">-lntp</span> | <span class="nb">grep</span> <span class="nt">-E</span> <span class="s1">':139|:445'</span>
+smbstatus <span class="nt">--shares</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The result weakened the general failure hypothesis:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">smbd</code> and <code class="language-plaintext highlighter-rouge">nmbd</code> were active;</li>
+  <li><code class="language-plaintext highlighter-rouge">testparm</code> loaded the configuration without errors;</li>
+  <li>the six shares appeared in the effective configuration;</li>
+  <li>there was an open connection on <code class="language-plaintext highlighter-rouge">common-shared</code>.</li>
+</ul>
+
+<p>The host had started shortly before, which explained part of the unavailability seen minutes before. It did not, however, explain why guest access to <code class="language-plaintext highlighter-rouge">common-shared</code> still received <code class="language-plaintext highlighter-rouge">STATUS_ACCESS_DENIED</code>.</p>
+
+<p>I tested the six paths through the SMB protocol with the credential kept outside the repository. They all worked authentically. As a guest, the result was different:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>public-shared: OK
+common-shared: STATUS_ACCESS_DENIED
+inbox-geral:   STATUS_ACCESS_DENIED (esperado)
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>If <code class="language-plaintext highlighter-rouge">public-shared</code> accepted guests, a generic explanation like “Windows blocks anonymous access” did not cover what I observed. The difference was in the paths or effective identity used by each share.</p>
+<h2 id="the-problematic-permission-was-one-level-higher">
+  
+  
+    <a href="#the-problematic-permission-was-one-level-higher" class="anchor-heading" aria-labelledby="the-problematic-permission-was-one-level-higher"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The problematic permission was one level higher
+  
+  
+</h2>
+    
+
+<p>The configuration of <code class="language-plaintext highlighter-rouge">common-shared</code> seemed consistent with the policy:</p>
+
+<div class="language-ini highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre><span class="nn">[common-shared]</span><span class="w">
+   </span><span class="py">path</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">/data/common-shared</span>
+<span class="w">   </span><span class="py">browseable</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">   </span><span class="na">read</span><span class="w"> </span><span class="py">only</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">   </span><span class="na">guest</span><span class="w"> </span><span class="py">ok</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">   </span><span class="na">write</span><span class="w"> </span><span class="py">list</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">gpupo</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The directory itself also did not indicate blocking:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>drwxr-xr-x gpupo:gpupo /data/common-shared
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The detail appeared when I inspected all the path components:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>namei <span class="nt">-l</span> /data/common-shared
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>drwxr-xr-x root:root   /
+drwx------ gpupo:gpupo data
+drwxr-xr-x gpupo:gpupo common-shared
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The directory <code class="language-plaintext highlighter-rouge">/data</code> was at <code class="language-plaintext highlighter-rouge">0700</code>. When Samba mapped an unknown user to the guest account <code class="language-plaintext highlighter-rouge">nobody</code>, that account was unable to traverse the parent directory. The log recorded the same identity and the same failure:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>vfs_ChDir(/data/common-shared) failed: Permission denied
+Current token: uid=65534, gid=65534
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>This behavior corresponds to path resolution in Linux: each intermediate component needs to grant search permission, represented by the execute bit in directories. Without it, the resolution ends with <code class="language-plaintext highlighter-rouge">EACCES</code>, even though the final directory has more open permissions. The distinction between reading and searching is described in <a href="https://man7.org/linux/man-pages/man7/path_resolution.7.html"><code class="language-plaintext highlighter-rouge">path_resolution(7)</code></a>.</p>
+
+<p><code class="language-plaintext highlighter-rouge">public-shared</code> hid the problem because your configuration used <code class="language-plaintext highlighter-rouge">force user = gpupo</code>. The operation ended up being carried out with an identity that could go through <code class="language-plaintext highlighter-rouge">/data</code>. The two shares accepted guests in Samba, but arrived at the file system with different identities.</p>
+<h2 id="0711-opened-the-traverse-not-the-listing">
+  
+  
+    <a href="#0711-opened-the-traverse-not-the-listing" class="anchor-heading" aria-labelledby="0711-opened-the-traverse-not-the-listing"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> <code class="language-plaintext highlighter-rouge">0711</code> opened the traverse, not the listing
+  
+  
+</h2>
+    
+
+<p>My fix was to change only the root <code class="language-plaintext highlighter-rouge">/data</code> to <code class="language-plaintext highlighter-rouge">0711</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre><span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Garantir raiz de dados atravessavel pelos acessos guest</span>
+  <span class="na">ansible.builtin.file</span><span class="pi">:</span>
+    <span class="na">path</span><span class="pi">:</span> <span class="s">/data</span>
+    <span class="na">state</span><span class="pi">:</span> <span class="s">directory</span>
+    <span class="na">owner</span><span class="pi">:</span> <span class="s">gpupo</span>
+    <span class="na">group</span><span class="pi">:</span> <span class="s">gpupo</span>
+    <span class="na">mode</span><span class="pi">:</span> <span class="s2">"</span><span class="s">0711"</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The execute bit allows traversing the directory when the name of the next component is known. As the guest account was not read at the root, it is still unable to list the contents of <code class="language-plaintext highlighter-rouge">/data</code>.</p>
+
+<p>Specific permissions remained on the final directories:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre>/data                       0711
+/data/inbox-geral           0700
+/data/inbox-empresa         0700
+/data/inbox-pessoal         0700
+/data/work-shared           2770
+/data/common-shared         0755
+/data/public-shared         0777
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>This does not make <code class="language-plaintext highlighter-rouge">0711</code> a universal recommendation for all root shares. The decision made sense here because the names published by Samba are known, private directories remain closed and the policy of each share remains explicit. ACLs, forced identities, or other path organization may require a different boundary.</p>
+<h2 id="the-playbook-needed-to-prove-more-than-the-configuration">
+  
+  
+    <a href="#the-playbook-needed-to-prove-more-than-the-configuration" class="anchor-heading" aria-labelledby="the-playbook-needed-to-prove-more-than-the-configuration"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The playbook needed to prove more than the configuration
+  
+  
+</h2>
+    
+
+<p>During the diagnosis I found a flaw in the automation process itself. The playbook tried to use <code class="language-plaintext highlighter-rouge">smbclient</code>, but it did not install the package. Validation also happened before the configuration was published and before services were guaranteed to be active.</p>
+
+<p>I reordered the flow to:</p>
+
+<ol>
+  <li>install <code class="language-plaintext highlighter-rouge">samba</code>, <code class="language-plaintext highlighter-rouge">samba-common</code>, <code class="language-plaintext highlighter-rouge">smbclient</code> and then <code class="language-plaintext highlighter-rouge">wsdd2</code>;</li>
+  <li>create users, groups and directories;</li>
+  <li>validate the template before replacing <code class="language-plaintext highlighter-rouge">smb.conf</code>;</li>
+  <li>guarantee active services;</li>
+  <li>apply pendant handlers;</li>
+  <li>list the six shares with authentication;</li>
+  <li>list <code class="language-plaintext highlighter-rouge">common-shared</code> and <code class="language-plaintext highlighter-rouge">public-shared</code> as guest.</li>
+</ol>
+
+<p>The template now uses the validation offered by the <a href="https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/template_module.html"><code class="language-plaintext highlighter-rouge">ansible.builtin.template</code></a> module:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+</pre></td><td class="rouge-code"><pre><span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Deploy Samba smb.conf configuration</span>
+  <span class="na">ansible.builtin.template</span><span class="pi">:</span>
+    <span class="na">src</span><span class="pi">:</span> <span class="s2">"</span><span class="s">/../templates/services/samba.conf.j2"</span>
+    <span class="na">dest</span><span class="pi">:</span> <span class="s">/etc/samba/smb.conf</span>
+    <span class="na">owner</span><span class="pi">:</span> <span class="s">root</span>
+    <span class="na">group</span><span class="pi">:</span> <span class="s">root</span>
+    <span class="na">mode</span><span class="pi">:</span> <span class="s2">"</span><span class="s">0644"</span>
+    <span class="na">validate</span><span class="pi">:</span> <span class="s">testparm -s %s</span>
+  <span class="na">notify</span><span class="pi">:</span> <span class="s">Restart Samba services</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>After the fix, a second run ended like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>samba-server: ok=15 changed=0 failed=0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>At this point I had evidence for the second question: the shares accepted the expected identities. I still hadn’t answered why the server didn’t appear in <strong>Network</strong>.</p>
+<h2 id="unc-access-and-discovery-are-different-capabilities">
+  
+  
+    <a href="#unc-access-and-discovery-are-different-capabilities" class="anchor-heading" aria-labelledby="unc-access-and-discovery-are-different-capabilities"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> UNC access and discovery are different capabilities
+  
+  
+</h2>
+    
+
+<p>In <code class="language-plaintext highlighter-rouge">node6</code> the direct path worked:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="n">Test-Path</span><span class="w"> </span><span class="s1">'\\192.168.0.140\common-shared'</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>True
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Even so, the server did not appear in <strong>File Explorer → Network</strong>.</p>
+
+<p><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/smbv1-not-installed-by-default-in-windows">Microsoft documentation</a> explains the historical separation: the old Computer Browser service depended on SMB1 and, without it, Explorer no longer lists computers using the legacy method of browsing via NetBIOS datagrams. Windows 11 does not install SMB1 client or server by default, and Microsoft recommends not reinstalling the protocol because of its security issues.</p>
+
+<p><a href="https://wiki.samba.org/index.php/FAQ#Why_does_Windows_Network_Neighborhood_not_show_Samba_server(s)?">Samba FAQ</a> describes the practical consequence: with SMB2 or SMB3, the resource can still be opened directly by name or IP, while network discovery uses WSD and LLMNR. It was exactly the division observed in <code class="language-plaintext highlighter-rouge">node6</code>.</p>
+
+<p>My configuration kept <code class="language-plaintext highlighter-rouge">min protocol = SMB2</code>. Reactivating SMB1 to recover the <strong>Network</strong> screen would have changed the sharing protocol to fix a publishing issue.</p>
+<h2 id="the-server-started-responding-via-ws-discovery">
+  
+  
+    <a href="#the-server-started-responding-via-ws-discovery" class="anchor-heading" aria-labelledby="the-server-started-responding-via-ws-discovery"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The server started responding via WS-Discovery
+  
+  
+</h2>
+    
+
+<p>In Debian 13 used in LXC, <code class="language-plaintext highlighter-rouge">apt-cache</code> did not present a candidate for <code class="language-plaintext highlighter-rouge">wsdd</code>, but offered <code class="language-plaintext highlighter-rouge">wsdd2</code> in version <code class="language-plaintext highlighter-rouge">1.8.7+dfsg-1.2</code>. <a href="https://packages.debian.org/stable/wsdd2"><code class="language-plaintext highlighter-rouge">wsdd2</code> packaged by Debian</a> is described as a WSD daemon that advertises shares and responds to Probes from Windows clients. The package also implements multicast resolution over LLMNR.</p>
+
+<p>I added the package and service to the Samba playbook:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+</pre></td><td class="rouge-code"><pre><span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Install Samba packages</span>
+  <span class="na">ansible.builtin.apt</span><span class="pi">:</span>
+    <span class="na">name</span><span class="pi">:</span>
+      <span class="pi">-</span> <span class="s">samba</span>
+      <span class="pi">-</span> <span class="s">samba-common</span>
+      <span class="pi">-</span> <span class="s">smbclient</span>
+      <span class="pi">-</span> <span class="s">wsdd2</span>
+    <span class="na">state</span><span class="pi">:</span> <span class="s">present</span>
+
+<span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Ensure Samba services are enabled and started</span>
+  <span class="na">ansible.builtin.service</span><span class="pi">:</span>
+    <span class="na">name</span><span class="pi">:</span> <span class="s2">"</span><span class="s">"</span>
+    <span class="na">state</span><span class="pi">:</span> <span class="s">started</span>
+    <span class="na">enabled</span><span class="pi">:</span> <span class="kc">true</span>
+  <span class="na">loop</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="s">smbd</span>
+    <span class="pi">-</span> <span class="s">nmbd</span>
+    <span class="pi">-</span> <span class="s">wsdd2</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>After deployment, I observed the daemon in UDP and TCP 3702, used in metadata discovery and exchange, and in UDP and TCP 5355 for LLMNR. The announced name was <code class="language-plaintext highlighter-rouge">SAMBA-SERVER</code>, in the workgroup <code class="language-plaintext highlighter-rouge">WORKGROUP</code>.</p>
+
+<p><code class="language-plaintext highlighter-rouge">nmbd</code> remained active for compatibility and NetBIOS names. The test result, however, did not depend on reactivating legacy browsing.</p>
+<h2 id="i-also-normalized-the-windows-side">
+  
+  
+    <a href="#i-also-normalized-the-windows-side" class="anchor-heading" aria-labelledby="i-also-normalized-the-windows-side"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> I also normalized the Windows side
+  
+  
+</h2>
+    
+
+<p>On the client I found this state:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>Rede "Cogumelo": Public
+fdPHost:             Running / Manual
+FDResPub:            Stopped / Manual
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>As this was a reliable home network, I created a playbook dedicated to <code class="language-plaintext highlighter-rouge">node6</code> that:</p>
+
+<ul>
+  <li>changes only active network profiles to <code class="language-plaintext highlighter-rouge">Private</code>;</li>
+  <li>keeps <code class="language-plaintext highlighter-rouge">fdPHost</code> and <code class="language-plaintext highlighter-rouge">FDResPub</code> automatic and active;</li>
+  <li>only enables the private rules of the <strong>Network Discovery</strong> native group;</li>
+  <li>confirms that <code class="language-plaintext highlighter-rouge">common-shared</code> remains accessible.</li>
+</ul>
+
+<p>The services were declared as follows:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+</pre></td><td class="rouge-code"><pre><span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Garantir servicos de descoberta ativos</span>
+  <span class="na">ansible.windows.win_service</span><span class="pi">:</span>
+    <span class="na">name</span><span class="pi">:</span> <span class="s2">"</span><span class="s">"</span>
+    <span class="na">start_mode</span><span class="pi">:</span> <span class="s">auto</span>
+    <span class="na">state</span><span class="pi">:</span> <span class="s">started</span>
+  <span class="na">loop</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="s">fdPHost</span>
+    <span class="pi">-</span> <span class="s">FDResPub</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The rules were selected by group and profile, without opening doors to the public profile:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre><span class="n">Get-NetFirewallRule</span><span class="w"> </span><span class="nt">-DisplayGroup</span><span class="w"> </span><span class="s1">'Network Discovery'</span><span class="w"> </span><span class="o">|</span><span class="w">
+  </span><span class="n">Where-Object</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="bp">$_</span><span class="o">.</span><span class="nf">Profile</span><span class="o">.</span><span class="nf">ToString</span><span class="p">()</span><span class="w"> </span><span class="o">-match</span><span class="w"> </span><span class="s1">'Private'</span><span class="w"> </span><span class="o">-and</span><span class="w">
+    </span><span class="bp">$_</span><span class="o">.</span><span class="nf">Enabled</span><span class="w"> </span><span class="o">-ne</span><span class="w"> </span><span class="s1">'True'</span><span class="w">
+  </span><span class="p">}</span><span class="w"> </span><span class="o">|</span><span class="w">
+  </span><span class="n">Enable-NetFirewallRule</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Microsoft’s guidance for diagnosing WSD applications includes checking the <strong>Network Discovery</strong> firewall exception and the discovery and metadata exchange ports. This is the limit I used for the rules, as per the <a href="https://learn.microsoft.com/en-us/windows/win32/wsdapi/inspecting-adapter-and-firewall-settings">adapter and firewall configuration</a> documentation.</p>
+
+<p>The second run of the Windows playbook was also clean:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>node6: ok=4 changed=0 failed=0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>I didn’t isolate each customer change into separate experiments. Therefore, the result does not demonstrate that changing the profile, starting the two services and enabling the rules were individually necessary for this server to appear. What I validated was the desired end state and the complete WSD traffic in that state.</p>
+<h2 id="the-explorer-interface-was-not-my-main-test">
+  
+  
+    <a href="#the-explorer-interface-was-not-my-main-test" class="anchor-heading" aria-labelledby="the-explorer-interface-was-not-my-main-test"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The Explorer interface was not my main test
+  
+  
+</h2>
+    
+
+<p>An SSH session on Windows does not perfectly replicate the namespace, cache, and refresh cycle of the Explorer graphical session. Instead of treating the <strong>Network</strong> screen as the only evidence, I validated the protocol steps:</p>
+
+<ol>
+  <li><code class="language-plaintext highlighter-rouge">node6</code> sent a multicast Probe to <code class="language-plaintext highlighter-rouge">239.255.255.250:3702</code>;</li>
+  <li><code class="language-plaintext highlighter-rouge">wsdd2</code> received the Probe;</li>
+  <li><code class="language-plaintext highlighter-rouge">node6</code> received <code class="language-plaintext highlighter-rouge">ProbeMatches</code> from <code class="language-plaintext highlighter-rouge">192.168.0.140</code>;</li>
+  <li><code class="language-plaintext highlighter-rouge">SAMBA-SERVER</code> resolved to <code class="language-plaintext highlighter-rouge">192.168.0.140</code> by LLMNR;</li>
+  <li>the client reached TCP 3702 to obtain the WSD metadata;</li>
+  <li><code class="language-plaintext highlighter-rouge">\\SAMBA-SERVER\common-shared</code> opened and listed the contents.</li>
+</ol>
+
+<p>The flow is compatible with the Microsoft published specification: the client sends a multicast Probe and the discovered service returns a Probe Match. The sequence is described in the <a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-netod/a0315263-20cf-4401-95f0-1a16c942e245">dynamic discovery by WS-Discovery</a> scenario.</p>
+
+<p>The test summary looked like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>wsd-server=192.168.0.140
+probe-match=True
+resolved-address=192.168.0.140
+tcp445=True
+wsd-tcp3702=True
+share-by-name=True
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>This test proves more than a capture of the interface: the server responded to the protocol, the name resolved, the necessary ports were reachable and the share opened with the announced name.</p>
+<h2 id="two-false-paths-were-also-part-of-the-diagnosis">
+  
+  
+    <a href="#two-false-paths-were-also-part-of-the-diagnosis" class="anchor-heading" aria-labelledby="two-false-paths-were-also-part-of-the-diagnosis"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Two false paths were also part of the diagnosis
+  
+  
+</h2>
+    
+
+<p>My first manual Probe was rejected by <code class="language-plaintext highlighter-rouge">wsdd2</code> as <code class="language-plaintext highlighter-rouge">Unsupported query</code>. The XML was semantically equivalent to what I expected and other devices responded, but I had used namespace aliases like <code class="language-plaintext highlighter-rouge">a:</code> and <code class="language-plaintext highlighter-rouge">d:</code>. The <code class="language-plaintext highlighter-rouge">wsdd2</code> parser expected the conventional prefixes <code class="language-plaintext highlighter-rouge">wsa:</code> and <code class="language-plaintext highlighter-rouge">wsd:</code>. When I repeated the envelope with these prefixes, Samba immediately responded with <code class="language-plaintext highlighter-rouge">ProbeMatches</code>.</p>
+
+<p>I do not generalize this result to XML or to every WS-Discovery implementation. An incompatibility was observed in this parser, in this version, during a manual test.</p>
+
+<p>I also investigated the Proxmox bridge and firewall because an auxiliary listener did not appear to receive multicast. The debug of <code class="language-plaintext highlighter-rouge">wsdd2</code> itself showed that the <code class="language-plaintext highlighter-rouge">node6</code> Probe arrived normally. I ruled out the possibility of blocking virtualization without changing the firewall.</p>
+<h2 id="the-state-i-can-sustain">
+  
+  
+    <a href="#the-state-i-can-sustain" class="anchor-heading" aria-labelledby="the-state-i-can-sustain"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The state I can sustain
+  
+  
+</h2>
+    
+
+<p>At the end of maintenance:</p>
+
+<ul>
+  <li>the six shares worked with authentication;</li>
+  <li><code class="language-plaintext highlighter-rouge">common-shared</code> and <code class="language-plaintext highlighter-rouge">public-shared</code> worked as guests;</li>
+  <li><code class="language-plaintext highlighter-rouge">SAMBA-SERVER</code> responded to Probes WS-Discovery;</li>
+  <li><code class="language-plaintext highlighter-rouge">node6</code> resolved the name and opened the share without using the IP;</li>
+  <li>Windows was in a private profile, with the services and discovery rules declared by the playbook;</li>
+  <li>both playbooks repeated with <code class="language-plaintext highlighter-rouge">changed=0</code>;</li>
+  <li>the operational configuration was registered on the homelab Wiki.</li>
+</ul>
+
+<p>In this environment, “working Samba” needed to be divided into availability, authorization and discovery. For a similar occurrence, I would start with the same limits: I would test TCP 445, then each share with the relevant identity, and only then the WSD Probe. This order reduces the chance of changing the firewall or reactivating a legacy protocol to correct a permission that was in <code class="language-plaintext highlighter-rouge">/data</code>.</p>
+
+<p><em>Environment validated on August 18, 2026: Debian 13 on LXC/Proxmox, Samba 4.22.10, wsdd2 1.8.7, Windows 11 and Ansible Core 2.21.1.</em></p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Article tags">Tags: Samba, Windows 11, Ansible, Homelab, Diagnosis, WS-Discovery</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Related articles
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/postgres-only-until-it-is-no-longer/">Postgres-only, until it is no longer</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/offline-backup-with-pbs-luks-and-two-rotating-usb-disks/">Offline backup with PBS, LUKS and two rotating USB disks</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/publishing-python-apps-to-nomad-without-docker/">Publishing Python apps to Nomad without Docker</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/">Marvin's email and how I manage my infrastructure in 2026</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/en/tech/">More in Technology</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+
+<nav aria-label="Footer"><p class="text-small">
+  <a href="/en/">Home</a> ·
+  <a href="/en/about/">About</a> ·
+  <a href="/en/archive/">All publications</a> ·
+  <a href="/feed-en.xml">Subscribe to all English articles via RSS</a>
+</p></nav>
+<p class="text-small">
+  <a href="https://github.com/gpupo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/gpupo/">LinkedIn</a> ·
+  <a href="/posts/samba-funciona-mas-desaparece-windows-explorer/" hreflang="pt-BR">Read in Portuguese</a>
+</p>
+<p class="editorial-transparency">
+  This site is my editorial archive. I write, review, and take responsibility for what I publish. I use Obsidian, Jekyll, software libraries, and AI tools where they help with research, organization, editing, and automation.
+</p>
+<p class="text-small mb-0">
+  Site information in Portuguese ·
+  <a href="/contact/" hreflang="pt-BR">Contact</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Image index</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/" rel="canonical">https://www.gpupo.com/en/tech/why-samba-came-back-without-reappearing-in-windows-11/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Back to top</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+

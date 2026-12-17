@@ -1,0 +1,1365 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>The technology of 2026 Q2 | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="The technology of 2026 Q2" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="A Q2 2026 review of agents, models, observability, security, and costs for operating AI in production." />
+<meta property="og:description" content="A Q2 2026 review of agents, models, observability, security, and costs for operating AI in production." />
+<link rel="canonical" href="https://www.gpupo.com/en/tech/the-technology-of-2026-q2/" />
+<meta property="og:url" content="https://www.gpupo.com/en/tech/the-technology-of-2026-q2/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp" />
+<meta property="og:image:height" content="960" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:alt" content="A green board with integrated circuits and connectors around its edges." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-02T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp" />
+<meta name="twitter:image:alt" content="A green board with integrated circuits and connectors around its edges." />
+<meta property="twitter:title" content="The technology of 2026 Q2" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-08-02T00:00:00-03:00","datePublished":"2026-08-02T00:00:00-03:00","description":"A Q2 2026 review of agents, models, observability, security, and costs for operating AI in production.","headline":"The technology of 2026 Q2","image":{"alt":"A green board with integrated circuits and connectors around its edges.","width":1280,"height":960,"url":"https://www.gpupo.com/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/the-technology-of-2026-q2/"},"url":"https://www.gpupo.com/en/tech/the-technology-of-2026-q2/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/the-technology-of-2026-q2/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/a-tecnologia-de-2026q2/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/a-tecnologia-de-2026q2/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — English" href="https://www.gpupo.com/feed-en.xml">
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Technology" href="https://www.gpupo.com/en/tech/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/en/tech/the-technology-of-2026-q2/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_en">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_en">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/en/tech/the-technology-of-2026-q2/#editorial-work",
+  "url": "https://www.gpupo.com/en/tech/the-technology-of-2026-q2/",
+  "name": "The technology of 2026 Q2",
+  "headline": "The technology of 2026 Q2",
+  "description": "A Q2 2026 review of agents, models, observability, security, and costs for operating AI in production.",
+  "inLanguage": "en",
+  "datePublished": "2026-08-02T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Technology",
+    "url": "https://www.gpupo.com/en/tech/"
+  },
+  "genre": "Technology",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_en"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=b6d20a0" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "I help companies turn technology and AI challenges into decisions, systems, and products that work in practice.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/en/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="English edition" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/en/" class="nav-list-link">Home</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/tech/" class="nav-list-link active" aria-current="location">Technology</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/music/" class="nav-list-link">Music</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/gear/" class="nav-list-link">Musical Gear</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/writing/" class="nav-list-link">Writing</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/en/archive/" class="nav-list-link">All publications</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/en/about/" class="nav-list-link">About</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-en.xml" class="nav-list-link">Subscribe via RSS</a></li>
+    </ul>
+  <ul class="nav-list nav-list--social" aria-label="Social links and subscriptions"><li class="nav-list-item external">
+          <a href="https://github.com/gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="noopener noreferrer"
+            
+          >
+            
+              
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+              <span class="sr-only">GitHub</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/in/gpupo/" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+              <span class="sr-only">LinkedIn</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://mastodon.social/@gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+              <span class="sr-only">Mastodon</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.threads.com/@g1mar" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+              <span class="sr-only">Threads</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://bsky.app/profile/g1mar.bsky.social" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+              <span class="sr-only">Bluesky</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.gpupo.com/feed-en.xml" class="nav-list-link external"
+            
+            
+          >
+            
+              
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+              <span class="sr-only">English RSS feed</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+              <span class="sr-only">Subscribe my newsletter on LinkedIn</span>
+            
+          </a>
+        </li></ul>
+    
+    <ul class="nav-list" aria-label="Site language">
+      <li class="nav-list-item">
+        <a href="/posts/a-tecnologia-de-2026q2/" class="nav-list-link" hreflang="pt-BR">Read in Portuguese</a>
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_en" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/en/tech/">Technology</a> </p>
+<h1 itemprop="headline">
+  
+  
+    The technology of 2026 Q2
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-02T00:00:00-03:00" itemprop="datePublished">August 2, 2026</time>
+      · <span itemprop="author">Gilmar Pupo</span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/a-tecnologia-de-2026q2/" lang="pt-BR" hreflang="pt-BR">Ler em português</a> · Translated on 2026-12-13</p>
+  
+    <p class="post-deck" itemprop="description">A Q2 2026 review of agents, models, observability, security, and costs for operating AI in production.</p>
+    <p class="post-meta">Translated with machine assistance. <a href="/posts/a-tecnologia-de-2026q2/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> In this article
+  
+  
+</h2>
+    
+    <ul><li><a href="#the-core-shift-from-responses-to-actions">The Core Shift: From Responses to Actions</a></li><li><a href="#what-was-confirmed">What was confirmed</a><ul><li><a href="#ai-went-into-production-but-with-a-defined-scope">AI went into production, but with a defined scope</a></li><li><a href="#smaller-models-and-portfolios-gained-space">Smaller models and portfolios gained space</a></li><li><a href="#observability-became-traceability">Observability became traceability</a></li><li><a href="#open-protocols-help-but-do-not-eliminate-architecture">Open protocols help, but do not eliminate architecture</a></li><li><a href="#energy-and-efficiency-began-to-affect-architecture">Energy and efficiency began to affect architecture</a></li><li><a href="#security-now-includes-non-human-identities">Security now includes non-human identities</a></li><li><a href="#interfaces-began-to-represent-intention">Interfaces began to represent intention</a></li></ul></li><li><a href="#what-was-not-confirmed">What was not confirmed</a><ul><li><a href="#limitless-autonomy">Limitless autonomy</a></li><li><a href="#a-single-model-for-everything">A single model for everything</a></li><li><a href="#ai-would-replace-existing-systems">AI would replace existing systems</a></li></ul></li><li><a href="#how-i-would-evaluate-an-ai-project-today">How I would evaluate an AI project today</a><ul><li><a href="#1-define-a-reversible-task">1. Define a reversible task</a></li><li><a href="#2-choose-the-model-based-on-context">2. Choose the model based on context</a></li><li><a href="#3-formalize-tools-and-permissions">3. Formalize tools and permissions</a></li><li><a href="#4-create-evaluation-before-expanding-use">4. Create evaluation before expanding use</a></li><li><a href="#5-measure-production-execution">5. Measure production execution</a></li><li><a href="#6-include-efficiency-and-governance-by-design">6. Include efficiency and governance by design</a></li></ul></li><li><a href="#conclusion">Conclusion</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>The problem in the second quarter of 2026 is no longer deciding whether a model can respond. It’s deciding when a system can act: query data, call tools and change the state of an operation without becoming impossible to explain or reverse.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp" alt="A green board with integrated circuits and connectors around its edges." width="1280" height="960" loading="lazy" decoding="async" />
+  <figcaption>A printed circuit board from a DVD player. © Raimond Spekking / <a href="https://commons.wikimedia.org/wiki/File:SEG_DVD_430_-_Printed_circuit_board-4276.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
+</figure>
+
+<p>In <a href="/en/tech/the-technology-of-2025/">my 2025 report</a>, I wrote that artificial intelligence was leaving the hype to enter company operations. My reading is that this movement continued in the second quarter of 2026, but the center of the discussion has changed. Previously, the focus was on people using models as co-pilots, chats, and content generators. Now, systems receive objectives, access context, execute steps and coordinate processes.</p>
+
+<p>The central change is the shift from <strong>AI that responds</strong> to <strong>AI that acts</strong>.</p>
+
+<p>My reading for this quarter is that agents have made progress, but the advantage is not in giving a model maximum autonomy. It’s about combining models, tools, permissions, evaluation and supervision into a flow that the team can operate.</p>
+<h2 id="the-core-shift-from-responses-to-actions">
+  
+  
+    <a href="#the-core-shift-from-responses-to-actions" class="anchor-heading" aria-labelledby="the-core-shift-from-responses-to-actions"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The Core Shift: From Responses to Actions
+  
+  
+</h2>
+    
+
+<p>An agent is not a magical entity. It is a system that receives an objective, consults context, chooses between tools and executes a sequence of steps. This brings you closer to distributed systems engineering than simply creating prompts.</p>
+
+<p>When the system can read a database, open a file, call an API, or change a record, the relevant question is no longer just “which model to use?” It becomes:</p>
+
+<blockquote>
+  <p>What actions can this system perform, with what data, permissions and limits?</p>
+</blockquote>
+
+<p>This is an architectural decision. The interface remains important, but the risk and value are in what happens after the user expresses intent.</p>
+<h2 id="what-was-confirmed">
+  
+  
+    <a href="#what-was-confirmed" class="anchor-heading" aria-labelledby="what-was-confirmed"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What was confirmed
+  
+  
+</h2>
+    
+<h3 id="ai-went-into-production-but-with-a-defined-scope">
+  
+  
+    <a href="#ai-went-into-production-but-with-a-defined-scope" class="anchor-heading" aria-labelledby="ai-went-into-production-but-with-a-defined-scope"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> AI went into production, but with a defined scope
+  
+  
+</h3>
+    
+
+<p>Models already appear in products, internal flows and development tools. Integration, however, needs to start with tasks that have clear limits.</p>
+
+<p>In cases where autonomy was more useful, I found similar characteristics:</p>
+
+<ul>
+  <li>reversible task;</li>
+  <li>well-defined tools;</li>
+  <li>reduced permissions;</li>
+  <li>controlled data;</li>
+  <li>human validation at critical points.</li>
+</ul>
+
+<p>For a new project, I would start with a specific step in the process, not with the promise that one agent will manage the entire operation. This choice reduces the cost of learning and makes errors observable.</p>
+<h3 id="smaller-models-and-portfolios-gained-space">
+  
+  
+    <a href="#smaller-models-and-portfolios-gained-space" class="anchor-heading" aria-labelledby="smaller-models-and-portfolios-gained-space"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Smaller models and portfolios gained space
+  
+  
+</h3>
+    
+
+<p>Not every task needs the biggest model available. An <a href="https://arxiv.org/abs/2501.05465">academic survey published in 2025</a>, based on approximately 160 papers, analyzed models with between 1 and 8 billion parameters and found cases where specialization, data quality and efficiency compensate for size. This doesn’t make small models better for any problem. It makes model choice an architectural decision.</p>
+
+<p>This is what I have also been observing in my local tests. The <a href="/en/tech/qwen-3-5-on-an-rtx-5060-ti-from-minutes-to-7-48-seconds/">Qwen 3.5 9B on RTX 5060 Ti</a> completed my standard suite in 7.48 seconds and passed all three automatic criteria. This result holds for that configuration; it is not a controlled comparison of GPUs.</p>
+
+<p>Instead of choosing a single model, I would evaluate a portfolio with different functions:</p>
+
+<ul>
+  <li>local models for sensitive data;</li>
+  <li>small models for predictable tasks;</li>
+  <li>larger models for complex problems;</li>
+  <li>gateways to control access and cost;</li>
+  <li>routing according to risk, latency and quality.</li>
+</ul>
+
+<p>The model can be replaced when the cost, quality, or privacy restriction changes. The product needs to continue working even when this change takes place.</p>
+<h3 id="observability-became-traceability">
+  
+  
+    <a href="#observability-became-traceability" class="anchor-heading" aria-labelledby="observability-became-traceability"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Observability became traceability
+  
+  
+</h3>
+    
+
+<p>Logs and metrics are still necessary, but they do not alone explain why an agent made a certain decision. To reconstruct a run, I would also log:</p>
+
+<ul>
+  <li>prompt and context used;</li>
+  <li>called tools and their arguments;</li>
+  <li>relevant intermediate decisions;</li>
+  <li>token consumption, cost and latency;</li>
+  <li>quality of the response;</li>
+  <li>failures, refusals and actions taken.</li>
+</ul>
+
+<p>In <a href="https://www.cncf.io/wp-content/uploads/2026/01/CNCF_Annual_Survey_Report_final.pdf">CNCF’s annual survey published in January 2026</a>, OpenTelemetry appears in production in 49% of participating organizations and 26% were evaluating adoption. The same report shows the gap between AI ambition and the infrastructure needed to operate it: 47% of organizations deployed models only occasionally and only 7% deployed daily.</p>
+
+<p>These numbers help separate demonstration from operation. A system that does not allow you to reconstruct your decisions is not yet ready to receive more autonomy.</p>
+<h3 id="open-protocols-help-but-do-not-eliminate-architecture">
+  
+  
+    <a href="#open-protocols-help-but-do-not-eliminate-architecture" class="anchor-heading" aria-labelledby="open-protocols-help-but-do-not-eliminate-architecture"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Open protocols help, but do not eliminate architecture
+  
+  
+</h3>
+    
+
+<p>Events, APIs, and decoupled components remain important. The change is also in the standardization of communication between models, tools and agents.</p>
+
+<p><a href="/en/tech/mcp-connects-agents-to-tools-but-doesn-t-solve-security-alone/">MCP</a> connects models to tools and data sources. A2A is about communication and coordination between agents. In April 2026, the <a href="https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year">Linux Foundation reported</a> that more than 150 organizations supported A2A, with production deployments and production-ready SDKs in five languages.</p>
+
+<p>These protocols reduce integration work, but do not resolve contracts, permissions, versioning, failure handling, or observability. Interoperability is useful when these limits are also defined.</p>
+<h3 id="energy-and-efficiency-began-to-affect-architecture">
+  
+  
+    <a href="#energy-and-efficiency-began-to-affect-architecture" class="anchor-heading" aria-labelledby="energy-and-efficiency-began-to-affect-architecture"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Energy and efficiency began to affect architecture
+  
+  
+</h3>
+    
+
+<p>Privacy, sustainability and cost have always been part of some technology decisions. Now, power consumption also starts to directly limit where and how inference can happen.</p>
+
+<p>According to <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">International Energy Agency</a>, data center electricity consumption will grow by 17% in 2025, while AI-focused data centers will grow by 50%. In the agency’s central projection, global data center consumption will increase from approximately 485 TWh in 2025 to 950 TWh in 2030.</p>
+
+<p>In practice, I would consider these factors when evaluating a solution:</p>
+
+<ul>
+  <li>efficiency per task;</li>
+  <li>number of parameters;</li>
+  <li>quantization;</li>
+  <li>location of inference;</li>
+  <li>real use of GPUs;</li>
+  <li>energy cost per result produced.</li>
+</ul>
+
+<p>The most capable model is not always the right model. The choice needs to consider quality, cost, latency, privacy and energy in the same usage scenario.</p>
+<h3 id="security-now-includes-non-human-identities">
+  
+  
+    <a href="#security-now-includes-non-human-identities" class="anchor-heading" aria-labelledby="security-now-includes-non-human-identities"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Security now includes non-human identities
+  
+  
+</h3>
+    
+
+<p>Zero Trust, MFA, encryption and data protection remain essential. The difference is that now there are new participants within the infrastructure: agents.</p>
+
+<p>An agent can query databases, open files, call APIs, send messages or modify systems. A prompt, configuration or authorization failure can turn into an operational failure.</p>
+
+<p>In May 2026, CISA, NSA and agencies from four other countries jointly published the guide <a href="https://www.cyber.gov.au/sites/default/files/2026-05/careful_adoption_of_agentic_ai_services.pdf">Careful adoption of agentic AI services</a>. The document recommends gradual adoption, low-risk tasks, restricted privileges, continuous monitoring, human supervision and planning for failures.</p>
+
+<p>I would treat each agent as a non-human identity, with:</p>
+
+<ul>
+  <li>own credentials;</li>
+  <li>minimum permissions;</li>
+  <li>temporary accesses;</li>
+  <li>authorized tools;</li>
+  <li>execution limits;</li>
+  <li>audit of each action;</li>
+  <li>possibility of interruption and reversal.</li>
+</ul>
+
+<p>It’s not enough to protect the model. It is necessary to protect everything he can do.</p>
+<h3 id="interfaces-began-to-represent-intention">
+  
+  
+    <a href="#interfaces-began-to-represent-intention" class="anchor-heading" aria-labelledby="interfaces-began-to-represent-intention"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Interfaces began to represent intention
+  
+  
+</h3>
+    
+
+<p>The user can enter an intent, such as investigating an incident, preparing a change, organizing information, or executing a process. The system then suggests or takes the necessary steps.</p>
+
+<p>This does not eliminate screens, forms and dashboards. They remain useful for showing context, asking for approval, and reviewing the result. The interface no longer represents each step of the operation, but needs to make it clear what the agent intends to do, what it has already done and what still depends on authorization.</p>
+
+<p>An interface that hides system actions reduces oversight capabilities. An interface that presents intent, progress, permissions, and outcome can reduce work without hiding risk.</p>
+<h2 id="what-was-not-confirmed">
+  
+  
+    <a href="#what-was-not-confirmed" class="anchor-heading" aria-labelledby="what-was-not-confirmed"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What was not confirmed
+  
+  
+</h2>
+    
+<h3 id="limitless-autonomy">
+  
+  
+    <a href="#limitless-autonomy" class="anchor-heading" aria-labelledby="limitless-autonomy"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Limitless autonomy
+  
+  
+</h3>
+    
+
+<p>Agents have evolved, but remain subject to errors, incorrect interpretations and unexpected behaviors. Useful autonomy appears first in limited environments. The agent single-handedly running an entire company remains a demonstration, not an operational policy I would adopt.</p>
+<h3 id="a-single-model-for-everything">
+  
+  
+    <a href="#a-single-model-for-everything" class="anchor-heading" aria-labelledby="a-single-model-for-everything"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A single model for everything
+  
+  
+</h3>
+    
+
+<p>The market sought a universal model. The operation showed that cost, privacy, latency, context, language, specialization and local execution weigh as much as the overall rankings.</p>
+
+<p>In many contexts, a multi-model architecture is more flexible. This does not mean distributing tasks without criteria: routing needs to be measured and revised when quality or cost changes.</p>
+<h3 id="ai-would-replace-existing-systems">
+  
+  
+    <a href="#ai-would-replace-existing-systems" class="anchor-heading" aria-labelledby="ai-would-replace-existing-systems"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> AI would replace existing systems
+  
+  
+</h3>
+    
+
+<p>AI has not eliminated databases, APIs, messaging, observability, access control, or software engineering. On the contrary: the more AI enters systems, the more important the predictable infrastructure around it becomes.</p>
+
+<p>The role of AI is to add a layer of decision-making and execution. It does not replace the contracts and mechanisms that keep the operation controllable.</p>
+<h2 id="how-i-would-evaluate-an-ai-project-today">
+  
+  
+    <a href="#how-i-would-evaluate-an-ai-project-today" class="anchor-heading" aria-labelledby="how-i-would-evaluate-an-ai-project-today"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I would evaluate an AI project today
+  
+  
+</h2>
+    
+
+<p>To transform this reading into a decision, I would use a simple sequence.</p>
+<h3 id="1-define-a-reversible-task">
+  
+  
+    <a href="#1-define-a-reversible-task" class="anchor-heading" aria-labelledby="1-define-a-reversible-task"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 1. Define a reversible task
+  
+  
+</h3>
+    
+
+<p>Choose a step where an error can be corrected without compromising customers, data, or system operation. Also define what the agent cannot do.</p>
+<h3 id="2-choose-the-model-based-on-context">
+  
+  
+    <a href="#2-choose-the-model-based-on-context" class="anchor-heading" aria-labelledby="2-choose-the-model-based-on-context"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 2. Choose the model based on context
+  
+  
+</h3>
+    
+
+<p>Compare quality, latency, cost, privacy, and availability of local execution. A small test with representative data is worth more than a generic ranking.</p>
+<h3 id="3-formalize-tools-and-permissions">
+  
+  
+    <a href="#3-formalize-tools-and-permissions" class="anchor-heading" aria-labelledby="3-formalize-tools-and-permissions"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 3. Formalize tools and permissions
+  
+  
+</h3>
+    
+
+<p>Each tool must have a contract, validated arguments, its own identity and minimum permissions. Human approval must occur before actions that are not reversible.</p>
+<h3 id="4-create-evaluation-before-expanding-use">
+  
+  
+    <a href="#4-create-evaluation-before-expanding-use" class="anchor-heading" aria-labelledby="4-create-evaluation-before-expanding-use"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 4. Create evaluation before expanding use
+  
+  
+</h3>
+    
+
+<p>Build a set of real cases, regression tests and quality criteria. Changes to the prompt, data, tools, or provider can change the behavior of the system.</p>
+<h3 id="5-measure-production-execution">
+  
+  
+    <a href="#5-measure-production-execution" class="anchor-heading" aria-labelledby="5-measure-production-execution"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 5. Measure production execution
+  
+  
+</h3>
+    
+
+<p>Record the call chain, context used, latency, cost, failures and perceived quality. Without this history, the team cannot know whether an improvement actually reduced work or just changed the type of error.</p>
+<h3 id="6-include-efficiency-and-governance-by-design">
+  
+  
+    <a href="#6-include-efficiency-and-governance-by-design" class="anchor-heading" aria-labelledby="6-include-efficiency-and-governance-by-design"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 6. Include efficiency and governance by design
+  
+  
+</h3>
+    
+
+<p>Model inventory, data sourcing, execution logs, risk assessment, and human oversight need to enter the architecture when the context requires it.</p>
+
+<p>In the second quarter of 2026, the European Union advanced on two fronts. In May, it reached a <a href="https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens">political agreement to adjust the timing of high-risk rules</a> and opened a <a href="https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems">consultation on the classification guidelines for these systems</a>. The rules for high-risk autonomous systems were scheduled for December 2027; those integrated into products, for August 2028.</p>
+
+<p>This does not mean that every application of AI is high risk. It means that inventory, traceability and risk analysis should not be left until the end of the project.</p>
+<h2 id="conclusion">
+  
+  
+    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
+  
+  
+</h2>
+    
+
+<p>The point of 2026 is not to find the most impressive model. It is defining what a system can do, under what conditions and with what evidence that its behavior remains safe, useful and economically viable.</p>
+
+<p>If I started a project with agents today, I would choose a small, reversible task, establish the permissions, create an evaluation with real cases and measure quality, cost and latency before expanding the scope. This path allows you to learn from the operation without transforming each experiment into an irreversible change.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Article tags">Tags: Technology, AI, Agents, Security, Architecture, Observability</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Related articles
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/when-the-attacker-also-has-an-ai-agent/">When the attacker also has an AI agent</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/using-an-ai-agent-to-assess-scam-risk-in-offer-emails/">Using an AI agent to assess scam risk in offer emails</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/giving-ai-tools-is-not-giving-authorization/">Giving AI tools is not giving authorization</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/postgres-only-until-it-is-no-longer/">Postgres-only, until it is no longer</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/en/tech/">More in Technology</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+
+<nav aria-label="Footer"><p class="text-small">
+  <a href="/en/">Home</a> ·
+  <a href="/en/about/">About</a> ·
+  <a href="/en/archive/">All publications</a> ·
+  <a href="/feed-en.xml">Subscribe to all English articles via RSS</a>
+</p></nav>
+<p class="text-small">
+  <a href="https://github.com/gpupo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/gpupo/">LinkedIn</a> ·
+  <a href="/posts/a-tecnologia-de-2026q2/" hreflang="pt-BR">Read in Portuguese</a>
+</p>
+<p class="editorial-transparency">
+  This site is my editorial archive. I write, review, and take responsibility for what I publish. I use Obsidian, Jekyll, software libraries, and AI tools where they help with research, organization, editing, and automation.
+</p>
+<p class="text-small mb-0">
+  Site information in Portuguese ·
+  <a href="/contact/" hreflang="pt-BR">Contact</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Image index</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/en/tech/the-technology-of-2026-q2/" rel="canonical">https://www.gpupo.com/en/tech/the-technology-of-2026-q2/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Back to top</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+

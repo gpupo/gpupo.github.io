@@ -1,0 +1,2111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Gilmar Pupo — Music</title>
+    <link>https://www.gpupo.com/en/music/</link>
+    <description>Music: Personal writing on technology, software architecture, artificial intelligence, music, musical gear, and creative exploration.</description>
+    <language>en</language>
+    <atom:link href="https://www.gpupo.com/en/music/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    
+    <item>
+      <title>If AI composed with you, what exactly is yours?</title>
+      <link>https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A question about registering music led me to separate authorship, evidence, royalty collection, and distribution, and consider what to keep when using AI creatively.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/se-a-ia-compos-com-voce-o-que-exatamente-e-seu/" hreflang="pt-BR">Portuguese original</a>.</p><p>The other day, I saw a songwriter ask on Threads whether she needed to register her songs before posting acoustic versions on YouTube. Would the channel’s videos and dates show the songs were hers?</p>
+
+<p>Replies mixed different things. Some trusted YouTube’s identification system. Others treated registration as a race: first to register owns the song. Distribution and monetization were recommended too.</p>
+
+<p>I wondered how AI composition complicates this. Before asking where to register or publish, I need to answer: <strong>what in that music was my creation?</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/se-a-ia-compos-com-voce-o-que-exatamente-e-seu.webp" alt="Black drawing on lined notebook paper, with treble clef and notes dissolving into small squares on the right." width="1440" height="960" loading="eager" decoding="async" />
+  <figcaption>Illustration for this article.</figcaption>
+</figure>
+
+<h2 id="registration-is-not-the-beginning-of-authorship">Registration is not the beginning of authorship</h2>
+
+<p>In Brazil, <a href="https://www.planalto.gov.br/ccivil_03/leis/l9610.htm">Law 9,610/1998</a>, article 11, defines the author as the natural person creating the work. Article 18 makes protection independent of registration. Registration therefore does not make someone a composer, nor is authorship settled simply by registration order.</p>
+
+<p>Registration can still help documentation and evidence, as the <a href="https://www.gov.br/pt-br/servicos/registrar-ou-averbar-direitos-autorais-na-biblioteca-nacional">National Library service</a> explains. But registering a work, identifying a recording, and receiving payment for use are different activities.</p>
+
+<p>I also need <strong>composition versus recording</strong>. Lyrics or melody, a singer’s interpretation, and a phonogram differ. Brazilian law addresses authors’ rights and neighboring rights of performers and producers. Singing does not itself make me the composition’s author.</p>
+
+<h2 id="when-part-of-the-music-came-from-ai">When part of the music came from AI</h2>
+
+<p>The U.S. Copyright Office’s <a href="https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf">January 2025 AI copyrightability report</a> retains human authorship. AI as a tool does not exclude protection of human contributions, but prompts alone do not establish authorship of output. Creative arrangements or modifications may matter case by case.</p>
+
+<p>That concerns the U.S. system, not an automatic decision for Brazilian registrations. In Brazil, the <a href="https://www4.ecad.org.br/noticias/gestao-coletiva-da-musica-lanca-manifesto-em-defesa-dos-direitos-autorais-e-conexos-frente-ao-desenvolvimento-da-inteligencia-artificial/">October 2024 manifesto from Ecad and collective management associations</a> also advocates human authorship. That is their position, not a ruling on every possible human/tool combination.</p>
+
+<p>In my practice, original lyrics with AI-suggested accompaniment differ from requesting a complete track and choosing my favorite. Rewriting melody, building arrangement, or recording performance adds other contributions. Merely choosing, cutting, or approving output does not alone settle protection’s extent.</p>
+
+<p>Another question: what does the tool’s contract allow? I would check the terms and plan used during generation. Contractual permission to publish or commercially exploit a file does not itself legally recognize authorship over all its contents.</p>
+
+<h2 id="the-process-becomes-part-of-the-songs-archive">The process becomes part of the song’s archive</h2>
+
+<p>The practical consequence interests me most. Final audio may reveal little about how I participated.</p>
+
+<p>For each composition I would keep:</p>
+
+<ul>
+  <li>lyric and melodic drafts;</li>
+  <li>DAW project and earlier versions;</li>
+  <li>separate tracks, stems, and my recordings;</li>
+  <li>prompts and responses actually used;</li>
+  <li>what was suggested, reworked, replaced, or discarded;</li>
+  <li>credits and agreements with collaborators.</li>
+</ul>
+
+<p>This is a work proposal, not a rights guarantee. Prompt history reconstructs process but cannot turn insufficient contribution into authorship. Still, showing how I worked is preferable to relying on memory.</p>
+
+<p>The folder can help musically too. A discarded version may hold an idea to revisit; an earlier recording may show melody changing. Documentation is useful beyond disputes.</p>
+
+<h2 id="publishing-registering-and-collecting-require-different-paths">Publishing, registering, and collecting require different paths</h2>
+
+<p>This helped organize the songwriter’s replies:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>My goal</th>
+      <th>What I need to distinguish</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Document creation</td>
+      <td>Registration and other process evidence</td>
+    </tr>
+    <tr>
+      <td>Identify recording</td>
+      <td>Phonogram ISRC, not an authorship certificate</td>
+    </tr>
+    <tr>
+      <td>Join collective management</td>
+      <td>Association membership and registrations for relevant rights</td>
+    </tr>
+    <tr>
+      <td>Distribute to platforms</td>
+      <td>Distributor and destination terms</td>
+    </tr>
+    <tr>
+      <td>Identify YouTube uses</td>
+      <td>Content ID operation and requirements</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Registration services include the <a href="https://www.gov.br/pt-br/servicos/registrar-ou-averbar-direitos-autorais-na-biblioteca-nacional">National Library</a> and <a href="https://cartadeservicos.ufrj.br/servico/414">UFRJ School of Music</a>. I would check required documents and current charges. I did not use those services to write this article.</p>
+
+<p>For public musical performance, <a href="https://www4.ecad.org.br/sobre/">Ecad collects and distributes through music associations</a>, which pay members. Repertoire registration participates in that process. It serves a different purpose from Spotify distribution or copyright registration.</p>
+
+<p><strong>ISRC identifies a recording</strong>, not composition or rights ownership. <a href="https://isrc.ifpi.org/why-use-isrc/ownership">IFPI explains that the code stays when recording ownership changes</a>. It does not settle who created the music.</p>
+
+<p>With coauthors or participants, I would agree credits, permissions, and shares in writing before release. I would also check content acceptance, services, and contract termination with the distributor.</p>
+
+<h2 id="youtube-does-not-decide-who-composed">YouTube does not decide who composed</h2>
+
+<p><a href="https://support.google.com/youtube/answer/2797370?hl=pt-BR">Content ID compares videos with rights holders’ reference files</a>. Matches can trigger claims, blocking, monetization, or tracking according to policy.</p>
+
+<p>It is identification and management, not a judicial plagiarism or authorship decision. Reference material requires <a href="https://support.google.com/youtube/answer/2605065?hl=pt-BR">exclusive rights in claimed territories</a>; nonexclusive licensed content may not qualify.</p>
+
+<p>I would not assume every distributor enrolls every recording or that a generator’s use license meets exclusivity requirements. I would check service and material terms.</p>
+
+<p>A dated video adds documentation but does not alone prove composition. The date shows publication; earlier work still requires other records.</p>
+
+<h2 id="platforms-have-different-ai-rules">Platforms have different AI rules</h2>
+
+<p>These policies were checked on <strong>December 12, 2026</strong>. Commercial permission from a tool is insufficient because destinations set conditions too.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Platform</th>
+      <th>What official documentation says</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/">Bandcamp</a></td>
+      <td>Does not allow music or audio generated wholly or substantially by AI. Also prohibits AI imitation of artists or styles and provides for reviewing reports.</td>
+    </tr>
+    <tr>
+      <td><a href="https://support.spotify.com/us/artists/article/ai-credits/">Spotify — AI credits</a></td>
+      <td>Allows identifying AI contributions by role, including lyrics, voice, production. Optional beta feature through participating distributors.</td>
+    </tr>
+    <tr>
+      <td><a href="https://support.spotify.com/us/artists/article/ai-personas/">Spotify — AI Persona</a></td>
+      <td>Label concerns a photorealistic AI-generated public persona, not every musician using AI. These profiles have specific recommendation rules.</td>
+    </tr>
+    <tr>
+      <td><a href="https://support.google.com/youtube/answer/14328491?hl=pt-BR">YouTube</a></td>
+      <td>Includes AI-generated music among disclosure examples. Disclosure alone does not prevent monetization or waive other rules.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>I found no universal rule that all distributors send identical disclosures everywhere. I would check submission forms, accepted metadata, and each destination.</p>
+
+<p>I would also avoid planning around a fixed per-play value. Spotify distinguishes <a href="https://support.spotify.com/us/artists/article/understanding-spotify-royalties/">recording and composition royalties</a>, paid through different channels. Recording <a href="https://support.spotify.com/us/artists/article/track-monetization-eligibility/">eligibility</a> requires at least 1,000 streams in the previous twelve months plus an undisclosed minimum of unique listeners. A thousand streams promises no fixed payment.</p>
+
+<h2 id="what-i-would-do-before-releasing">What I would do before releasing</h2>
+
+<p>Simply sharing my composition would not make purchasing distribution a starting requirement. Protection is independent of registration, but publication still requires relevant rights and permissions.</p>
+
+<p>Platform distribution adds contract, credit, identification, and AI-disclosure checks. Developing paid activity adds understanding registrations and collection forms appropriate to repertoire.</p>
+
+<p>Threads asked about registering before posting. What stayed with me was explaining creation. Before sending a track, I want to point to lyrics I wrote, melody I developed, performance I recorded, and material from another person or system.</p>
+
+<p>That does not answer every legal case. But it changes how I organize work and present music to listeners.</p>
+
+<p><em>Research to guide my decisions as an amateur musician, not legal analysis of a specific case. Legislation, procedures, and policies were consulted on December 12, 2026; each release’s conditions need checking with the relevant service.</em></p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Highly Classified: groove, horns, and studio curiosity</title>
+      <link>https://www.gpupo.com/en/music/highly-classified-groove-horns-and-studio-curiosity/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/highly-classified-groove-horns-and-studio-curiosity/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>Returning to Lou Marini and Misha Segal’s record led me to bassist credits and stories of programming, speech, and arrangement becoming compositions.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/highly-classified-lou-marini-misha-segal-groove-estudio/" hreflang="pt-BR">Portuguese original</a>.</p><p>I have repeatedly enjoyed <strong>Lou Marini and Misha Segal</strong>’s <em>Highly Classified</em>. Groove, horn arrangements, electric bass, keyboards, and electronics made me want to know more.</p>
+
+<p>First I wondered about musicians and recording. Then whether I heard something new or a combination of known jazz, funk, and studio techniques.</p>
+
+<p>I sought interviews and composers’ comments. For now, I hear its personality in how they articulate those languages. I am gathering clues for closer listening.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/highly-classified-lou-marini-misha-segal-groove-estudio.webp" alt="Highly Classified cover with two hat-wearing figures behind a diagonal band and Blue Lou &amp; Misha Project lettering in purple and magenta." width="600" height="600" loading="eager" decoding="async" />
+  <figcaption>Cover of <em>The Blue Lou and Misha Project — Highly Classified</em>, Prima Vista Records edition. Artwork available on <a href="https://music.apple.com/br/album/the-blue-lou-and-misha-project-highly-classified/369013441?l=en-GB">Apple Music</a>; graphic artist not identified on the consulted page.</figcaption>
+</figure>
+
+<p><strong>Lou Marini and Misha Segal · 2010 · Prima Vista Records · 11 tracks.</strong> <a href="https://music.apple.com/br/album/the-blue-lou-and-misha-project-highly-classified/369013441?l=en-GB">Apple Music</a>.</p>
+
+<h2 id="two-paths-behind-the-meeting">Two paths behind the meeting</h2>
+
+<p>Saxophonist, composer, and arranger Lou “Blue Lou” Marini played with Blood, Sweat &amp; Tears, the <em>Saturday Night Live</em> band, and Blues Brothers, recording with Frank Zappa and Steely Dan among others. That contextualizes horns and movement among jazz, blues, soul, and rock. <a href="https://www.blueloumarini.com/">Official biography</a>.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/highly-classified-lou-marini-misha-segal-groove-estudio/lou-marini-hamar-2007.webp" alt="Lou Marini in sunglasses on stage, holding a gold saxophone before a microphone with drums behind." width="480" height="763" loading="lazy" decoding="async" />
+  <figcaption>Lou Marini at Hamar Music Festival in 2007, before the album. Photo: Thomas Andersen, <a href="https://commons.wikimedia.org/wiki/File:Lou_Marini.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Reduced and converted to WebP, uncropped.</figcaption>
+</figure>
+
+<p>Israeli pianist, composer, and producer Misha Segal’s career includes film and television scores, including <em>Un Secreto de Esperanza</em>, which returns in the title track’s story. <a href="https://mishasegal.com/bio.html">Biography</a>.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/highly-classified-lou-marini-misha-segal-groove-estudio/misha-segal-arquivo-1969.webp" alt="Black-and-white portrait of young Misha Segal in a dark shirt and pendant beside a wall and face drawing." width="500" height="592" loading="lazy" decoding="async" />
+  <figcaption>Misha Segal in 1969, decades before <em>Highly Classified</em>. Photo: Israel Press and Photo Agency (I.P.P.A.) / Dan Hadani collection, National Library of Israel, via <a href="https://commons.wikimedia.org/wiki/File:Misha_Segal_(990048244600205171)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Crop as supplied in the collection; converted to WebP without further cropping.</figcaption>
+</figure>
+
+<p>An <a href="https://www.allaboutjazz.com/news/blue-lou-marini-and-misha-segal-release-new-cd/">April 2, 2010 All About Jazz announcement</a> presents their first collaborative recording: ten original compositions of eleven, arrangements by the leaders, John Tropea as coproducer. It is promotional release news, not independent critical assessment.</p>
+
+<h2 id="four-bassists-to-follow">Four bassists to follow</h2>
+
+<p><strong>Anthony Jackson, Will Lee, Neil Stubenhaus, and Zev Katz</strong> immediately gave this bass student plenty to investigate.</p>
+
+<p>Personnel by instrument do not imply everyone plays every track. <a href="https://www.jazzdisco.org/lou-marini/discography/">Jazz Discography Project</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrument</th>
+      <th>Credited musicians</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Saxophone</td>
+      <td>Lou Marini</td>
+    </tr>
+    <tr>
+      <td>Piano and keyboards</td>
+      <td>Misha Segal</td>
+    </tr>
+    <tr>
+      <td>Hammond B3</td>
+      <td>Chris Palmaro</td>
+    </tr>
+    <tr>
+      <td>Guitars</td>
+      <td>John Tropea and Anthony Mazzella</td>
+    </tr>
+    <tr>
+      <td>Bass</td>
+      <td>Anthony Jackson, Will Lee, Neil Stubenhaus, Zev Katz</td>
+    </tr>
+    <tr>
+      <td>Drums</td>
+      <td>Clint DeGanon and Shawn Pelton</td>
+    </tr>
+    <tr>
+      <td>Percussion</td>
+      <td>Luis Conte</td>
+    </tr>
+    <tr>
+      <td>Trumpet</td>
+      <td>Jim Rotondi</td>
+    </tr>
+    <tr>
+      <td>Trombone</td>
+      <td>Larry Farrell</td>
+    </tr>
+    <tr>
+      <td>Vocals</td>
+      <td>Patricia LaMota</td>
+    </tr>
+  </tbody>
+</table>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/highly-classified-lou-marini-misha-segal-groove-estudio/anthony-jackson-jazz-alley-2007.webp" alt="Anthony Jackson seated on stage wearing glasses and a black shirt, playing a wood-finish six-string electric bass." width="1024" height="680" loading="lazy" decoding="async" />
+  <figcaption>Anthony Jackson with Mike Stern’s band at Jazz Alley, Seattle, December 8, 2007. Photo: Art Bromage, via <a href="https://commons.wikimedia.org/wiki/File:Anthony_Jackson.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Converted to WebP, uncropped. A performance photo, not these album sessions.</figcaption>
+</figure>
+
+<p>I still want track-by-track bassist identification. Composers’ comments already identify Anthony Jackson and drummer Clint DeGanon on the title track: a concrete place to hear their conversation.</p>
+
+<h2 id="changing-bass-changes-drums-too">Changing bass changes drums too</h2>
+
+<p>In a <a href="https://thebigfootdiaries.blogspot.com/2013/03/blue-lou-marini-bigfoot-diaries.html">March 28, 2013 Bigfoot Diaries interview</a>, Marini says Segal sent tracks for him and Tropea to work on in New York. Some came from an initial studio meeting; others developed through exchange.</p>
+
+<p>They replaced some synth bass with Jackson and Lee. Marini says this made programmed drums seem insufficient, bringing in a drummer. Construction happened in stages, without organizing the album around long solos, though performances contain jazz.</p>
+
+<p>A new bass line could change expectations for drums and arrangement, not merely fill an old slot. That is my reading, not proof that programming always needs replacement.</p>
+
+<p>It approaches the question left by Ronson’s documentary and <a href="https://www.gpupo.com/en/music/the-studio-also-composes/">The studio also composes</a>: how much music appears through hearing, replacing, and reorganizing recorded material?</p>
+
+<h2 id="stories-to-bring-back-to-tracks">Stories to bring back to tracks</h2>
+
+<p>These come from the <a href="https://blueloumarini.com/images/presskit/highlyclassified_songdescriptions.pdf">composers’ eleven song notes</a>, their accounts guiding my listening.</p>
+
+<h3 id="the-call-and-bad-rap-speech-within-horns">The Call and Bad Rap: speech within horns</h3>
+
+<p>“The Call” turns an automated phone voice into a rap-like idea and ends with slowed saxophones. For “Bad Rap,” Marini transcribed rap rhythms, assigned pitches, and wrote horn arrangements.</p>
+
+<p>I want accents and phrase endings. Speech/instrument relationships offer articulation and syncopation beyond abstract exercises.</p>
+
+<h3 id="highly-classified-a-composition-from-cinema">Highly Classified: a composition from cinema</h3>
+
+<p>The title develops Segal’s <em>Un Secreto de Esperanza</em> material. Notes highlight Jackson and DeGanon.</p>
+
+<p>How does the composition sustain its path without accompanying a scene?</p>
+
+<h3 id="cool-operator-and-thats-not-my-name">Cool Operator and That’s Not My Name</h3>
+
+<p>“Cool Operator” began the collaboration roughly seven years before release, described as romantic techno. Jules De Martino and Katie White’s “That’s Not My Name,” known through The Ting Tings, becomes an instrumental with Marini’s horn-chorale opening.</p>
+
+<p>One transformation concerns sound production, the other presenting a song again. I want to revisit without confusing authors’ explanations with what I recognized myself.</p>
+
+<h2 id="does-it-need-a-new-language">Does it need a new language?</h2>
+
+<p>Jazz, funk, electronics, and rap did not first meet here. Three earlier comparisons, without asserting direct influence:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Record</th>
+      <th>Intended comparison</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://www.herbiehancock.com/music/discography/album/head-hunters/">Herbie Hancock, <em>Head Hunters</em>, 1973</a></td>
+      <td>Funk groove, bass, and synths</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.herbiehancock.com/music/discography/album/future-shock/">Herbie Hancock, <em>Future Shock</em>, 1983</a></td>
+      <td>Programming, electronics, hip-hop connections</td>
+    </tr>
+    <tr>
+      <td><a href="https://milesdavis.com/albums/doo-bop/">Miles Davis, <em>Doo-Bop</em>, 1992</a></td>
+      <td>Instrumental phrasing over beats, samples, rap</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These moderate novelty claims. Sources did not support calling <em>Highly Classified</em> a historical rupture. Familiar language does not automatically make music predictable.</p>
+
+<p>I hear creativity and personality in the combination. “Contemporary studio jazz fusion, strongly informed by jazz-funk and cinematic composition” approaches what I am naming: a personal orientation, not a definitive classification.</p>
+
+<p>Sources are mainly interviews, release news, credits, and artists’ presentations. They document decisions, not critical consensus or historical impact.</p>
+
+<h2 id="a-guide-for-future-listening">A guide for future listening</h2>
+
+<p>Album order follows. Questions are study proposals, not completed analysis.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Track</th>
+      <th>What I want to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>The DJ Lied</td>
+      <td>Rap/instrument relationship</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>That’s Not My Name</td>
+      <td>Horn opening and song transformation</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Cita Con Cita</td>
+      <td>Melodic development</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Highly Classified</td>
+      <td>Bass/drum conversation</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>The Call</td>
+      <td>Speech rhythm and slowed saxes</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Elliptical Conversation</td>
+      <td>Intensity and development</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>9/11 War &amp; Transfiguration</td>
+      <td>How sounds organize a journey</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Cool Operator</td>
+      <td>Programming and phrasing</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Bad Rap</td>
+      <td>Accents, syncopation, horn articulation</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Your Ears Only</td>
+      <td>Atmosphere</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>You Da’ Man</td>
+      <td>Groove, percussion, horns</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>I want bassist credits per track, distinguishing Hammond, piano, and synth timbres, and short “Bad Rap” transcriptions. <em>Aja</em>, <em>Heavy Metal Be-Bop</em>, <em>Tales</em>, <em>Hard Groove</em>, <em>Double Booked</em>, and <em>Black Radio</em> await comparison.</p>
+
+<p>For now, I return because I enjoy it. Backstage stories added questions. Next time I play the title, I want Jackson’s bass and what it makes the music ask of drums.</p>
+
+<p><a href="https://music.apple.com/br/album/the-blue-lou-and-misha-project-highly-classified/369013441?l=en-GB">Listen again on Apple Music</a>.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>What I listened to in 2026</title>
+      <link>https://www.gpupo.com/en/music/what-i-listened-to-in-2026/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/what-i-listened-to-in-2026/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>My Apple Music year moved through Studio Ghibli themes, John Field’s nocturnes, Japanese jazz, and Larry Carlton’s guitar.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/o-que-ouvi-em-2026/" hreflang="pt-BR">Portuguese original</a>.</p><p>My six most-played tracks in 2026 tied at 36 plays each. All come from <em>Studio Ghibli Sleep</em>, by Jiro Setsuko and collaborators, including the <em>When Marnie Was There</em> theme, “Heartbroken Kiki,” and “Sheeta’s Decision.” By listening time, another figure appears: Larry Carlton led artists with 1,764 minutes. <a href="https://classical.music.apple.com/br/album/1684228295">Studio Ghibli Sleep</a></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-que-ouvi-em-2026.webp" alt="Headphones on a vinyl record, among piano keys, a guitar, a lake on film, and three silhouetted singers." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial collage.</figcaption>
+</figure>
+
+<p>Studio Ghibli films were already in my 2025 Replay. That year Royal Blood led artists, and Joe Hisaishi’s <em>A Symphonic Celebration</em> had the most album listening time. In 2026, the film music reappeared in other versions. Of the 16 tracks with play counts in my survey, ten are from <em>Studio Ghibli Sleep</em>. The other six are Toshiki Soejima’s. <a href="https://classical.music.apple.com/br/album/1680459073">A Symphonic Celebration</a></p>
+
+<p>On December 10, Apple Music showed <strong>21,158 listening minutes, 1,794 tracks, 401 artists, and 184 albums</strong>. It is a service snapshot through early December. The playlist was updated December 6, and December’s monthly summary was not out. May and July lacked monthly summaries. The playlist holds 100 songs and lasts 5 hours 49 minutes. <a href="https://music.apple.com/br/playlist/replay-2026/pl.rp-3g55F1xzV4N">My Replay 2026 playlist</a> · <a href="https://support.apple.com/pt-br/109356">How Apple calculates Replay</a></p>
+
+<h2 id="january-with-john-fields-nocturnes">January with John Field’s nocturnes</h2>
+
+<p>In January, I heard 604 minutes of Alice Sara Ott’s <em>John Field: Complete Nocturnes</em>. It ended the survey as my most-heard album at 648 minutes. Nocturnes nos. 6, 8, and 5 were among that month’s most repeated, at 14 plays each. <a href="https://classical.music.apple.com/br/album/1782559640">John Field: Complete Nocturnes</a></p>
+
+<p>That month also brought 397 minutes of Handel’s <em>Water Music</em> with Akademie für Alte Musik Berlin. In February, piano returned with Yunchan Lim’s live Carnegie Hall <em>Goldberg Variations</em>. Looking at early year, I find months spent extensively with one record despite the many tracks accumulated in the playlist. <a href="https://www.harmoniamundi.com/en/albums/water-music/">Water Music</a> · <a href="https://classical.music.apple.com/br/album/1844602145">Goldberg Variations</a></p>
+
+<h2 id="september-with-toshiki-soejima-and-45trio">September with Toshiki Soejima and 45trio</h2>
+
+<p>In September, <em>Komorebi</em> totaled 500 minutes. “Life is Better” had 27 plays. “Resonance,” “Edge,” and “Good Thing” also returned often. It is the record appearing most beside Studio Ghibli tracks near my playlist’s beginning. <a href="https://music.apple.com/br/album/komorebi/1861534494">Komorebi</a></p>
+
+<p>45trio’s station was my year’s most-heard at 495 minutes. Recognizing their “Taj Mahal” took me back to Jorge Ben and, during English class, onward to Rod Stewart. It left the story of a familiar melody rediscovered in another arrangement. <a href="https://www.gpupo.com/en/music/from-tokyo-to-jorge-ben-and-rod-stewart/">From Tokyo to Jorge Ben and Rod Stewart</a></p>
+
+<h2 id="guitar-in-october-and-november">Guitar in October and November</h2>
+
+<p>In October, Pat Martino led monthly listening time, and <em>We’ll Be Together Again</em> was my most-heard album. Eric Johnson’s “Manhattan” appeared with 11 plays. That month André Machado recommended it and Wes Montgomery’s “Impressions.” After the lesson, I began noticing how Wes moves from melodic lines to octaves and chords, and how Eric Johnson leaves space between phrases. <a href="https://music.apple.com/br/album/well-be-together-again/1438270771">We’ll Be Together Again</a> · <a href="https://www.gpupo.com/en/music/impressions-manhattan-a-story-across-different-times/">Impressions and Manhattan</a></p>
+
+<p>November was Larry Carlton’s month: 1,567 minutes across albums including <em>Four Hands &amp; A Heart, Vol. 1</em>, <em>The Warner Albums</em>, and <em>Plays the Sound of Philadelphia</em>. <em>Four Hands &amp; A Heart</em> supplied “Nite Crawler,” “(It Was) Only Yesterday,” “Song for Katie,” and “Room 335” in the playlist. <a href="https://music.apple.com/br/album/four-hands-a-heart-vol-1/561584959">Four Hands &amp; A Heart, Vol. 1</a></p>
+
+<h2 id="gospel-between-guitar-records">Gospel between guitar records</h2>
+
+<p>Gospel crossed the year. In March, Amy Grant led the monthly minutes. In November, Grupo Logos and Eyshila followed Larry Carlton. Tori Kelly and Kirk Franklin’s “Never Alone” entered the playlist, one of the <em>Hiding Place</em> songs I revisited to hear chord connections and section changes. <a href="https://www.gpupo.com/en/music/from-mateus-asato-to-tori-kelly-hiding-place/">From Mateus Asato to Tori Kelly</a></p>
+
+<p>In December’s query, recent plays showed Lee Ritenour’s <em>Captain Fingers</em> and Wes Montgomery’s <em>Plays the Blues</em> alongside Eyshila’s <em>Deus Proverá</em> and Grupo Logos’s <em>Mão no Arado</em>. That screen shows order without listening dates.</p>
+
+<p>In the playlist, “Clamo Jesus (Ao Vivo),” with Paulo Cesar Baruk, Marsena, and congregational singing, immediately precedes Pat Martino’s “We’ll Be Together Again” and Larry Carlton’s “Nite Crawler.” Three consecutive tracks bring together gospel and two guitars I heard most. <a href="https://music.apple.com/br/playlist/replay-2026/pl.rp-3g55F1xzV4N">My Replay 2026 playlist</a></p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Discovering music beyond popularity algorithms</title>
+      <link>https://www.gpupo.com/en/music/discovering-music-beyond-popularity-algorithms/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/discovering-music-beyond-popularity-algorithms/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A Dromia track in Rick Beato’s selection made me consider discovering music through sound, live performances, and recording credits.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/" hreflang="pt-BR">Portuguese original</a>.</p><p>Dromia’s “Languish” reminded me of Nirvana at low speed. I reached it through Rick Beato’s <em>My Top 10 Songs of 2026</em>. Introducing the band, he said it had 89 monthly Spotify listeners. That was the number he cited then. What made me curious was the route to the music. How many recordings I would enjoy stay far from my recommendations? <a href="https://www.youtube.com/watch?v=gWbsAA5WqTI&amp;t=120s">Rick Beato introduces Dromia</a> · <a href="https://audiomack.com/dromia/song/languish">Dromia’s “Languish”</a></p>
+
+<p>When I know the sound I seek, similar-artist lists help. I also want to discover sounds I cannot describe yet. Sometimes it begins with a recommendation, a timbre, or a name in the credits. The first listen may even feel unfamiliar. I want to leave room for that.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/como-descobrir-musica-fora-dos-algoritmos-de-popularidade.webp" alt="In an open notebook, lines connect a phone track to drawings of a concert, liner notes, and hands browsing records." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial illustration.</figcaption>
+</figure>
+
+<h2 id="how-tracks-reached-beatos-list">How tracks reached Beato’s list</h2>
+
+<p>Beato says his children and colleagues show him music, he receives suggestions, and saves new tracks in a playlist. He remembers seeing Sarah Julia on Instagram and Heavy Weighs the King playing the first episode of <em>We’ll Do It Live</em>. With popfree, he has forgotten where the recommendation came from. At the video’s end, he invites more suggestions. <a href="https://www.youtube.com/watch?v=gWbsAA5WqTI">My Top 10 Songs of 2026</a></p>
+
+<p>The list brings together ten tracks he had heard over previous months, in his chosen presentation order. What interests me is the range of things catching his attention. In “Wishing Stone,” vocal harmonies. In “Aozora,” drums. In “Learn to Hate,” guitar tones and blending. I noted those clues alongside my impression of “Languish.”</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Artist</th>
+      <th>Track</th>
+      <th>Listening clue</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fright Years</td>
+      <td><a href="https://www.youtube.com/watch?v=gWbsAA5WqTI&amp;t=52s">Dye Star</a></td>
+      <td>Melody and vocal delivery</td>
+    </tr>
+    <tr>
+      <td>Dromia</td>
+      <td><a href="https://audiomack.com/dromia/song/languish">Languish</a></td>
+      <td>The atmosphere reminding me of Nirvana</td>
+    </tr>
+    <tr>
+      <td>Station Model Violence</td>
+      <td><a href="https://stationmodelviolence.bandcamp.com/track/learn-to-hate">Learn to Hate</a></td>
+      <td>Guitar timbres and combinations</td>
+    </tr>
+    <tr>
+      <td>Sarah Julia</td>
+      <td><a href="https://www.youtube.com/watch?v=uey5w0LeLs8">Wishing Stone</a></td>
+      <td>Vocal harmonies</td>
+    </tr>
+    <tr>
+      <td>popfree</td>
+      <td><a href="https://newmoralityzine.bandcamp.com/album/overt">Giving Up</a></td>
+      <td>The sound Beato associates with Sunny Day Real Estate</td>
+    </tr>
+    <tr>
+      <td>Heavy Weighs the King</td>
+      <td><a href="https://ollo.fm/hwtk">Humble</a></td>
+      <td>Vocal delivery</td>
+    </tr>
+    <tr>
+      <td>Karnivool</td>
+      <td><a href="https://www.youtube.com/watch?v=_d6IzufBUOE">Aozora</a></td>
+      <td>Drum part</td>
+    </tr>
+    <tr>
+      <td>deary</td>
+      <td><a href="https://deary.bandcamp.com/track/blue-ribbon">Blue Ribbon</a></td>
+      <td>Texture and ambience</td>
+    </tr>
+    <tr>
+      <td>Arkayla</td>
+      <td><a href="https://www.youtube.com/watch?v=nvSzkpE5-ZA">Run Kid</a></td>
+      <td>Shift to a ska groove in verse two</td>
+    </tr>
+    <tr>
+      <td>ena mori</td>
+      <td><a href="https://www.youtube.com/watch?v=JwcABG315Jc">19 Underground</a></td>
+      <td>Unexpected changes throughout</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>“Aozora” came out as a single in September 2025 and joined the 2026 album <em>In Verses</em>. The track’s first release date helps anyone using the list to research new music. <a href="https://www.youtube.com/watch?v=_d6IzufBUOE">Karnivool single</a> · <a href="https://music.apple.com/us/album/in-verses/1839822692">In Verses</a></p>
+
+<h2 id="searching-by-sound">Searching by sound</h2>
+
+<p>My immediate association with “Languish” was Nirvana. I can start there or try describing what attracted me. I want to try <em>slowcore</em>, <em>dream grunge</em>, and <em>acoustic grunge</em> as search terms. <em>Heavy shoegaze</em>, <em>dream pop</em>, and <em>ambient guitar</em> may lead to other ways of building guitar atmosphere. These are search hypotheses based on my impression.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>What I want to hear</th>
+      <th>Where I might begin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Atmospheric guitars</td>
+      <td>Shoegaze, ambient guitar, post-rock</td>
+    </tr>
+    <tr>
+      <td>Harmony</td>
+      <td>Neo soul, jazz fusion, contemporary jazz</td>
+    </tr>
+    <tr>
+      <td>Rhythmic experimentation</td>
+      <td>Math rock, progressive rock</td>
+    </tr>
+    <tr>
+      <td>Synthesizers</td>
+      <td>Art pop, experimental electronic music</td>
+    </tr>
+    <tr>
+      <td>Gospel</td>
+      <td>Gospel soul, progressive gospel</td>
+    </tr>
+    <tr>
+      <td>Blues</td>
+      <td>Psychedelic blues, contemporary blues</td>
+    </tr>
+    <tr>
+      <td>Vocal harmonies</td>
+      <td>Indie folk, chamber pop</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>On Bandcamp, I could combine shoegaze and dream pop, hear results, and follow tags matching what I heard. Learning these terms gives me other ways to ask about sound. <a href="https://blog.bandcamp.com/2024/04/25/new-in-discover-search-and-filter-by-combining-tags/">Combining tags in Bandcamp Discover</a></p>
+
+<h2 id="where-to-search-and-watch">Where to search and watch</h2>
+
+<p>Each source offers a starting point. I can seek releases by tags, read about a scene, or start with a familiar artist and follow less-heard neighbors. I want to alternate routes so one platform’s selection remains only part of my listening.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Source</th>
+      <th>Starting point</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://bandcamp.com/discover">Bandcamp Discover</a></td>
+      <td>Releases and tag combinations</td>
+    </tr>
+    <tr>
+      <td><a href="https://daily.bandcamp.com/">Bandcamp Daily</a></td>
+      <td>Reporting on artists and scenes</td>
+    </tr>
+    <tr>
+      <td><a href="https://rateyourmusic.com/">Rate Your Music</a></td>
+      <td>Genres, periods, community lists</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.albumoftheyear.org/">Album of the Year</a></td>
+      <td>Releases and reviews</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.last.fm/">Last.fm</a></td>
+      <td>Similar artists and listening history</td>
+    </tr>
+    <tr>
+      <td><a href="https://rabbitholesounds.net/how-it-works">Rabbit Hole Sounds</a></td>
+      <td>Artist relationships across popularity levels</td>
+    </tr>
+    <tr>
+      <td><a href="https://musicwander.com/">MusicWander</a></td>
+      <td>Tracks or Last.fm history leading to niche artists</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.kexp.org/">KEXP</a></td>
+      <td>Radio curation and live sessions</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>In live performances, I can observe instruments, equipment, playing, and interaction. A live arrangement may reveal a part overlooked in the studio recording. These are channels I want in the search.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Channel</th>
+      <th>What to seek</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://www.youtube.com/@kexp">KEXP</a></td>
+      <td>Independent and alternative rock sessions</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@nprmusic">NPR Music</a></td>
+      <td>Tiny Desk and intimate concerts</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@Audiotree">Audiotree</a></td>
+      <td>Emerging bands</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@COLORSxSTUDIOS">COLORS</a></td>
+      <td>Soul, R&amp;B, and other performances</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@sofarsounds">Sofar Sounds</a></td>
+      <td>Small-space concerts</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/user/jaminthevan">Jam in the Van</a></td>
+      <td>Blues, rock, soul, funk sessions</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@TheBluesKitchen">The Blues Kitchen</a></td>
+      <td>Blues and soul</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@GondwanaRecords">Gondwana Records</a></td>
+      <td>Contemporary jazz and label catalog</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.youtube.com/@boilerroom">Boiler Room</a></td>
+      <td>Electronic sets and performances</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="following-a-tracks-credits">Following a track’s credits</h2>
+
+<p>“Languish” credits led me to Nick Raskulinecz, listed as producer on the Hiss Recordings release. His work with Foo Fighters, Alice in Chains, Deftones, and Rush offers further routes. I can also explore Hiss’s other artists. <a href="https://audiomack.com/dromia/song/languish">“Languish” credits</a> · <a href="https://live.grammy.com/video/producers-terry-date-nick-raskulinecz-their-music-careers">Recording Academy interview with Nick Raskulinecz</a> · <a href="https://press.warnerrecords.com/sites/g/files/g2000014901/files/2025-08/DEFTONES-%20PRIVATE%20MUSIC%20OUT%20NOW%20%281%29.pdf#page=2">Deftones’ <em>private music</em> details</a></p>
+
+<p>I followed a similar path when Chihiro Yamanaka’s “Lawns” led to Carla Bley and <em>Sextet</em>’s credits. The track opened a passage to its musicians. <a href="https://www.gpupo.com/en/music/from-chihiro-yamanaka-to-carla-bley-sextet/">From Chihiro Yamanaka to Carla Bley</a></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Starting point</th>
+      <th>What to seek next</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Artist</td>
+      <td>Other records and side projects</td>
+    </tr>
+    <tr>
+      <td>Producer</td>
+      <td>Other credited productions</td>
+    </tr>
+    <tr>
+      <td>Label</td>
+      <td>Other catalog artists</td>
+    </tr>
+    <tr>
+      <td>Musicians</td>
+      <td>Other bands and sessions</td>
+    </tr>
+    <tr>
+      <td>Studio</td>
+      <td>Other records made there</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>MusicBrainz gathers relationships between works, recordings, releases, and people. Discogs can locate an edition and its credits. Beside each relationship, I can keep the page or booklet supplying it. <a href="https://musicbrainz.org/doc/Relationships">MusicBrainz relationships</a> · <a href="https://support.discogs.com/hc/en-us/articles/360005006834-Database-Guidelines-10-Credits">Discogs credits</a></p>
+
+<h2 id="what-i-would-ask-an-ai-agent">What I would ask an AI agent</h2>
+
+<p>I want to test an agent to research tracks and gather clues for choosing what to hear. The initial setup would be weekly: 20 songs from at least five genres, favoring original releases from the last 90 days and artists with fewer than 50,000 monthly Spotify listeners when verifiable. Release interval and popularity would be preferences. Any country or language would be welcome.</p>
+
+<h3 id="a-prompt-to-try">A prompt to try</h3>
+
+<blockquote>
+  <p>Investigate 20 songs from any country or language. Favor original work from the last 90 days by independent artists or those with fewer than 50,000 monthly Spotify listeners. Cover at least five genres and consult labels, producers, live performances, festivals, specialist publications, and different platforms. Explore alternative rock, blues, jazz fusion, soul, gospel, folk, progressive rock, shoegaze, and experimental electronic music, among others.</p>
+
+  <p>For every track, record artist, country, genre, release date, album or single, producer, label, listening link, and reason for recommending it. Seek descriptions or evidence about performance, harmony, rhythm, timbre, and experimentation. Provide popularity with source and date when verifiable. Mark missing fields and compare with previous recommendations to avoid repetition.</p>
+
+  <p>When generative AI use in production is documented, cite the source and what it supports. Distinguish verified information, interpretations, and hypotheses. Prepare the selection for a YouTube Music queue and notes for Obsidian.</p>
+</blockquote>
+
+<p>Text and catalog research can locate credits, interviews, and track descriptions. Recommendation reasoning must show their sources. I reserve listening to decide whether a phrase, voice, or timbre makes me want to return.</p>
+
+<h2 id="somewhere-to-keep-discoveries">Somewhere to keep discoveries</h2>
+
+<p>I intend to try five YouTube Music playlists. The inbox receives leads. The others help recover discoveries by why I kept them.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Playlist</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Music Discovery — Inbox</td>
+      <td>Tracks awaiting listening</td>
+    </tr>
+    <tr>
+      <td>Music Discovery — Selected</td>
+      <td>Discoveries to hear again</td>
+    </tr>
+    <tr>
+      <td>Music Discovery — Study</td>
+      <td>Tracks with something to study</td>
+    </tr>
+    <tr>
+      <td>Music Discovery — Artists</td>
+      <td>Artists whose discographies I want to explore</td>
+    </tr>
+    <tr>
+      <td>Music Discovery — Best of 2027</td>
+      <td>My discoveries of the year</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>In Obsidian, I want to record the path to a track and what I heard. A note may keep credits, a timbral reference, or the moment a groove changes. If I verify key or harmonic structure, I can note those too. Some notes may become blog essays.</p>
+
+<p>“Languish” left a question for next listening: what in that guitar made me think of Nirvana? I want the agent to help find other tracks leaving questions like that.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The secret to playing fast is playing slowly</title>
+      <link>https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A conversation with Eduardo Hayashi about piano polyrhythm, keeping the pulse, and studying without turning learning into a race.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/" hreflang="pt-BR">Portuguese original</a>.</p><p>My friend Eduardo Hayashi was practicing a piano passage in which the right hand plays four notes in the same interval as the left hand’s three. Each hand’s notes need equal spacing. He had faced a similar difficulty with three against two. Now he needed another way to keep the two rhythms together.</p>
+
+<p>I asked how he practiced it.</p>
+
+<blockquote>
+  <p>The secret to playing well is playing slowly.</p>
+</blockquote>
+
+<p>The advice sounds simple. Difficulty appears when I can imagine the flowing passage but my hands can play only pieces. Then it is tempting to insist on the tempo I want to hear.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-segredo-para-tocar-rapido-e-tocar-devagar.webp" alt="A person viewed from behind with both hands on piano keys and a mechanical metronome on top." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial illustration for this article.</figcaption>
+</figure>
+
+<h2 id="when-my-hands-do-not-know-yet">When my hands do not know yet</h2>
+
+<p>Studying keyboard, I can understand a chord yet take time to find it during a song. With rhythm, I may know where beats fall and struggle to keep both hands in the same cycle.</p>
+
+<p>A grid shows each hand’s task. For three against two, I divide the same interval into six equal parts. The right hand plays positions 1, 3, and 5. The left plays 1 and 4. X marks each note’s onset.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>Subdivision     1  2  3  4  5  6
+Right hand      X  ·  X  ·  X  ·
+Left hand       X  ·  ·  X  ·  ·
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>For four against three, I use twelve equal parts. The right plays 1, 4, 7, and 10; the left 1, 5, and 9.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>Subdivision     1  2  3  4  5  6  7  8  9 10 11 12
+Right hand      X  ·  ·  X  ·  ·  X  ·  ·  X  ·  ·
+Left hand       X  ·  ·  ·  X  ·  ·  ·  X  ·  ·  ·
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>In both grids, the hands begin together and meet again at the next cycle’s start. I can locate that point on paper. Playing, the difficulty is preserving each hand’s spacing between meetings. <a href="https://viva.pressbooks.pub/openmusictheory/chapter/metrical-dissonance/">Open Music Theory — Polyrhythm and rhythmic grids</a>.</p>
+
+<h2 id="time-to-notice-a-mistake">Time to notice a mistake</h2>
+
+<p>Slowing down gives me time to notice where a hand rushed, whether my fingers tightened, or note duration changed. Sometimes what felt like difficulty with the whole passage happens at one point, when the hands play at different moments.</p>
+
+<p>One way to try three against two is tapping a table. I can use six slow metronome clicks for one cycle’s subdivisions and repeat the count. First, each hand separately. Then join them and see if I can restart regularly. Switching hands is another way to try the pattern before or after taking it to the instrument.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-segredo-para-tocar-rapido-e-tocar-devagar/metronomo-franz.webp" alt="A black box has a front dial and a curved scale marked with tempos." width="1500" height="996" loading="lazy" decoding="async" />
+  <figcaption>A Franz electromechanical metronome from around 1970. Jackie M. Barr / <a href="https://commons.wikimedia.org/wiki/File:Franz_metronome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>. Uncropped WebP copy.</figcaption>
+</figure>
+
+<p>Starting tempo depends on how much I can perceive while playing. As both parts grow steadier, I can approach the song’s tempo. Speeding up, I still need to hear attack and duration. Reaching the final note is only part of what I am trying to play.</p>
+
+<h2 id="the-internal-metronome">The internal metronome</h2>
+
+<p>Elsewhere, Eduardo showed how 7/8 can be heard in three groups. In 2 + 2 + 3, I count seven eighth notes with a longer final group. It is one way of organizing the meter. <a href="https://viva.pressbooks.pub/openmusictheory/chapter/twentieth-century-rhythmic-techniques/">Open Music Theory — Asymmetric meters</a>.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>1  2  |  1  2  |  1  2  3
+TA ta |  TA ta |  TA ta ta
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Playing with others, I sometimes lose the bar’s beginning and take time to locate myself. The click gives a regular reference. I want to develop the ability to hear where the group begins, where the phrase is, and when beat one returns, including when the click disappears.</p>
+
+<h2 id="the-impatience-of-someone-who-plays-another-instrument">The impatience of someone who plays another instrument</h2>
+
+<p>As a guitarist and bassist, I reach the keyboard with an idea of how a passage should sound. I recognize harmonic structures and some patterns. Impatience appears when I expect my hands to have the same familiarity as on other instruments.</p>
+
+<p>Playing slowly lets me observe what I did more intuitively on guitar and bass. Sometimes finger position. Sometimes space before a note. In a slow passage, I can also care for articulation, dynamics, and the sound I want.</p>
+
+<h2 id="an-hour-a-day">An hour a day</h2>
+
+<p>I asked Eduardo how much time he could devote to piano. His goal is an hour daily. Some days allow it. Others mean less practice or postponing. I liked how naturally he described that.</p>
+
+<p>I have thought about that conversation while organizing guitar, bass, and keyboard studies. I want theory, ear training, improvisation, reading, harmony, and composition. Trying to fit everything at once can turn something I enjoy into a list of demands.</p>
+
+<p>In another essay, I returned to four against three to consider what I still want to learn myself when technology offers shortcuts. Here, what stayed was Eduardo’s way of discussing available time. <a href="https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/">Artificial intelligence, art, and the value of the journey</a>.</p>
+
+<p>At the end, he said:</p>
+
+<blockquote>
+  <p>We do what we can with what we have.</p>
+</blockquote>
+
+<p>He added that he was no longer in such a hurry. Today I can play slowly a passage I do not master. Tomorrow, perhaps a little better. Meanwhile, I am already making music.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The same note is not always the same note</title>
+      <link>https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A passage I played on bass at church made me hear how a sustained note changes its role when the harmony moves around it.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/" hreflang="pt-BR">Portuguese original</a>.</p><p>Playing bass at church, I held the tonic note when the other musicians moved to the fourth-degree chord. I had heard the idea in another arrangement and wanted to try it in ours. I liked the result and wanted to understand what I had heard.</p>
+
+<p>When I told my friend Eduardo Hayashi, he drew my attention to what changed while I stayed on the same note. The chord above it was different. That opened a question for the next time I play the passage. If I hear the bass as part of that new chord, how will I want to play it?</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/a-mesma-nota-nao-e-sempre-a-mesma-nota.webp" alt="A bassist presses a string with an index finger in the foreground. Behind, a keyboardist and guitarist play in a church." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial illustration for this article.</figcaption>
+</figure>
+
+<h2 id="staying-while-everything-moves">Staying while everything moves</h2>
+
+<p>To isolate what happens, imagine a sequence in C major. The triads change while the bassist holds C in the same register. This example studies the idea I used in the arrangement.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Triad above the bass</th>
+      <th>Triad notes</th>
+      <th>Bass</th>
+      <th>Role of C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C</td>
+      <td>C – E – G</td>
+      <td>C</td>
+      <td>Root of the C triad</td>
+    </tr>
+    <tr>
+      <td>F</td>
+      <td>F – A – C</td>
+      <td>C</td>
+      <td>Fifth of the F triad</td>
+    </tr>
+    <tr>
+      <td>Am</td>
+      <td>A – C – E</td>
+      <td>C</td>
+      <td>Minor third of the A minor triad</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>G – B – D</td>
+      <td>C</td>
+      <td>Outside the triad, a perfect fourth above G within the octave</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>C – E – G</td>
+      <td>C</td>
+      <td>Root of the C triad</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>C begins inside the chord, continues sounding as harmony changes, sits outside the G triad, and returns to chord membership on arrival at C. This is an example of a <strong>pedal point</strong>. I want to hear the passage between those roles at the same bass pitch. <a href="https://musictheory.pugetsound.edu/mt21c/PedalPoint.html">Music Theory for the 21st-Century Classroom — Pedal Point</a>.</p>
+
+<h2 id="the-geometry-of-chords">The geometry of chords</h2>
+
+<p>As a guitarist, I am used to thinking about chord shapes on the fretboard. Studying keyboard has given me another way to group notes. At church, I asked the keyboardist how he thought of a C chord with a ninth. He showed me a shape I found easy to locate: C in the left hand and a G triad in the right.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>Left hand     C
+Right hand    G – B – D
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">G/C</code> directly describes this combination. The symbol before the slash indicates the chord, and the letter after it the lowest note. Reading C as the root, I can hear this as a <code class="language-plaintext highlighter-rouge">Cmaj9</code> voicing with the third omitted. B natural is C’s major seventh. The table helps me distinguish this sound from other ninth-chord symbols. <a href="https://musictheory.pugetsound.edu/mt21c/InvertedTriads.html">Inversions and slash chords</a> and <a href="https://musictheory.pugetsound.edu/mt21c/JazzChordBasics.html">Chord extensions</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symbol</th>
+      <th>Notes</th>
+      <th>What I observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C</td>
+      <td>C – E – G</td>
+      <td>Major triad</td>
+    </tr>
+    <tr>
+      <td>Cadd9</td>
+      <td>C – E – G – D</td>
+      <td>Ninth added to the triad</td>
+    </tr>
+    <tr>
+      <td>Cmaj9</td>
+      <td>C – E – G – B – D</td>
+      <td>Major seventh and ninth</td>
+    </tr>
+    <tr>
+      <td>C9</td>
+      <td>C – E – G – B♭ – D</td>
+      <td>Minor seventh and ninth, with a dominant sound</td>
+    </tr>
+    <tr>
+      <td>G/C</td>
+      <td>C – G – B – D</td>
+      <td>G triad over C bass</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Thinking in two hand positions helps me find the sound. Naming the notes helps me remember why B is there and hear what changes if I replace it with B-flat.</p>
+
+<h2 id="bass-root-and-function">Bass, root, and function</h2>
+
+<p>With Eduardo, I began separating three questions I sometimes treated as one. What note is in the bass? What is the chord’s root? What role does that chord play in the progression?</p>
+
+<p>G in the same register can occupy different places depending on the surrounding notes.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Note</th>
+      <th>Chord</th>
+      <th>Role within the chord</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>G</td>
+      <td>G</td>
+      <td>Root</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>C</td>
+      <td>Perfect fifth</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>Em</td>
+      <td>Minor third</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>Am7</td>
+      <td>Minor seventh</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>Fadd9</td>
+      <td>Major ninth</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>In the first sequence, <code class="language-plaintext highlighter-rouge">F/C</code> places the fifth of the F triad in the bass. Read as an inversion, F remains the chord root. C remains the tonic of the example’s key. Harmonic function concerns how the chord connects with what comes before and after. Recognizing the fifth in the bass helps describe the voicing. To understand the movement, I need to hear the sequence. <a href="https://musictheory.pugetsound.edu/mt21c/HarmonicFunction.html">Harmonic function</a>.</p>
+
+<h2 id="the-players-intention">The player’s intention</h2>
+
+<p>What interested me most was Eduardo’s suggestion that hearing the harmony can change my intention even while I remain on the same note. I can think of C as support at one moment and, at another, attend to the friction when it sounds alongside G major’s B.</p>
+
+<p>That may lead me to change attack, duration, or dynamics. I can also maintain articulation and let the other instruments’ movement emerge. What I want to learn to choose is how much space the note needs in that passage.</p>
+
+<h2 id="learning-to-hear-the-theory">Learning to hear the theory</h2>
+
+<p>I have practiced small changes on keyboard starting from the C major triad. I keep part of the shape and hear what happens when I alter the third, fifth, or both.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Chord</th>
+      <th>Notes</th>
+      <th>Change from C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C</td>
+      <td>C – E – G</td>
+      <td>Starting point</td>
+    </tr>
+    <tr>
+      <td>Cm</td>
+      <td>C – E♭ – G</td>
+      <td>Third lowered one semitone</td>
+    </tr>
+    <tr>
+      <td>Cdim</td>
+      <td>C – E♭ – G♭</td>
+      <td>Third and fifth lowered one semitone</td>
+    </tr>
+    <tr>
+      <td>Caug</td>
+      <td>C – E – G♯</td>
+      <td>Fifth raised one semitone</td>
+    </tr>
+    <tr>
+      <td>Csus2</td>
+      <td>C – D – G</td>
+      <td>Second replaces the third</td>
+    </tr>
+    <tr>
+      <td>Csus4</td>
+      <td>C – F – G</td>
+      <td>Fourth replaces the third</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>What I can identify in a chord symbol still takes time to reach my ear. At the keyboard, I can repeat the transformation and hear what stayed the same. On bass, the relationship reverses. I hold a note while others change the harmony. In another triad exercise, the question was which note I wanted to arrive at. This time I want to hear what happens when I remain there. <a href="https://www.gpupo.com/en/music/what-a-triad-exercise-taught-me-about-enclosure/">What a triad exercise taught me about enclosure</a>.</p>
+
+<h2 id="a-listening-exercise">A listening exercise</h2>
+
+<p>One way to take the idea to keyboard is comparing two passages with the same right-hand triads.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>Fixed bass     | C | F/C | Am/C | G/C | C |
+Moving bass    | C | F   | Am   | G   | C |
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>In the first, the left hand sustains or repeats the same C beneath the triads. In the second, it plays the roots C, F, A, G, and C. The right hand keeps the same voicings in both passages. It is worth playing slowly and hearing the section over G and the return to C before changing register or dynamics.</p>
+
+<h2 id="playing-with-others">Playing with others</h2>
+
+<p>Studying alone, I can repeat a passage and change one thing at a time. Playing with others, the context of my note changes with their choices. The keyboardist changes a voicing. The singer sustains a note. The drummer changes dynamics. Sometimes I ask what each was thinking and begin understanding the answer only after returning to the instrument.</p>
+
+<p>That is how talking with Eduardo helped me revisit the church passage. When the fourth-degree chord returns, I want to hear what moves above the note I chose to sustain.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Learning music by ear and explaining it through theory</title>
+      <link>https://www.gpupo.com/en/music/learning-music-by-ear-and-explaining-it-through-theory/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/learning-music-by-ear-and-explaining-it-through-theory/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A conversation with Eduardo Hayashi and a keyboard exercise helped me consider how to connect listening, practice, and the vocabulary of harmony.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/" hreflang="pt-BR">Portuguese original</a>.</p><p><em>On the difference between knowing a sound’s name and truly knowing it.</em></p>
+
+<p>I can explain which notes form a minor triad. When it appears in music, I may still take time to recognize what I heard. I mentioned this difficulty to my friend Eduardo Hayashi in a conversation about functional harmony. I like studying chords and understanding their relationships. I want that knowledge to help me hear what happens as the music passes.</p>
+
+<p>I think of the difference between explaining blue and green and distinguishing them in a landscape. At the keyboard, I know where to find the minor third. I would like familiarity with that sound resembling my familiarity with colors, enough to imagine it and seek it on the instrument when composing.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria.webp" alt="Index finger on the E-flat key. Headphones, an open notebook, and a pen sit to the right of the keyboard." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial illustration for this article.</figcaption>
+</figure>
+
+<h2 id="what-changes-when-i-move-one-note">What changes when I move one note</h2>
+
+<p>I have been starting from C major on keyboard: C, E, and G. I hold C and G in the same register and lower E one semitone. Then I return to the starting shape and raise G one semitone, keeping C and E. I also try D or F instead of E.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symbol</th>
+      <th>Notes</th>
+      <th>Intervals from C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C</td>
+      <td>C – E – G</td>
+      <td>Root, major third, perfect fifth</td>
+    </tr>
+    <tr>
+      <td>Cm</td>
+      <td>C – E♭ – G</td>
+      <td>Root, minor third, perfect fifth</td>
+    </tr>
+    <tr>
+      <td>Caug</td>
+      <td>C – E – G♯</td>
+      <td>Root, major third, augmented fifth</td>
+    </tr>
+    <tr>
+      <td>Cdim</td>
+      <td>C – E♭ – G♭</td>
+      <td>Root, minor third, diminished fifth</td>
+    </tr>
+    <tr>
+      <td>Csus2</td>
+      <td>C – D – G</td>
+      <td>Root, major second, perfect fifth</td>
+    </tr>
+    <tr>
+      <td>Csus4</td>
+      <td>C – F – G</td>
+      <td>Root, perfect fourth, perfect fifth</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>To hear C diminished one change at a time, I can pass through C minor and then lower G. The table supplies names to check afterward. While playing, I want to perceive the difference between hearing E descend to E-flat and hearing F take E’s place. <a href="https://open-musictheory.github.io/docs/fundamentals/triads/">Open Music Theory — Triads</a>. <a href="https://musictheory.pugetsound.edu/mt21c/SimpleSusChords.html">Music Theory for the 21st-Century Classroom — Sus chords</a>.</p>
+
+<p>Thinking of major as happy and minor as sad leaves me with little to describe what I hear. A passage’s feeling also depends on rhythm, register, interpretation, and surrounding chords. The keyboard exercise lets me examine one interval at a time. In music, I want to hear how it participates in the whole.</p>
+
+<h2 id="a-word-that-helps-me-return-to-a-sound">A word that helps me return to a sound</h2>
+
+<p>At church, I liked the sound that appeared when I held the bass note while other musicians changed chords. The term <em>pedal point</em> gave me a way to describe that passage and seek something similar elsewhere. I still need to return to playing it to hear when the note fits the chord and when it creates friction. <a href="https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/">The same note is not always the same note</a>.</p>
+
+<p>In rehearsal, I can play a passage to show what I heard. If I identify relationships between notes, I can also suggest the band try the idea in another key. Theory gives me words to talk with other musicians and find the sound again later.</p>
+
+<p>I have a similar difficulty with rhythm. I can draw polyrhythmic subdivisions on paper and still lose my place when joining the hands. The diagram helps locate coinciding beats. Playing slowly gives me time to perceive whether I still hear the pulse between those meetings. <a href="https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/">The secret to playing fast is playing slowly</a>.</p>
+
+<h2 id="returning-to-the-same-recording">Returning to the same recording</h2>
+
+<p>I want to try hearing the same recording several times with a different question each time. First, hear the whole song. Then follow the bass and notice where it moves with the chords and where it stays. I can return to the pulse, how a melody ends, or the space one instrument leaves another. Finally, hear the whole recording again and notice whether those details change what I hear.</p>
+
+<p>As a guitarist and bassist, I have different references from those I am beginning to build on keyboard. A phrase may attract me through the shape I imagine on the guitar neck. On another listen, I may want to discover what happens in a chord’s inner notes. It is a way of returning to familiar repertoire and seeking overlooked details.</p>
+
+<h2 id="when-the-question-comes-from-the-ear">When the question comes from the ear</h2>
+
+<p>Chord charts, scores, and diagrams help me study. Sometimes I can follow chords by looking at a chart and get lost trying to find the sequence by ear. I can also remember a scale shape on guitar yet struggle to sing one of its intervals.</p>
+
+<p>I want to reverse the order in some practice. Choose a passage, try singing or finding its notes on the instrument, and only then consult the chart. If I recognize a relationship, I can try it in another register or key. I want to discover how much of the sound I recognize after leaving the memorized position behind.</p>
+
+<p>That is what I like bringing from conversations with Eduardo to the keyboard. I can return to the same C major, replace E with E-flat, and stay with that sound a little longer. When I hear something similar in music, I want an aural memory to draw on.</p>
+
+<p><strong>I want music theory to explain what my ear is learning to know.</strong></p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Playlist — Technology and musical creativity</title>
+      <link>https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>Fifty songs exploring Auto-Tune, sampling, reverb, synthesizers, drum machines, and distortion, with a YouTube Music playlist.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-07T00:00:00-03:00">2026-12-07</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/playlist-tecnologia-e-criatividade-musical/" hreflang="pt-BR">Portuguese original</a>.</p><p><strong>50 songs to hear differently.</strong></p>
+
+<div class="music-playlist-player">
+  <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLTjx0Z-9r2_8&amp;playsinline=1" title="Technology and musical creativity — 50-song playlist" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+  <p class="text-small"><a href="https://music.youtube.com/playlist?list=PLTjx0Z-9r2_8">Listen to the playlist on YouTube Music</a></p>
+</div>
+
+<p>I built this selection from <em>Watch the Sound with Mark Ronson</em> and the <a href="https://www.gpupo.com/en/music/technology-changes-the-creator/#technology-and-musical-creativity">technology and musical creativity essays</a>. The interviews made me want to place recordings side by side and hear what the tools brought into music.</p>
+
+<p>The sequence follows the documentary’s six themes and includes six <a href="https://music.apple.com/us/album/watch-the-sound-with-mark-ronson-apple-tv-original-series-soundtrack/1578557893">original soundtrack tracks</a>. I added historical references and further listening. This is study curation, not every song heard in the series. Each table’s final column offers clues, not complete recording credits.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/playlist-tecnologia-e-criatividade-musical-capa.webp" alt="A vinyl record transforms into an electronic circuit, surrounded by synthesizer, microphone, cassette tapes, pedal, and drum machine." width="1254" height="1254" loading="lazy" decoding="async" />
+  <figcaption>AI-generated conceptual playlist illustration.</figcaption>
+</figure>
+
+<h2 id="1-auto-tune--voice-as-instrument">1. Auto-Tune — Voice as instrument</h2>
+
+<p>I want to hear pitch correction becoming timbral choice. Processed voices center some tracks and add layers elsewhere. I discussed this in <a href="https://www.gpupo.com/en/music/when-technology-also-makes-music/">When technology also makes music</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">1</td>
+      <td>Show Me</td>
+      <td>Mark Ronson</td>
+      <td>Vocal experimentation</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">2</td>
+      <td>Believe</td>
+      <td>Cher</td>
+      <td>Auto-Tune as an effect</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">3</td>
+      <td>Buy U a Drank (Shawty Snappin’)</td>
+      <td>T-Pain feat. Yung Joc</td>
+      <td>Vocal identity</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">4</td>
+      <td>I’m Sprung</td>
+      <td>T-Pain</td>
+      <td>Melodic manipulation</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">5</td>
+      <td>2099</td>
+      <td>Charli XCX feat. Troye Sivan</td>
+      <td>Voice and sound synthesis</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">6</td>
+      <td>Love Lockdown</td>
+      <td>Kanye West</td>
+      <td>Electronic vocal expression</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">7</td>
+      <td>Woods</td>
+      <td>Bon Iver</td>
+      <td>Layered processed voices</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://music.apple.com/us/playlist/watch-the-sound-with-mark-ronson-auto-tune/pl.f96c8e1be49d47e79c42873f159abe02">Official Auto-Tune playlist — Apple Music</a>.</p>
+
+<h2 id="2-sampling--creativity-begins-in-listening">2. Sampling — Creativity begins in listening</h2>
+
+<p>Begin with a fragment, then seek its new role. Hearing “Mind Rain” before “N.Y. State of Mind” returns to <a href="https://www.gpupo.com/en/music/before-composing-learn-to-listen/">Before composing, learn to listen</a>. “Around the World” adds repetition and layering without implying every track uses the same sampling process.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">8</td>
+      <td>Tomorrow Never Knows</td>
+      <td>The Beatles</td>
+      <td>Tape loops</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">9</td>
+      <td>Mind Rain</td>
+      <td>Joe Chambers</td>
+      <td>Sampling source material</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">10</td>
+      <td>N.Y. State of Mind</td>
+      <td>Nas</td>
+      <td>Transformation of Joe Chambers’s piano</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">11</td>
+      <td>Sunny</td>
+      <td>Boney M.</td>
+      <td>Sound reference for Mark Ronson</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">12</td>
+      <td>Scorpio</td>
+      <td>Dennis Coffey</td>
+      <td>Groove and instrumental fragments</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">13</td>
+      <td>Ooh Wee</td>
+      <td>Mark Ronson</td>
+      <td>Combining samples</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">14</td>
+      <td>Fight the Power</td>
+      <td>Public Enemy</td>
+      <td>Layered sounds</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">15</td>
+      <td>Shake Your Rump</td>
+      <td>Beastie Boys</td>
+      <td>Musical collage</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">16</td>
+      <td>Around the World</td>
+      <td>Daft Punk</td>
+      <td>Repetition and layer building</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">17</td>
+      <td>Why Would I Stop</td>
+      <td>DJ Premier feat. Wale</td>
+      <td>Composition produced for the series</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://music.apple.com/us/playlist/watch-the-sound-with-mark-ronson-sampling/pl.b9881580617043afbf9bd65880436582">Official Sampling playlist — Apple Music</a>.</p>
+
+<h2 id="3-reverb--space-makes-music-too">3. Reverb — Space makes music too</h2>
+
+<p>I want distance between voice and instruments, duration, surrounding space. Reverb/solitude in “Back to Black” comes from Ronson’s account: a clue, not a mandatory emotional effect. <a href="https://www.gpupo.com/en/music/the-studio-also-composes/">The studio also composes</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">18</td>
+      <td>Remember (Walking in the Sand)</td>
+      <td>The Shangri-Las</td>
+      <td>Atmosphere and depth</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">19</td>
+      <td>Back to Black</td>
+      <td>Amy Winehouse</td>
+      <td>Reverb and Ronson’s described sense of solitude</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">20</td>
+      <td>Be My Baby</td>
+      <td>The Ronettes</td>
+      <td>Layers and density in Phil Spector’s Wall of Sound</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">21</td>
+      <td>Albatross</td>
+      <td>Fleetwood Mac</td>
+      <td>Guitar ambience</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">22</td>
+      <td>An Ending (Ascent)</td>
+      <td>Brian Eno</td>
+      <td>Building soundscapes</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">23</td>
+      <td>Svefn-g-englar</td>
+      <td>Sigur Rós</td>
+      <td>Textures and space</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">24</td>
+      <td>One Life</td>
+      <td>Mark Ronson feat. Diana Gordon &amp; Jónsi</td>
+      <td>Acoustic space as composition</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://music.apple.com/tw/playlist/watch-the-sound-with-mark-ronson-reverb/pl.1d25d62c9a6e4455ba2c8975d36cad32">Official Reverb playlist — Apple Music</a>.</p>
+
+<h2 id="4-synthesizers--inventing-instruments">4. Synthesizers — Inventing instruments</h2>
+
+<p>An electronic sequence can begin composition. I want to follow tones, repeated patterns, and changes while notes continue, as in <a href="https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/">The interface is part of the instrument</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">25</td>
+      <td>Air on a G String</td>
+      <td>Wendy Carlos</td>
+      <td>Electronic interpretation of Bach</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">26</td>
+      <td>Maxwell’s Silver Hammer</td>
+      <td>The Beatles</td>
+      <td>Moog synthesizer</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">27</td>
+      <td>Cars</td>
+      <td>Gary Numan</td>
+      <td>Synthesizers in rock</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">28</td>
+      <td>Autobahn</td>
+      <td>Kraftwerk</td>
+      <td>Electronic patterns and repetition</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">29</td>
+      <td>Save a Prayer</td>
+      <td>Duran Duran</td>
+      <td>Sequences and delay</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">30</td>
+      <td>Oxygène, Pt. 4</td>
+      <td>Jean-Michel Jarre</td>
+      <td>Layers of synthesis</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">31</td>
+      <td>I Feel Love</td>
+      <td>Donna Summer</td>
+      <td>Sequencing and synth bass</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">32</td>
+      <td>Let It Happen</td>
+      <td>Tame Impala</td>
+      <td>Sound manipulation and transformation</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">33</td>
+      <td>I Know Time (Is Calling)</td>
+      <td>Mark Ronson feat. Paul McCartney &amp; Gary Numan</td>
+      <td>Meeting of synthesist generations</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://music.apple.com/us/playlist/watch-the-sound-with-mark-ronson-synth/pl.1b6fcc89653d4006a843720ea55a0810">Official Synthesizers playlist — Apple Music</a>.</p>
+
+<h2 id="5-drum-machines--when-the-musician-learns-from-the-machine">5. Drum machines — When the musician learns from the machine</h2>
+
+<p>Compare regular patterns and small displacements changing rhythm’s feeling. Prince, Dilla, and Questlove return to <a href="https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/">When the musician learns from the machine</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">34</td>
+      <td>Sexual Healing</td>
+      <td>Marvin Gaye</td>
+      <td>Roland TR-808</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">35</td>
+      <td>Planet Rock</td>
+      <td>Afrika Bambaataa &amp; Soulsonic Force</td>
+      <td>Electronic rhythms</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">36</td>
+      <td>When Doves Cry</td>
+      <td>Prince</td>
+      <td>Linn LM-1 and arrangement</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">37</td>
+      <td>The Pleasure Principle</td>
+      <td>Janet Jackson</td>
+      <td>Electronic rhythmic production</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">38</td>
+      <td>The Humpty Dance</td>
+      <td>Digital Underground</td>
+      <td>Programmed groove</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">39</td>
+      <td>Runnin’</td>
+      <td>The Pharcyde</td>
+      <td>J Dilla production</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">40</td>
+      <td>Didn’t Cha Know</td>
+      <td>Erykah Badu</td>
+      <td>Groove and J Dilla production</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">41</td>
+      <td>Playa Playa</td>
+      <td>D’Angelo</td>
+      <td>Questlove and microtiming</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">42</td>
+      <td>You’ll Go Crazy</td>
+      <td>Mark Ronson feat. King Princess</td>
+      <td>Drum machine as composing tool</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>“When Doves Cry” uses the <strong>Linn LM-1</strong>, distinct from LinnDrum. <a href="https://www.thecurrent.org/feature/2017/03/01/roger-linn-inventor-of-the-lm1-drum-machine-talks-prince-and-when-doves-cry">Roger Linn’s The Current interview</a> and <a href="https://www.musicradar.com/artists/singles-albums/it-bothered-him-that-people-didnt-recognise-his-guitar-virtuosity-which-might-be-why-the-song-devotes-so-much-space-to-his-shredding-a-music-professor-breaks-down-the-theory-behind-princes-when-doves-cry">MusicRadar analysis</a> contextualize that choice.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Linn_LM-1_Drum_Computer.jpg">
+    <img src="https://www.gpupo.com/assets/images/equipamentos/linn-lm-1.jpg" alt="Linn LM-1 in a wooden case with drum buttons and panel sliders." width="550" height="302" loading="lazy" decoding="async" />
+  </a>
+  <figcaption><a href="https://en.wikipedia.org/wiki/Linn_LM-1">Linn LM-1</a>. Photo by Ekwatts via <a href="https://commons.wikimedia.org/wiki/File:Linn_LM-1_Drum_Computer.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Linn_LM-1_Drum_Computer.jpg#Licensing">public domain</a>. Optimized copy.</figcaption>
+</figure>
+
+<p><a href="https://music.apple.com/us/playlist/watch-the-sound-with-mark-ronson-drum-machine/pl.7015c1d9fa8c4a66ac4519ad3f439970">Official Drum Machine playlist — Apple Music</a>.</p>
+
+<h2 id="6-distortion--fault-as-artistic-expression">6. Distortion — Fault as artistic expression</h2>
+
+<p>I end with guitars and timbral transformation. Beyond intensity, I want distortion’s entrance changing an arrangement, especially Nirvana’s contrasting sections. <a href="https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/">Distortion: when a fault becomes musical language</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: right">#</th>
+      <th>Track</th>
+      <th>Artist</th>
+      <th>What to observe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: right">43</td>
+      <td>Rumble</td>
+      <td>Link Wray</td>
+      <td>Distortion in early rock recordings</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">44</td>
+      <td>Don’t Worry</td>
+      <td>Marty Robbins</td>
+      <td>Distortion from electronic failure</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">45</td>
+      <td>(I Can’t Get No) Satisfaction</td>
+      <td>The Rolling Stones</td>
+      <td>Fuzz as riff identity</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">46</td>
+      <td>Purple Haze</td>
+      <td>Jimi Hendrix</td>
+      <td>Fuzz and instrumental expression</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">47</td>
+      <td>Cult of Personality</td>
+      <td>Living Colour</td>
+      <td>Vernon Reid’s riffs and tones</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">48</td>
+      <td>Smells Like Teen Spirit</td>
+      <td>Nirvana</td>
+      <td>Clean/distorted contrast</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">49</td>
+      <td>No One Knows</td>
+      <td>Queens of the Stone Age</td>
+      <td>Josh Homme’s tone and identity</td>
+    </tr>
+    <tr>
+      <td style="text-align: right">50</td>
+      <td>Do You Do You Know</td>
+      <td>Mark Ronson feat. Santigold &amp; Kathleen Hanna</td>
+      <td>Distortion as creative language</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://music.apple.com/us/playlist/watch-the-sound-with-mark-ronson-distortion/pl.aa2b935dac4b42afb268ba689535fad2">Official Distortion playlist — Apple Music</a>.</p>
+
+<h2 id="comparative-listening-suggestions">Comparative listening suggestions</h2>
+
+<p>I need not hear all fifty at once. These short paths let me choose a question and follow changes.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Listen in sequence</th>
+      <th>What I want to investigate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mind Rain → N.Y. State of Mind</td>
+      <td>Transforming a sample</td>
+    </tr>
+    <tr>
+      <td>Sunny → Scorpio → Ooh Wee</td>
+      <td>Combining musical references</td>
+    </tr>
+    <tr>
+      <td>Remember (Walking in the Sand) → Back to Black</td>
+      <td>Aesthetic references and reverb</td>
+    </tr>
+    <tr>
+      <td>Maxwell’s Silver Hammer → Cars → Save a Prayer</td>
+      <td>Different synthesizer uses</td>
+    </tr>
+    <tr>
+      <td>When Doves Cry → Runnin’ → Playa Playa</td>
+      <td>From programming to human performance</td>
+    </tr>
+    <tr>
+      <td>Rumble → Don’t Worry → Satisfaction</td>
+      <td>Different routes to distortion</td>
+    </tr>
+    <tr>
+      <td>Purple Haze → Cult of Personality → No One Knows</td>
+      <td>Guitar sound identity</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="versions-in-the-player">Versions in the player</h2>
+
+<p>Tables retain curatorial references. The published playlist has versions that differ, particularly relevant to sampling and tone comparisons.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Track</th>
+      <th>Curatorial reference</th>
+      <th>Version selected on YouTube Music</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sunny</td>
+      <td>Boney M., for comparison with Ooh Wee</td>
+      <td><a href="https://www.youtube.com/watch?v=K75vsNZVUOU">Bobby Hebb</a></td>
+    </tr>
+    <tr>
+      <td>Air on a G String</td>
+      <td>Wendy Carlos as a historical synthesis reference</td>
+      <td><a href="https://www.youtube.com/watch?v=zLm3QmLdVi4">Woody Piano Shack video with Bach on a Moog synthesizer</a></td>
+    </tr>
+    <tr>
+      <td>Save a Prayer</td>
+      <td>The electronic sequence discussed by Nick Rhodes</td>
+      <td><a href="https://www.youtube.com/watch?v=22cYdJ3anV0">Duran Duran live on BBC Radio 2 In Concert</a></td>
+    </tr>
+    <tr>
+      <td>Satisfaction</td>
+      <td>The historical recording’s fuzz riff</td>
+      <td><a href="https://www.youtube.com/watch?v=g5W4k6vD2WY">Live performance published by The Rolling Stones channel</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A live performance offers another listen but does not necessarily document original effects or equipment. For “Ooh Wee” samples, I want Boney M.’s “Sunny,” even though the player has Bobby Hebb.</p>
+
+<h2 id="continue-listening">Continue listening</h2>
+
+<p>The six documentary tracks are “Show Me,” “Why Would I Stop,” “One Life,” “I Know Time (Is Calling),” “You’ll Go Crazy,” and “Do You Do You Know,” distributed across blocks and on the <a href="https://music.apple.com/us/album/watch-the-sound-with-mark-ronson-apple-tv-original-series-soundtrack/1578557893">official EP</a>. <a href="https://filmmusicreporter.com/2021/07/30/soundtrack-for-apple-tvs-watch-the-sound-with-mark-ronson-released/">Release details, Film Music Reporter</a>.</p>
+
+<p>I named the selection <strong>Technology and musical creativity</strong>, alternatively <em>The Sound of Innovation</em>. It is on YouTube Music. Tables preserve fifty-track curation; Apple’s official playlists offer further routes into the <a href="https://tv.apple.com/br/show/watch-the-sound-with-mark-ronson/umc.cmc.56ka6i8ccv7tsatj6nd1uo808">documentary</a>.</p>
+
+<p>I want Joe Chambers’s piano, then Nas’s beat entering. Another session can follow voices or bass. The same songs offer different questions.</p>
+
+<nav class="music-series" aria-labelledby="technology-and-musical-creativity">
+  <h2 id="technology-and-musical-creativity">Technology and musical creativity</h2>
+  <ol class="music-series-list">
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-11-30T00:00:00-03:00">30/11/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/when-technology-also-makes-music/">When technology also makes music</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-01T00:00:00-03:00">01/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/">Distortion: when a fault becomes musical language</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-02T00:00:00-03:00">02/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/the-studio-also-composes/">The studio also composes</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-03T00:00:00-03:00">03/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/">When the musician learns from the machine</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-04T00:00:00-03:00">04/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/before-composing-learn-to-listen/">Before composing, learn to listen</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-05T00:00:00-03:00">05/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/">The interface is part of the instrument</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-06T00:00:00-03:00">06/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/technology-changes-the-creator/">Technology changes the creator</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li aria-current="page">
+      <div class="music-series-entry">
+        <time datetime="2026-12-07T00:00:00-03:00">07/12/2026</time>
+        <span>
+          
+          <strong>Playlist — Technology and musical creativity</strong>
+          <span class="music-series-current">You are here</span>
+          
+        </span>
+      </div>
+    </li>
+    
+  </ol>
+  <div class="music-series-pagination">
+    
+    <p class="music-series-previous"><span>Previous</span><a href="https://www.gpupo.com/en/music/technology-changes-the-creator/" rel="prev">Technology changes the creator</a></p>
+    
+    
+  </div>
+</nav>
+
+<div class="music-playlist-player">
+  <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLTjx0Z-9r2_8&amp;playsinline=1" title="Listen again — Technology and musical creativity" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+  <p class="text-small"><a href="https://music.youtube.com/playlist?list=PLTjx0Z-9r2_8">Listen to the playlist on YouTube Music</a></p>
+</div>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>A year discovering music through cinema</title>
+      <link>https://www.gpupo.com/en/music/a-year-discovering-music-through-cinema/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/a-year-discovering-music-through-cinema/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A personal look back at fourteen music films and series, through rock, blues, gospel, jazz, classical piano, and music production.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-07T00:00:00-03:00">2026-12-07</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/um-ano-descobrindo-musica-atraves-do-cinema-2026/" hreflang="pt-BR">Portuguese original</a>.</p><p>In <em>Flora and Son</em>, a guitar found in the trash becomes something for a mother and son to talk about. In <em>Long Strange Trip</em>, fans take recorders to Grateful Dead concerts. Those two scenes stayed with me for different reasons. One made me think about how learning an instrument can change everyday life. The other made me want to hear different recordings of the same song.</p>
+
+<p>I spent part of 2026 discovering films and series like these without a defined itinerary. Across documentaries, musicals, fiction, and concert recordings, I gathered fourteen productions that offered clues for my studies of guitar, bass, keyboard, and music production. Sometimes it was a timbre I wanted to understand. At other times, how musicians listened to one another, or what a song began saying inside a scene.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/cinema-musica-2026-colagem.webp" alt="Collage where a filmstrip becomes a musical staff among musician portraits, piano, guitar, vocal quartet, percussion, and speakers." width="1672" height="941" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial collage.</figcaption>
+</figure>
+
+<h2 id="flora-and-son-2023">Flora and Son (2023)</h2>
+
+<p>In John Carney’s film, Flora finds a discarded guitar and begins taking lessons online. Music becomes part of her relationship with her son. I liked finding a story in which learning an instrument as an adult has a place in everyday life, alongside everything competing for that time. The composition the film makes room for has the scale of that family’s life. <a href="https://www.apple.com/tv-pr/originals/flora-and-son/">Apple TV Press</a>.</p>
+
+<h2 id="they-shot-the-piano-player-2023">They Shot the Piano Player (2023)</h2>
+
+<p>Fernando Trueba and Javier Mariscal use animation and testimony to investigate Francisco Tenório Júnior’s disappearance in Buenos Aires in 1976. It made me want to hear more of that generation of instrumentalists and seek the piano in bossa nova and samba-jazz recordings. The film also made me consider how we know musical history through what was recorded and what musicians can still tell us about the circumstances in which they played. <a href="https://www.sonyclassics.com/film/theyshotthepianoplayer">Sony Pictures Classics</a>.</p>
+
+<h2 id="lee-soo-man-king-of-k-pop-2025">Lee Soo Man: King of K-Pop (2025)</h2>
+
+<p>The documentary follows SM Entertainment’s founder and his role in K-pop’s international expansion. Because I work with technology and business development, I was interested in what happens before a song reaches its audience. The film moves through artist training, production, visual identity, and distribution. I left wondering how much room such a planned structure leaves for the initiative of the people who sing, play, or compose. <a href="https://www.youtube.com/watch?v=JoghDbxkURQ">Prime Video trailer</a>.</p>
+
+<h2 id="its-never-over-jeff-buckley-2025">It’s Never Over, Jeff Buckley (2025)</h2>
+
+<p>Amy Berg revisits Jeff Buckley’s path; he died at thirty. Returning to <em>Grace</em> (1994) after the documentary interests me because of the relationship between guitar and voice. In Leonard Cohen’s “Hallelujah,” I want to follow the spaces Buckley leaves between instrumental phrases and hear how his voice uses those spaces. <a href="https://www.magnoliapictures.com/its-never-over-jeff-buckley-press-kit">Magnolia Pictures</a>.</p>
+
+<h2 id="long-strange-trip--grateful-dead-2017">Long Strange Trip — Grateful Dead (2017)</h2>
+
+<p>Across six episodes, the Grateful Dead’s story passes through improvisation, the sound system the crew designed for concerts, and the audience recording and sharing performances. The Wall of Sound took me back to audio engineering. Deadhead tapes gave me a listening question: at what point do two versions of the same song begin taking different directions? <a href="https://www.primevideo.com/-/pt/detail/0QXR0WE1D0GN2767WI91JRWT4J">Prime Video</a>. <a href="https://www.gpupo.com/en/music/grateful-dead-improvisation-technology-creative-freedom/">My essay</a>.</p>
+
+<h2 id="mamma-mia-2008">Mamma Mia! (2008)</h2>
+
+<p>The film uses ABBA songs to tell a story they were not written to tell. It is interesting to hear a familiar lyric acquire another function when someone sings it in response to what just happened on screen. I wanted to return to the recordings and pay closer attention to the melodies and vocal harmonies sustaining those changes of context. <a href="https://www.universalpicturesathome.com/movies/mamma-mia-the-movie">Universal Pictures</a>.</p>
+
+<h2 id="paul-mccartney-man-on-the-run">Paul McCartney: Man on the Run</h2>
+
+<p>Morgan Neville follows Paul McCartney after the Beatles, including his partnership with Linda and the formation of Wings. I thought about what it means to return to rehearsal and experimentation with a new band when the public already has an idea of what it expects from you. In <em>Watch the Sound</em>, McCartney appears at another moment, recalling tapes and synthesizers. Seen together, the productions made me notice the curiosity he carries from project to project. <a href="https://www.paulmccartney.com/news/paul-mccartney-man-on-the-run-is-coming-to-cinemas">Paul McCartney’s presentation</a>.</p>
+
+<h2 id="song-sung-blue-2025">Song Sung Blue (2025)</h2>
+
+<p>Hugh Jackman and Kate Hudson play Mike and Claire, who form a Neil Diamond tribute group. I liked seeing music through people who need to fit performances between work, relationships, and everyday difficulties. The film made me want to revisit Diamond’s repertoire and consider what a performer brings of themselves when singing a song an audience already knows. <a href="https://www.focusfeatures.com/song-sung-blue">Focus Features</a>.</p>
+
+<h2 id="billy-joel-and-so-it-goes-2025">Billy Joel: And So It Goes (2025)</h2>
+
+<p>The two-part HBO documentary brings episodes of Billy Joel’s life close to his compositions. For my keyboard studies, four listening paths remained: “Piano Man,” “Vienna,” “New York State of Mind,” and “And So It Goes.” I want to hear again how piano sustains the voice in each and how accompaniment changes when a song asks for more space. <a href="https://press.wbd.com/us/media-release/hbo-0/hbo-original-two-part-documentary-billy-joel-and-so-it-goes-debuts-july-18">HBO</a>.</p>
+
+<h2 id="buena-vista-social-club-1999">Buena Vista Social Club (1999)</h2>
+
+<p>Wim Wenders records Cuban musicians gathered in a project involving Ry Cooder and Juan de Marcos González. Compay Segundo, Ibrahim Ferrer, Rubén González, Omara Portuondo, and Eliades Ochoa already carried decades of music when the project brought renewed international prominence. I want to return to the film and hear how piano, bass, percussion, and voice occupy different spaces in the arrangement, and get to know son and bolero better. <a href="https://www.criterion.com/films/28792-buena-vista-social-club">Criterion</a>.</p>
+
+<h2 id="sing-sing-thanksgiving-1974">Sing Sing Thanksgiving (1974)</h2>
+
+<p>The documentary records a 1972 Thanksgiving concert at Sing Sing prison, with B.B. King, Joan Baez, Mimi Fariña, and The Voices of East Harlem. What most interests me is seeing King play for that audience. There, the relationship between a guitar phrase, the voice, and listeners’ reactions says much about the communication he could establish playing blues. <a href="https://www.afi.com/news/afi-catalog-spotlight-sing-sing-thanksgiving/">American Film Institute</a>.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:B.B._King_in_2009.jpg">
+    <img src="https://www.gpupo.com/assets/images/referencias-wikipedia/bb-king-2009.jpg" alt="B.B. King plays a dark semi-hollow electric guitar during a 2009 performance." width="1000" height="666" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>B.B. King performing in 2009. This shows his relationship with the instrument, not the 1972 Sing Sing concert. Credit: Tom Beetz. <a href="https://commons.wikimedia.org/wiki/File:B.B._King_in_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. Optimized copy.</figcaption>
+</figure>
+
+<h2 id="he-touched-me-the-gospel-music-of-elvis-presley-1999">He Touched Me: The Gospel Music of Elvis Presley (1999)</h2>
+
+<p><em>He Touched Me: The Gospel Music of Elvis Presley</em> gathers testimony and recordings about a part of Elvis’s musical formation that remained throughout his career. Through my interest in gospel, I wanted to return to <em>His Hand in Mine</em>, <em>How Great Thou Art</em>, and <em>He Touched Me</em> and pay closer attention to quartets. I want to hear how other voices answer Elvis’s and what that repertoire helps me perceive about kinship with blues and soul. <a href="https://www.graceland.com/documentaries--specials-post-1977">Graceland</a>.</p>
+
+<h2 id="rubinstein-remembered-1987">Rubinstein Remembered (1987)</h2>
+
+<p>Made for Arthur Rubinstein’s centenary, the documentary combines historical recordings and the participation of his son John Rubinstein. With my recent keyboard studies, I began seeking references in classical piano too. Here I wanted to return to Chopin and hear how Rubinstein shapes a phrase, where he lets sound breathe, and how he changes intensity through a passage. <a href="https://www.peterrosenproductions.com/productions/rubinsteinremembered/">Peter Rosen Productions</a>.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Arthur_Rubinstein_1906.jpg">
+    <img src="https://www.gpupo.com/assets/images/referencias-wikipedia/rubinstein-1906.jpg" alt="Young Arthur Rubinstein in profile at the piano, hands on keys, in a 1906 photograph." width="1245" height="1100" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Arthur Rubinstein at the piano in 1906. Historical portrait, not a Rubinstein Remembered frame. Unidentified photographer; Library of Congress collection. <a href="https://commons.wikimedia.org/wiki/File:Arthur_Rubinstein_1906.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Arthur_Rubinstein_1906.jpg#Licensing">public domain</a>. Optimized copy.</figcaption>
+</figure>
+
+<h2 id="watch-the-sound-with-mark-ronson-2021">Watch the Sound with Mark Ronson (2021)</h2>
+
+<p>The six episodes move through Auto-Tune, sampling, reverb, synthesizers, drum machines, and distortion. I enjoyed hearing McCartney on tapes, Gary Numan and Nick Rhodes on synthesizers, and Roger Linn describing what musicians did with his machines. I left wanting to experiment more with my existing equipment and hear how those sounds enter recordings. <a href="https://tv.apple.com/br/show/watch-the-sound-with-mark-ronson/umc.cmc.56ka6i8ccv7tsatj6nd1uo808">Apple TV+</a>. <a href="https://www.gpupo.com/en/music/when-technology-also-makes-music/">When technology also makes music</a>. <a href="https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/">Distortion</a>.</p>
+
+<h2 id="from-screen-to-instrument">From screen to instrument</h2>
+
+<p>I have been using Obsidian to <a href="https://www.gpupo.com/posts/como-eu-lido-com-minhas-notas-pessoais-em-2026q3/">record sources and connect my notes</a>. An Elvis note can point to a gospel quartet. A Grateful Dead passage may take me to two concert recordings or a sound system’s history. Noting the question alongside the title helps me remember what I wanted to hear when returning to the record.</p>
+
+<p>In another collection, I used <a href="https://www.gpupo.com/posts/bases-obsidian-organizar-notas-agentes-ia/">Obsidian Bases</a> to filter software records. Here, what interests me most is following the path from a film note to what it made me want to hear.</p>
+
+<p>I also enjoy seeing a film just for its story. In 2026, some reappeared when I sat down to practice. I want to take that into 2027. After Rubinstein, for instance, I can return to a Chopin passage and hear only its phrasing. The following day, I can exchange piano for a Nirvana recording’s hi-hat. The instrument in my hands gains other references when I give those listens time.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Technology changes the creator</title>
+      <link>https://www.gpupo.com/en/music/technology-changes-the-creator/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/music/technology-changes-the-creator/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Music</category>
+      <description>A reflection on how instruments, interfaces, environments, and technologies change the perception, skills, and behavior of the person creating.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-06T00:00:00-03:00">2026-12-06</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/a-tecnologia-transforma-quem-cria/" hreflang="pt-BR">Portuguese original</a>.</p><p>Questlove spent years learning to play with a drum machine’s regularity. When he heard J Dilla’s beats, he found in the same family of machines a reference for playing differently. Displacements that might previously have sounded like errors deserved attention. Part of what changed was what a trained drummer could hear as a musical possibility. <a href="https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/">When the musician learns from the machine</a>.</p>
+
+<p>After the six episodes of <em>Watch the Sound with Mark Ronson</em>, I returned to that story to understand what connected the other cases. Roger Linn started from drummers’ sounds to create his machines. Questlove took the machine as a reference. Dilla showed what he could do with its regularity, and Questlove brought that discovery back to the drums. The tool changed what could be produced and what musicians began seeking when playing or listening.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/a-tecnologia-transforma-quem-cria-capa.webp" alt="A musician wearing headphones listens and adjusts a sampler. Waves, tapes, and circuits circulate between her and the surrounding instruments." width="1672" height="941" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial collage.</figcaption>
+</figure>
+
+<h2 id="what-stays-within-reach">What stays within reach</h2>
+
+<p>In the “Tomorrow Never Knows” sessions, the Beatles could hear the backing while bringing tape loops in and out through the mixer. The room gathered the means to turn a recorded fragment into part of the arrangement. That story helps me think about organizing my equipment. I can have the same instruments in two rooms and explore different combinations in each. If the bass is within reach and recording can start promptly, it is easier to test a phrase before it escapes. <a href="https://www.gpupo.com/en/music/the-studio-also-composes/">The studio also composes</a>.</p>
+
+<p>The interface changes what I do after switching an instrument on. A Moog-style keyboard offers intervals and chords I recognize. Facing Buchla’s touch surfaces and modules, I may begin by varying a pulse or hearing a frequency move. In software work, too, I see how a control’s position changes how often someone uses it. In the studio, that habit may appear in the recording. A filter I can move while playing can become part of the phrase. <a href="https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/">The interface is part of the instrument</a>.</p>
+
+<h2 id="when-i-begin-looking-for-another-sound">When I begin looking for another sound</h2>
+
+<p>In the sampling episode, DJ Premier hears the fragment alone to sense what it conveys. Deciding where to use it can wait. I want to learn from that pause. A sampler gives me a way to repeat a piano phrase. I still need to develop an ear for which phrase deserves another listen. I recognize that change in bass studies. A familiar recording can interest me again when I begin following a line I barely noticed before. <a href="https://www.gpupo.com/en/music/before-composing-learn-to-listen/">Before composing, learn to listen</a>.</p>
+
+<p>The unexpected can also change the idea of what deserves keeping. Distortion an engineer tried to avoid may give a voice or guitar the texture the music needs. Pitch correction too fast to sound discreet offered singers another timbre to explore. I like thinking about the instant between hearing that result and deciding whether to follow it. Someone who began testing an effect may discover the track’s direction. <a href="https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/">Distortion: when a fault becomes musical language</a>. <a href="https://www.gpupo.com/en/music/when-technology-also-makes-music/">When technology also makes music</a>.</p>
+
+<h2 id="what-comes-back-to-the-player">What comes back to the player</h2>
+
+<p>In <em>Long Strange Trip</em>, I found another way of thinking about this change in direction. In the Grateful Dead, a Phil Lesh note could open space for the guitar to follow another path. Playing alone with a delay or sequencer, the equipment’s response may suggest a phrase I had not imagined. In a band, another person listens and responds. With equipment, I am the one finding a musical relationship in the returning sound. <a href="https://www.gpupo.com/en/music/grateful-dead-improvisation-technology-creative-freedom/">Grateful Dead: improvisation, technology, and creative freedom</a>.</p>
+
+<p>I want to organize short sessions to attend to that return. I can record a phrase, turn part into a sample, and play over it. Another day, I can stay with one pedal and hear what it makes me change in my playing. In Obsidian, I want to save a recorded passage and settings alongside the question that remained. That lets me return to a discovery even when a session ends without a composition. <a href="https://www.gpupo.com/posts/como-eu-lido-com-minhas-notas-pessoais-em-2026q3/">How I handle my personal notes</a>.</p>
+
+<h2 id="a-question-i-bring-to-artificial-intelligence">A question I bring to artificial intelligence</h2>
+
+<p>In technology work, this story makes me look at what happens after an AI agent becomes part of a task. If it proposes several ways to solve a problem, I may practice comparing alternatives more. If it always handles the same stage for me, I may have fewer opportunities to practice it. These possibilities depend on how I organize the work and what I notice when evaluating the result.</p>
+
+<p>I use music as an analogy to ask that question. Questlove could measure his proximity to the machine’s pulse. Encountering Dilla made him hear a quality that the measure alone would hardly reveal. Using AI, I want to attend to that too. After time with the tool, what has become easier to perceive? And what have I stopped hearing?</p>
+
+<p>To take these questions into listening, I also assembled the <a href="https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/">Technology and musical creativity playlist</a>, with fifty tracks organized around the documentary’s six themes.</p>
+
+<nav class="music-series" aria-labelledby="technology-and-musical-creativity">
+  <h2 id="technology-and-musical-creativity">Technology and musical creativity</h2>
+  <ol class="music-series-list">
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-11-30T00:00:00-03:00">30/11/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/when-technology-also-makes-music/">When technology also makes music</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-01T00:00:00-03:00">01/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/distortion-when-a-fault-becomes-musical-language/">Distortion: when a fault becomes musical language</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-02T00:00:00-03:00">02/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/the-studio-also-composes/">The studio also composes</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-03T00:00:00-03:00">03/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/">When the musician learns from the machine</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-04T00:00:00-03:00">04/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/before-composing-learn-to-listen/">Before composing, learn to listen</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-05T00:00:00-03:00">05/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/">The interface is part of the instrument</a>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li aria-current="page">
+      <div class="music-series-entry">
+        <time datetime="2026-12-06T00:00:00-03:00">06/12/2026</time>
+        <span>
+          
+          <strong>Technology changes the creator</strong>
+          <span class="music-series-current">You are here</span>
+          
+        </span>
+      </div>
+    </li>
+    
+    <li>
+      <div class="music-series-entry">
+        <time datetime="2026-12-07T00:00:00-03:00">07/12/2026</time>
+        <span>
+          
+          <a href="https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/">Playlist — Technology and musical creativity</a>
+          
+        </span>
+      </div>
+    </li>
+    
+  </ol>
+  <div class="music-series-pagination">
+    
+    <p class="music-series-previous"><span>Previous</span><a href="https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/" rel="prev">The interface is part of the instrument</a></p>
+    
+    
+    <p class="music-series-next"><span>Next</span><a href="https://www.gpupo.com/en/music/technology-and-musical-creativity-playlist/" rel="next">Playlist — Technology and musical creativity</a></p>
+    
+  </div>
+</nav>
+
+]]></content:encoded>
+    </item>
+    
+  </channel>
+</rss>

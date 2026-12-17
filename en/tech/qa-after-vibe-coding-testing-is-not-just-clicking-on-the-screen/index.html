@@ -1,0 +1,2200 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>QA after vibe coding: testing is not just clicking on the screen | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="QA after vibe coding: testing is not just clicking on the screen" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="How to test negative paths, limits, stops, permissions, and critical flows — and when to bring a quality person into the process." />
+<meta property="og:description" content="How to test negative paths, limits, stops, permissions, and critical flows — and when to bring a quality person into the process." />
+<link rel="canonical" href="https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/" />
+<meta property="og:url" content="https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/vibe-coding-engenharia-inspecao.jpg" />
+<meta property="og:image:alt" content="Model of a concrete building being examined with a magnifying glass, caliper and level" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-27T16:20:12-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/vibe-coding-engenharia-inspecao.jpg" />
+<meta name="twitter:image:alt" content="Model of a concrete building being examined with a magnifying glass, caliper and level" />
+<meta property="twitter:title" content="QA after vibe coding: testing is not just clicking on the screen" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-08-27T16:20:12-03:00","datePublished":"2026-08-27T16:20:12-03:00","description":"How to test negative paths, limits, stops, permissions, and critical flows — and when to bring a quality person into the process.","headline":"QA after vibe coding: testing is not just clicking on the screen","image":{"alt":"Model of a concrete building being examined with a magnifying glass, caliper and level","url":"https://www.gpupo.com/assets/images/vibe-coding-engenharia-inspecao.jpg","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/"},"url":"https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — English" href="https://www.gpupo.com/feed-en.xml">
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Technology" href="https://www.gpupo.com/en/tech/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_en">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_en">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/#editorial-work",
+  "url": "https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/",
+  "name": "QA after vibe coding: testing is not just clicking on the screen",
+  "headline": "QA after vibe coding: testing is not just clicking on the screen",
+  "description": "How to test negative paths, limits, stops, permissions, and critical flows — and when to bring a quality person into the process.",
+  "inLanguage": "en",
+  "datePublished": "2026-08-27T16:20:12-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Technology",
+    "url": "https://www.gpupo.com/en/tech/"
+  },
+  "genre": "Technology",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_en"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=b6d20a0" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "I help companies turn technology and AI challenges into decisions, systems, and products that work in practice.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/en/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="English edition" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/en/" class="nav-list-link">Home</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/tech/" class="nav-list-link active" aria-current="location">Technology</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/music/" class="nav-list-link">Music</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/gear/" class="nav-list-link">Musical Gear</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/writing/" class="nav-list-link">Writing</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/en/archive/" class="nav-list-link">All publications</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/en/about/" class="nav-list-link">About</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-en.xml" class="nav-list-link">Subscribe via RSS</a></li>
+    </ul>
+  <ul class="nav-list nav-list--social" aria-label="Social links and subscriptions"><li class="nav-list-item external">
+          <a href="https://github.com/gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="noopener noreferrer"
+            
+          >
+            
+              
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+              <span class="sr-only">GitHub</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/in/gpupo/" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+              <span class="sr-only">LinkedIn</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://mastodon.social/@gpupo" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+              <span class="sr-only">Mastodon</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.threads.com/@g1mar" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+              <span class="sr-only">Threads</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://bsky.app/profile/g1mar.bsky.social" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+              <span class="sr-only">Bluesky</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.gpupo.com/feed-en.xml" class="nav-list-link external"
+            
+            
+          >
+            
+              
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+              <span class="sr-only">English RSS feed</span>
+            
+          </a>
+        </li><li class="nav-list-item external">
+          <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" class="nav-list-link external"
+            
+              target="_blank"
+            
+            
+              rel="nofollow noopener noreferrer"
+            
+          >
+            
+              
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+              <span class="sr-only">Subscribe my newsletter on LinkedIn</span>
+            
+          </a>
+        </li></ul>
+    
+    <ul class="nav-list" aria-label="Site language">
+      <li class="nav-list-item">
+        <a href="/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/" class="nav-list-link" hreflang="pt-BR">Read in Portuguese</a>
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_en" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/en/tech/">Technology</a> </p>
+<h1 itemprop="headline">
+  
+  
+    QA after vibe coding: testing is not just clicking on the screen
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-27T16:20:12-03:00" itemprop="datePublished">August 27, 2026</time>
+      · <span itemprop="author">Gilmar Pupo</span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/" lang="pt-BR" hreflang="pt-BR">Ler em português</a> · Translated on 2026-12-13</p>
+  
+    <p class="post-deck" itemprop="description">How to test negative paths, limits, stops, permissions, and critical flows — and when to bring a quality person into the process.</p>
+    <p class="post-meta">Translated with machine assistance. <a href="/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> In this article
+  
+  
+</h2>
+    
+    <ul><li><a href="#the-developer-knows-too-much">The developer knows too much</a></li><li><a href="#the-happy-path-deceives">The happy path deceives</a></li><li><a href="#some-categories-already-help-a-lot">Some categories already help a lot</a><ul><li><a href="#functional-test">Functional test</a></li><li><a href="#negative-test">Negative test</a></li><li><a href="#limit-test">Limit Test</a></li></ul></li><li><a href="#test-the-entire-flow">Test the entire flow</a></li><li><a href="#try-repeating-things">Try repeating things</a></li><li><a href="#test-interrupts">Test interrupts</a></li><li><a href="#dont-just-test-interface">Don’t just test interface</a></li><li><a href="#automated-tests-are-very-useful">Automated tests are very useful</a></li><li><a href="#but-quantity-of-tests-can-be-deceiving">But quantity of tests can be deceiving</a></li><li><a href="#test-what-really-matters-to-the-business">Test what really matters to the business</a></li><li><a href="#create-some-criteria-before-developing">Create some criteria before developing</a></li><li><a href="#use-production-carefully">Use production carefully</a></li><li><a href="#bugs-need-to-be-reproducible">Bugs need to be reproducible</a></li><li><a href="#ai-is-great-for-generating-cases-you-forgot-about">AI is great for generating cases you forgot about</a></li><li><a href="#there-is-also-quality-that-does-not-appear-on-any-button">There is also quality that does not appear on any button</a></li><li><a href="#so-set-up-a-little-routine">So set up a little routine</a></li><li><a href="#and-now-comes-the-same-caveat-as-in-the-other-texts">And now comes the same caveat as in the other texts</a></li><li><a href="#the-more-serious-the-product-the-more-important-this-independence">The more serious the product, the more important this independence</a></li><li><a href="#qa-is-not-the-person-who-finds-bugs-at-the-end">QA is not the person who finds bugs at the end</a></li><li><a href="#maybe-qa-is-the-one-asking-what-if">Maybe QA is the one asking “what if?”</a></li><li><a href="#ai-can-build-and-test">AI can build and test</a></li><li><a href="#returning-to-our-building">Returning to our building</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body post-body--editorial-code" itemprop="articleBody">
+    <p>In previous texts in this sequence, I talked about <a href="/en/tech/vibe-coding-does-not-eliminate-engineering/">engineering</a>, <a href="/en/tech/vibe-coding-minimum-security-before-treating-a-prototype-as-a-product/">security</a> and <a href="/en/tech/after-deployment-enough-devops-to-keep-an-app-running/">DevOps</a> for small software that were born from vibe coding.</p>
+
+<p>An important piece is missing.</p>
+
+<p><strong>Quality.</strong></p>
+
+<p>Or, more specifically, QA.</p>
+
+<p>It is common to see someone finish a feature, open the application, click on some buttons and conclude:</p>
+
+<blockquote>
+  <p>tested. It’s working.</p>
+</blockquote>
+
+<p>I do this too.</p>
+
+<p>The problem is confusing this type of verification with a quality process.</p>
+
+<p>Clicking on the path you just built and confirming that it works is helpful.</p>
+
+<p>But it’s probably the most favorable test possible.</p>
+
+<p>You know the system.</p>
+
+<p>You know what you expect to find.</p>
+
+<p>Know the correct order of actions.</p>
+
+<p>Enter reasonable data.</p>
+
+<p>Don’t deliberately try to mess up.</p>
+
+<p>And, above all, he is emotionally interested in seeing it work.</p>
+
+<p>This is almost the opposite of a good test.</p>
+
+<figure>
+  <img src="/assets/images/vibe-coding-engenharia-inspecao.jpg" alt="Model of a concrete building being examined with a magnifying glass, caliper and level." width="1536" height="1024" loading="lazy" decoding="async" />
+  <figcaption>Clicking the happy path shows a part of the system; quality looks for limits, intermediate states and failures that the interface does not reveal.</figcaption>
+</figure>
+<h2 id="the-developer-knows-too-much">
+  
+  
+    <a href="#the-developer-knows-too-much" class="anchor-heading" aria-labelledby="the-developer-knows-too-much"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The developer knows too much
+  
+  
+</h2>
+    
+
+<p>There is a curious difference between using software and testing it.</p>
+
+<p>Whoever developed it thinks:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>preencha nome
+preencha e-mail
+clique em salvar
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The user thinks:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>e se eu deixar isso vazio?
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Or:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>posso colar 30 mil caracteres aqui?
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Or:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>cliquei duas vezes.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Or simply close the flap in the middle of the operation.</p>
+
+<p>And some people have an almost supernatural talent for doing exactly what you would never imagine anyone else doing.</p>
+
+<p>Professional QA learns precisely to explore this space.</p>
+
+<p>Don’t just check:</p>
+
+<blockquote>
+  <p>does it work?</p>
+</blockquote>
+
+<p>But ask:</p>
+
+<blockquote>
+  <p>how many ways could this not work?</p>
+</blockquote>
+<h2 id="the-happy-path-deceives">
+  
+  
+    <a href="#the-happy-path-deceives" class="anchor-heading" aria-labelledby="the-happy-path-deceives"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The happy path deceives
+  
+  
+</h2>
+    
+
+<p>Imagine a simple registration screen.</p>
+
+<p>You type:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>Nome: João Silva
+E-mail: joao@example.com
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Click save.</p>
+
+<p>The message appears:</p>
+
+<blockquote>
+  <p>Registration completed successfully.</p>
+</blockquote>
+
+<p>Excellent.</p>
+
+<p>Now try:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>Nome:
+E-mail:
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>After:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>Nome: João
+E-mail: joao
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Then an email already registered.</p>
+
+<p>Then spaces at the beginning and end.</p>
+
+<p>Then special characters.</p>
+
+<p>Then a huge name.</p>
+
+<p>Then two quick clicks on save.</p>
+
+<p>Then lose connection during operation.</p>
+
+<p>Then update the page exactly when the request is happening.</p>
+
+<p>Then open two tabs and edit the same record in both.</p>
+
+<p>Is the system still correct?</p>
+
+<p>Testing is also about looking for the edges.</p>
+<h2 id="some-categories-already-help-a-lot">
+  
+  
+    <a href="#some-categories-already-help-a-lot" class="anchor-heading" aria-labelledby="some-categories-already-help-a-lot"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Some categories already help a lot
+  
+  
+</h2>
+    
+
+<p>Those just starting out don’t need to memorize a huge taxonomy of tests.</p>
+
+<p>But some ideas quickly change the way we look at software.</p>
+<h3 id="functional-test">
+  
+  
+    <a href="#functional-test" class="anchor-heading" aria-labelledby="functional-test"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Functional test
+  
+  
+</h3>
+    
+
+<p>Does the feature do what it is supposed to do?</p>
+
+<p>If I register a customer, does he appear on the list?</p>
+
+<p>If I edit, is the change saved?</p>
+
+<p>If I delete it, is the behavior as expected?</p>
+
+<p>It is the most intuitive level.</p>
+
+<p>But it shouldn’t be the only one.</p>
+<h3 id="negative-test">
+  
+  
+    <a href="#negative-test" class="anchor-heading" aria-labelledby="negative-test"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Negative test
+  
+  
+</h3>
+    
+
+<p>What happens when I do something wrong?</p>
+
+<p>Incorrect password.</p>
+
+<p>Empty required field.</p>
+
+<p>Invalid file.</p>
+
+<p>Nonexistent ID.</p>
+
+<p>Negative quantity.</p>
+
+<p>Impossible date.</p>
+
+<p>Access without permission.</p>
+
+<p>Real software spends an enormous amount of time dealing with situations that were not in the ideal script.</p>
+<h3 id="limit-test">
+  
+  
+    <a href="#limit-test" class="anchor-heading" aria-labelledby="limit-test"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Limit Test
+  
+  
+</h3>
+    
+
+<p>Every system has limits.</p>
+
+<p>Maybe you just haven’t found yours yet.</p>
+
+<p>If the field accepts 100 characters, test:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>99
+100
+101
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>If the upload accepts 10 MB:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>9,9 MB
+10 MB
+10,1 MB
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>If a rule allows a maximum of ten items, test nine, ten, and eleven.</p>
+
+<p>Problems love to live on borders.</p>
+
+<p>For web security testing, the <a href="https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/">OWASP Web Security Testing Guide</a> organizes areas such as authentication, authorization, sessions, input validation, error handling, business logic, and APIs. The list is useful for expanding questions; the product context continues to decide which risks matter.</p>
+<h2 id="test-the-entire-flow">
+  
+  
+    <a href="#test-the-entire-flow" class="anchor-heading" aria-labelledby="test-the-entire-flow"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Test the entire flow
+  
+  
+</h2>
+    
+
+<p>Another common mistake is testing isolated components and assuming that the entire process will work.</p>
+
+<p>Imagine:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+</pre></td><td class="rouge-code"><pre>cadastro
+   ↓
+pagamento
+   ↓
+confirmação
+   ↓
+e-mail
+   ↓
+ativação
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Each part can function individually.</p>
+
+<p>Still, the flow can break.</p>
+
+<p>Payment may be approved and activation fails.</p>
+
+<p>Activation may work and the email may not be sent.</p>
+
+<p>The user can refresh the page during payment.</p>
+
+<p>The webhook can arrive twice.</p>
+
+<p>An external integration may respond slowly.</p>
+
+<p>That’s why some of the most valuable tests are end-to-end tests.</p>
+
+<p>The famous <strong>end-to-end</strong>.</p>
+
+<p>Not because everything needs to become automated E2E.</p>
+
+<p>But because someone needs to check that the real journey is still working.</p>
+<h2 id="try-repeating-things">
+  
+  
+    <a href="#try-repeating-things" class="anchor-heading" aria-labelledby="try-repeating-things"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Try repeating things
+  
+  
+</h2>
+    
+
+<p>Distributed software produces interesting situations.</p>
+
+<p>One button appears to be unresponsive.</p>
+
+<p>The user clicks again.</p>
+
+<p>The browser repeats a request.</p>
+
+<p>A queue delivers a message twice.</p>
+
+<p>A provider sends a webhook again.</p>
+
+<p>So it’s worth asking:</p>
+
+<blockquote>
+  <p>can this operation happen twice?</p>
+</blockquote>
+
+<p>Imagine a charge.</p>
+
+<p>An order creation.</p>
+
+<p>An email send.</p>
+
+<p>A transfer.</p>
+
+<p>Creating two records because someone clicked twice might just be inconvenient.</p>
+
+<p>Charging twice is a slightly more serious problem.</p>
+
+<p>This is an example of how QA starts to touch engineering.</p>
+
+<p>The test reveals a behavior.</p>
+
+<p>But perhaps the solution needs to be in the system design.</p>
+<h2 id="test-interrupts">
+  
+  
+    <a href="#test-interrupts" class="anchor-heading" aria-labelledby="test-interrupts"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Test interrupts
+  
+  
+</h2>
+    
+
+<p>Applications are often developed as if each operation started and ended perfectly.</p>
+
+<p>In practice, things stop in the middle.</p>
+
+<p>Try to imagine:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>começou
+   ↓
+alguma coisa aconteceu
+   ↓
+falhou
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Was the system consistent?</p>
+
+<p>Can the user try again?</p>
+
+<p>Is there enough information to know what happened?</p>
+
+<p>If half of an operation has been executed, can the other half continue later?</p>
+
+<p>These situations are especially important when there is integration with:</p>
+
+<ul>
+  <li>payments;</li>
+  <li>email;</li>
+  <li>storage;</li>
+  <li>External APIs;</li>
+  <li>asynchronous processing;</li>
+  <li>queues;</li>
+  <li>artificial intelligence.</li>
+</ul>
+<h2 id="dont-just-test-interface">
+  
+  
+    <a href="#dont-just-test-interface" class="anchor-heading" aria-labelledby="dont-just-test-interface"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Don’t just test interface
+  
+  
+</h2>
+    
+
+<p>A beautiful application can hide terrible behavior.</p>
+
+<p>Click on the interface, of course.</p>
+
+<p>But it’s also worth looking at:</p>
+
+<ul>
+  <li>API;</li>
+  <li>bank;</li>
+  <li>logs;</li>
+  <li>jobs;</li>
+  <li>integrations;</li>
+  <li>permissions;</li>
+  <li>intermediate states.</li>
+</ul>
+
+<p>Sometimes the screen says:</p>
+
+<blockquote>
+  <p>operation completed.</p>
+</blockquote>
+
+<p>While the server wrote three errors to the log and left half of the data inconsistent.</p>
+
+<p>The visual experience is part of the quality.</p>
+
+<p>It’s not all quality.</p>
+<h2 id="automated-tests-are-very-useful">
+  
+  
+    <a href="#automated-tests-are-very-useful" class="anchor-heading" aria-labelledby="automated-tests-are-very-useful"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Automated tests are very useful
+  
+  
+</h2>
+    
+
+<p>This is a point where AI can help a lot.</p>
+
+<p>You can ask the agent:</p>
+
+<blockquote>
+  <p>write unit tests for this rule.</p>
+</blockquote>
+
+<p>After:</p>
+
+<blockquote>
+  <p>write tests for error cases.</p>
+</blockquote>
+
+<p>After:</p>
+
+<blockquote>
+  <p>find edge cases we haven’t tested yet.</p>
+</blockquote>
+
+<p>After:</p>
+
+<blockquote>
+  <p>create integration tests for this API.</p>
+</blockquote>
+
+<p>This allows you to quickly build a good regression base.</p>
+
+<p>The important word here is <strong>regression</strong>.</p>
+
+<p>You fixed a bug today.</p>
+
+<p>Three months later someone changes another part of the system and that bug returns.</p>
+
+<p>An automated test can prevent this from going unnoticed.</p>
+
+<p>So an interesting fix should generally end with:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre>bug encontrado
+      ↓
+teste que reproduz o bug
+      ↓
+correção
+      ↓
+teste continua existindo
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>The bug becomes executable knowledge.</p>
+<h2 id="but-quantity-of-tests-can-be-deceiving">
+  
+  
+    <a href="#but-quantity-of-tests-can-be-deceiving" class="anchor-heading" aria-labelledby="but-quantity-of-tests-can-be-deceiving"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> But quantity of tests can be deceiving
+  
+  
+</h2>
+    
+
+<p>There is another number that usually gives comfort:</p>
+
+<blockquote>
+  <p>we have 95% coverage.</p>
+</blockquote>
+
+<p>Excellent.</p>
+
+<p>But coverage mainly answers:</p>
+
+<blockquote>
+  <p>was this code executed during testing?</p>
+</blockquote>
+
+<p>She doesn’t necessarily answer:</p>
+
+<blockquote>
+  <p>has this behavior been tested correctly?</p>
+</blockquote>
+
+<p>You can run an entire function and never check if the result makes sense.</p>
+
+<p>You can test several components in isolation and fail to test the critical flow.</p>
+
+<p>You can have hundreds of tests and not realize that a user can lose their work.</p>
+
+<p>Metrics help.</p>
+
+<p>It does not replace thought.</p>
+<h2 id="test-what-really-matters-to-the-business">
+  
+  
+    <a href="#test-what-really-matters-to-the-business" class="anchor-heading" aria-labelledby="test-what-really-matters-to-the-business"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Test what really matters to the business
+  
+  
+</h2>
+    
+
+<p>Imagine a SaaS with fifty screens.</p>
+
+<p>Maybe just five streams are absolutely critical.</p>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>usuário cria conta
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>cliente compra
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>pagamento é reconhecido
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>produto é entregue
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>cliente consegue acessar novamente depois
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>These paths deserve different attention than that intended for a little-used configuration.</p>
+
+<p>A useful question is:</p>
+
+<blockquote>
+  <p>which failures would make me immediately interrupt a deployment?</p>
+</blockquote>
+
+<p>This starts to create priority.</p>
+
+<p>Because quality is also risk management.</p>
+<h2 id="create-some-criteria-before-developing">
+  
+  
+    <a href="#create-some-criteria-before-developing" class="anchor-heading" aria-labelledby="create-some-criteria-before-developing"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Create some criteria before developing
+  
+  
+</h2>
+    
+
+<p>There is a simple habit that helps a lot, even when we are working with agents.</p>
+
+<p>Before ordering:</p>
+
+<blockquote>
+  <p>implement this feature.</p>
+</blockquote>
+
+<p>write some examples of expected behavior.</p>
+
+<p>Something like:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>Dado que tenho uma conta ativa
+Quando altero meu nome
+Então o novo nome deve aparecer no perfil
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>And also:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>Dado que não estou autenticado
+Quando tento alterar um perfil
+Então a operação deve ser rejeitada
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>You just made part of the expectation explicit.</p>
+
+<p>You can call this the acceptance criteria.</p>
+
+<p>You can use BDD.</p>
+
+<p>You can put it on the ticket.</p>
+
+<p>You can simply write to the PRD.</p>
+
+<p>The name matters less than the principle:</p>
+
+<p><strong>define what “done” means before figuring it out after deploy.</strong></p>
+<h2 id="use-production-carefully">
+  
+  
+    <a href="#use-production-carefully" class="anchor-heading" aria-labelledby="use-production-carefully"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Use production carefully
+  
+  
+</h2>
+    
+
+<p>There is a recurring phrase:</p>
+
+<blockquote>
+  <p>production is the true test environment.</p>
+</blockquote>
+
+<p>There is a kernel of truth.</p>
+
+<p>No environment perfectly simulates real users, real volume, weird browsers, bad networks, and unpredictable combinations.</p>
+
+<p>But that doesn’t mean using customers as QA staff.</p>
+
+<p>Production must generate learning.</p>
+
+<p>Logs.</p>
+
+<p>Metrics.</p>
+
+<p>Errors.</p>
+
+<p>Feedback.</p>
+
+<p>But the more critical the system, the more problems should be found before getting there.</p>
+<h2 id="bugs-need-to-be-reproducible">
+  
+  
+    <a href="#bugs-need-to-be-reproducible" class="anchor-heading" aria-labelledby="bugs-need-to-be-reproducible"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Bugs need to be reproducible
+  
+  
+</h2>
+    
+
+<p>When someone says:</p>
+
+<blockquote>
+  <p>not working.</p>
+</blockquote>
+
+<p>The investigation begins.</p>
+
+<p>What were you doing?</p>
+
+<p>Which user?</p>
+
+<p>What time?</p>
+
+<p>Which browser?</p>
+
+<p>Which device?</p>
+
+<p>What data?</p>
+
+<p>What message appeared?</p>
+
+<p>Does it always happen?</p>
+
+<p>This sounds like bureaucracy until you try to fix a problem you can’t reproduce.</p>
+
+<p>A good bug description can be extremely simple:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>Contexto
+Passos
+Resultado esperado
+Resultado encontrado
+Evidência
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="rouge-code"><pre>1. Entre como usuário comum.
+2. Abra Pedidos.
+3. Edite o pedido 123.
+4. Clique duas vezes em Salvar.
+
+Esperado:
+um pedido atualizado.
+
+Encontrado:
+dois registros de cobrança foram criados.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Now we have something that can be investigated.</p>
+<h2 id="ai-is-great-for-generating-cases-you-forgot-about">
+  
+  
+    <a href="#ai-is-great-for-generating-cases-you-forgot-about" class="anchor-heading" aria-labelledby="ai-is-great-for-generating-cases-you-forgot-about"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> AI is great for generating cases you forgot about
+  
+  
+</h2>
+    
+
+<p>Here again there is an interesting opportunity.</p>
+
+<p>You can hand over a feature to another agent and say:</p>
+
+<blockquote>
+  <p>don’t implement anything. Act as QA and try to find ways to break this functionality.</p>
+</blockquote>
+
+<p>Or:</p>
+
+<blockquote>
+  <p>list edge cases.</p>
+</blockquote>
+
+<p>Or:</p>
+
+<blockquote>
+  <p>create a matrix combining states, permissions and invalid entries.</p>
+</blockquote>
+
+<p>Or:</p>
+
+<blockquote>
+  <p>criticize my acceptance criteria.</p>
+</blockquote>
+
+<p>I particularly like separating the roles.</p>
+
+<p>The agent that implemented it tries to make it work.</p>
+
+<p>Another agent tries to prove that it doesn’t work.</p>
+
+<p>This doesn’t guarantee real independence, but it creates a much more interesting dynamic than simply asking:</p>
+
+<blockquote>
+  <p>Is my code good?</p>
+</blockquote>
+<h2 id="there-is-also-quality-that-does-not-appear-on-any-button">
+  
+  
+    <a href="#there-is-also-quality-that-does-not-appear-on-any-button" class="anchor-heading" aria-labelledby="there-is-also-quality-that-does-not-appear-on-any-button"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> There is also quality that does not appear on any button
+  
+  
+</h2>
+    
+
+<p>Performance is quality.</p>
+
+<p>Accessibility is quality.</p>
+
+<p>Compatibility is quality.</p>
+
+<p>Usability is quality.</p>
+
+<p>Resilience is quality.</p>
+
+<p>Imagine an operation that works perfectly, but takes 45 seconds without giving any feedback.</p>
+
+<p>Technically it worked.</p>
+
+<p>For the user, perhaps it is broken.</p>
+
+<p>Or an interface that works on your notebook, but not on a small cell phone.</p>
+
+<p>Or a form that is impossible to navigate with a keyboard.</p>
+
+<p>In this case, “keyboard works” is not just a preference: <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a> defines verifiable criteria for keyboard interface operation and absence of focus traps.</p>
+
+<p>Or an application whose memory consumption increases until it drops after a few hours.</p>
+
+<p>Quality is a much greater property than the absence of visible bugs.</p>
+<h2 id="so-set-up-a-little-routine">
+  
+  
+    <a href="#so-set-up-a-little-routine" class="anchor-heading" aria-labelledby="so-set-up-a-little-routine"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> So set up a little routine
+  
+  
+</h2>
+    
+
+<p>For a small piece of software, I would start with something simple.</p>
+
+<p>Before releasing a change:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+</pre></td><td class="rouge-code"><pre>requisitos entendidos?
+        ↓
+casos principais testados?
+        ↓
+casos de erro testados?
+        ↓
+permissões verificadas?
+        ↓
+testes automatizados passam?
+        ↓
+fluxo crítico funciona?
+        ↓
+rollback possível?
+        ↓
+deploy
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>After deployment:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre>smoke test
+    ↓
+logs
+    ↓
+métricas
+    ↓
+feedback
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>A <strong>smoke test</strong> can be almost ridiculously small.</p>
+
+<p>To enter.</p>
+
+<p>Open the main screen.</p>
+
+<p>Create something.</p>
+
+<p>Confirm that the essential flow is still alive.</p>
+
+<p>It’s better to have five important checks performed every time than a checklist with eighty items that no one uses.</p>
+<h2 id="and-now-comes-the-same-caveat-as-in-the-other-texts">
+  
+  
+    <a href="#and-now-comes-the-same-caveat-as-in-the-other-texts" class="anchor-heading" aria-labelledby="and-now-comes-the-same-caveat-as-in-the-other-texts"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> And now comes the same caveat as in the other texts
+  
+  
+</h2>
+    
+
+<p>All of this is guidance for getting started.</p>
+
+<p>It is not professional training in QA.</p>
+
+<p>There is a huge difference between knowing that threshold tests exist and being an experienced quality person.</p>
+
+<p>A good QA professional develops a different way of looking at the product.</p>
+
+<p>He questions assumptions.</p>
+
+<p>Find unlikely combinations.</p>
+
+<p>Understands risk.</p>
+
+<p>Investigate behavior.</p>
+
+<p>Explore states.</p>
+
+<p>Think about the user.</p>
+
+<p>Think about the business.</p>
+
+<p>Think about regression.</p>
+
+<p>Think about what no one wrote in the specification.</p>
+
+<p>And perhaps especially:</p>
+
+<p><strong>asks questions that whoever built the system didn’t think to ask.</strong></p>
+<h2 id="the-more-serious-the-product-the-more-important-this-independence">
+  
+  
+    <a href="#the-more-serious-the-product-the-more-important-this-independence" class="anchor-heading" aria-labelledby="the-more-serious-the-product-the-more-important-this-independence"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The more serious the product, the more important this independence
+  
+  
+</h2>
+    
+
+<p>If we’re talking about a small personal utility, it’s okay to test it yourself.</p>
+
+<p>If we are talking about a disposable prototype, too.</p>
+
+<p>But as they enter:</p>
+
+<ul>
+  <li>customers;</li>
+  <li>money;</li>
+  <li>important data;</li>
+  <li>contracts;</li>
+  <li>critical integrations;</li>
+  <li>different user profiles;</li>
+  <li>complex business rules;</li>
+  <li>regulatory requirements;</li>
+  <li>financial impact;</li>
+  <li>reputation;</li>
+</ul>
+
+<p>I would look for someone who works professionally with quality.</p>
+
+<p>This doesn’t mean hiring a team of twenty QAs for a small SaaS.</p>
+
+<p>It could be a review.</p>
+
+<p>A testing strategy.</p>
+
+<p>Some exploratory sessions.</p>
+
+<p>An analysis of critical flows.</p>
+
+<p>Help with setting up automation.</p>
+
+<p>The important thing is to introduce <strong>independent and experienced eyes</strong>.</p>
+
+<p>Because there is a category of problems that you don’t find by simply asking the application if it does what you asked it to do.</p>
+<h2 id="qa-is-not-the-person-who-finds-bugs-at-the-end">
+  
+  
+    <a href="#qa-is-not-the-person-who-finds-bugs-at-the-end" class="anchor-heading" aria-labelledby="qa-is-not-the-person-who-finds-bugs-at-the-end"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> QA is not the person who finds bugs at the end
+  
+  
+</h2>
+    
+
+<p>This image also needs to change.</p>
+
+<p>If QA only comes in after everything has been developed to click on the screens, we are wasting much of the value of this discipline.</p>
+
+<p>Quality starts first.</p>
+
+<p>In the ill-defined question.</p>
+
+<p>In the ambiguous rule.</p>
+
+<p>In behavior that no one decided.</p>
+
+<p>In flow impossible to test.</p>
+
+<p>On external dependency without failure strategy.</p>
+
+<p>In the requirement it says:</p>
+
+<blockquote>
+  <p>it must be fast.</p>
+</blockquote>
+
+<p>How fast is it?</p>
+
+<blockquote>
+  <p>must support many users.</p>
+</blockquote>
+
+<p>How many?</p>
+
+<blockquote>
+  <p>users cannot see other users’ data.</p>
+</blockquote>
+
+<p>On which endpoints does this need to be guaranteed?</p>
+
+<p>Good quality work turns vague phrases into verifiable conditions.</p>
+
+<p>This improves the software before the code even exists.</p>
+<h2 id="maybe-qa-is-the-one-asking-what-if">
+  
+  
+    <a href="#maybe-qa-is-the-one-asking-what-if" class="anchor-heading" aria-labelledby="maybe-qa-is-the-one-asking-what-if"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Maybe QA is the one asking “what if?”
+  
+  
+</h2>
+    
+
+<p>The developer asks:</p>
+
+<blockquote>
+  <p>how do I make this work?</p>
+</blockquote>
+
+<p>The product asks:</p>
+
+<blockquote>
+  <p>this solves the problem right?</p>
+</blockquote>
+
+<p>Security question:</p>
+
+<blockquote>
+  <p>how can this be abused?</p>
+</blockquote>
+
+<p>DevOps asks:</p>
+
+<blockquote>
+  <p>how do I keep this working?</p>
+</blockquote>
+
+<p>QA often asks:</p>
+
+<blockquote>
+  <p>what if?</p>
+</blockquote>
+
+<p>What if the user clicks twice?</p>
+
+<p>What if the API is slow?</p>
+
+<p>What if this field is empty?</p>
+
+<p>What if there are two users editing?</p>
+
+<p>What if the browser goes back a page?</p>
+
+<p>What if the payment is approved but the webhook is delayed?</p>
+
+<p>What if this data has a format that no one imagined?</p>
+
+<p>These “what ifs” seem small.</p>
+
+<p>Until one of them happens in production.</p>
+<h2 id="ai-can-build-and-test">
+  
+  
+    <a href="#ai-can-build-and-test" class="anchor-heading" aria-labelledby="ai-can-build-and-test"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> AI can build and test
+  
+  
+</h2>
+    
+
+<p>This greatly changes our ability to produce software.</p>
+
+<p>We can ask agents:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>implemente
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>then:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>gere testes
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>then:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>critique os testes
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>then:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>tente quebrar o sistema
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>then:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>automatize os cenários encontrados
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>This is excellent.</p>
+
+<p>We will likely see small teams achieving levels of coverage and automation that previously required much more effort.</p>
+
+<p>But again the same distinction appears in this series:</p>
+
+<p><strong>tool does not replace professional responsibility.</strong></p>
+
+<p>The agent can produce tests.</p>
+
+<p>Someone still needs to decide whether we are testing the right things.</p>
+<h2 id="returning-to-our-building">
+  
+  
+    <a href="#returning-to-our-building" class="anchor-heading" aria-labelledby="returning-to-our-building"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Returning to our building
+  
+  
+</h2>
+    
+
+<p>In the first text in this series, I talked about that silo structure that gave way a few centimeters and remained perfectly within the expected margin.</p>
+
+<p>Now imagine that, after building the structure, someone needs to check that everything corresponds to what was specified.</p>
+
+<p>Dimensions.</p>
+
+<p>Materials.</p>
+
+<p>Behavior.</p>
+
+<p>Tolerances.</p>
+
+<p>Expected situations.</p>
+
+<p>Don’t just look at the building and say:</p>
+
+<blockquote>
+  <p>seems firm.</p>
+</blockquote>
+
+<p>Nor is it enough to shake a wall and conclude:</p>
+
+<blockquote>
+  <p>tested.</p>
+</blockquote>
+
+<p>Software is no different.</p>
+
+<p>When your application is small, you can learn a lot by doing your own testing.</p>
+
+<p>Must do.</p>
+
+<p>Can use AI.</p>
+
+<p>Must use.</p>
+
+<p>You can automate a lot of things.</p>
+
+<p>It must automate.</p>
+
+<p>But when that software starts to support something important, look for a quality professional.</p>
+
+<p>Because there is a huge difference between:</p>
+
+<p><strong>“I used it and found no problems”</strong></p>
+
+<p>and</p>
+
+<p><strong>“we have reasonable evidence that this behaves as it should.”</strong></p>
+
+<p>Between these two phrases there is QA.</p>
+
+<p>And just like security, DevOps, and architecture, QA didn’t disappear because it became easier to write code.</p>
+
+<p>Perhaps it has become even more important.</p>
+
+<p>After all, now we can produce much more software.</p>
+
+<p>We also need to get better at figuring out when he’s wrong.</p>
+
+<p>Read the series from the beginning: <a href="/en/tech/vibe-coding-does-not-eliminate-engineering/">Vibe coding does not eliminate engineering</a>.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Article tags">Tags: Vibe coding, QA, Quality, Software Testing, Software Engineering, Artificial intelligence</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Related articles
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/the-liquidity-of-information-in-the-era-of-artificial-intelligence/">The liquidity of information in the era of artificial intelligence</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/">Making software just got easier. Maintaining software remains difficult.</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/when-the-scam-starts-with-an-invitation-to-the-board/">When the scam starts with an invitation to the board</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/the-context-window-and-the-surface-of-a-desk/">The context window and the surface of a desk</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/en/tech/">More in Technology</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+
+<nav aria-label="Footer"><p class="text-small">
+  <a href="/en/">Home</a> ·
+  <a href="/en/about/">About</a> ·
+  <a href="/en/archive/">All publications</a> ·
+  <a href="/feed-en.xml">Subscribe to all English articles via RSS</a>
+</p></nav>
+<p class="text-small">
+  <a href="https://github.com/gpupo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/gpupo/">LinkedIn</a> ·
+  <a href="/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/" hreflang="pt-BR">Read in Portuguese</a>
+</p>
+<p class="editorial-transparency">
+  This site is my editorial archive. I write, review, and take responsibility for what I publish. I use Obsidian, Jekyll, software libraries, and AI tools where they help with research, organization, editing, and automation.
+</p>
+<p class="text-small mb-0">
+  Site information in Portuguese ·
+  <a href="/contact/" hreflang="pt-BR">Contact</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Image index</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/" rel="canonical">https://www.gpupo.com/en/tech/qa-after-vibe-coding-testing-is-not-just-clicking-on-the-screen/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Back to top</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+
