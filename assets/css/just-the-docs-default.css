@@ -7961,22 +7961,36 @@ blockquote.warning-title > p:last-child {
   width: 1.1rem;
 }
 
-.site-nav .nav-list--social {
+.main-content .footer-social {
   display: grid;
-  gap: 0.25rem;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding: 0.5rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.25rem 0.75rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
 }
-.site-nav .nav-list--social .nav-list-item {
-  min-width: 0;
+.main-content .footer-social > li {
+  margin: 0;
 }
-.site-nav .nav-list--social .nav-list-item .nav-list-link {
-  align-items: center;
+.main-content .footer-social > li::before {
+  content: none;
+}
+.main-content .footer-social a {
   display: flex;
-  justify-content: center;
-  line-height: 1;
+  align-items: center;
+  gap: 0.5rem;
   min-height: 2.5rem;
-  padding: 0.5rem;
+  color: #315b7d;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.main-content .footer-social a:hover {
+  text-decoration: underline;
+}
+.main-content .footer-social a:focus-visible {
+  outline: 2px solid #315b7d;
+  outline-offset: 2px;
 }
 
 img.rounded {
