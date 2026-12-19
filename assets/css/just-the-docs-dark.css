@@ -8087,7 +8087,7 @@ img.rounded {
   margin-bottom: 3rem;
   padding: clamp(1.5rem, 4vw, 3rem);
 }
-.home-hero h1 {
+.home-hero h1, .home-hero h2 {
   color: #152b3a;
   font-size: clamp(2.4rem, 7vw, 4.5rem) !important;
   line-height: 1;
@@ -8283,7 +8283,8 @@ img.rounded {
   display: block;
 }
 
-.home-secondary-editorials {
+.home-secondary-editorials,
+.home-secondary-editorials + .home-hero {
   margin-top: 3rem;
 }
 

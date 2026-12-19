@@ -17,15 +17,21 @@ especialmente por engenharia de software, inteligência artificial, produtos
 digitais, produtividade de times e pelas mudanças que a tecnologia produz nas
 organizações e na sociedade.
 
-## BP Strat
+## BP STRAT
 
-Sou fundador da [BP Strat](https://www.bpstrat.com.br/). Na empresa, trabalho
-com diagnóstico e governança técnica para organizações que dependem de
-software. A atuação envolve arquitetura, segurança, qualidade, operação e
-produtividade, além da adoção estratégica de inteligência artificial e do
-alinhamento entre decisões técnicas e objetivos de negócio.
+Sou fundador da [BP STRAT](https://www.bpstrat.com.br/). Na empresa, atuo
+como conselheiro em decisões de fabricação e publicação de software e de
+uso de agentes de IA — arquitetura, segurança, qualidade, operação,
+produtividade e governança técnica para organizações que dependem de
+software, incluindo pequenas e médias empresas.
+
+Você não vai encontrar nomes ou depoimentos de clientes nem aqui nem lá:
+advisory trata de decisões que a empresa ainda não anunciou, e o sigilo faz
+parte do serviço. A prova do trabalho é pública por outro caminho — os
+textos deste site e o especial
+[A empresa agêntica em 2027](https://www.bpstrat.com.br/docs/empresa-agentica-2027/).
 
 Este website reúne meus posts, notas e registros de leitura. O site da
-BP Strat apresenta o trabalho de consultoria, serviços e materiais da empresa.
+BP STRAT apresenta a consultoria, os serviços e os materiais da empresa.
 
 [Conheça minha trajetória profissional completa](/trajetoria/)
