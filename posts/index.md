@@ -60,6 +60,74 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-21T00:00:00-03:00">
+              21/12/2026
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#agentes-de-ia">Agentes de IA</a>
+              
+              <a class="article-tag" href="/posts/tags/#segurança">Segurança</a>
+              
+              <a class="article-tag" href="/posts/tags/#cadeia-de-suprimentos-de-software">Cadeia de suprimentos de software</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/">Quando o agente de IA instala o próprio atacante</a></h4>
+          
+          <p class="post-archive-summary">Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-21T00:00:00-03:00">
+              21/12/2026
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#inteligência-artificial">Inteligência Artificial</a>
+              
+              <a class="article-tag" href="/posts/tags/#futuro-do-trabalho">Futuro do Trabalho</a>
+              
+              <a class="article-tag" href="/posts/tags/#automação">Automação</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</a></h4>
+          
+          <p class="post-archive-summary">Sete anos depois de comprar o livro, pedi a uma IA que escrevesse este post. Onde Martin Ford acertou sobre o trabalho e o que os dados de emprego e renda põem em dúvida?</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-12-17T00:00:00-03:00">
               17/12/2026
             </time>

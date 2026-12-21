@@ -71,7 +71,13 @@
   
   
   <url>
-    <loc>https://www.gpupo.com/en/about/</loc>
+    <loc>https://www.gpupo.com/en/writing/</loc>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/en/tech/</loc>
   </url>
   
   
@@ -95,13 +101,7 @@
   
   
   <url>
-    <loc>https://www.gpupo.com/en/tech/</loc>
-  </url>
-  
-  
-  
-  <url>
-    <loc>https://www.gpupo.com/en/writing/</loc>
+    <loc>https://www.gpupo.com/en/about/</loc>
   </url>
   
   
@@ -170,6 +170,20 @@
     <loc>https://www.gpupo.com/updates/</loc>
   </url>
   
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/</loc>
+    <lastmod>2026-12-21T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/</loc>
+    <lastmod>2026-12-21T00:00:00-03:00</lastmod>
+  </url>
   
   
   

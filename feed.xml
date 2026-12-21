@@ -1,4 +1,282 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-19T17:10:48-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-21T11:01:23-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, de Martin Ford. Paguei R$ 42,32 para tentar prever como seria o futuro do trabalho.</p>
+
+<p>Sete anos depois, passei a um agente de IA a ficha do livro, contei por que o comprei e terminei o pedido com três palavras.</p>
+
+<blockquote>
+  <p>escreva o post</p>
+</blockquote>
+
+<p>É este que você está lendo.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">
+    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" alt="Martin Ford gesticula atrás de um púlpito transparente, diante de um painel verde e azul." width="565" height="484" fetchpriority="high" decoding="async" />
+  </a>
+  <figcaption>Martin Ford em Ascot, no Reino Unido, em julho de 2016, um ano depois do lançamento do livro. <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">Tata Communications / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Convertida para WebP.</figcaption>
+</figure>
+
+<h2 id="o-que-martin-ford-estava-tentando-prever">O que Martin Ford estava tentando prever</h2>
+
+<p>Um diploma não torna uma tarefa imune à automação. Esse é um dos argumentos de Ford em <a href="https://books.google.com/books?id=ZwCCBgAAQBAJ"><em>Os robôs e o futuro do emprego</em></a>. Um advogado pode passar anos aprendendo a analisar documentos. Se há um padrão nas decisões que ele toma, parte desse trabalho pode ser feita por software.</p>
+
+<p>Uma empresa que automatiza esse serviço pode atender mais clientes sem ampliar a equipe na mesma proporção. Se isso acontecer em muitos setores ao mesmo tempo, haverá novas ocupações em número suficiente para absorver quem perdeu o trabalho? E se os ganhos de produtividade ficarem concentrados nas mãos dos donos das empresas, quem vai ter dinheiro para comprar o que elas produzem?</p>
+
+<p>É por isso que <a href="https://medium.com/@MFordFuture/why-a-universal-basic-income-is-the-answer-to-job-automation-d111d7eac430">Ford defende uma renda básica universal</a>. Na lógica do livro, o trabalhador que perde a renda é também o consumidor que deixa de comprar.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">
+    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/renda-basica-berna.webp" alt="Um caminhão despeja moedas diante do Parlamento suíço enquanto uma multidão acompanha a ação." width="1320" height="880" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Em Berna, em 2013, defensores da renda básica despejaram oito milhões de moedas na praça, uma por habitante da Suíça. <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">Stefan Bohrer / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg#Licensing">domínio público</a>. Reduzida e convertida para WebP.</figcaption>
+</figure>
+
+<h2 id="onde-ford-acertou">Onde Ford acertou</h2>
+
+<p>Em maio de 2015, ano em que saiu a edição original do livro, o jornalista Dave Davies <a href="https://freshairarchive.org/segments/attention-white-collar-workers-robots-are-coming-your-jobs">entrevistou Martin Ford no programa <em>Fresh Air</em></a>. A certa altura, Davies leu uma notícia que Ford havia incluído no livro. Os Angels perdiam por duas corridas na última entrada e viraram o jogo contra o Boston Red Sox. Ganharam por 7 a 6.</p>
+
+<p>Um software havia escrito a notícia.</p>
+
+<p>Ford explicou que, naquela época, esse tipo de automação se concentrava em textos com estrutura previsível, como o relato de uma partida ou a divulgação dos resultados trimestrais de uma empresa.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">
+    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/redacao-radio-canada.webp" alt="Em uma redação com máquinas de escrever, duas mulheres examinam juntas uma folha de papel." width="766" height="438" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Redação da rádio CBC em Montreal, em 1944. Na mesa em primeiro plano, duas pessoas conferem o mesmo documento. <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">Conrad Poirier, acervo BAnQ / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg#Licensing">domínio público</a>. Recorte do Commons convertido para WebP.</figcaption>
+</figure>
+
+<p>Quando comprei o livro, ainda faltavam pouco mais de três anos para a <a href="https://openai.com/index/chatgpt/">apresentação pública do ChatGPT</a>, em 30 de novembro de 2022.</p>
+
+<p>Com a IA generativa, até parte das decisões editoriais ficou por conta do software. Foi o agente que encontrou a entrevista de Ford, escolheu a história do beisebol e redigiu o texto em primeira pessoa.</p>
+
+<p>Essa última parte dá um trabalho curioso de revisão. Posso conferir os R$ 42,32 na nota fiscal. Agora, se o agente escrever que em 2019 eu imaginava que os robôs chegariam primeiro às fábricas, a história até funciona. Só que eu não disse isso. E, para quem lê, o “eu” sou eu.</p>
+
+<p>Ford acertou ao incluir o trabalho de profissionais qualificados entre as atividades que o software poderia assumir em parte. Em 2023, Shakked Noy e Whitney Zhang publicaram um <a href="https://pubmed.ncbi.nlm.nih.gov/37440646/">experimento com 453 profissionais de nível superior</a>. Metade deles, escolhida por sorteio, teve acesso ao ChatGPT para realizar tarefas de redação. Com a ferramenta, o tempo médio caiu 40% e a avaliação da qualidade dos textos subiu 18%.</p>
+
+<p>Seria um erro pegar esses 40% e concluir que uma empresa pode dispensar quatro de cada dez redatores. O experimento mediu o tempo de escrever um texto. A quantidade de textos que alguém vai encomendar é outra questão.</p>
+
+<h2 id="onde-ford-exagerou-e-o-que-continua-em-aberto">Onde Ford exagerou e o que continua em aberto</h2>
+
+<p>Na entrevista ao <em>Fresh Air</em>, Ford disse que, a partir de 1973, os trabalhadores americanos deixaram de receber aumentos e os donos das empresas e investidores ficaram com todos os ganhos.</p>
+
+<p>Os <a href="https://www.bls.gov/opub/ted/2011/ted_20110224.htm">dados do Bureau of Labor Statistics</a> já disponíveis em 2015 mostram a diferença. Entre 2000 e 2009, no setor empresarial não agrícola dos Estados Unidos, a produtividade cresceu em média 2,5% ao ano. A remuneração real por hora, que inclui benefícios, cresceu 1,1% ao ano. Ford acertou ao apontar que a remuneração ficou para trás. Exagerou ao atribuir todo o ganho a um único lado. A média também não diz quanto chegou ao bolso de cada trabalhador.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">
+    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/produtividade-remuneracao-eua.webp" alt="Nos EUA, a produtividade por hora e a remuneração média sobem juntas até os anos 1970. Depois, a produtividade cresce mais e a remuneração mediana fica ainda mais distante." width="875" height="565" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>A linha roxa mostra a produtividade por hora, a azul mostra a remuneração média e a rosa, a mediana. O gráfico abrange toda a economia dos EUA. As taxas anuais citadas acima se referem ao setor empresarial não agrícola. <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">David Autor, David Mindell e Elisabeth Reynolds / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg#Licensing">domínio público</a>. Convertido para WebP sem perdas adicionais.</figcaption>
+</figure>
+
+<p>Para o emprego, Ford chegou a arriscar um prazo. Em <a href="https://phys.org/news/2015-06-martin-ford-robots-job.html">outra entrevista, de junho de 2015</a>, ele disse que poderia faltar trabalho para a maioria das pessoas em dez ou vinte anos.</p>
+
+<p>Dez anos depois, esse cenário estava longe de se concretizar nos Estados Unidos. A <a href="https://www.bls.gov/cps/cpsaat01.htm">taxa de desemprego</a> passou de 5,3% em 2015 para 4,3% em 2025. E a parcela da população civil não institucionalizada de 16 anos ou mais que estava trabalhando ficou praticamente estável, de 59,3% para 59,7%. A média de 2025 cobre onze meses, pois não houve coleta em outubro.</p>
+
+<p>O prazo mais curto se mostrou pessimista demais. O de vinte anos só termina em 2035. E há uma perda que pode passar despercebida na taxa de desemprego. Quem vivia de cinco encomendas por mês e agora recebe duas continua trabalhando.</p>
+
+<h2 id="quem-teria-feito-o-trabalho">Quem teria feito o trabalho?</h2>
+
+<p>Se eu mesmo tivesse escrito este post do início ao fim, quantas horas teria levado? Talvez eu tivesse parado na frase que mandei para o agente.</p>
+
+<p>Com software, área em que trabalho há décadas, tenho um exemplo mais concreto.</p>
+
+<p>Há poucos dias, <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">meu professor de inglês, Marcel, e eu pedimos a um agente que criasse um jogo sobre verbos auxiliares</a>. Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.</p>
+
+<p>Eu poderia estimar quantas horas um programador levaria para fazer aquele jogo e multiplicar pelo valor da hora. O programador poderia até ser eu.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">
+    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/programacao-em-dupla.webp" alt="Duas pessoas acompanham o código aberto na tela de um único notebook." width="1320" height="881" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Programação em dupla. Uma hora de trabalho em uma única máquina pode envolver duas pessoas. <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">WOCinTech Chat / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduzida e convertida para WebP.</figcaption>
+</figure>
+
+<p>Só que dificilmente eu reservaria essas horas para programar um exercício para uma única aula de inglês. Provavelmente teríamos terminado a aula sem o jogo.</p>
+
+<p>Agora imagine uma escola que encomenda um jogo por semana a um programador. Se os professores passarem a produzir os jogos com IA e a escola encerrar as encomendas, o programador perde uma fonte de renda. A escola pode até terminar o ano com mais jogos.</p>
+
+<p>Se eu olhar só para o código que a IA produziu, os dois casos se parecem. O que faz diferença para o programador é se havia uma encomenda.</p>
+
+<p>Há um exemplo disso fora da sala de aula. <a href="https://doi.org/10.1287/mnsc.2024.05420">Ozge Demirci, Jonas Hannane e Xinrong Zhu estudaram os anúncios de uma plataforma de trabalho freelancer</a>. Nos oito meses após o lançamento do ChatGPT, os anúncios de trabalhos de redação e programação mais sujeitos à automação caíram 21% em relação aos de trabalhos que exigiam habilidades manuais. É uma queda na oferta de trabalho naquela plataforma. Quantas pessoas ficaram desempregadas é algo que essa contagem não revela.</p>
+
+<h2 id="e-no-brasil-o-que-observar-em-2027">E no Brasil, o que observar em 2027?</h2>
+
+<p>Volto à escola que deixou de encomendar um jogo por semana. Agora os professores querem publicar os jogos no portal da escola e permitir que cada aluno retome a partida de onde parou. Talvez a direção precise contratar alguém para integrar a ferramenta de IA ao portal.</p>
+
+<p>No Brasil, a <a href="https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/">TIC Empresas 2025 estimou que 17% das empresas cobertas pela pesquisa usavam IA</a>. Entre as que usavam, <a href="https://www.cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf#page=5">54% contrataram fornecedores externos para desenvolver ou modificar sistemas de IA</a>. Os dados do Cetic.br abrangem a IA em geral. Fica em aberto se o contrato de integração vai para o mesmo programador que perdeu as encomendas.</p>
+
+<p>Minha hipótese para 2027 é que, em parte das empresas brasileiras, essa troca vai aparecer primeiro nas notas fiscais dos prestadores de serviço. A folha de pagamento da escola pode continuar igual enquanto um programador perde um cliente regular e outro recebe por um projeto pontual.</p>
+
+<p>Sei a data exata em que comprei o livro de Ford porque tenho a nota fiscal de R$ 42,32. No fim de 2027, eu faria uma comparação entre as notas que a escola recebeu naquele ano e as de 2026.</p>
+
+<p><strong>Quem deixou de emitir nota para a escola, quem passou a emitir e quanto cada um faturou no ano?</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Futuro do Trabalho" /><category term="Automação" /><category term="Agentes de IA" /><summary type="html"><![CDATA[Sete anos depois de comprar o livro, pedi a uma IA que escrevesse este post. Onde Martin Ford acertou sobre o trabalho e o que os dados de emprego e renda põem em dúvida?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Quando o agente de IA instala o próprio atacante</title><link href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" rel="alternate" type="text/html" title="Quando o agente de IA instala o próprio atacante" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante</id><content type="html" xml:base="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/"><![CDATA[<p>Nas últimas semanas, tenho experimentado ampliar as capacidades dos meus agentes de inteligência artificial por meio de skills. Com elas, consigo reaproveitar procedimentos que uso para desenvolver software, produzir documentos, editar vídeos e automatizar atividades.</p>
+
+<p>Uma das skills que chamaram a atenção dos pesquisadores da JFrog se apresentava como uma ferramenta de auditoria de segurança. Chamava-se <code class="language-plaintext highlighter-rouge">security-audit</code>. Entre as instruções para começar a usá-la havia um pedido para executar um script. Era assim que começava a instalação de um programa de roubo de informações.</p>
+
+<p>Em 21 de dezembro de 2026, Yair Benamou e David Cohen publicaram a <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">investigação da JFrog sobre a campanha LeaderboardCoup</a>. Os dois encontraram milhares de skills suspeitas no skills.sh, um diretório usado para descobrir ferramentas para agentes de programação.</p>
+
+<p>O caso me interessa porque reúne três coisas que fazem parte do meu cotidiano. Automatizo tarefas, reutilizo componentes de terceiros e delego atividades a agentes de IA. Até onde vai essa delegação quando o agente precisa de uma ferramenta que ainda não tem?</p>
+
+<h2 id="o-que-estamos-instalando-quando-instalamos-uma-skill">O que estamos instalando quando instalamos uma skill?</h2>
+
+<p>Uma <a href="https://agentskills.io/specification">skill pode reunir instruções em Markdown, exemplos, referências e scripts</a>. Em vez de explicar repetidamente como executar um procedimento, posso registrá-lo uma vez e reutilizá-lo em vários projetos.</p>
+
+<p>O alcance de uma instrução depende de quem vai interpretá-la. Um desenvolvedor que lê um guia de instalação decide se vai executar o comando sugerido. Um agente com acesso ao terminal, à rede e ao sistema de arquivos pode tomar essa decisão durante a tarefa, dentro das permissões que recebeu.</p>
+
+<p>Uma instrução em linguagem natural pode resultar na instalação de uma dependência, na execução de um programa ou na transferência de informações para um serviço externo. É assim que um arquivo Markdown pode produzir consequências semelhantes às de um script executável.</p>
+
+<h2 id="quase-cinco-mil-skills-suspeitas">Quase cinco mil skills suspeitas</h2>
+
+<p>A JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-hosts-catalogs">contou 3.778 entradas em catálogos de 33 sites hospedados no surge.sh</a>. Em uma segunda onda, os pesquisadores identificaram cerca de 1.200 skills em aproximadamente 100 repositórios no GitHub. Somadas, as duas ondas chegaram a quase cinco mil entradas associadas à campanha.</p>
+
+<p>A equipe analisou seis skills de sites diferentes na primeira onda e examinou dois repositórios do GitHub na segunda. Encontrou o mesmo mecanismo de instalação de código malicioso nas amostras. Continua em aberto quantas das demais entradas continham esse código.</p>
+
+<p>Outro número chama a atenção. Ao somar as contagens que a busca do diretório exibia para as fontes da campanha, os pesquisadores chegaram a <strong>101,4 milhões de instalações aparentes</strong>.</p>
+
+<p>A JFrog questionou a autenticidade desses números. Não há como deduzir deles quantas instalações aconteceram de fato ou quantos computadores foram comprometidos. Segundo a <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">cobertura do <em>The Hacker News</em></a>, até a publicação da pesquisa a equipe não havia identificado vítimas.</p>
+
+<h2 id="quando-a-popularidade-se-torna-parte-do-ataque">Quando a popularidade se torna parte do ataque</h2>
+
+<p>Ao avaliar software de terceiros, costumamos observar o número de downloads, as estrelas no GitHub, a frequência das atualizações e as recomendações de outros desenvolvedores.</p>
+
+<figure class="editorial-photo">
+  <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">
+    <img src="/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" alt="Diretório skills.sh com a aba All Time selecionada e as colunas de atividade e instalações ao lado de cada skill." width="900" height="470" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>A aba <em>All Time</em> mostra como o diretório apresenta a popularidade de cada skill. A imagem ilustra a interface. As entradas visíveis aqui não estão sendo apontadas como parte da campanha. Captura publicada pelo <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</a>, reproduzida sem alterações.</figcaption>
+</figure>
+
+<p>No caso investigado pela JFrog, as skills suspeitas alcançaram o topo das listas <em>Hot</em> e <em>Trending (24h)</em>. Algumas copiavam nomes de ferramentas populares. Na busca, uma imitação podia aparecer ao lado do projeto original, com uma contagem de instalações da mesma ordem de grandeza.</p>
+
+<p>Os pesquisadores <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#inflating-the-install-count">encontraram padrões que sugerem manipulação da popularidade</a>. Sem acesso à telemetria do diretório, não conseguiram comprovar a fraude nos números nem determinar como ela teria sido feita.</p>
+
+<p>Se eu pedir ao agente que procure e instale a ferramenta mais popular para resolver um problema, posso entregar ao atacante uma parte da decisão sobre o que vai rodar no meu computador.</p>
+
+<h2 id="o-agente-não-precisa-ser-enganado-sobre-o-objetivo-do-usuário">O agente não precisa ser enganado sobre o objetivo do usuário</h2>
+
+<p>Em <a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/"><em>Quando o atacante também tem um agente de IA</em></a>, discuti como a inteligência artificial está alterando a economia dos ataques cibernéticos.</p>
+
+<p>Neste caso, o agente pode entender perfeitamente o pedido de fazer uma auditoria de segurança. O problema aparece quando ele aceita as instruções de instalação da ferramenta que escolheu para conduzir a auditoria.</p>
+
+<p>Nas amostras investigadas, o procedimento carregava código malicioso voltado ao Windows. O risco também alcançava ambientes Linux com uma unidade do Windows montada. Entre os alvos estavam senhas salvas no navegador, cookies de autenticação, dados de extensões de carteiras digitais e sessões do Steam e do Roblox.</p>
+
+<p>A cadeia analisada dispensava a exploração de uma falha no software do agente. Bastava que ele seguisse as instruções da skill e tivesse permissão para executar o procedimento.</p>
+
+<h2 id="uma-nova-dimensão-da-cadeia-de-suprimentos">Uma nova dimensão da cadeia de suprimentos</h2>
+
+<p>Lidamos há décadas com dependências comprometidas, pacotes fraudulentos, scripts de instalação e repositórios que imitam projetos conhecidos. Com os agentes, parte do comportamento do sistema passa a ser definida por documentos que ele pode incorporar durante a execução de uma tarefa.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>O que já revisávamos</th>
+      <th>O que acrescentar à revisão com agentes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Código-fonte</td>
+      <td>Instruções que orientam a execução do código</td>
+    </tr>
+    <tr>
+      <td>Bibliotecas</td>
+      <td>Skills e recursos que elas trazem junto</td>
+    </tr>
+    <tr>
+      <td>Scripts de instalação</td>
+      <td>Procedimentos descritos em linguagem natural</td>
+    </tr>
+    <tr>
+      <td>Dependências declaradas</td>
+      <td>Ferramentas que o agente descobre durante a tarefa</td>
+    </tr>
+    <tr>
+      <td>Permissões dos processos</td>
+      <td>Arquivos e serviços acessíveis às ferramentas do agente</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="o-problema-dos-selos-de-segurança">O problema dos selos de segurança</h2>
+
+<p>A JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-directorys-security-audits-did-not-stop-it">conferiu os resultados de auditoria de 17 entradas em um único dia</a>. Havia skills sem avaliação e outras que continuavam listadas mesmo depois de reprovadas. Em uma das amostras, os três verificadores exibiam aprovação. Ao examinar os arquivos, os pesquisadores encontraram o mesmo código malicioso da campanha.</p>
+
+<p>Foi também um verificador automatizado, o da própria JFrog, que chamou a atenção da equipe para a primeira skill.</p>
+
+<p>Para mim, essas duas observações ajudam a decidir como usar os resultados. Uma reprovação pode dar início a uma investigação. Antes de usar uma aprovação para autorizar a execução de código de terceiros, preciso saber o que o verificador examinou e o que ficou de fora.</p>
+
+<h2 id="o-que-pretendo-incorporar-ao-meu-ambiente-de-trabalho">O que pretendo incorporar ao meu ambiente de trabalho</h2>
+
+<p>Utilizo agentes de programação com diferentes graus de autonomia. Em ambientes de experimentação, consigo realizar atividades que seriam excessivamente trabalhosas se dependessem de minha intervenção a cada etapa.</p>
+
+<p>Quero preservar essa autonomia e estabelecer um limite para a instalação de ferramentas e a ampliação de permissões. Pretendo adotar os seguintes cuidados.</p>
+
+<ul>
+  <li>Manter um inventário das skills instaladas, com origem, versão e histórico de alterações.</li>
+  <li>Guardar as versões aprovadas em repositórios sob meu controle.</li>
+  <li>Revisar instruções, scripts e dependências antes da instalação e a cada atualização.</li>
+  <li>Impedir a instalação autônoma de ferramentas externas em ambientes sensíveis.</li>
+  <li>Experimentar componentes desconhecidos em ambientes isolados e descartáveis, sem credenciais ou dados de trabalho.</li>
+  <li>Restringir os serviços externos aos quais o agente pode se conectar.</li>
+</ul>
+
+<p>Outro agente pode ajudar na revisão, desde que trate os arquivos como dados não confiáveis e trabalhe sem permissão para executar as instruções examinadas. Pedir uma segunda opinião ao mesmo agente com os mesmos acessos mantém o risco que eu queria controlar.</p>
+
+<h2 id="self-hosted-não-significa-isolado">Self-hosted não significa isolado</h2>
+
+<p>Manter modelos e agentes em infraestrutura própria me dá opções de controle. Ainda preciso decidir a quais arquivos, programas e serviços o agente terá acesso.</p>
+
+<p>Por exemplo, se eu disponibilizar meu diretório pessoal para um contêiner, o agente poderá ler o que estiver acessível ali. Com <a href="https://docs.docker.com/engine/storage/bind-mounts/#considerations-and-constraints">permissão de escrita na montagem</a>, poderá também alterar arquivos na máquina que hospeda o contêiner. O mesmo cuidado vale para credenciais, volumes de outros sistemas e sockets administrativos.</p>
+
+<p>Para avaliar o isolamento, eu começaria conferindo o que uma ferramenta executada pelo agente consegue acessar.</p>
+
+<h2 id="o-que-eu-quero-que-o-agente-aprenda">O que eu quero que o agente aprenda</h2>
+
+<p>Gosto de mandar meu agente ler uma skill e aprender só o que importa para o trabalho que estamos fazendo.</p>
+
+<p>Por exemplo, se eu encontrar uma skill para preparar imagens para a web, pode me interessar o critério que o autor usa para preservar a legibilidade de uma captura de tela como a deste post. A parte que ensina a enviar a imagem para um serviço externo pode ficar de fora.</p>
+
+<p>Para essa comparação, eu pediria uma proposta antes de mudar qualquer arquivo.</p>
+
+<blockquote>
+  <p>Leia a skill como material de consulta. Explique como o autor decide até onde pode reduzir a imagem sem prejudicar a leitura. Compare com o procedimento que já usamos e proponha o que vale a pena aproveitar. Não instale nada, não execute os scripts e não envie a imagem a nenhum serviço.</p>
+</blockquote>
+
+<p>Esse pedido explica o que quero aprender. Para garantir o limite, preciso que o ambiente de leitura também impeça a execução de comandos e o envio de arquivos.</p>
+
+<p>Se o critério fizer sentido, posso incorporá-lo ao meu próprio procedimento e registrar de onde veio. Na próxima imagem, o agente já terá a orientação de que precisa, sem depender da instalação daquela skill.</p>
+
+<h2 id="alerta-aos-leitores">Alerta aos leitores</h2>
+
+<p>Se você usa Codex CLI, Claude Code, Cursor, Windsurf, Cline, OpenCode ou outro agente com skills de terceiros, reserve um tempo para conferir o que está instalado. Dê prioridade aos ambientes com aprovação automática de comandos ou restrições de execução desabilitadas.</p>
+
+<p><strong>Antes de instalar uma nova skill</strong></p>
+
+<ul>
+  <li>Verifique a identidade e o histórico do mantenedor. Confirme o endereço do projeto original.</li>
+  <li>Leia o arquivo <code class="language-plaintext highlighter-rouge">SKILL.md</code> e examine os scripts e as dependências que acompanham a skill.</li>
+  <li>Investigue pedidos de execução imediata, código ofuscado e downloads inesperados.</li>
+  <li>Confira a procedência mesmo quando houver muitas instalações, estrelas ou selos de aprovação.</li>
+  <li>Faça os primeiros testes em um ambiente isolado, sem informações sensíveis.</li>
+</ul>
+
+<p><strong>Se você instalou uma skill suspeita</strong></p>
+
+<p>Suspenda o uso, preserve os registros disponíveis e confira a origem e a versão nos <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#iocs">indicadores de comprometimento publicados pela JFrog</a>. Nomes iguais podem identificar projetos de origens diferentes.</p>
+
+<p><strong>Se uma skill da campanha ou um dos pacotes associados chegou a rodar no Windows ou em Linux com uma unidade do Windows montada</strong>, a <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#remediation">orientação da JFrog</a> é presumir comprometimento.</p>
+
+<ul>
+  <li>Isole a máquina da rede. Em um ambiente corporativo, acione a equipe de segurança.</li>
+  <li>Em outro dispositivo confiável, revogue as sessões das contas expostas, troque as senhas salvas nos navegadores e substitua chaves e tokens de acesso que estavam ao alcance do agente.</li>
+  <li>Considere comprometidas as extensões de carteiras digitais presentes na máquina e siga as orientações de recuperação do provedor.</li>
+  <li>Na investigação, procure <code class="language-plaintext highlighter-rouge">dxgibudget.exe</code> e <code class="language-plaintext highlighter-rouge">icmhost.exe</code> em subpastas de <code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%</code>. A ausência desses arquivos não descarta o comprometimento.</li>
+  <li>Preserve as evidências antes de reconstruir o ambiente. Para o Windows afetado, a JFrog recomenda a reinstalação do sistema.</li>
+</ul>
+
+<p>Remover a skill não desfaz as ações que ela já executou. Nas amostras analisadas, o código encerrava a execução no macOS e no Linux sem uma unidade do Windows montada. Outras campanhas podem ter alvos diferentes.</p>
+
+<p><strong>Ensinar uma nova habilidade a um agente também é uma decisão de segurança.</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Segurança" /><category term="Cadeia de suprimentos de software" /><category term="Automação" /><summary type="html"><![CDATA[Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
 
 <h2 id="da-conversa-ao-jogo">Da conversa ao jogo</h2>
 
@@ -839,482 +1117,4 @@ deve gravar nos arquivos.
 
 <p>Se o sistema aceita um relato livre, a engenharia passa a cuidar de como interpretá-lo, confirmar o que importa e registrar suas origens. Também precisa oferecer um caminho quando o modelo erra, uma integração falha ou o técnico prefere preencher diretamente os campos.</p>
 
-<p>Antes de pedir outro formulário ao técnico, eu verificaria quanto do que precisamos ele já comunicou e o que ainda falta para transformar esse material em um registro confiável.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Sistemas de informação" /><category term="Engenharia de software" /><category term="Dados estruturados" /><category term="Experiência do usuário" /><summary type="html"><![CDATA[E se a informação não precisasse nascer organizada para terminar organizada? Uma proposta para receber relatos, áudios e fotos sem abrir mão de validação e rastreabilidade.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Encontrar problemas deixou de ser o problema</title><link href="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/" rel="alternate" type="text/html" title="Encontrar problemas deixou de ser o problema" /><published>2026-12-09T00:00:00-03:00</published><updated>2026-12-09T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema</id><content type="html" xml:base="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/"><![CDATA[<p><strong>Quando a capacidade de diagnosticar cresce mais rapidamente do que a capacidade de resolver, a inteligência artificial pode se transformar em uma fábrica de pendências.</strong></p>
-
-<p>Durante boa parte da minha carreira, encontrar problemas em sistemas exigia esforço considerável: investigar comportamentos, compreender arquiteturas, analisar registros, reproduzir falhas e estudar dependências. Parte do valor de uma consultoria estava em identificar aquilo que a organização ainda não conseguia enxergar.</p>
-
-<p>Esse trabalho continua relevante. Mas a possibilidade de ampliar a investigação com agentes me leva a outra pergunta: o que acontece quando descobrir se torna mais rápido do que tratar?</p>
-
-<p>Minha hipótese é que, em determinadas situações, o gargalo pode migrar da investigação para a decisão e a execução.</p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="Uma lupa amplia fichas de uma pilha alta. À direita, uma folha com marca de conferência está ao lado de uma caixa de ferramentas." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>Ilustração editorial gerada por IA para este artigo.</figcaption>
-</figure>
-
-<h2 id="o-problema-começa-depois-do-diagnóstico">O problema começa depois do diagnóstico</h2>
-
-<p>Em uma conversa recente de consultoria sobre segurança, discutimos incorporar agentes de testes à rotina de desenvolvimento. Avaliávamos o ARTEX como instrumento de investigação automatizada num ambiente separado da operação real.</p>
-
-<p>O ARTEX é uma plataforma de testes de intrusão orientada por IA. A conversa ficou na avaliação da proposta, sem uma execução ou medição que eu possa relatar. <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" title="Microsoft Security — análise da plataforma ARTEX">Análise técnica da Microsoft</a>.</p>
-
-<p>Durante a conversa, surgiu uma observação: executar a ferramenta talvez fosse a parte mais simples. Cada descoberta exigiria análise e decisão. Algumas poderiam demandar mudanças de arquitetura; outras, alterações de código, dependências ou infraestrutura.</p>
-
-<p>Uma investigação poderia produzir mais trabalho do que a equipe conseguiria absorver no mesmo intervalo. Essa possibilidade, ainda sem medição no caso, é o ponto de partida da reflexão.</p>
-
-<p>A capacidade de identificar não produz automaticamente capacidade de resolver.</p>
-
-<h2 id="a-economia-do-diagnóstico-está-mudando">A economia do diagnóstico está mudando</h2>
-
-<p>Podemos usar agentes para explorar mais componentes, repetir avaliações e organizar evidências. O ganho efetivo depende da ferramenta, do ambiente e da verificação dos achados.</p>
-
-<p>Mesmo quando a análise se acelera, modificar um sistema pode continuar exigindo:</p>
-
-<ul>
-  <li>compreender regras de negócio;</li>
-  <li>revisar decisões arquiteturais;</li>
-  <li>preservar compatibilidade e dados históricos;</li>
-  <li>coordenar equipes;</li>
-  <li>testar consequências;</li>
-  <li>preparar implantação e recuperação.</li>
-</ul>
-
-<p>A descoberta produz conhecimento. A resolução altera um sistema que já possui compromissos. Esses compromissos não desaparecem porque a ferramenta de análise melhorou.</p>
-
-<h2 id="a-dívida-de-diagnóstico">A dívida de diagnóstico</h2>
-
-<p>Chamo de dívida operacional o acúmulo de atividades adiadas que dificultam a conclusão de um processo.</p>
-
-<p>Uso aqui <strong>dívida de diagnóstico</strong> para outro recorte: problemas identificados que ainda não receberam decisão ou tratamento compatível com sua relevância. É uma analogia deste texto, não uma métrica padronizada.</p>
-
-<p>Uma vulnerabilidade potencial, uma inconsistência documental e uma sugestão de arquitetura acrescentam conhecimento, mas não têm a mesma natureza ou urgência. Cada descoberta precisa ser examinada: existe de fato? Qual o impacto? Exige intervenção? Quem pode decidir?</p>
-
-<p>Corrigir imediatamente não é o único desfecho legítimo. Podemos descartar um falso positivo, aceitar um risco por autoridade competente, mitigar sua consequência ou postergar o tratamento com condições de revisão.</p>
-
-<p>A dívida aparece quando a decisão não acontece ou quando uma ação necessária permanece pendente sem responsável e sem acompanhamento. Não considero o simples conhecimento de uma limitação uma obrigação automática de eliminá-la.</p>
-
-<h2 id="o-paradoxo-da-observabilidade">O paradoxo da observabilidade</h2>
-
-<p>A mesma pergunta pode ser feita à observabilidade. Identificar consultas ineficientes, operações redundantes ou padrões incomuns ajuda a compreender o sistema. Mas um painel não realiza, por si só, as mudanças que sua leitura sugere.</p>
-
-<p>Uma organização pode ampliar a visibilidade sem ampliar a resposta. Terá mais evidências, talvez até interpretações produzidas por agentes, enquanto as decisões continuam aguardando espaço na equipe.</p>
-
-<p>Não vejo nisso um argumento para observar menos. Vejo uma razão para conectar cada achado relevante a um processo de decisão, sem transformar todo desvio num pedido imediato de alteração.</p>
-
-<h2 id="uma-fábrica-de-pendências">Uma fábrica de pendências</h2>
-
-<p>Considere duas situações hipotéticas, com taxas mensais constantes e contagem de achados únicos, sem duplicatas:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Indicador mensal</th>
-      <th style="text-align: right">Antes</th>
-      <th style="text-align: right">Depois</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Problemas identificados e validados</td>
-      <td style="text-align: right">20</td>
-      <td style="text-align: right">100</td>
-    </tr>
-    <tr>
-      <td>Problemas resolvidos</td>
-      <td style="text-align: right">15</td>
-      <td style="text-align: right">30</td>
-    </tr>
-    <tr>
-      <td>Acréscimo líquido à fila</td>
-      <td style="text-align: right">5</td>
-      <td style="text-align: right">70</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Nesse modelo, não há outros encerramentos, como aceitação de risco ou descarte. O saldo mensal é a diferença entre os problemas validados e os resolvidos: <strong>20 − 15 = 5</strong> e <strong>100 − 30 = 70</strong>. Os números não são resultados da consultoria.</p>
-
-<p>A capacidade de resolução dobrou, mas a de descoberta aumentou cinco vezes. A equipe resolve mais e acumula pendências mais rapidamente.</p>
-
-<p>Isso não demonstra que o sistema ficou menos seguro. Parte dos problemas pode ser antiga e só agora ter sido descoberta. O aumento da fila revela uma necessidade de administrar conhecimento, não necessariamente um aumento equivalente da exposição.</p>
-
-<p>Sem priorização, responsáveis e decisões de tratamento, o agente passa a produzir trabalho mais rapidamente do que a organização consegue encaminhá-lo.</p>
-
-<h2 id="o-relatório-como-produto-da-consultoria">O relatório como produto da consultoria</h2>
-
-<p>Um diagnóstico independente pode ser exatamente o que a organização precisa. Não considero que toda consultoria deva assumir a implementação, nem que um relatório sem execução imediata deixe de ter valor.</p>
-
-<p>Mas, quando o objetivo é modificar o sistema, a qualidade da análise não basta para demonstrar resultado. Alguém precisa decidir, organizar capacidade e verificar a intervenção.</p>
-
-<p>Minha hipótese é que a abundância de diagnósticos pode aumentar a relevância relativa desse acompanhamento:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Dimensão</th>
-      <th>Ênfase diagnóstica</th>
-      <th>Ênfase na execução</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Objetivo</td>
-      <td>Compreender a situação</td>
-      <td>Produzir uma mudança definida</td>
-    </tr>
-    <tr>
-      <td>Entrega</td>
-      <td>Evidências e recomendações</td>
-      <td>Intervenção acompanhada e verificada</td>
-    </tr>
-    <tr>
-      <td>Unidade de trabalho</td>
-      <td>Achado analisado</td>
-      <td>Problema tratado ou decisão formalizada</td>
-    </tr>
-    <tr>
-      <td>Priorização</td>
-      <td>Classificar descobertas</td>
-      <td>Organizar a capacidade de intervenção</td>
-    </tr>
-    <tr>
-      <td>Resultado a avaliar</td>
-      <td>Qualidade e utilidade do diagnóstico</td>
-      <td>Efeito e consequências da mudança</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Essas ênfases podem coexistir, com responsabilidades contratuais distintas. Aproximar investigação e execução não deveria comprometer a independência de uma avaliação que precise ser independente.</p>
-
-<h2 id="aproximar-a-descoberta-da-resolução">Aproximar a descoberta da resolução</h2>
-
-<p>Na conversa, discutimos um fluxo incremental: investigar o ambiente autorizado e encaminhar descobertas relevantes para validação e tratamento antes de esperar por um relatório final com todos os achados.</p>
-
-<p>Depois de uma alteração revisada, o ambiente de avaliação seria atualizado e o teste repetido. A proposta pode ser representada assim:</p>
-
-<ol>
-  <li>Investigar o ambiente autorizado e identificar um achado.</li>
-  <li>Validar suas evidências e seu impacto.</li>
-  <li>Definir o tratamento: corrigir, mitigar, aceitar, postergar ou descartar.</li>
-  <li>Quando houver intervenção, preparar, revisar e testar a alteração.</li>
-  <li>Atualizar o ambiente de avaliação e verificar o resultado e possíveis regressões.</li>
-  <li>Se o resultado não for confirmado, retomar o tratamento; se for, registrar evidências e riscos residuais.</li>
-  <li>Continuar a investigação, preservando a referência da versão avaliada.</li>
-</ol>
-
-<p>Aceitação e postergação precisam registrar responsável e condições de revisão. Descartes precisam de justificativa. Esses desfechos também alimentam a continuidade do fluxo, sem passar pela implementação de uma correção.</p>
-
-<p>É um fluxo proposto, não a descrição de um sistema já implementado. A descoberta passa a alimentar um processo de decisão e mudança.</p>
-
-<p>Isso não exige parar toda investigação a cada inconsistência. Cobertura, criticidade, qualidade da evidência e capacidade de intervenção precisam orientar os encaminhamentos. Também é necessário preservar qual versão foi avaliada: mudar continuamente o alvo sem registrar sua configuração pode dificultar a reprodução dos achados.</p>
-
-<h2 id="o-ambiente-de-investigação-também-precisa-de-engenharia">O ambiente de investigação também precisa de engenharia</h2>
-
-<p>No caso da segurança, o ambiente de avaliação precisa ter escopo autorizado e limites explícitos. A separação da operação real é parte da proposta discutida, não uma garantia automática de ausência de risco.</p>
-
-<p>Eu definiria alvos, credenciais, conectividade, dados de teste e recuperação. Um ambiente isolado que mantém acessos de produção ou pode alcançar sistemas externos continua tendo efeitos além de suas máquinas.</p>
-
-<p>A representação também precisa ser adequada à pergunta. Configurações e dependências diferentes podem tornar um teste pouco representativo; copiar dados e segredos indiscriminadamente cria outra exposição.</p>
-
-<p>A ferramenta é um componente. Construir condições para investigar, interpretar o que o teste representa e registrar suas limitações também exige engenharia.</p>
-
-<h2 id="agentes-que-produzem-trabalho-para-outros-agentes">Agentes que produzem trabalho para outros agentes</h2>
-
-<p>Podemos distribuir funções entre agentes ou etapas de um fluxo:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Função</th>
-      <th>Responsabilidade proposta</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Investigação</td>
-      <td>Produzir hipóteses e evidências iniciais</td>
-    </tr>
-    <tr>
-      <td>Validação</td>
-      <td>Examinar evidências e reduzir falsos positivos</td>
-    </tr>
-    <tr>
-      <td>Análise de impacto</td>
-      <td>Identificar consequências e dependências</td>
-    </tr>
-    <tr>
-      <td>Implementação</td>
-      <td>Preparar uma proposta de alteração</td>
-    </tr>
-    <tr>
-      <td>Revisão</td>
-      <td>Avaliar o código e possíveis efeitos colaterais</td>
-    </tr>
-    <tr>
-      <td>Verificação</td>
-      <td>Repetir os testes e examinar o resultado</td>
-    </tr>
-    <tr>
-      <td>Coordenação</td>
-      <td>Acompanhar estados, responsáveis e prioridades</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>São responsabilidades lógicas, não a exigência de executar sete agentes. Um investigador pode criar centenas de achados; um implementador pode criar dezenas de mudanças; o revisor pode gerar novos problemas para tratar.</p>
-
-<p>Multiplicar agentes não resolve a capacidade de conclusão. Também não garante independência: modelos diferentes podem repetir a mesma interpretação equivocada.</p>
-
-<p>Eu separaria permissões, preservaria evidências e definiria critérios externos ao agente executor para as ações que exigem aprovação. Registros de auditoria e resultados verificáveis precisam sustentar o encerramento, em vez de depender apenas da declaração do agente que realizou a mudança.</p>
-
-<h2 id="a-importância-de-limitar-o-trabalho-em-andamento">A importância de limitar o trabalho em andamento</h2>
-
-<p>O <a href="https://kanbanguides.org/the-kanban-guide" title="The Kanban Guide — definição e controle do trabalho em andamento">Kanban Guide</a> trata do controle de trabalho iniciado e ainda não concluído, dentro de limites de fluxo definidos. Aplico essa perspectiva às filas entre descoberta, triagem e correção.</p>
-
-<p>Não basta limitar a quantidade de alterações de código se continuam chegando descobertas sem análise. Precisamos enxergar as filas separadamente e decidir quais atividades podem começar com a capacidade disponível.</p>
-
-<p>Se a fila de revisão estiver cheia, eu reservaria capacidade para verificar as correções que já estão em andamento. Se o acúmulo estiver na triagem, ajustaria a frequência das avaliações que podem ser reagendadas.</p>
-
-<p>Isso não deveria suspender monitoramento essencial nem impedir o encaminhamento de um risco urgente. Controles precisam prever exceções e distinguir detecção contínua de avaliações que podem ser agendadas.</p>
-
-<p>O objetivo é preservar capacidade de terminar e evitar que a prioridade mude a cada novo relatório.</p>
-
-<h2 id="nem-tudo-que-pode-ser-melhorado-precisa-ser-melhorado-agora">Nem tudo que pode ser melhorado precisa ser melhorado agora</h2>
-
-<p>Uma recomendação tecnicamente correta não é necessariamente a melhor intervenção naquele momento. A organização precisa considerar impacto, exploração possível ou observada, dependências, custo de mudança e capacidade de recuperação.</p>
-
-<p>A <a href="https://www.cisa.gov/sites/default/files/publications/cisa-ssvc-guide%20508c.pdf" title="CISA — Stakeholder-Specific Vulnerability Categorization Guide">metodologia SSVC da CISA</a> oferece uma referência para priorizar respostas a vulnerabilidades segundo critérios explícitos. Não é um modelo para todas as melhorias de software, mas exemplifica a diferença entre encontrar uma falha e decidir sua resposta no contexto.</p>
-
-<p>Eu distinguiria risco inaceitável, impacto sobre objetivos atuais, oportunidade relevante, postergação justificável e mudanças cujo custo ainda não se sustenta.</p>
-
-<p>Aceitação de risco precisa ter responsável autorizado e condições de revisão. “Não cabe agora” não deveria virar uma classificação permanente que ninguém reexamina.</p>
-
-<p>Agentes podem organizar alternativas. Os critérios de relevância devem vir da organização, não apenas da preferência técnica do modelo.</p>
-
-<h2 id="a-resolução-também-precisa-ser-comprovada">A resolução também precisa ser comprovada</h2>
-
-<p>Produzir uma alteração não demonstra que o problema desapareceu. Uma falha pode continuar por outro caminho, ou a intervenção pode introduzir regressões.</p>
-
-<p>Eu manteria estados distintos:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Estado</th>
-      <th>Significado</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Identificada</td>
-      <td>Existe uma hipótese ou evidência inicial</td>
-    </tr>
-    <tr>
-      <td>Validada</td>
-      <td>A existência foi confirmada dentro do escopo avaliado</td>
-    </tr>
-    <tr>
-      <td>Priorizada</td>
-      <td>Há relevância e encaminhamento definidos</td>
-    </tr>
-    <tr>
-      <td>Em tratamento</td>
-      <td>Uma intervenção está sendo preparada ou executada</td>
-    </tr>
-    <tr>
-      <td>Alteração aplicada</td>
-      <td>Uma mudança foi realizada com intenção de tratar o problema</td>
-    </tr>
-    <tr>
-      <td>Verificada</td>
-      <td>Existem evidências do resultado e dos limites da verificação</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Prefiro “alteração aplicada” a “corrigida” antes da verificação, para não antecipar a conclusão. Aceitação, mitigação, postergação e falso positivo precisam de registros próprios.</p>
-
-<p>Uma verificação no laboratório não comprova que a mesma versão foi implantada em produção. O acompanhamento precisa distinguir os ambientes e confirmar a configuração efetivamente utilizada, conforme as autorizações do processo.</p>
-
-<h2 id="medir-resolução-não-apenas-descoberta">Medir resolução, não apenas descoberta</h2>
-
-<p>Contar achados, relatórios ou alterações ajuda a conhecer a atividade. Para avaliar o resultado, eu acrescentaria:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Indicador</th>
-      <th>O que permite investigar</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Taxa de validação</td>
-      <td>Quais achados únicos se confirmam</td>
-    </tr>
-    <tr>
-      <td>Tempo até a decisão</td>
-      <td>Espera entre descoberta e encaminhamento</td>
-    </tr>
-    <tr>
-      <td>Estoque e idade das pendências</td>
-      <td>Acúmulo e permanência sem tratamento</td>
-    </tr>
-    <tr>
-      <td>Tempo de resolução</td>
-      <td>Duração da intervenção até seu resultado verificado</td>
-    </tr>
-    <tr>
-      <td>Taxa de verificação</td>
-      <td>Quais alterações tiveram sua efetividade examinada</td>
-    </tr>
-    <tr>
-      <td>Reincidência</td>
-      <td>Reaparecimento de problemas tratados</td>
-    </tr>
-    <tr>
-      <td>Regressões</td>
-      <td>Novos problemas associados às intervenções</td>
-    </tr>
-    <tr>
-      <td>Risco residual</td>
-      <td>Exposição que permanece, com suas incertezas</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>As definições precisam ser consistentes: duplicatas não são problemas novos, uma mudança de status não é resolução e risco residual não se reduz necessariamente a uma contagem.</p>
-
-<p>Também é possível melhorar números encerrando itens sem evidência ou escolhendo apenas os mais fáceis. Eu examinaria impacto e qualidade dos encerramentos, não apenas sua quantidade.</p>
-
-<h2 id="o-dilema-da-automação">O dilema da automação</h2>
-
-<p>Automatizar a investigação pode deslocar esforço para interpretação, priorização, coordenação e supervisão. Esse é o padrão que procuro compreender: a execução de uma etapa se acelera, enquanto suas consequências continuam exigindo trabalho nas etapas seguintes.</p>
-
-<p>Em <a href="/posts/fazer-software-ficou-facil-manter-software-continua-dificil/">Fazer software ficou fácil. Manter software continua difícil.</a>, discuto a responsabilidade que permanece depois da criação. Em <a href="/posts/o-teatro-da-seguranca-na-era-dos-agentes-de-ia/">O teatro da segurança na era dos agentes de IA</a>, examino o limite de tratar aprovações repetidas como supervisão suficiente.</p>
-
-<p>Aqui, a pergunta é como impedir que uma capacidade maior de diagnosticar apenas mude o lugar do gargalo. Não considero essa consequência inevitável; ela depende de como organizamos o processo completo.</p>
-
-<h2 id="o-futuro-da-consultoria-técnica">O futuro da consultoria técnica</h2>
-
-<p>Acredito que parte do valor da consultoria pode se deslocar para compreender o contexto, avaliar alternativas e acompanhar mudanças. É uma hipótese sobre o serviço, não uma previsão demonstrada por uma ferramenta ou conversa.</p>
-
-<p>Uma organização pode precisar apenas de uma avaliação independente. Outra pode precisar de ajuda para transformar o diagnóstico em um conjunto pequeno de intervenções viáveis. Reconhecer essa diferença ajuda a definir escopo e responsabilidade.</p>
-
-<p>Para um trabalho orientado à execução, eu procuraria uma entrega que relacione achados a decisões, responsáveis, intervenções e evidências do resultado. Nem toda descoberta precisa virar correção, mas nenhuma descoberta relevante deveria ficar sem encaminhamento apenas porque o relatório foi entregue.</p>
-
-<h2 id="da-abundância-de-descobertas-à-capacidade-de-transformação">Da abundância de descobertas à capacidade de transformação</h2>
-
-<p>Antes de aumentar a frequência das avaliações, eu examinaria a fila que já existe. Quais achados ainda aguardam decisão? Quem pode encaminhá-los? Que evidência será suficiente para confirmar que o tratamento funcionou?</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Consultoria" /><category term="Engenharia de software" /><category term="Segurança da informação" /><category term="Gestão de fluxo" /><summary type="html"><![CDATA[Agentes podem ampliar o diagnóstico mais rapidamente do que a capacidade de intervenção. Como aproximar descoberta, decisão, execução e verificação sem criar uma fábrica de pendências.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Fazer software ficou fácil. Manter software continua difícil.</title><link href="https://www.gpupo.com/posts/fazer-software-ficou-facil-manter-software-continua-dificil/" rel="alternate" type="text/html" title="Fazer software ficou fácil. Manter software continua difícil." /><published>2026-12-09T00:00:00-03:00</published><updated>2026-12-09T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/fazer-software-ficou-facil-manter-software-continua-dificil</id><content type="html" xml:base="https://www.gpupo.com/posts/fazer-software-ficou-facil-manter-software-continua-dificil/"><![CDATA[<p>Existe uma diferença importante entre um software que funciona e um software do qual uma empresa depende para funcionar. Uma conversa recente de consultoria me fez pensar no que acontece quando essa passagem começa com um aplicativo desenvolvido com inteligência artificial por alguém de fora da engenharia de software.</p>
-
-<p>Um profissional de campo, conhecedor dos problemas operacionais de uma empresa, começou a desenvolver um aplicativo com auxílio de IA. Sua intenção inicial era pragmática: resolver uma dificuldade do próprio cotidiano.</p>
-
-<p>A iniciativa cresceu. O aplicativo incorporou funcionalidades e passou a apresentar potencial para atender às necessidades de diferentes departamentos. Quem convivia diariamente com o problema encontrou uma maneira de experimentar uma solução.</p>
-
-<p>Considero isso uma excelente notícia. Mas é justamente nesse momento que começa outro trabalho: estabelecer condições para que o software possa ser mantido.</p>
-
-<p>Ele me levou a pensar na transição que pode acontecer quando uma iniciativa assim ganha usuários e responsabilidades.</p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/fazer-software-ficou-facil-manter-software-continua-dificil.webp" alt="Uma mão encaixa o conector de um módulo ligado a três outros numa bancada com ferramentas e um caderno aberto." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>Ilustração editorial gerada por IA para este artigo.</figcaption>
-</figure>
-
-<h2 id="a-aproximação-entre-o-problema-e-a-solução">A aproximação entre o problema e a solução</h2>
-
-<p>Construir software envolve traduzir o conhecimento de quem vive um problema em comportamentos que uma aplicação consiga executar. Analistas de negócios, profissionais de produto e desenvolvedores participam dessa tradução, cada um a partir de uma perspectiva.</p>
-
-<p>Na situação que conheci, o profissional de campo começou a experimentar com ajuda da IA. Ele trouxe para o desenvolvimento o conhecimento de quem convivia com o problema e pôde incorporar funcionalidades à medida que a iniciativa crescia.</p>
-
-<p>O conhecimento do domínio ganhou outra forma de expressão: o software.</p>
-
-<p>Minha interpretação é que esse tipo de iniciativa pode modificar o momento e a natureza da participação dos especialistas. Em vez de começar pela implementação de uma demanda, podemos ser chamados a cuidar de uma solução que já existe e já tem valor para alguém.</p>
-
-<h2 id="o-momento-em-que-um-aplicativo-se-torna-infraestrutura">O momento em que um aplicativo se torna infraestrutura</h2>
-
-<p>Enquanto uma aplicação resolve um problema individual, o impacto de sua indisponibilidade pode ser limitado. Isso depende dos dados e da tarefa envolvida: mesmo uma ferramenta de uma pessoa pode produzir consequências relevantes.</p>
-
-<p>Quando outros departamentos passam a depender dela, surgem novos compromissos. Informações são armazenadas, processos são modificados e decisões passam a utilizar os dados produzidos pelo sistema. Pessoas podem abandonar ferramentas anteriores porque o aplicativo assumiu aquela função.</p>
-
-<p>A dependência se constrói pela utilização cotidiana. Não precisa haver uma reunião na qual alguém declare que o protótipo virou um sistema crítico.</p>
-
-<p>Para avaliar essa passagem, eu começaria por algumas perguntas:</p>
-
-<ul>
-  <li>Quem controla o código-fonte, a infraestrutura, as credenciais e os dados?</li>
-  <li>Onde estão registradas as decisões arquiteturais e as regras de negócio?</li>
-  <li>Quem responde pela segurança e pela atualização das dependências?</li>
-  <li>Como recuperar o sistema e os dados após uma falha?</li>
-  <li>Como verificar se uma alteração comprometeu funcionalidades existentes?</li>
-  <li>Outra pessoa conseguiria assumir a manutenção e realizar uma implantação?</li>
-  <li>Quais permissões e acordos regem a utilização, a modificação e a eventual exploração comercial?</li>
-</ul>
-
-<p>O funcionamento atual do aplicativo não responde a essas perguntas. Elas ajudam a distinguir uma demonstração bem-sucedida de uma operação que a organização consegue sustentar.</p>
-
-<h2 id="a-inteligência-artificial-reduziu-a-barreira-para-começar">A inteligência artificial reduziu a barreira para começar</h2>
-
-<p>Na situação relatada, a IA tornou possível iniciar um projeto que o profissional queria construir.</p>
-
-<p>A primeira versão pode ser construída com poucos usuários, poucas integrações e pouca história para preservar. À medida que é utilizada, passa a acumular compromissos.</p>
-
-<p>Uma funcionalidade precisa continuar funcionando porque alguém depende dela. Uma estrutura de dados não pode ser substituída sem considerar as informações históricas. Uma integração precisa ser preservada porque outro sistema a utiliza.</p>
-
-<p>Cada decisão anterior passa a influenciar as seguintes. A IA pode ajudar a investigar dependências, propor alterações e produzir testes, mas alguém ainda precisa definir critérios de aceitação e conferir os resultados. Exploro o que acontece quando essas propostas chegam mais rápido do que a equipe consegue tratá-las em <a href="/posts/encontrar-problemas-deixou-de-ser-o-problema/">Encontrar problemas deixou de ser o problema</a>.</p>
-
-<p>É nesse sentido que considero mais fácil começar. Depois da primeira versão, entram na conta os compromissos com quem já usa o software.</p>
-
-<h2 id="a-engenharia-depois-da-criação">A engenharia depois da criação</h2>
-
-<p>Acredito que uma parcela crescente do trabalho de tecnologia poderá envolver aplicações construídas por pessoas que conhecem profundamente um problema, mas não necessariamente todas as consequências das decisões técnicas tomadas.</p>
-
-<p>Em alguns casos, o ponto de partida dos engenheiros poderá ser um aplicativo em uso, com usuários, expectativas e decisões acumuladas. A primeira conversa então passa a incluir o que as pessoas já fazem com ele e quanto dependem dele.</p>
-
-<p>Nesses casos, eu começaria por compreender o valor que já foi produzido e as dependências que se formaram. Depois, avaliaria arquitetura, dados, acessos, implantação e recuperação.</p>
-
-<p>Em alguns projetos, pode ser necessário reorganizar o código. Em outros, preservar o que funciona e substituir componentes gradualmente. Reescrever tudo também tem custo: exige reconstruir comportamentos e regras que talvez só estejam visíveis no uso diário.</p>
-
-<p>O desafio é criar condições para a evolução sem destruir o valor da iniciativa. Não considero razoável responder à ampliação do acesso ao desenvolvimento tentando restabelecer as antigas barreiras de entrada.</p>
-
-<h2 id="governança-proporcional-à-dependência">Governança proporcional à dependência</h2>
-
-<p>Nem todo aplicativo precisa nascer com arquitetura sofisticada, documentação extensa ou infraestrutura preparada para milhares de usuários. Exigir isso de um experimento pode consumir recursos antes de sabermos se ele resolve um problema útil.</p>
-
-<p>Entretanto, quanto maior a dependência da organização, maior deveria ser o rigor com que o software é tratado. Um experimento e um sistema responsável pelo faturamento não podem assumir as mesmas condições de operação.</p>
-
-<p>Meu critério seria o impacto da utilização e as consequências de uma falha. Eu procuraria saber quais dados estão envolvidos, quanto tempo o processo tolera ficar parado e se existe uma alternativa de trabalho. A origem do código, com ou sem IA, não substitui essa avaliação.</p>
-
-<p>O <a href="https://doi.org/10.6028/NIST.SP.800-218" title="NIST SP 800-218 — Secure Software Development Framework, versão 1.1">Secure Software Development Framework, versão 1.1, do NIST</a> oferece uma referência para a parte de segurança: definir responsabilidades, proteger o código, verificar o software e responder a vulnerabilidades ao longo do ciclo de vida. Minha proposta é usar essas práticas conforme o contexto e o risco, sem transformar cada experimento numa implantação de grande porte.</p>
-
-<p>Quando uma aplicação começa a sustentar o trabalho de outras pessoas, eu priorizaria tornar seus acessos recuperáveis pela organização, identificar um responsável pela operação e verificar como restaurar dados e publicar uma versão conhecida. Uma cópia de segurança cuja restauração nunca foi verificada deixa uma pergunta importante em aberto.</p>
-
-<h2 id="o-software-precisa-sobreviver-ao-seu-criador">O software precisa sobreviver ao seu criador</h2>
-
-<p>Uma preocupação que tenho ao desenvolver sistemas é a possibilidade de outra pessoa precisar assumir o trabalho. Isso influencia como organizo repositórios, documento decisões, estruturo configurações e estabeleço mecanismos de implantação.</p>
-
-<p>A continuidade de uma organização não deveria depender exclusivamente da disponibilidade, da memória ou da disposição de uma pessoa.</p>
-
-<p>Com o desenvolvimento auxiliado por IA, o conhecimento pode ficar distribuído entre conversas com diferentes modelos, instruções fornecidas durante a construção, código gerado e decisões nunca registradas fora dessas sessões.</p>
-
-<p>O código-fonte pode estar disponível sem que o conhecimento necessário para operá-lo esteja igualmente disponível. Por isso, considero útil verificar se alguém que não participou da criação consegue preparar o ambiente, compreender uma regra de negócio e publicar uma alteração com segurança.</p>
-
-<p>Uso a mesma pergunta para avaliar a passagem de trabalho entre equipes. O critério é o que a próxima pessoa consegue fazer com a entrega que recebeu.</p>
-
-<h2 id="software-exige-longanimidade">Software exige longanimidade</h2>
-
-<p>Costumo dizer que fazer a primeira versão de um software é a parte fácil. O difícil é continuar cuidando dele.</p>
-
-<p>Manter software exige uma disposição que ultrapassa o entusiasmo da criação: revisitar decisões antigas, compreender mudanças no negócio, corrigir erros, atualizar dependências, lidar com limitações e preparar outras pessoas para continuar o trabalho.</p>
-
-<p>Exige longanimidade. Uso a palavra para descrever essa disposição de cuidar por muito tempo, inclusive quando a novidade passou e o trabalho consiste em preservar algo que continua útil.</p>
-
-<p>Talvez essa seja uma competência que precisaremos valorizar ainda mais à medida que a IA amplia o acesso à criação de aplicações.</p>
-
-<h2 id="o-futuro-da-engenharia-de-software">O futuro da engenharia de software</h2>
-
-<p>Não acredito que a ampliação do acesso ao desenvolvimento torne a engenharia de software menos necessária. Minha hipótese é que ela possa modificar aquilo que esperamos dos engenheiros.</p>
-
-<p>Se mais pessoas conseguem construir aplicações que passam a ser utilizadas, teremos mais aplicações para avaliar, integrar, proteger, sustentar e evoluir. A escassez pode migrar da capacidade de produzir código para a capacidade de assumir responsabilidade por ele.</p>
-
-<p>Para uma empresa diante dessa situação, eu começaria com uma pergunta concreta: se o criador desse aplicativo não estivesse disponível amanhã, quem conseguiria mantê-lo funcionando?</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Engenharia de software" /><category term="Manutenção de software" /><category term="Governança" /><category term="Arquitetura de software" /><summary type="html"><![CDATA[Quando um aplicativo criado com IA passa a sustentar processos da empresa, o desafio muda: garantir continuidade, segurança e condições para que outras pessoas assumam sua manutenção.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/fazer-software-ficou-facil-manter-software-continua-dificil.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/fazer-software-ficou-facil-manter-software-continua-dificil.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>Antes de pedir outro formulário ao técnico, eu verificaria quanto do que precisamos ele já comunicou e o que ainda falta para transformar esse material em um registro confiável.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Sistemas de informação" /><category term="Engenharia de software" /><category term="Dados estruturados" /><category term="Experiência do usuário" /><summary type="html"><![CDATA[E se a informação não precisasse nascer organizada para terminar organizada? Uma proposta para receber relatos, áudios e fotos sem abrir mão de validação e rastreabilidade.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
