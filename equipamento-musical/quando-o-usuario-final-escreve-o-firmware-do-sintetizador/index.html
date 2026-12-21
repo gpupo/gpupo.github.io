@@ -1,0 +1,2234 @@
+
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Quando o usuário final escreve o firmware do sintetizador | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Quando o usuário final escreve o firmware do sintetizador" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="description" content="Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026." />
+<meta property="og:description" content="Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026." />
+<link rel="canonical" href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" />
+<meta property="og:url" content="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp" />
+<meta property="og:image:height" content="1020" />
+<meta property="og:image:width" content="1360" />
+<meta property="og:image:alt" content="Meu sintetizador M-VAVE FM-1 rosa e roxo sobre a mesa, com visor apagado, oito controles giratórios e duas fileiras de teclas na parte inferior." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-19T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp" />
+<meta name="twitter:image:alt" content="Meu sintetizador M-VAVE FM-1 rosa e roxo sobre a mesa, com visor apagado, oito controles giratórios e duas fileiras de teclas na parte inferior." />
+<meta property="twitter:title" content="Quando o usuário final escreve o firmware do sintetizador" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-12-19T00:00:00-03:00","datePublished":"2026-12-19T00:00:00-03:00","description":"Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026.","headline":"Quando o usuário final escreve o firmware do sintetizador","image":{"alt":"Meu sintetizador M-VAVE FM-1 rosa e roxo sobre a mesa, com visor apagado, oito controles giratórios e duas fileiras de teclas na parte inferior.","width":1360,"height":1020,"url":"https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp","@type":"imageObject"},"url":"https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+
+<link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="equipamento">
+
+
+<meta name="gpupo:content_type" content="essay">
+
+
+
+<meta property="article:section" content="equipamento">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/#editorial-work",
+  "url": "https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/",
+  "name": "Quando o usuário final escreve o firmware do sintetizador",
+  "headline": "Quando o usuário final escreve o firmware do sintetizador",
+  "description": "Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026.",
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-19T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Equipamento Musical",
+    "url": "https://www.gpupo.com/equipamento-musical/"
+  },
+  "genre": "Equipamento Musical",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "equipamento"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "essay"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Main" id="site-nav" class="site-nav">
+  
+    
+    
+      <ul class="nav-list"><li class="nav-list-item"><a href="/" class="nav-list-link">Início</a></li><li class="nav-list-item"><a href="/posts/" class="nav-list-link">Posts</a></li><li class="nav-list-item nav-list-item--always-open"><a href="/cultura/" class="nav-list-link">Cultura</a><ul class="nav-list"><li class="nav-list-item"><a href="/escrita/" class="nav-list-link">Escrita</a></li><li class="nav-list-item"><a href="/musica/" class="nav-list-link">Música</a></li><li class="nav-list-item"><a href="/equipamento-musical/" class="nav-list-link">Equipamento Musical</a></li><li class="nav-list-item"><a href="/ficcao/" class="nav-list-link">Ficção</a></li></ul>
+</li><li class="nav-list-item"><a href="/biblioteca/" class="nav-list-link">Biblioteca comentada</a></li><li class="nav-list-item"><a href="/about/" class="nav-list-link">Sobre</a></li></ul>
+
+    
+  
+  
+    
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+      
+      
+      
+      
+    
+  
+</nav>
+
+
+
+    
+    <nav class="site-language-nav" aria-label="Idioma do site"><ul class="nav-list"><li class="nav-list-item"><a class="nav-list-link" href="/en/" lang="en" hreflang="en">English homepage</a></li></ul></nav>
+    <div class="d-md-block d-none site-footer">
+      <nav class="sidebar-periods" aria-label="Arquivo">
+  <p class="sidebar-periods-title">Arquivo</p>
+  <ul class="sidebar-period-list">
+    <li>
+      <a href="/notas/">Notas</a>
+    </li>
+  </ul>
+  
+  <p class="sidebar-periods-subtitle">Posts por trimestre</p>
+  <ul class="sidebar-period-list sidebar-period-list--nested">
+    
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q3">2026 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q2">2026 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q1">2026 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q3">2025 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q2">2025 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2024-q2">2024 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q2">2023 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q1">2023 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2015-q3">2015 Q3</a>
+      </li>
+      
+      
+    
+  </ul>
+  
+</nav>
+    </div>
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search Gilmar Pupo" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search Gilmar Pupo</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article
+  class="post editorial-writing editorial-writing--equipamento"
+  itemscope
+  itemtype="https://schema.org/CreativeWork"
+  data-editorial="equipamento"
+  data-content-type="essay">
+  <link itemprop="url" href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/">
+  <link itemprop="isPartOf" href="https://www.gpupo.com/equipamento-musical/"><header class="post-header editorial-writing-header">
+    <p class="eyebrow"><a href="/equipamento-musical/">Equipamento Musical</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Quando o usuário final escreve o firmware do sintetizador
+  
+  
+</h1>
+    
+    
+    <p class="post-meta">
+      <time datetime="2026-12-19T00:00:00-03:00" itemprop="datePublished">
+        19/12/2026
+      </time>
+      
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+        <link itemprop="url" href="https://www.gpupo.com/about/">
+        · <span itemprop="name">Gilmar Pupo</span>
+      </span>
+      
+    </p>
+    
+    
+    
+    
+    
+    <p class="post-deck" itemprop="description">Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026.</p>
+    
+  </header>
+
+  
+
+  <div class="post-body editorial-writing-body" itemprop="text">
+    <p>Dois dias antes de receber meu primeiro M-VAVE FM-1, eu já tinha uma versão do firmware para ele. A diferença que eu queria ver no visor era pequena. Ao ligar o sintetizador, o andamento deveria começar em 100 batidas por minuto em vez de 120.</p>
+
+<p>Na primeira tentativa, cinco testes falharam.</p>
+
+<p><em>Firmware</em> é o programa que fica gravado na memória do aparelho e começa a rodar quando você o liga. No FM-1, ele lê as teclas e os botões, gera o som e decide o que aparece no visor. Quando escolho um timbre no painel, estou usando uma opção que o programa já oferece. Quando instalo outra versão do firmware, troco o programa que oferece essas opções. No meu teste, eu queria mudar uma decisão desse programa: qual andamento aparece ao ligar o sintetizador.</p>
+
+<p>Em <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">A era dos aplicativos feitos pelo usuário final</a>, contei como meu professor de inglês e eu fizemos um jogo para praticar verbos auxiliares durante uma aula. Desta vez eu queria experimentar uma mudança num aparelho que ainda nem tinha chegado.</p>
+
+<p>Isso foi possível porque Leo Kuroshita publicou o código de um instrumento inteiro e Joakim Eriksson escreveu um <em>emulador</em>, um programa que reproduz no computador o funcionamento do aparelho. Assim pude iniciar o firmware e ver que número aparecia no visor simulado.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp" alt="Meu sintetizador M-VAVE FM-1 rosa e roxo sobre a mesa, com visor apagado, oito controles giratórios e duas fileiras de teclas na parte inferior." width="1360" height="1020" loading="eager" decoding="async" />
+  <figcaption>Meu primeiro FM-1, fotografado em 11 de novembro de 2026. Foto do meu acervo, girada para facilitar a leitura do painel, reduzida e convertida para WebP sem recorte.</figcaption>
+</figure>
+<h2 id="o-que-eu-estava-pedindo-quando-pedi-100-bpm">
+  
+  
+    <a href="#o-que-eu-estava-pedindo-quando-pedi-100-bpm" class="anchor-heading" aria-labelledby="o-que-eu-estava-pedindo-quando-pedi-100-bpm"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O que eu estava pedindo quando pedi 100 BPM
+  
+  
+</h2>
+    
+
+<p>Em 9 de novembro, usei o <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Felucca 1.8.1</a> como referência para uma versão minha. A primeira tentativa foi alterar o valor padrão do andamento. O programa usava esse mesmo valor em outras operações, inclusive para restaurar os ajustes iniciais.</p>
+
+<p>Um dos <a href="https://github.com/hugelton/Felucca/blob/a4f007c9211ea5b37298c01ff6d73430fe2cb96a/tests/ui_test.c#L2212-L2229">testes de interface</a> verificava o que a tela precisava redesenhar quando o andamento passava de 120 para 121. O cenário já começava com o número errado.</p>
+
+<p><strong>Começar em 100 BPM e mudar o andamento padrão do programa eram duas decisões diferentes.</strong> Na versão que chamei de <code class="language-plaintext highlighter-rouge">tempo100</code>, mantive o padrão de 120 e atribuí 100 apenas na inicialização, antes de o Felucca recuperar um projeto salvo. Se o projeto trouxesse outro andamento, ele prevaleceria.</p>
+
+<figure class="editorial-photo">
+  <div class="fm1-module-gallery">
+    <a href="/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp"><img src="/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp" width="240" height="240" loading="lazy" decoding="async" alt="Tela ANALOG ACID do Felucca com 120 ao lado do metrônomo." /><span>Felucca 1.8.1 · 120 BPM</span></a>
+    <a href="/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp"><img src="/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp" width="240" height="240" loading="lazy" decoding="async" alt="A mesma tela na versão local, com 100 ao lado do metrônomo." /><span>tempo100 · 100 BPM</span></a>
+  </div>
+  <figcaption>Capturas do meu teste no <a href="https://github.com/joakimeriksson/fm1-emu/tree/5c6ed85df0b0bf6f0a400ce0887750707c7509ed">fm1-emu de Joakim Eriksson</a>, 2,5 segundos após o início de cada execução. Interface do <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Felucca de Leo Kuroshita</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL 3.0</a>. Conversão para WebP sem perdas.</figcaption>
+</figure>
+
+<p>Os 119 grupos de testes executados no computador passaram tanto na referência quanto na versão corrigida. No emulador, conferi a mudança no visor e a geração de áudio numa sequência de duas notas. Minha experiência com o <code class="language-plaintext highlighter-rouge">tempo100</code> terminou ali. Quando o FM-1 chegou, <a href="/equipamento-musical/transformando-meu-fm1-num-synth-inspirado-no-minimoog/">instalei o FMini-1 de Guilherme Ruppert</a>, inspirado no Minimoog.</p>
+<h2 id="quantas-alternativas-existem-hoje">
+  
+  
+    <a href="#quantas-alternativas-existem-hoje" class="anchor-heading" aria-labelledby="quantas-alternativas-existem-hoje"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Quantas alternativas existem hoje?
+  
+  
+</h2>
+    
+
+<p>Em <a href="/equipamento-musical/inventario-firmwares-smk37-seis-familias/">10 de dezembro</a>, encontrei 156 entradas com arquivo para o teclado SMK-37 no mutant.cloud. Em 19 de dezembro de 2026, repeti a consulta e incluí o FM-1. Usei os <a href="https://github.com/konsumer/mutantcloud#links">filtros do catálogo</a> para selecionar apenas entradas classificadas como firmware e com arquivo para o aparelho escolhido.</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Consulta</th>
+      <th style="text-align: right">Entradas</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=fm1&amp;kind=firmware&amp;file=yes">FM-1</a></td>
+      <td style="text-align: right">951</td>
+    </tr>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=smk37&amp;kind=firmware&amp;file=yes">SMK-37</a></td>
+      <td style="text-align: right">176</td>
+    </tr>
+    <tr>
+      <td>Presentes nas duas consultas</td>
+      <td style="text-align: right">86</td>
+    </tr>
+    <tr>
+      <td>Identificadores distintos</td>
+      <td style="text-align: right"><strong>1.041</strong></td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>O saldo de 20 entradas a mais para o SMK-37 em nove dias dá uma ideia do trabalho de acompanhar o catálogo. Seria um exagero dizer que surgiram 20 instrumentos novos nesse intervalo. Um projeto antigo pode ganhar uma versão para outro teclado. E até o <a href="https://mutant.cloud/stock">firmware de fábrica</a> aparece nos dois resultados.</p>
+
+<p>Guardei <a href="/assets/dados/firmwares-m-vave-2026-12-19.csv">os dados das duas consultas em CSV</a>. Cada linha representa um identificador do catálogo. Nas colunas <code class="language-plaintext highlighter-rouge">fm1</code> e <code class="language-plaintext highlighter-rouge">smk37</code>, 1 indica presença e 0, ausência. A coluna <code class="language-plaintext highlighter-rouge">base</code> reproduz a informação do catálogo quando disponível. O recorte permite conferir as contagens, mas não informa quantos músicos usam cada programa ou em quais revisões do aparelho ele foi testado.</p>
+<h2 id="o-que-um-usuário-deixa-pronto-para-o-próximo">
+  
+  
+    <a href="#o-que-um-usuário-deixa-pronto-para-o-próximo" class="anchor-heading" aria-labelledby="o-que-um-usuário-deixa-pronto-para-o-próximo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O que um usuário deixa pronto para o próximo
+  
+  
+</h2>
+    
+
+<p>Um dos projetos que mais ajudam a entender esses números é o <a href="https://github.com/zvenson/dinghy">Dinghy</a>. Ao tocar uma tecla, ele produz uma onda senoidal. É só isso que ele oferece como instrumento.</p>
+
+<p>O Dinghy já sabe ler as teclas e os controles, desenhar na tela, trocar mensagens MIDI, enviar áudio por USB e gravar dados na memória. Quem quiser criar um piano elétrico pode começar por uma questão bem mais próxima da música. Como o som de uma nota deve mudar quando o músico toca a tecla com mais força?</p>
+
+<p>Na consulta do SMK-37, <strong>41 das 176 entradas</strong> indicavam o Dinghy como base. A história do piano que tenho no meu teclado passa por ele.</p>
+
+<p>O Dinghy aproveita a parte do Felucca que cuida do hardware, com adaptações do <a href="https://github.com/isod89/sloop-fm1">SLOOP</a>. Leonardo Mirabal usou o Dinghy no <a href="https://github.com/leonardoMirabal/frodhes">Frodhes</a>. Aaron Reichow partiu do Frodhes para fazer o <a href="https://github.com/areichow/bark-ep">Bark EP</a>, antes chamado Frodhes-Bark.</p>
+
+<p>Foi com esse último nome que instalei o programa no meu SMK-37 Pro em novembro. No dia seguinte, experimentei editar o piano elétrico <em>Warm 77</em>. Os quatro controles deslizantes mexiam nos parâmetros <em>Tone</em>, <em>Bark</em>, <em>Bell</em> e <em>Hammer</em>. Escolher o <em>Warm 77</em> é escolher um timbre. Decidir que um dos controles vai alterar a resposta do martelo é projetar uma parte do instrumento.</p>
+<h2 id="dois-jeitos-de-trocar-de-instrumento">
+  
+  
+    <a href="#dois-jeitos-de-trocar-de-instrumento" class="anchor-heading" aria-labelledby="dois-jeitos-de-trocar-de-instrumento"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Dois jeitos de trocar de instrumento
+  
+  
+</h2>
+    
+
+<p>Em 11 de dezembro, instalei a versão 1.1.2 do <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a> nos meus dois FM-1. Distribuí <a href="/equipamento-musical/dois-fm1-dezoito-instrumentos-fm1-dock/">dezoito módulos entre eles</a>. Agora consigo trocar o instrumento pelo painel, sem gravar outro firmware a cada troca. Cada aparelho toca um módulo por vez e a troca corta as notas que estavam soando.</p>
+
+<p>A <a href="https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.3">versão 1.1.3</a>, de 13 de dezembro, já permite que os módulos usem os indicadores de batida dos pads do SMK-37. Essa novidade está nas notas da versão. Meus testes foram com a anterior, nos FM-1.</p>
+
+<p>Para quem precisa mudar de som durante uma música, encontrei outra proposta no <a href="https://github.com/williamteclado/stage37/tree/v1.0">Stage 37, de William Teclado</a>. No SMK-37 Pro, os oito pads de cima selecionam os timbres principais. Os de baixo acrescentam uma segunda camada. Posso imaginar o uso disso para manter o piano e acrescentar as cordas no refrão.</p>
+
+<p>O autor documenta uma limitação da versão 1.0. Combinar órgão com Leslie e piano, por exemplo, pode produzir estalos quando se acumulam notas com o pedal. Ainda não testei o Stage 37. Se fosse usá-lo para tocar ao vivo, essa seria a primeira passagem que eu ensaiaria com o pedal pressionado.</p>
+<h2 id="onde-entram-os-agentes-de-ia">
+  
+  
+    <a href="#onde-entram-os-agentes-de-ia" class="anchor-heading" aria-labelledby="onde-entram-os-agentes-de-ia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Onde entram os agentes de IA
+  
+  
+</h2>
+    
+
+<p>O uso de IA aparece nos créditos de dois projetos que experimentei. <a href="https://github.com/ruppert/fmini-1#3-credits">Guilherme Ruppert relata ter usado o Claude no FMini-1</a>. O <a href="https://github.com/hugelton/Felucca">projeto Felucca</a> registra o uso de agentes em programação, testes, documentação, tradução e manutenção. O catálogo não permite calcular a frequência desse uso entre os demais autores.</p>
+
+<p>O que consigo identificar no meu experimento é o valor de receber, junto com o código, os testes que outro desenvolvedor escreveu. Sem eles eu poderia ter olhado o número 100 no visor e dado o trabalho por encerrado na primeira tentativa.</p>
+<h2 id="e-a-música-que-ficou-salva">
+  
+  
+    <a href="#e-a-música-que-ficou-salva" class="anchor-heading" aria-labelledby="e-a-música-que-ficou-salva"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> E a música que ficou salva?
+  
+  
+</h2>
+    
+
+<p>Em dezembro de 2026, o próprio Felucca 1.x já está em manutenção. A equipe apresenta o <a href="https://github.com/hugelton/Fune">Fune</a> como sucessor e <a href="https://github.com/hugelton/Felucca">avisa que as músicas, os presets e os plugins do Felucca ainda não passam para ele</a>.</p>
+
+<p>Essa informação pesa mais na minha escolha do que a quantidade de instrumentos disponíveis. Para experimentar um som numa tarde, o emulador já me permite começar. Para trabalhar num arranjo durante meses, eu guardaria também a versão do firmware e testaria se consigo reabrir o projeto com ela.</p>
+
+<p>No meu primeiro teste, o andamento que eu queria ver era 100. Se eu salvar uma música a 87 BPM, é 87 que quero encontrar quando voltar a ela.</p>
+
+
+  </div>
+
+  
+
+  
+
+  <footer class="editorial-writing-footer">
+    
+    <a href="/equipamento-musical/">Mais textos em Equipamento Musical</a>
+  </footer>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociais e assinaturas">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Newsletter no LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<p class="editorial-transparency">
+  Este site é meu arquivo editorial. Escrevo, reviso e respondo pelo que publico. Para organizar o material e manter o site, uso Obsidian, Jekyll, bibliotecas de software e, quando faz sentido, ferramentas de IA em tarefas como pesquisa, estruturação, revisão e automação.
+</p>
+<p class="text-small mb-0">
+  <a href="/contact/">Contato</a> ·
+  <a href="/privacy/">Privacidade</a> ·
+  <a href="/imagens/">MOC de imagens</a> ·
+  <a href="/en/" lang="en" hreflang="en">English</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" rel="canonical">https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <nav class="sidebar-periods" aria-label="Arquivo">
+  <p class="sidebar-periods-title">Arquivo</p>
+  <ul class="sidebar-period-list">
+    <li>
+      <a href="/notas/">Notas</a>
+    </li>
+  </ul>
+  
+  <p class="sidebar-periods-subtitle">Posts por trimestre</p>
+  <ul class="sidebar-period-list sidebar-period-list--nested">
+    
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q3">2026 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q2">2026 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2026-q1">2026 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q3">2025 Q3</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2025-q2">2025 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2024-q2">2024 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q2">2023 Q2</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2023-q1">2023 Q1</a>
+      </li>
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+      <li>
+        <a href="/posts/#posts-archive-2015-q3">2015 Q3</a>
+      </li>
+      
+      
+    
+  </ul>
+  
+</nav>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+

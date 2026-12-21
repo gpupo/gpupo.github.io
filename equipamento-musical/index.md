@@ -28,6 +28,25 @@ essas coisas.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-19T00:00:00-03:00">
+        
+        19/12/2026
+        
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/">Quando o usuário final escreve o firmware do sintetizador</a> </h2>
+        
+        <p>Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-12-12T00:00:00-03:00">
         
         12/12/2026
