@@ -112,7 +112,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           </div>
           <h4><a class="post-archive-post-title" href="/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</a></h4>
           
-          <p class="post-archive-summary">Sete anos depois de comprar o livro, pedi a uma IA que escrevesse este post. Onde Martin Ford acertou sobre o trabalho e o que os dados de emprego e renda põem em dúvida?</p>
+          <p class="post-archive-summary">Martin Ford antecipou que a automação alcançaria o trabalho qualificado. O que acontece com o emprego e a renda quando a IA generativa reduz o custo de produzir software?</p>
           
         </article>
       

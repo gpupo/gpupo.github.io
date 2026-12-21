@@ -9,13 +9,11 @@ Tags: Inteligência Artificial, Futuro do Trabalho, Automação, Agentes de IA
 
 ---
 
-Em 23 de setembro de 2019, comprei [*Os robôs e o futuro do emprego*](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/), de Martin Ford. Paguei R$ 42,32 para tentar prever como seria o futuro do trabalho.
+Em 23 de setembro de 2019, comprei [*Os robôs e o futuro do emprego*](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/), de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.
 
-Sete anos depois, passei a um agente de IA a ficha do livro, contei por que o comprei e terminei o pedido com três palavras.
+Sete anos depois, [meu professor de inglês, Marcel, e eu pedimos a um agente de IA que criasse um jogo sobre verbos auxiliares](/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/). Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.
 
-> escreva o post
-
-É este que você está lendo.
+Desenvolvo software há décadas. Naquela aula, a IA fez um trabalho que eu sei fazer. Algum programador perdeu uma encomenda?
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">
@@ -56,13 +54,11 @@ Ford explicou que, naquela época, esse tipo de automação se concentrava em te
 
 Quando comprei o livro, ainda faltavam pouco mais de três anos para a [apresentação pública do ChatGPT](https://openai.com/index/chatgpt/), em 30 de novembro de 2022.
 
-Com a IA generativa, até parte das decisões editoriais ficou por conta do software. Foi o agente que encontrou a entrevista de Ford, escolheu a história do beisebol e redigiu o texto em primeira pessoa.
+O acerto de Ford foi perceber que a automação poderia alcançar justamente as tarefas pelas quais se paga a um profissional com formação universitária.
 
-Essa última parte dá um trabalho curioso de revisão. Posso conferir os R$ 42,32 na nota fiscal. Agora, se o agente escrever que em 2019 eu imaginava que os robôs chegariam primeiro às fábricas, a história até funciona. Só que eu não disse isso. E, para quem lê, o “eu” sou eu.
+Em 2023, Shakked Noy e Whitney Zhang publicaram um [experimento com 453 profissionais de nível superior](https://pubmed.ncbi.nlm.nih.gov/37440646/). Metade deles, escolhida por sorteio, teve acesso ao ChatGPT para realizar tarefas de redação. Com a ferramenta, o tempo médio caiu 40% e a avaliação da qualidade dos textos subiu 18%.
 
-Ford acertou ao incluir o trabalho de profissionais qualificados entre as atividades que o software poderia assumir em parte. Em 2023, Shakked Noy e Whitney Zhang publicaram um [experimento com 453 profissionais de nível superior](https://pubmed.ncbi.nlm.nih.gov/37440646/). Metade deles, escolhida por sorteio, teve acesso ao ChatGPT para realizar tarefas de redação. Com a ferramenta, o tempo médio caiu 40% e a avaliação da qualidade dos textos subiu 18%.
-
-Seria um erro pegar esses 40% e concluir que uma empresa pode dispensar quatro de cada dez redatores. O experimento mediu o tempo de escrever um texto. A quantidade de textos que alguém vai encomendar é outra questão.
+O que uma empresa faria com as horas que sobraram? Uma redação com uma fila de pautas esperando apuração poderia deslocar parte da equipe para esse trabalho. Outra, com um volume fixo de boletins para entregar, poderia reduzir as encomendas a freelancers. O mesmo ganho de produtividade teria efeitos bem diferentes sobre a renda de quem escreve.
 
 ## Onde Ford exagerou e o que continua em aberto
 
@@ -83,15 +79,11 @@ Dez anos depois, esse cenário estava longe de se concretizar nos Estados Unidos
 
 O prazo mais curto se mostrou pessimista demais. O de vinte anos só termina em 2035. E há uma perda que pode passar despercebida na taxa de desemprego. Quem vivia de cinco encomendas por mês e agora recebe duas continua trabalhando.
 
-## Quem teria feito o trabalho?
+## Quando um programa a mais significa uma encomenda a menos?
 
-Se eu mesmo tivesse escrito este post do início ao fim, quantas horas teria levado? Talvez eu tivesse parado na frase que mandei para o agente.
+Volto ao jogo da aula de inglês. Eu poderia estimar quantas horas levaria para programá-lo e multiplicar pelo valor da minha hora. Só que dificilmente eu reservaria esse tempo para fazer um exercício para uma única aula. Sem a IA, provavelmente teríamos terminado a aula sem o jogo.
 
-Com software, área em que trabalho há décadas, tenho um exemplo mais concreto.
-
-Há poucos dias, [meu professor de inglês, Marcel, e eu pedimos a um agente que criasse um jogo sobre verbos auxiliares](/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/). Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.
-
-Eu poderia estimar quantas horas um programador levaria para fazer aquele jogo e multiplicar pelo valor da hora. O programador poderia até ser eu.
+Agora imagine uma escola que já encomenda um jogo por semana a um programador. Se os professores passarem a produzir os jogos com IA e a escola encerrar as encomendas, o programador perde uma fonte de renda. A escola pode até terminar o ano com mais jogos.
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">
@@ -100,13 +92,9 @@ Eu poderia estimar quantas horas um programador levaria para fazer aquele jogo e
   <figcaption>Programação em dupla. Uma hora de trabalho em uma única máquina pode envolver duas pessoas. <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">WOCinTech Chat / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduzida e convertida para WebP.</figcaption>
 </figure>
 
-Só que dificilmente eu reservaria essas horas para programar um exercício para uma única aula de inglês. Provavelmente teríamos terminado a aula sem o jogo.
+Se eu contar os jogos produzidos, vejo um aumento nos dois casos. A diferença aparece quando pergunto quem recebia para fazê-los antes.
 
-Agora imagine uma escola que encomenda um jogo por semana a um programador. Se os professores passarem a produzir os jogos com IA e a escola encerrar as encomendas, o programador perde uma fonte de renda. A escola pode até terminar o ano com mais jogos.
-
-Se eu olhar só para o código que a IA produziu, os dois casos se parecem. O que faz diferença para o programador é se havia uma encomenda.
-
-Há um exemplo disso fora da sala de aula. [Ozge Demirci, Jonas Hannane e Xinrong Zhu estudaram os anúncios de uma plataforma de trabalho freelancer](https://doi.org/10.1287/mnsc.2024.05420). Nos oito meses após o lançamento do ChatGPT, os anúncios de trabalhos de redação e programação mais sujeitos à automação caíram 21% em relação aos de trabalhos que exigiam habilidades manuais. É uma queda na oferta de trabalho naquela plataforma. Quantas pessoas ficaram desempregadas é algo que essa contagem não revela.
+[Ozge Demirci, Jonas Hannane e Xinrong Zhu estudaram os anúncios de uma plataforma de trabalho freelancer](https://doi.org/10.1287/mnsc.2024.05420). Nos oito meses após o lançamento do ChatGPT, os anúncios de trabalhos de redação e programação mais sujeitos à automação caíram 21% em relação aos de trabalhos que exigiam habilidades manuais. É uma queda na oferta de trabalho naquela plataforma. Quantas pessoas ficaram desempregadas é algo que essa contagem não revela.
 
 ## E no Brasil, o que observar em 2027?
 
@@ -116,6 +104,6 @@ No Brasil, a [TIC Empresas 2025 estimou que 17% das empresas cobertas pela pesqu
 
 Minha hipótese para 2027 é que, em parte das empresas brasileiras, essa troca vai aparecer primeiro nas notas fiscais dos prestadores de serviço. A folha de pagamento da escola pode continuar igual enquanto um programador perde um cliente regular e outro recebe por um projeto pontual.
 
-Sei a data exata em que comprei o livro de Ford porque tenho a nota fiscal de R$ 42,32. No fim de 2027, eu faria uma comparação entre as notas que a escola recebeu naquele ano e as de 2026.
+Para testar essa hipótese, eu compararia as notas fiscais de 2026 e 2027, separando os serviços recorrentes dos projetos pontuais. Depois, perguntaria à equipe o que passou a fazer internamente com IA e por que encerrou cada contrato.
 
-**Quem deixou de emitir nota para a escola, quem passou a emitir e quanto cada um faturou no ano?**
+**O programador que perdeu as encomendas conseguiu substituir aquela renda?**
