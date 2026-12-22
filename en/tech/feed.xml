@@ -9,6 +9,561 @@
     
     
     <item>
+      <title>When an AI agent installs its own attacker</title>
+      <link>https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Technology</category>
+      <description>Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" hreflang="pt-BR">Portuguese original</a>.</p><p>Over the past few weeks, I’ve been experimenting with expanding what my AI agents can do through skills. They let me reuse procedures for developing software, producing documents, editing video and automating tasks.</p>
+
+<p>One skill that caught the attention of JFrog researchers advertised itself as a security auditing tool. It was called <code class="language-plaintext highlighter-rouge">security-audit</code>. The getting-started instructions asked the user to run a script. That was the first step in installing an information stealer.</p>
+
+<p>On December 21, 2026, Yair Benamou and David Cohen published <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">JFrog’s investigation into the LeaderboardCoup campaign</a>. They found thousands of suspicious skills on skills.sh, a directory people use to find tools for coding agents.</p>
+
+<p>The case interests me because it brings together three things I do every day. I automate tasks, reuse third-party components and delegate work to AI agents. How far does that delegation go when an agent needs a tool it doesn’t have yet?</p>
+
+<h2 id="what-do-we-install-when-we-install-a-skill">What do we install when we install a skill?</h2>
+
+<p>A <a href="https://agentskills.io/specification">skill can bundle Markdown instructions, examples, references and scripts</a>. I can write down a procedure once and reuse it across projects instead of explaining it over and over.</p>
+
+<p>How far an instruction reaches depends on who interprets it. A developer reading an installation guide decides whether to run the suggested command. An agent with access to a terminal, the network and the file system can make that decision during a task, within the permissions it has been granted.</p>
+
+<p>A natural language instruction can lead to installing a dependency, running a program or sending information to an external service. That’s how a Markdown file can have consequences similar to those of an executable script.</p>
+
+<h2 id="nearly-five-thousand-suspicious-skills">Nearly five thousand suspicious skills</h2>
+
+<p>JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-hosts-catalogs">counted 3,778 catalog entries across 33 sites hosted on surge.sh</a>. In a second wave, the researchers identified around 1,200 skills in roughly 100 GitHub repositories. Together the two waves accounted for nearly five thousand entries associated with the campaign.</p>
+
+<p>The team analyzed six skills from different sites in the first wave and examined two GitHub repositories in the second. They found the same mechanism for installing malicious code in the samples. How many of the remaining entries contained that code is still an open question.</p>
+
+<p>Another figure stands out. Adding up the counts the directory’s search results displayed for sources linked to the campaign, the researchers arrived at <strong>101.4 million apparent installations</strong>.</p>
+
+<p>JFrog questioned the authenticity of those figures. They give us no reliable basis for estimating actual installations or compromised computers. According to <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">coverage by <em>The Hacker News</em></a>, the team had identified no victims by the time it published the research.</p>
+
+<h2 id="when-popularity-becomes-part-of-the-attack">When popularity becomes part of the attack</h2>
+
+<p>When assessing third-party software, we often look at downloads, GitHub stars, how often the software gets updates and recommendations from other developers.</p>
+
+<figure class="editorial-photo">
+  <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">
+    <img src="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" alt="The skills.sh directory with All Time selected and activity and installation counts beside each skill." width="900" height="470" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>The <em>All Time</em> tab shows how the directory displays each skill’s popularity. This screenshot illustrates the interface. It makes no claim that the entries shown were part of the campaign. Screenshot published by <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</a>, reproduced unchanged.</figcaption>
+</figure>
+
+<p>In the case JFrog investigated, suspicious skills rose to the top of the <em>Hot</em> and <em>Trending (24h)</em> lists. Some copied the names of popular tools. A lookalike could appear next to the original project in search results with an installation count of the same order of magnitude.</p>
+
+<p>The researchers <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#inflating-the-install-count">found patterns suggesting manipulation of popularity metrics</a>. Without access to the directory’s telemetry, they couldn’t prove the numbers were fraudulent or determine how anyone might have manipulated them.</p>
+
+<p>If I ask my agent to find and install the most popular tool for a problem, I may be giving an attacker a say in what runs on my computer.</p>
+
+<h2 id="the-agent-can-understand-the-users-goal-perfectly">The agent can understand the user’s goal perfectly</h2>
+
+<p>In <a href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/"><em>When the attacker also has an AI agent</em></a>, I discussed how artificial intelligence is changing the economics of cyberattacks.</p>
+
+<p>Here, the agent can understand the request for a security audit perfectly well. The problem arises when it accepts the installation instructions for the tool it chose to conduct that audit.</p>
+
+<p>In the samples examined, the procedure loaded malicious code targeting Windows. Linux environments with a Windows drive mounted were also at risk. Targets included saved browser passwords, authentication cookies, digital wallet extension data and Steam and Roblox sessions.</p>
+
+<p>The chain the researchers analyzed required no exploit against the agent software. Following the skill’s instructions with permission to carry them out was enough.</p>
+
+<h2 id="a-new-dimension-of-the-software-supply-chain">A new dimension of the software supply chain</h2>
+
+<p>We’ve spent decades dealing with compromised dependencies, fraudulent packages, installation scripts and repositories that imitate familiar projects. With agents, documents the system picks up in the course of a task can determine part of its behavior.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>What we already reviewed</th>
+      <th>What to add when reviewing agents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Source code</td>
+      <td>Instructions governing how the code runs</td>
+    </tr>
+    <tr>
+      <td>Libraries</td>
+      <td>Skills and the resources bundled with them</td>
+    </tr>
+    <tr>
+      <td>Installation scripts</td>
+      <td>Procedures described in natural language</td>
+    </tr>
+    <tr>
+      <td>Declared dependencies</td>
+      <td>Tools the agent discovers during a task</td>
+    </tr>
+    <tr>
+      <td>Process permissions</td>
+      <td>Files and services the agent’s tools can access</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="the-problem-with-security-badges">The problem with security badges</h2>
+
+<p>JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-directorys-security-audits-did-not-stop-it">checked audit results for 17 entries on a single day</a>. Some skills had no rating. Others remained listed after failing checks. One sample showed passing results from all three scanners. When the researchers examined the files, they found the same malicious code used in the campaign.</p>
+
+<p>An automated scanner, JFrog’s own, was also what first drew the team’s attention to a skill.</p>
+
+<p>Those two observations help me decide how to use the results. A failed check can start an investigation. Before I use a passing result to authorize third-party code to run, I need to know what the scanner examined and what it left out.</p>
+
+<h2 id="changes-i-plan-to-make-in-my-work-environment">Changes I plan to make in my work environment</h2>
+
+<p>I use coding agents with varying degrees of autonomy. In experimental environments, I can do things that would be prohibitively laborious if I had to intervene at every step.</p>
+
+<p>I want to keep that autonomy while setting limits on installing tools and expanding permissions. Here’s what I plan to do.</p>
+
+<ul>
+  <li>Keep an inventory of installed skills, including their sources, versions and change histories.</li>
+  <li>Store approved versions in repositories I control.</li>
+  <li>Review instructions, scripts and dependencies before installation and with each update.</li>
+  <li>Prevent agents from installing external tools on their own in sensitive environments.</li>
+  <li>Try unfamiliar components in isolated, disposable environments without credentials or work data.</li>
+  <li>Restrict the external services the agent can contact.</li>
+</ul>
+
+<p>Another agent can help with the review if it treats the files as untrusted data and lacks permission to execute the instructions under review. Asking the same agent for a second opinion with the same access leaves the risk I wanted to control in place.</p>
+
+<h2 id="self-hosting-and-isolation">Self-hosting and isolation</h2>
+
+<p>Running models and agents on my own infrastructure gives me options for control. I still have to decide which files, programs and services the agent can access.</p>
+
+<p>For example, if I expose my home directory to a container, the agent can read whatever is accessible there. With <a href="https://docs.docker.com/engine/storage/bind-mounts/#considerations-and-constraints">write access to the mount</a>, it can also change files on the host. Credentials, volumes from other systems and administrative sockets deserve the same care.</p>
+
+<p>To assess isolation, I’d start by checking what a tool run by the agent can reach.</p>
+
+<h2 id="what-i-want-the-agent-to-learn">What I want the agent to learn</h2>
+
+<p>I like to ask my agent to read a skill and learn only what matters for the work we’re doing.</p>
+
+<p>Suppose I find a skill for preparing images for the web. I might be interested in how the author keeps screenshots like the one in this post legible. I can skip the part about uploading the image to an external service.</p>
+
+<p>For that comparison, I’d ask for a proposal before changing any files.</p>
+
+<blockquote>
+  <p>Read the skill as reference material. Explain how the author decides how far to shrink an image while keeping it readable. Compare that with our current procedure and suggest what’s worth adopting. Don’t install anything, run the scripts or send the image to any service.</p>
+</blockquote>
+
+<p>That request explains what I want to learn. To enforce the boundary, I also need the reading environment to block command execution and file transfers.</p>
+
+<p>If the criterion makes sense, I can add it to my own procedure and record where it came from. For the next image, the agent will already have the guidance it needs without having to install that skill.</p>
+
+<h2 id="a-warning-for-readers">A warning for readers</h2>
+
+<p>If you use Codex CLI, Claude Code, Cursor, Windsurf, Cline, OpenCode or another agent with third-party skills, take some time to check what’s installed. Prioritize environments where commands are automatically approved or execution restrictions are disabled.</p>
+
+<p><strong>Before installing a new skill</strong></p>
+
+<ul>
+  <li>Check the maintainer’s identity and track record. Confirm the original project’s address.</li>
+  <li>Read <code class="language-plaintext highlighter-rouge">SKILL.md</code> and examine the scripts and dependencies that come with the skill.</li>
+  <li>Investigate requests for immediate execution, obfuscated code and unexpected downloads.</li>
+  <li>Check provenance even when a project has many installations, stars or approval badges.</li>
+  <li>Run initial tests in an isolated environment without sensitive information.</li>
+</ul>
+
+<p><strong>If you installed a suspicious skill</strong></p>
+
+<p>Stop using it, preserve available logs and check the source and version against <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#iocs">JFrog’s published indicators of compromise</a>. Projects from different sources can share a name.</p>
+
+<p><strong>If a skill from the campaign or an associated package ran on Windows or on Linux with a Windows drive mounted</strong>, <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#remediation">JFrog advises</a> assuming a compromise.</p>
+
+<ul>
+  <li>Disconnect the machine from the network. In a corporate environment, contact the security team.</li>
+  <li>From another trusted device, revoke sessions for exposed accounts, change passwords stored in browsers and rotate any keys and access tokens the agent could reach.</li>
+  <li>Treat digital wallet extensions on the machine as compromised and follow the provider’s recovery instructions.</li>
+  <li>During the investigation, look for <code class="language-plaintext highlighter-rouge">dxgibudget.exe</code> and <code class="language-plaintext highlighter-rouge">icmhost.exe</code> in subfolders of <code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%</code>. Their absence doesn’t rule out compromise.</li>
+  <li>Preserve evidence before rebuilding the environment. JFrog recommends reinstalling Windows on affected machines.</li>
+</ul>
+
+<p>Removing a skill won’t undo what it has already done. In the samples analyzed, the code exited on macOS and on Linux without a mounted Windows drive. Other campaigns may have different targets.</p>
+
+<p><strong>Teaching an agent a new skill is also a security decision.</strong></p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>I bought a book about the future of work. Then came generative AI</title>
+      <link>https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Technology</category>
+      <description>Martin Ford saw automation reaching skilled work. What happens to jobs and incomes when generative AI lowers the cost of making software?</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 23, 2019, I bought Martin Ford’s <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, the Portuguese edition of <em>Rise of the Robots</em>. I wanted to try to predict which jobs would survive automation.</p>
+
+<p>Seven years later, <a href="https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/">my English teacher Marcel and I asked an AI agent to build a game about auxiliary verbs</a>. We carried on with the lesson while it wrote the code. Before class was over, we were already discussing an answer the game marked wrong that Marcel would accept in conversation.</p>
+
+<p>I’ve been developing software for decades. In that lesson, AI did work I know how to do. Did a programmer lose a paying gig?</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">
+    <img src="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" alt="Martin Ford gestures behind a clear lectern against a green and blue backdrop." width="565" height="484" fetchpriority="high" decoding="async" />
+  </a>
+  <figcaption>Martin Ford in Ascot, UK, in July 2016, a year after the book came out. <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">Tata Communications / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Converted to WebP.</figcaption>
+</figure>
+
+<h2 id="what-martin-ford-was-trying-to-predict">What Martin Ford was trying to predict</h2>
+
+<p>A degree doesn’t make a task immune to automation. That’s one of Ford’s arguments in <a href="https://books.google.com/books?id=ZwCCBgAAQBAJ"><em>Rise of the Robots</em></a>. A lawyer might spend years learning to analyze documents. If there’s a pattern to the decisions that lawyer makes, software may be able to handle some of the work.</p>
+
+<p>A business that automates the service can serve more clients without expanding its staff at the same rate. If that happens in many industries at once, will enough new jobs emerge for the people who lost their work? And if business owners capture most of the productivity gains, who will have the money to buy what those businesses produce?</p>
+
+<p>That’s why <a href="https://medium.com/@MFordFuture/why-a-universal-basic-income-is-the-answer-to-job-automation-d111d7eac430">Ford advocates a universal basic income</a>. In the book’s reasoning, the worker who loses an income is also the consumer who stops buying.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">
+    <img src="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/renda-basica-berna.webp" alt="A truck dumps coins in front of the Swiss Parliament as a crowd watches." width="1320" height="880" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>In Bern in 2013, basic income advocates dumped eight million coins in the square, one for every resident of Switzerland. <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">Stefan Bohrer / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg#Licensing">public domain</a>. Reduced and converted to WebP.</figcaption>
+</figure>
+
+<h2 id="what-ford-got-right">What Ford got right</h2>
+
+<p>In May 2015, the year the original edition came out, journalist Dave Davies <a href="https://freshairarchive.org/segments/attention-white-collar-workers-robots-are-coming-your-jobs">interviewed Martin Ford on <em>Fresh Air</em></a>. At one point, Davies read a news story Ford had included in the book. The Angels were down two runs in the final inning and came back to beat the Boston Red Sox 7–6.</p>
+
+<p>Software had written the story.</p>
+
+<p>Ford explained that at the time this kind of automation concentrated on writing with a predictable structure, like a game recap or a report on a company’s quarterly results.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">
+    <img src="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/redacao-radio-canada.webp" alt="Two women examine a sheet of paper together in a newsroom equipped with typewriters." width="766" height="438" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>CBC radio newsroom in Montreal in 1944. Two people at the desk in the foreground check the same document. <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">Conrad Poirier, BAnQ collection / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg#Licensing">public domain</a>. Commons crop converted to WebP.</figcaption>
+</figure>
+
+<p>When I bought the book, the <a href="https://openai.com/index/chatgpt/">public launch of ChatGPT</a> on November 30, 2022, was still a little over three years away.</p>
+
+<p>Ford recognized that automation could reach the very tasks people pay college graduates to perform.</p>
+
+<p>In 2023, Shakked Noy and Whitney Zhang published <a href="https://pubmed.ncbi.nlm.nih.gov/37440646/">an experiment involving 453 college-educated professionals</a>. Half, chosen at random, had access to ChatGPT for writing assignments. With the tool, average completion time fell by 40% and quality ratings rose by 18%.</p>
+
+<p>What would a company do with the hours it saved? A newsroom with a backlog of stories to investigate might reassign some staff to reporting. Another with a fixed number of bulletins to deliver might commission fewer pieces from freelancers. The same productivity gain could have very different effects on writers’ incomes.</p>
+
+<h2 id="where-ford-went-too-far-and-whats-still-open">Where Ford went too far and what’s still open</h2>
+
+<p>In the <em>Fresh Air</em> interview, Ford said that starting in 1973, American workers stopped getting raises and business owners and investors took all the gains.</p>
+
+<p><a href="https://www.bls.gov/opub/ted/2011/ted_20110224.htm">Bureau of Labor Statistics data</a> already available in 2015 show the distinction. From 2000 to 2009, productivity in the US nonfarm business sector grew by an average of 2.5% a year. Real hourly compensation, including benefits, grew by 1.1% a year. Ford was right that pay lagged behind. He overstated the case when he attributed all the gains to one side. An average also tells us little about how much reached each worker’s pocket.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">
+    <img src="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/produtividade-remuneracao-eua.webp" alt="US hourly productivity and average compensation rise together until the 1970s. Productivity then grows faster, with median compensation trailing even further behind." width="875" height="565" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Purple shows hourly productivity, blue average compensation and pink median compensation. The chart covers the entire US economy. The annual rates above refer to the nonfarm business sector. <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">David Autor, David Mindell and Elisabeth Reynolds / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg#Licensing">public domain</a>. Converted to WebP without additional quality loss.</figcaption>
+</figure>
+
+<p>Ford even ventured a timeline for employment. In <a href="https://phys.org/news/2015-06-martin-ford-robots-job.html">another interview in June 2015</a>, he said there might be too little work for most people in ten or twenty years.</p>
+
+<p>Ten years later, the United States was a long way from that scenario. The <a href="https://www.bls.gov/cps/cpsaat01.htm">unemployment rate</a> fell from 5.3% in 2015 to 4.3% in 2025. The share of the civilian noninstitutional population aged 16 and over that was employed barely moved, from 59.3% to 59.7%. The 2025 average covers eleven months because no data were collected in October.</p>
+
+<p>The shorter forecast proved too pessimistic. The twenty-year window runs until 2035. And some losses can slip past the unemployment rate. Someone who used to live on five assignments a month and now gets two is still working.</p>
+
+<h2 id="when-does-one-more-program-mean-one-fewer-paying-job">When does one more program mean one fewer paying job?</h2>
+
+<p>Back to the game we made in English class. I could estimate how many hours it would take me to program it and multiply by my hourly rate. But I’d be unlikely to set aside that time for an exercise for a single lesson. Without AI, we’d probably have finished class without a game.</p>
+
+<p>Now imagine a school that already pays a programmer to make one game a week. If teachers start making the games with AI and the school stops placing orders, the programmer loses a source of income. The school might even end the year with more games.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">
+    <img src="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/programacao-em-dupla.webp" alt="Two people follow the code on a single laptop screen." width="1320" height="881" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Pair programming. An hour of work on one machine can involve two people. <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">WOCinTech Chat / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduced and converted to WebP.</figcaption>
+</figure>
+
+<p>Counting games, I see an increase in both cases. The difference emerges when I ask who used to get paid to make them.</p>
+
+<p><a href="https://doi.org/10.1287/mnsc.2024.05420">Ozge Demirci, Jonas Hannane and Xinrong Zhu studied job postings on a freelance platform</a>. In the eight months after ChatGPT launched, postings for writing and programming jobs more exposed to automation fell by 21% relative to postings for jobs requiring manual skills. That measures a drop in work on offer on that platform. The count can’t tell us how many people became unemployed.</p>
+
+<h2 id="what-should-we-watch-in-brazil-in-2027">What should we watch in Brazil in 2027?</h2>
+
+<p>Consider the school that stopped ordering a game a week. Now the teachers want to publish the games on the school portal and let each student pick up where they left off. The administration might need to hire someone to integrate the AI tool with the portal.</p>
+
+<p>In Brazil, the <a href="https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/">2025 ICT Enterprises survey estimated that 17% of the businesses it covered used AI</a>. Of those, <a href="https://www.cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf#page=5">54% hired outside suppliers to develop or modify AI systems</a>. Cetic.br’s figures cover AI in general. Whether the integration contract goes to the same programmer who lost the weekly orders remains an open question.</p>
+
+<p>My hypothesis for 2027 is that at some Brazilian companies this shift will show up first in contractors’ invoices. The school’s payroll could stay the same while one programmer loses a regular client and another gets paid for a one-off project.</p>
+
+<p>To test that hypothesis, I’d compare the invoices for 2026 and 2027, separating recurring services from one-off projects. Then I’d ask the team what work they brought in-house with AI and why they ended each contract.</p>
+
+<p><strong>Was the programmer who lost the weekly orders able to replace that income?</strong></p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The age of apps built by end users</title>
+      <link>https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Technology</category>
+      <description>My English teacher and I built a game about auxiliary verbs with AI during class. The first round showed where the game needed a teacher’s judgment.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" hreflang="pt-BR">Portuguese original</a>.</p><p>During an English lesson, my teacher Marcel and I picked a question about auxiliary verbs, asked an AI agent to build a game and opened the app on our computers before class was over. In the first round, Marcel spotted answers the game marked wrong that would make sense in conversation.</p>
+
+<h2 id="from-conversation-to-game">From conversation to game</h2>
+
+<p>At the start of the lesson, I showed Marcel two apps I’d made to study music. The first, <a href="https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/">Função no ouvido</a>, grew out of a voice message about harmonic functions. I forwarded it to Mira on WhatsApp and asked for a game I could open with a link. I made the request on my phone.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/funcao-no-ouvido-app-teclado/diagrama-funcao-no-ouvido-whatsapp.webp" alt="Four panels show the harmony teacher’s voice message, WhatsApp chat, Mira in Muse and the game Função no ouvido." width="1200" height="420" loading="lazy" decoding="async" />
+  <figcaption>From the voice message to the harmony game I showed Marcel. Diagram in Portuguese created with Mira for the article on Função no ouvido.</figcaption>
+</figure>
+
+<p><strong>Harmozitor Tabajara Plus</strong> grew out of a conversation with a friend who produces music. I wanted to know my options for the next chord. The tool suggests five ways to move on from the current chord. I can try them in different keys, listen to the chords and change the musical style.</p>
+
+<p>I suggested we try making an English exercise with a similarly narrow focus. Marcel chose a problem that comes up when a student turns a statement into a negative or a question in the simple present.</p>
+
+<ul>
+  <li><em>She works.</em></li>
+  <li><em>She doesn’t work.</em></li>
+  <li><em>Does she work?</em></li>
+</ul>
+
+<p>With <em>does</em>, the auxiliary carries the third-person singular ending and the main verb goes back to its base form, <em>work</em>. Marcel explained the difficulty, we described the idea to the agent and we carried on with the lesson while it built the game. Before long, we each had <strong>Auxiliary Verb</strong> open on our own computer. We answered the questions, discussed the choices and finished a round with ten out of twelve correct.</p>
+
+<h2 id="what-the-game-marked-wrong">What the game marked wrong</h2>
+
+<p>As we tested the questions, Marcel pointed out that some of the answers the game rejected would work in specific situations. Take <em>She does speak three languages.</em> It’s grammatical. In conversation, <em>does</em> can add emphasis when someone doubts the claim. <a href="https://microenglish.com/micro-listenings/i-did-try-adding-emphasis-with-do-listening-practice/">MicroEnglish on emphatic <em>do</em>, <em>does</em> and <em>did</em></a>.</p>
+
+<p>We discussed using traffic lights for feedback. Green for the expected answer, yellow for one that works in another context and red for an error. We also talked about making the game more interactive and adding some humor. The traffic lights remained an idea. For yellow to teach anyone anything, the game would have to explain when the sentence works.</p>
+
+<p>The agent gave us a version we could use during class. Marcel could assess what it taught and point out where the exercise needed work. That round showed us the app was useful for practice and discussion right then. We didn’t assess code quality, security or maintainability.</p>
+
+<h2 id="software-for-an-audience-of-one">Software for an audience of one</h2>
+
+<p>I’ve worked in software development for decades. When I evaluate a project, I tend to think about cost, maintenance and return. By those criteria, I’d be unlikely to start a project to answer one student’s question or practice the relationship between two chords.</p>
+
+<p>In class, the experiment fit into the time we’d already set aside to study. That’s what I mean by the long tail of software. If experimenting costs little enough, building a tool for one person or a small class can be worth a try. I like to call it software for an audience of one. An exercise might be useful for a week, change as the student’s difficulty changes and fall out of use once they get past it.</p>
+
+<p>The cost of experimenting is only part of the decision. A teacher who wants to use the game with several classes, save students’ progress or rely on it for a semester has other questions to ask about privacy, reliability and maintenance. What we could judge in our lesson was the usefulness of one round.</p>
+
+<h2 id="building-the-exercise-as-part-of-the-lesson">Building the exercise as part of the lesson</h2>
+
+<p>At the end of class, Marcel suggested spending some time helping students create their own study apps. One student might ask for a game about irregular verbs. Another might build preposition exercises or practice conversations that come up at work.</p>
+
+<p>I want to see what happens when students have to choose examples, explain to the agent what confuses them and check whether the game’s answers make sense. In our lesson, discussing a sentence the program rejected brought us back to grammar. When students build their own exercise, that discussion can start before they even play the first round.</p>
+
+<h2 id="try-the-mini-apps">Try the mini apps</h2>
+
+<p>The <a href="https://www.gpupo.com/short/apps/">mini app catalog</a> lists all three games.</p>
+
+<p><a href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ">Função no ouvido</a> asks you to hear whether a chord feels at rest, moves the music along or calls for resolution.</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/funcao-no-ouvido.webp">
+    <img src="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/funcao-no-ouvido.webp" alt="A cadence in C major with G7 highlighted and three choices in Portuguese for rest, movement or a need for resolution." width="1280" height="950" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Screenshot of Função no ouvido in Muse.</figcaption>
+</figure>
+
+<p><a href="https://muse.ai/s/harmozitor-tabajara-plus-xfp6xvxspxnxbxk9xz/kwoLAnYHszXvH0R45UHioAjzp7KJvrN2miuRePpVUAk">Harmozitor Tabajara Plus</a> suggests five harmonic paths from the current chord.</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/harmozitor-tabajara-plus.webp">
+    <img src="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/harmozitor-tabajara-plus.webp" alt="Key, mode and accompaniment selectors with the F major chord highlighted in orange." width="1280" height="950" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Screenshot of Harmozitor Tabajara Plus in Muse.</figcaption>
+</figure>
+
+<p><a href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74">Auxiliary Verb — Resolve the Auxiliary</a> introduces Aux, the S thief, to help you practice English auxiliaries.</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">
+    <img src="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, the S thief, above an English sentence with a blank and four choices of auxiliary verb." width="1280" height="950" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Screenshot of Auxiliary Verb — Resolve the Auxiliary in Muse.</figcaption>
+</figure>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Technology in 2026, from a return to the Moon to AI agents</title>
+      <link>https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Technology</category>
+      <description>Orion’s piloting test, the trail of money after a Pix scam and what I still had to check after handing a spreadsheet to an agent.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/" hreflang="pt-BR">Portuguese original</a>.</p><p>When a software project assumes someone will take over if automation fails, it’s worth picturing the screen that person will see. Can they tell what’s happened so far? Is there still time to intervene?</p>
+
+<p>On Artemis II’s journey to the Moon, NASA set aside part of the fourth day of flight for a <a href="https://www.nasa.gov/blogs/missions/2026/04/04/artemis-ii-flight-day-4-crew-completes-manual-piloting-demonstration/">manual piloting test</a>. For 41 minutes, Christina Koch and Jeremy Hansen took turns at the controls of the Orion capsule. The ground team wanted to know how the spacecraft responded to commands in two thruster operating modes.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" alt="The sunlit part of Earth forms a blue and white arc behind the lunar horizon, with craters in the foreground." width="1536" height="1024" loading="eager" decoding="async" />
+  <figcaption><em>Earthset</em> from Orion’s window on April 6, 2026, during the Artemis II lunar flyby. NASA / <a href="https://commons.wikimedia.org/wiki/File:Earthset_%28art002e009288%29.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Earthset_%28art002e009288%29.jpg#Licensing">public domain in the US</a>. Reduced and converted to WebP without cropping.</figcaption>
+</figure>
+
+<p>Two days after the test, the crew photographed Earth disappearing behind the Moon. The four astronauts <a href="https://www.nasa.gov/mission/artemis-ii/">left on April 1 and splashed down in the Pacific on April 10</a>. It was the first crewed trip to the vicinity of the Moon in more than half a century.</p>
+
+<p>Back on Earth, people had to follow the money after a Pix scam, work out where a compromised software library had been installed or check a task an AI agent had already declared complete. Those are a few of the stories in this look back at the year through December 17.</p>
+
+<h2 id="the-money-has-already-left-the-account-that-received-the-pix-payment">The money has already left the account that received the Pix payment</h2>
+
+<p>Imagine realizing you’ve been scammed minutes after sending money through Pix, Brazil’s instant payment system. By the time the bank receives your dispute, the money has passed through two more accounts. Where should the bank look for funds to reimburse you?</p>
+
+<p>Before the expansion of the Special Refund Mechanism (MED), the search stopped at the first account. On February 2, <a href="https://www.bcb.gov.br/detalhenoticia/20817/nota">Brazil’s central bank made tracing the possible paths of the money mandatory</a> for participants covered by the rule. The search can continue through subsequent accounts. <a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med">How much the victim recovers also depends on the available balance</a>.</p>
+
+<p>On November 6, Pix processed <a href="https://www.bcb.gov.br/detalhenoticia/21320/noticia">319.7 million transactions in a single day</a>. That gives a sense of the system’s scale. To assess the February change, I’d want to know how many confirmed fraud cases saw some money recovered after the first account had been emptied.</p>
+
+<h2 id="what-fits-in-a-computer-and-what-the-power-grid-can-handle">What fits in a computer and what the power grid can handle</h2>
+
+<p>In March, Apple introduced the <a href="https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/">MacBook Neo, starting at $599 in the United States</a>. The laptop uses the A18 Pro, a processor from the iPhone family.</p>
+
+<p>In July, <a href="https://www.trendforce.com/presscenter/news/20260730-13158.html">TrendForce estimated that DRAM supply would fall short of demand in 2026</a>. In September, <a href="https://www.trendforce.com/research/download/RP260916TA">the firm reported</a> that demand for AI server memory was limiting supply for PC and phone manufacturers. Even when they use different components, a laptop and a server can compete for manufacturing capacity.</p>
+
+<p>Server buyers also had to figure out where to plug them in. In April, the International Energy Agency (IEA) published <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">its figures for 2025</a>. Global electricity consumption by data centers grew 17% that year. At AI-focused facilities, the increase was 50%.</p>
+
+<p>For 2026, <a href="https://www.iea.org/reports/powering-artificial-intelligence/executive-summary">the IEA estimated capital spending of more than $700 billion</a> by the largest data center operators, mostly on new facilities. The report describes queues to connect these projects to the grid. Your servers can arrive while you’re still waiting for power.</p>
+
+<h2 id="electric-cars-and-mobile-coverage-on-the-road">Electric cars and mobile coverage on the road</h2>
+
+<p>In the first quarter, electric car sales <a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">fell 8% worldwide and rose 75% in Latin America</a> compared with the same period in 2025. Declines in China and the United States weighed on the global average. Anyone planning to open a repair shop for those cars in Brazil would still need to find out how many were on the road in their city.</p>
+
+<p>For mobile coverage, you can track expansion one stretch of road at a time. In May, <a href="https://www.gov.br/anatel/pt-br/assuntos/noticias/leilao-da-anatel-garante-r-2-bilhoes-em-investimentos-para-levar-sinal-de-celular-e-internet-a-rodovias-e-cidades-do-interior/">Brazil’s telecom regulator Anatel auctioned 700 MHz frequencies</a>. Operators committed to bringing 4G or better to 864 unserved communities and roughly 6,500 kilometers of federal highways by 2030. The stretch where your call drops today could be in the tender and still have no signal for years.</p>
+
+<h2 id="what-a-setting-can-protect">What a setting can protect</h2>
+
+<p>In March, <a href="https://www.gov.br/anpd/pt-br/assuntos/eca-digital">Brazil’s Digital Statute for Children and Adolescents took effect</a>. Age verification was one of the issues that landed on product teams’ desks. If a service needs to confirm that someone has reached a certain age, what data does it need to collect? What can it discard afterward?</p>
+
+<p>In August, <a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act">the transparency rules in Article 50 of the European AI Act took effect</a>. In cases covered by the regulation, providers have to mark AI-generated content so machines can identify it. Someone publishing a <em>deepfake</em> may have to tell people about the manipulation. A mark in a file and a notice to readers serve different purposes.</p>
+
+<p>In September, I ran into the limits of a setting on my own site. <a href="https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/">Cloudflare introduced controls</a> that could distinguish search from training even for some crawlers that do both. I chose to allow indexing and queries by agents and restrict model training on my writing.</p>
+
+<p>When I <a href="https://www.gpupo.com/en/tech/cloudflare-separated-search-training-and-agents-gpupo-com-policy/">checked the DNS for gpupo.com</a>, I found that the policy I’d selected in the dashboard didn’t yet apply to the site’s main address.</p>
+
+<h2 id="more-code-to-review-fix-and-maintain">More code to review, fix and maintain</h2>
+
+<p>In October, <a href="https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">GitHub’s Octoverse</a> reported record numbers of commits and pushes between October 2025 and September 2026. How long did it take that code to reach the people using the software?</p>
+
+<p>Back in February, <a href="https://metr.org/blog/2026-02-24-uplift-update/">METR explained why it had to rethink its productivity experiment</a>. Some programmers declined to participate if they had to do some tasks without AI. For those running multiple agents at once, even measuring time spent on each task became difficult.</p>
+
+<p>On a team, I’d count the time code spent waiting for review and the number of times it came back for fixes. In August, <a href="https://www.gpupo.com/en/tech/vibe-coding-does-not-eliminate-engineering/">I wrote about a question that came up once an app was working</a>. Was it safe to put real data in it?</p>
+
+<p>Part of the answer depends on knowing what came with the app. In May, an attacker published <a href="https://tanstack.com/blog/npm-supply-chain-compromise-postmortem">84 malicious versions of 42 TanStack packages</a> on npm in six minutes. To find out whether any reached production, teams also had to check transitive dependencies, the ones pulled in by other libraries.</p>
+
+<p>In November, <a href="https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">CERT-EU reported the use of ARTEX in attacks</a>. In December, <a href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/">I wrote about Fabio Akita’s lab tests</a> with this tool, which uses AI agents to investigate vulnerabilities. One measure I’d track in 2027 is the time between confirming a high-priority vulnerability and patching the last affected installation.</p>
+
+<p>Sometimes the hardest part of maintenance is finding a window to take a service offline. In November, <a href="https://www.postgresql.org/docs/release/19.0/">PostgreSQL 19</a> added an option for reorganizing a table and reclaiming space. With <code class="language-plaintext highlighter-rouge">REPACK (CONCURRENTLY)</code>, the application can keep reading and writing data during the operation.</p>
+
+<h2 id="from-the-promise-of-agents-to-my-spreadsheet">From the promise of agents to my spreadsheet</h2>
+
+<p>In July 2025, I wrote about <a href="https://pt.linkedin.com/pulse/al%C3%A9m-dos-copilotos-era-agentes-de-ia-gilmar-pupo-cz2if">AI agent autonomy</a> in my newsletter <em>Bora Gil RePensar</em>. Analyzing a spreadsheet was one example I gave.</p>
+
+<p>In 2026, where the agent does that work became part of the decision. In February, <a href="https://steipete.me/posts/2026/openclaw">Peter Steinberger announced that OpenClaw would remain open under a foundation</a>. In May, Google introduced <a href="https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/">agents with a managed runtime in the Gemini API</a>. In September, Meta unveiled <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Muse</a> and OpenAI introduced <a href="https://openai.com/pt-BR/index/introducing-dots/">dots</a>. In both September announcements, the personal assistant had a cloud computer with a browser and access to connected apps.</p>
+
+<p>For anyone trying several tools, part of the work involved moving instructions between them. In October, <a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox">Agent Skills and Open Responses joined the Agentic AI Foundation</a>. The first project organizes reusable instructions. The second proposes a common format for applications to communicate with models.</p>
+
+<p>In December, <a href="https://www.gpupo.com/en/tech/my-first-day-using-muse/">I spent a day working with Muse</a>. I gave it a spreadsheet of 1,588 apps I’d acquired from the App Store since 2010. I wanted to play some Moog synthesizers again. <a href="https://www.gpupo.com/en/gear/six-families-of-electronic-instruments/#rediscovering-the-synthesizers-i-already-own">My purchase history</a> included the Minimoog Model D from March 2020 and Animoog from May 2021.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/minimoog-model-d.webp" alt="Minimoog with a wooden case, keyboard and sloping black panel full of knobs and switches." width="596" height="344" loading="lazy" decoding="async" />
+  <figcaption>The instrument Moog recreated in the <a href="https://apps.apple.com/br/app/minimoog-model-d-synthesizer/id1339418001">Minimoog Model D app</a>. Photo by Krash / <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG#Licensing">public domain</a>. Converted to WebP without cropping.</figcaption>
+</figure>
+
+<p>After checking the Brazilian store, Muse classified 680 apps as compatible with the iOS version I used as a reference. It left 354 to be confirmed and identified six from other platforms. The remaining 548 went into <strong>“removed or not found.”</strong></p>
+
+<p>Animoog shows why the distinction matters. <a href="https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840620-the-original-animoog-app-is-unavailable-in-the-app-store">Moog took the original app off the market</a> when it released Animoog Z. It still advises previous buyers to look for the app in their account history.</p>
+
+<p>Muse helped me organize the list. To find out whether I can play Animoog today, I still need to try downloading it through my account and testing it on my device.</p>
+
+<h2 id="when-end-users-build-their-own-apps">When end users build their own apps</h2>
+
+<p>In December, I used an agent to find apps other people had made years ago. In English class, my teacher Marcel and I asked an agent to create a game we could use on the spot.</p>
+
+<p>I showed Marcel two apps I’d built to study music. One of them, <em>Função no ouvido</em>, started with a voice message about harmony that I forwarded on WhatsApp to Mira, my agent in Muse. I asked for an ear training game and a link to open on my phone.</p>
+
+<p>I suggested we try something similar for English. Marcel picked a difficulty his students have with auxiliary verbs. We described the exercise to an AI agent and went on with the lesson. Before it ended, we each had <em>Auxiliary Verb</em> open on our computers. According to the game, we got ten out of twelve right.</p>
+
+<p>Marcel challenged the answer key. One sentence the game rejected was <em>She does speak three languages.</em> If someone has just questioned whether she speaks three languages, <em>does</em> is exactly what gives the reply emphasis.</p>
+
+<p>We talked about using yellow for an answer that would work in another context. It remained an idea.</p>
+
+<p>In <a href="https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/">The age of apps built by end users</a>, I called this <strong>software for an audience of one</strong>. I’d hardly ever start a software project to answer one student’s question. This time, building and testing the first version fit into the time we’d already set aside to study.</p>
+
+<p>If Marcel wants to use the game with several classes over a semester, he’ll need to consider who reviews the questions, whether to save student progress and who maintains the app. For one lesson, the decision was much simpler. Was it worth making a game we might play only once? Our discussion about <em>does</em> was worth the round.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Is the bread good? A way to think about artificial intelligence</title>
+      <link>https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Technology</category>
+      <description>A loaf of bread helps me separate quality, process and transparency, and recognize when learning to make something is part of the goal.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-15T00:00:00-03:00">2026-12-15</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/" hreflang="pt-BR">Portuguese original</a>.</p><p>When I buy a loaf of bread, I want to know if it’s good. I used that analogy in a conversation with my friend Marcel about music and artificial intelligence. I usually start by tasting the bread. I can do that without retracing every step the baker took.</p>
+
+<p>The analogy helped me put a question about work made with AI into words. Knowing that a machine was involved tells me little about the quality of the result. It also leaves some of my questions about how it was made unanswered.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/fabricacao-de-paes.webp" alt="Hands kneading bread dough on a floured table." width="1440" height="961" loading="lazy" decoding="async" />
+  <figcaption>Preparing bread dough. Photo by <a href="https://commons.wikimedia.org/wiki/File:Baker_woman%27s_hands_kneading_bread_dough.jpg">Nenad Stojković (Shixart1985) / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduced and optimized without cropping.</figcaption>
+</figure>
+
+<h2 id="what-the-label-leaves-out">What the label leaves out</h2>
+
+<p>We were listening to a selection of recent songs Rick Beato was playing and wondering whether any of the artists had used AI. We didn’t know.</p>
+
+<p>A musician might have asked for help with lyrics, tried out harmonies or generated an entire recording. Calling all three <a href="https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/">AI-generated music</a> would obscure some important differences.</p>
+
+<p>I run into a similar problem in my work. An idea might come up in a conversation with a client. An agent might organize it, someone might do more research, and the piece might come back to me for review. What percentage of the text was human and what percentage was machine-generated? Those numbers can’t describe that process.</p>
+
+<p>To assess the article, I need to understand <a href="https://www.gpupo.com/en/tech/the-liquidity-of-information-in-the-era-of-artificial-intelligence/">where the arguments came from</a>, what was added and who checked the claims.</p>
+
+<h2 id="the-bread-and-how-it-was-made">The bread and how it was made</h2>
+
+<p>Even when software solves the problem, I still need to examine <a href="https://www.gpupo.com/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/">how it behaves and how secure it is</a>. An article can be a pleasure to read and still get its sources wrong. A song can hold my interest even if I know nothing about its production.</p>
+
+<p>Liking the bread is only part of my assessment, too. I might learn that the ingredients differ from those advertised or that the workers were exploited. I still enjoyed the bread. What I’ve learned changes my decision about buying it again.</p>
+
+<p>I’ve been trying to keep three questions separate.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Dimension</th>
+      <th>Question</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Quality</td>
+      <td>Does the result serve its purpose and meet the criteria of the people who will use it?</td>
+    </tr>
+    <tr>
+      <td>Legitimacy</td>
+      <td>Whose rights are involved, whose consent is needed and who is responsible?</td>
+    </tr>
+    <tr>
+      <td>Transparency</td>
+      <td>What do I need to know about how it was made to form an opinion?</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A result I like might depend on a practice I find unacceptable. A declaration that no AI was used still leaves me with the work of assessing the result.</p>
+
+<h2 id="when-i-want-to-learn-how-to-do-it-myself">When I want to learn how to do it myself</h2>
+
+<p>The metaphor changes when I’m the one learning. There’s more to studying guitar for me than getting a guitar recording. I want to be able to play and understand what I hear.</p>
+
+<p>A tool that produces a better performance than I can might meet a production need. It can’t do <a href="https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/">the learning I’m after when I practice</a> for me.</p>
+
+<p>Writing can help me organize an argument. Programming can help me understand a problem. Before I try to eliminate the effort, I need to decide which part of that effort is the point of the exercise.</p>
+
+<p>When someone shows me their work, I want to experience the result and understand what matters about how they made it. When I’m studying, I have one more question. Which part do I need to do myself to learn? The bread can be delicious and I can still want to get my hands in the dough.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
       <title>OWASP Noir: which routes changed before deployment?</title>
       <link>https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/</guid>
@@ -600,1045 +1155,6 @@ deve gravar nos arquivos.
 <p>If I were building another editorial site, I would start with an article and test the entire path. I would open the HTML via the public address, follow the announced Markdown alternative and check if it provides enough information to cite the text. The index helps when there are multiple paths to take. The form makes sense when I want to give the visitor the option to start with a question.</p>
 
 <p>On gpupo.com, the question can go through an agent and go through several texts. When an answer attributes something to me, I want the reader to be able to open the page where the statement came from and check what I wrote.</p>
-
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>The liquidity of information in the era of artificial intelligence</title>
-      <link>https://www.gpupo.com/en/tech/the-liquidity-of-information-in-the-era-of-artificial-intelligence/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/tech/the-liquidity-of-information-in-the-era-of-artificial-intelligence/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Technology</category>
-      <description>What if information didn&apos;t need to be born organized to end up organized? A proposal to receive reports, audios and photos without giving up validation and traceability.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/" hreflang="pt-BR">Portuguese original</a>.</p><p><strong>What if information didn’t need to be born organized to end up organized?</strong></p>
-
-<p>In many information systems, we start by identifying the necessary data, define structures to store it, and build interfaces for people to feed these structures. The form represents this logic: before delivering the information to the computer, the user needs to distribute it among the expected fields.</p>
-
-<p>This approach has a legitimate purpose. We need information that can be related, verified and used in administrative, financial or operational processes. But the organization required at the entrance can also make collection difficult.</p>
-
-<p>A recent consulting conversation about field technicians led me to reconsider where this effort should happen. My proposal is to explore AI to receive information close to its original form and structure what is necessary afterwards, maintaining confirmation criteria. This is not a solution that I have already implemented and evaluated in this company.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" alt="A waveform, a photo of an industrial board and a notebook are connected by blue lines to a table with marked and pending fields." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>AI-generated editorial illustration for this article.</figcaption>
-</figure>
-
-<h2 id="when-recording-work-competes-with-performing-work">When recording work competes with performing work</h2>
-
-<p>In the conversation, we discussed a company’s difficulties in organizing the information produced by its field technicians.</p>
-
-<p>To examine the problem, imagine a professional responsible for maintaining an industrial machine. During a service, he needs to diagnose the failure, identify components, carry out procedures, record hours, photograph the equipment and produce a report.</p>
-
-<p>For the organization, these records can feed cost monitoring, maintenance planning, equipment history and service billing.</p>
-
-<p>For the technician, recording all of this requires additional work: stopping execution, accessing systems, filling in fields, classifying photos and preparing documents.</p>
-
-<p>In this scenario, registration may end up being delayed. Photographs remain on cell phones, information circulates through messages and reports await preparation. Part of the knowledge remains in the memory of those who performed the service.</p>
-
-<p>It’s the contradiction that interests me: the way the system requires the organization of information can make it difficult to obtain.</p>
-
-<h2 id="the-structure-as-an-input-condition">The structure as an input condition</h2>
-
-<p>When we design a system from entities, attributes, relationships and constraints, its interfaces often reflect these decisions.</p>
-
-<p>If we need to store the serial number, we create a field. If we need to identify a component, we provide a list. If we need to register a procedure, we ask for a description on a form.</p>
-
-<p>The user starts to do two things: communicate what happened and classify this communication according to the system’s categories. You need to recognize the corresponding fields and adapt your report to the model defined during development.</p>
-
-<p>This effort may be adequate for one operation and unnecessarily laborious for another. My question is whether we need to require all this transformation at the time of registration.</p>
-
-<h2 id="the-liquidity-of-information">The liquidity of information</h2>
-
-<p>I’ve been thinking about a concept I call <strong>information liquidity</strong>. I use the expression, in this text, to describe the ability of information to move between representations before acquiring the structure required for a given purpose.</p>
-
-<p>A report can begin as audio, become a transcription, be interpreted as a set of events, feed records into a database and then compose a report. It does not need to remain tied to the format in which it was born.</p>
-
-<p>With the help of AI, we can experience inputs that are closer to the communication used during work: audios, photos, notes and messages. In the end, the process may still require structured data.</p>
-
-<p>Information can be born unstructured without remaining that way. What I propose to change is the moment in which we demand your organization and who takes on each part of this effort.</p>
-
-<h2 id="same-work-different-interface">Same work, different interface</h2>
-
-<p>In the technician’s scenario, instead of filling out the entire form after maintenance, he could record a voice message like this:</p>
-
-<blockquote>
-  <p>I identified a failure in the refrigeration system. I replaced the damaged component, checked the connections and carried out functional tests. The equipment returned to normal operation.</p>
-</blockquote>
-
-<p>This is a hypothetical example, not a transcript of the service discussed in the consultation. The technician could add a photo of the component label and images of the equipment.</p>
-
-<p>An agent could propose a record separating:</p>
-
-<ul>
-  <li>reported diagnosis;</li>
-  <li>replaced component, when identified in the report or images;</li>
-  <li>informed procedures;</li>
-  <li>attached evidence;</li>
-  <li>reported test results;</li>
-  <li>reported operational condition;</li>
-  <li>data still pending identification or confirmation.</li>
-</ul>
-
-<p>The message does not identify the machine, component, tests performed, or time spent. The agent would need to request this information or consult an authorized source, rather than filling in the blanks for plausibility.</p>
-
-<p>The technician reported that he carried out tests and that the equipment was back in operation. The registry must attribute this information to the report. If the process requires confirmation of the test results, the agent still needs to ask for the corresponding evidence.</p>
-
-<p>The technician would remain responsible for communicating the work accurately. Part of the task of distributing the report between fields would be taken over by the system.</p>
-
-<h2 id="from-static-interface-to-adaptive-interface">From static interface to adaptive interface</h2>
-
-<p>A form defines in advance what you expect to receive. It can offer autocomplete, conditional fields, and queries to other records; these capabilities do not necessarily depend on AI.</p>
-
-<p>What an agent would add, in this proposal, is the possibility of interpreting varied materials before deciding what to ask. With authorized access to the equipment registration, documents and the context of the service, you could compare what you received with what the process requires.</p>
-
-<p>If the serial number is already confirmed on a linked work order, there would be no reason to request it again. If there are two possible machines, the interaction should focus on this ambiguity.</p>
-
-<p>Different people could follow different paths to reach records compatible with the same structure. The interface can adapt without the data model losing rigor.</p>
-
-<h2 id="information-as-reusable-raw-material">Information as reusable raw material</h2>
-
-<p>A maintenance description can contain useful elements for different processes:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Purpose</th>
-      <th>Information that can be used, when available</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Technical support</td>
-      <td>Diagnosis and procedures performed</td>
-    </tr>
-    <tr>
-      <td>Financial management</td>
-      <td>Explicitly recorded hours and materials</td>
-    </tr>
-    <tr>
-      <td>Asset Management</td>
-      <td>Failures and replaced components</td>
-    </tr>
-    <tr>
-      <td>Engineering</td>
-      <td>Operating conditions and occurrences for further analysis</td>
-    </tr>
-    <tr>
-      <td>Customer service</td>
-      <td>Confirmed information for service report</td>
-    </tr>
-    <tr>
-      <td>Knowledge management</td>
-      <td>Experiences that can guide other services</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Preserving the original material allows you to consider other representations without asking the person to rewrite everything for each department.</p>
-
-<p>This does not mean that the initial report contains all the data. You cannot extract working time from a message that does not inform you, nor transform an isolated occurrence into a pattern of defects. Some data needs to be supplemented; some conclusions require other records.</p>
-
-<p>The opportunity is to reduce the repeated recording of what has already been communicated, respecting the access permissions of each process. The destination also matters. A sufficient account of the machine’s history may leave the finance officer waiting for hours worked.</p>
-
-<h2 id="late-structure-does-not-mean-no-structure">Late structure does not mean no structure</h2>
-
-<p>Interpreting free content does not eliminate the need for schemas, business rules, integrity restrictions and validation.</p>
-
-<p>A photo may be read incorrectly. An audio can be ambiguous. The model may produce an inappropriate interpretation and present it in a perfectly valid format. <a href="https://developers.openai.com/api/docs/guides/structured-outputs" title="OpenAI — Structured model outputs: conformidade ao esquema e limites de correção dos valores">OpenAI’s structured outputs documentation</a>, for example, distinguishes schema conformance from the possibility of errors in the values produced.</p>
-
-<p>Therefore, I find it useful to separate four states:</p>
-
-<ul>
-  <li><strong>Original:</strong> what was actually communicated or recorded.</li>
-  <li><strong>Interpreted:</strong> what the agent understood from this material.</li>
-  <li><strong>Structured:</strong> what was organized according to the data model.</li>
-  <li><strong>Validated:</strong> what passed the process confirmation criteria.</li>
-</ul>
-
-<p>These states do not need to be a rigid sequence for the entire document. A record may have the equipment identification validated and the component replaced still pending. The confirmation must accompany each relevant information, with its criteria and origin.</p>
-
-<p>A valid structure does not make its content true.</p>
-
-<h2 id="preserve-the-origin-of-information">Preserve the origin of information</h2>
-
-<p>I would design this transformation to maintain the relationship between the record and the source that originated it, within the organization’s access and retention policies.</p>
-
-<p>If a message becomes a technical record, it must be possible to discover which snippets support its fields, what was inferred, and what someone later confirmed. The <a href="https://www.w3.org/TR/prov-overview/" title="W3C — PROV: representação e intercâmbio de informações de proveniência">W3C family of PROV specifications</a> provides a reference to represent the provenance of data and the activities involved in its production. It is not necessary to adopt this entire specification to recognize the need to track transformations.</p>
-
-<p>This relationship allows reviewing interpretations, correcting classifications and producing other representations. It also helps prevent revising a model from erasing the previous record without leaving history.</p>
-
-<p>Preserving the source does not mean saving all audio and photos forever. I would define what materials need to be retained, for how long, and who can access them. Traceability also needs to respect these limits.</p>
-
-<p>An unknown value must be identified as such. If it is mandatory to complete the operation, the system needs to keep the service pending and direct the question to whoever can answer it.</p>
-
-<h2 id="not-everything-needs-to-be-a-conversation">Not everything needs to be a conversation</h2>
-
-<p>I don’t think forms should disappear. Selecting an option, filling in a field, or pressing a button can be faster and more reliable than talking to an agent.</p>
-
-<p>Some information needs to be captured accurately at the source. Sensor readings, barcode identification, and choices between known options may be better inputs than a free description.</p>
-
-<p>The proposal is to expand the repertoire: combine forms, sensors, documents, conversations, photographs, APIs and agents according to the task.</p>
-
-<p>To try this path, I would choose a type of service and compare the current process with assisted registration. I would observe the technician’s effort, the corrections required, the data that remains missing, and the validation work transferred to others. Reducing padding doesn’t help if the effort just reappears, greater, in the review.</p>
-
-<h2 id="human-beings-do-not-need-to-think-like-a-database">Human beings do not need to think like a database</h2>
-
-<p>If the system accepts a free report, engineering takes care of how to interpret it, confirm what matters and record its origins. It also needs to offer a path when the model makes mistakes, an integration fails or the technician prefers to fill in the fields directly.</p>
-
-<p>Before asking the technician for another form, I would check how much of what we need he has already communicated and what is still needed to transform this material into a reliable record.</p>
-
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>Security theater in the age of AI agents</title>
-      <link>https://www.gpupo.com/en/tech/security-theater-in-the-age-of-ai-agents/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/tech/security-theater-in-the-age-of-ai-agents/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Technology</category>
-      <description>When authorizing becomes a habit, supervision loses value. How to limit the autonomy of agents and reserve human attention for decisions that require judgment.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/o-teatro-da-seguranca-na-era-dos-agentes-de-ia/" hreflang="pt-BR">Portuguese original</a>.</p><p><strong>When everything requires authorization, authorizing can stop being a decision and become a habit.</strong></p>
-
-<p>In a recent information security consulting conversation, we discussed mechanisms for controlling connections established by a company’s servers.</p>
-
-<p>One possibility would be to adopt a restrictive policy: inventory necessary connections, establish explicit permissions, and block unauthorized behavior. From a technical point of view, the proposal made sense.</p>
-
-<p>But imagine the administrator responsible for evaluating each exception. A server needs to update a dependency. An application needs to consult an external service. An integration needs to access another address.</p>
-
-<p>The first request receives attention. After many interruptions, there is a risk that the administrator will pass approval only to return to the previous work. This is a scenario that the proposal needs to consider, not a behavior that I observed or measured at that company.</p>
-
-<p>The mechanism can continue producing approval records while losing precisely what it depends on: the quality of human decision-making.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/o-teatro-da-seguranca-na-era-dos-agentes-de-ia.webp" alt="Operator with headset in front of the computer, with notifications turned off in the background and a triangular alert card highlighted on the table." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>AI-generated editorial illustration for this article.</figcaption>
-</figure>
-
-<h2 id="the-security-theater">The security theater</h2>
-
-<p>Bruce Schneier uses the expression <em>security theater</em> to describe measures that appear to offer security without producing the protection they suggest. In a <a href="https://www.schneier.com/news/archives/2021/07/going-meta-a-conversation-and-ama-with-bruce-schneier.html" title="Bruce Schneier — conversa sobre segurança e security theater">concept talk</a>, he distinguishes the appearance from the actual result.</p>
-
-<p>A block can reduce risks even though it is laborious. The problem arises when we treat the presence of control as sufficient evidence of its effectiveness.</p>
-
-<p>In technology, I consider signals for investigation:</p>
-
-<ul>
-  <li>alerts ignored on a recurring basis;</li>
-  <li>authorizations approved without analysis;</li>
-  <li>reports that do not guide decisions;</li>
-  <li>policies that encourage shortcuts;</li>
-  <li>audits that verify formalities without examining their effects;</li>
-  <li>indicators that count activities without evaluating results.</li>
-</ul>
-
-<p>There are records, confirmations and responsible parties. But how do people behave in front of the mechanism? And what protection does it continue to offer when they fail to analyze each request?</p>
-
-<h2 id="the-concierge-that-asks-too-many-questions">The concierge that asks too many questions</h2>
-
-<p>Imagine a concierge that requests authorization from the resident for each entrance. Initially, it checks the requests.</p>
-
-<p>Now include the usual employee movements, previously authorized deliveries and recurring maintenance. The phone rings several times a day. To reduce interruptions, the resident can start authorizing without checking or asking them to stop calling.</p>
-
-<p>In this example, the concierge asks the resident to make the same effort to check a scheduled delivery as an unexpected visit.</p>
-
-<p>It is not enough to attribute the result to the resident’s lack of care. It is necessary to evaluate the volume, relevance and context of each request.</p>
-
-<h2 id="human-behavior-is-part-of-architecture">Human behavior is part of architecture</h2>
-
-<p>We can design a mechanism assuming that all alerts will be analyzed and all authorizations will be understood. In operations, these tasks compete with other responsibilities.</p>
-
-<p>Habituation to security warnings has experimental evidence. The study <a href="https://www.usenix.org/conference/soups2019/presentation/vance" title="The Fog of Warnings — SOUPS 2019"><em>The Fog of Warnings</em>, presented at SOUPS 2019</a>, investigated how non-essential notifications can interfere with attention given to security warnings. It helps understand the risk of repetition, but does not directly measure approval of agent commands.</p>
-
-<p>It would also be inappropriate to explain every bad decision by fatigue. A <a href="https://blues.cs.berkeley.edu/publications/an-experience-sampling-study-of-user-reactions-to-browser-warnings-in-the-field-chi-18/" title="An Experience Sampling Study of User Reactions to Browser Warnings in the Field — CHI 2018">study of reactions to browser warnings</a> found varying reasons for following or ignoring alerts, with no single dominant cause.</p>
-
-<p>My interpretation for agents is that we should consider both repetition and understanding of the request. Reducing the number of confirmations does not solve an authorization that remains impossible to evaluate.</p>
-
-<h2 id="my-own-behavior-towards-agents">My own behavior towards agents</h2>
-
-<p>I encounter this contradiction in everyday work with AI agents. Depending on the tool and its configuration, a session may include requests to access resources, run commands, install dependencies, or use the network.</p>
-
-<p>Individually, a request may seem reasonable. Subsequently, confirmations can transform the operator into a kind of professional approver.</p>
-
-<p>I’ve found myself using agents in unrestricted execution modes, informally called <em>YOLO mode</em>, to avoid this sequence. The name does not describe a universal setting: effective permissions depend on the tool and environment.</p>
-
-<p>I do not interpret my experience as proof that controls are unnecessary. It shows an incentive that I find worrying: removing interruptions can be accompanied by granting capabilities that are much higher than necessary.</p>
-
-<p>This exchange needs to be explicit. I want to preserve fluidity without giving the agent access to resources that do not belong to the activity.</p>
-
-<h2 id="approval-is-not-necessarily-supervision">Approval is not necessarily supervision</h2>
-
-<p>A command can be presented correctly and still provide little context about its consequences. To evaluate it, you may need to know the available credentials, the state of the application, the files reached, and the indirect effects of the executed programs.</p>
-
-<p>If the request only shows a command line, does the operator have enough information to decide?</p>
-
-<p>The agent requested, the human authorized and the record was produced. This demonstrates that there was a confirmation, but not necessarily an informed decision.</p>
-
-<p>Human presence needs to be accompanied by context, knowledge, authority and time to exercise judgment. A useful approval shows the target, scope, relevant consequences and possibilities for recovery. There are also occasions when the person enters the flow to provide information or specialized knowledge.</p>
-
-<h2 id="security-needs-to-be-in-the-architecture">Security needs to be in the architecture</h2>
-
-<p>Part of the decisions can take place before execution, by defining the environment and authorized capabilities.</p>
-
-<p>A development agent can modify a repository, run tests, and install dependencies within known limits, without receiving production credentials or access to the operator’s personal documents.</p>
-
-<p><a href="https://genai.owasp.org/llm2026/llm032026-excessive-agency/" title="OWASP Gen AI Security Project — Excessive Agency">OWASP treats excess functionality, permissions, and autonomy as components of excessive-agency risk</a>. Its guidance includes limiting capabilities and enforcing authorizations on the systems that perform the actions, rather than relying solely on the model’s judgment.</p>
-
-<p>I would use mechanisms like these according to the project exposition:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Mechanism</th>
-      <th>Purpose and relevant limit</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Insulation</td>
-      <td>Limit the scope of execution; mounted files and credentials still need to be controlled</td>
-    </tr>
-    <tr>
-      <td>Least privilege</td>
-      <td>Grant only the capabilities required by the task</td>
-    </tr>
-    <tr>
-      <td>Network Segmentation</td>
-      <td>Restrict access to other systems</td>
-    </tr>
-    <tr>
-      <td>Exit Policies</td>
-      <td>Delimit external destinations and exceptions</td>
-    </tr>
-    <tr>
-      <td>Temporary and restricted credentials</td>
-      <td>Limit the duration and scope of access</td>
-    </tr>
-    <tr>
-      <td>Disposable environments</td>
-      <td>Recreate the environment after unwanted changes; this does not undo data already transmitted</td>
-    </tr>
-    <tr>
-      <td>Protected Execution Records</td>
-      <td>Support investigation and further review</td>
-    </tr>
-    <tr>
-      <td>Selective approvals</td>
-      <td>Reserve human intervention for relevant decisions</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>No single mechanism offers absolute protection. Even a test or installation can execute arbitrary code; the name of the operation does not define its risk. The set needs to limit accessible files, secrets, network, and services.</p>
-
-<p>Freedom of execution can exist within a restricted access boundary.</p>
-
-<h2 id="its-not-enough-to-control-who-enters">It’s not enough to control who enters</h2>
-
-<p>In the conversation about servers, the interest was in the connections initiated by them. This side of traffic matters because a system can transmit data or access external services even when incoming connections are well delimited.</p>
-
-<p>In an agent environment, querying APIs, downloading dependencies, and fetching documents can be part of the task. It would not be useful to treat every output as an incident, nor to authorize any destination by default.</p>
-
-<p>I would start by identifying expected communications and defining how to evaluate exceptions. A recurring update should not require the same investigation as sending data to an unknown destination.</p>
-
-<p>Authorizing a domain is also not enough to validate every operation carried out on it. Legitimate services may receive information that the agent was not authorized to transmit. Destination, purpose, identity used and data involved need to enter the decision.</p>
-
-<p>The goal is to have visibility and constraints on behavior, not just a longer queue of requests.</p>
-
-<h2 id="when-an-agent-supervises-another-agent">When an agent supervises another agent</h2>
-
-<p>I see a possibility of using agents to organize evidence, correlate events, and explain why a situation deserves attention. Instead of hundreds of isolated notifications, the administrator could receive a contextualized set to investigate.</p>
-
-<p>Still, the supervisor may interpret an event incorrectly or be influenced by the material analyzed. <a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/" title="OWASP Gen AI Security Project — Prompt Injection">OWASP describes indirect injection of instructions by external content</a>. My application of this risk here is to treat messages, documents, and execution records as potentially hostile data, including to the agent reviewing them.</p>
-
-<p>I would separate the interpretation of evidence from the application of constraints. Mandatory policies must be enforced outside the model, on components that the model cannot modify. Nor should the supervisor be able to grant himself new privileges.</p>
-
-<p>It would be necessary to evaluate what it detects, what it misses and the quality of the justifications. Replacing a person who approves everything with a model who does the same does not solve the problem.</p>
-
-<h2 id="design-different-levels-of-autonomy">Design different levels of autonomy</h2>
-
-<p>I don’t consider it sufficient to choose between blocked execution and unrestricted access. I prefer to classify operations by impact, reversibility, scope and resources involved.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Operation</th>
-      <th>Possible policy, within a previously delimited environment</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Read authorized files</td>
-      <td>Automatic execution, respecting data classification</td>
-    </tr>
-    <tr>
-      <td>Run isolated tests</td>
-      <td>Automatic execution, without secrets or unnecessary access</td>
-    </tr>
-    <tr>
-      <td>Change code in a workspace</td>
-      <td>Execution with registration and possibility of review</td>
-    </tr>
-    <tr>
-      <td>Install dependencies</td>
-      <td>According to environment origins and execution policy</td>
-    </tr>
-    <tr>
-      <td>Open external connections</td>
-      <td>Depending on destination, purpose and data transmitted</td>
-    </tr>
-    <tr>
-      <td>Access sensitive information</td>
-      <td>Specific authorization for the purpose</td>
-    </tr>
-    <tr>
-      <td>Change production</td>
-      <td>Explicit review and approval</td>
-    </tr>
-    <tr>
-      <td>Perform irreversible operations</td>
-      <td>Reinforced control and informed confirmation</td>
-    </tr>
-    <tr>
-      <td>Change security policies</td>
-      <td>Independent authorization of the executing agent</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>These are examples, not a ready-made policy for every organization. A reading can expose a secret; an apparently reversible change can trigger an integration with external effects.</p>
-
-<p>The principle is to avoid subjecting different consequences to the same ritual. The intervention needs to correspond to what the operator can assess and what is at stake.</p>
-
-<h2 id="how-to-assess-whether-a-control-works">How to assess whether a control works?</h2>
-
-<p>I would watch what happens after an alert or authorization request.</p>
-
-<ul>
-  <li>Which alerts led to relevant interventions?</li>
-  <li>Which requests could be resolved by a prior policy?</li>
-  <li>How much context and time is needed to understand a request?</li>
-  <li>How often do users bypass or disable the control, and why?</li>
-  <li>What is the scope of an improper execution within the authorized environment?</li>
-  <li>How long does it take to detect, contain and recover from an incident?</li>
-</ul>
-
-<p>It would also evaluate failures that did not generate an alert. The absence of notifications does not demonstrate security, and reducing their volume may hide relevant events.</p>
-
-<p>An evaluation also needs to track what was done with the confirmed findings. I discuss how to measure this work, from decision to verified fix, in <a href="https://www.gpupo.com/en/tech/finding-problems-is-no-longer-the-problem/">Finding problems is no longer the problem</a>.</p>
-
-<h2 id="the-automation-dilemma">The automation dilemma</h2>
-
-<p>As we automate execution, we can shift work to supervision. In the scenario I am discussing, it requires understanding exceptions and consequences of actions that the operator does not follow step by step.</p>
-
-<p>If an agent can perform many operations in sequence, it makes no sense to assume that a person will be able to individually analyze all of them with the same speed. It’s a bottleneck hypothesis that I would check when evaluating the actual workflow.</p>
-
-<p>The alternative is not to simply remove the human. It’s about delimiting what can happen automatically, offering useful information in exceptions and testing whether the review process remains viable.</p>
-
-<h2 id="human-attention-as-a-security-resource">Human attention as a security resource</h2>
-
-<p>In engineering, we manage processing, memory, storage, bandwidth and availability. I consider it necessary to treat human attention as another limited resource.</p>
-
-<p>A request has a cost. An irrelevant alert competes with an important situation. Therefore, I would automate policy-bound operations and reserve human intervention for decisions where your judgment could change the outcome.</p>
-
-<p>Some interruptions are necessary. Some operations need to be blocked regardless of quick approval.</p>
-
-<p>The goal is to make each interruption carry an understandable decision. Before adding another confirmation to the flow, I would ask: what can the person verify here that the system has not yet been able to limit by architecture?</p>
-
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>My first day using Muse</title>
-      <link>https://www.gpupo.com/en/tech/my-first-day-using-muse/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/tech/my-first-day-using-muse/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Technology</category>
-      <description>An inventory of 1,588 apps, keyboard research, and Instagram posts: what I delegated to Muse and what decisions and checks remained with me.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/meu-primeiro-dia-usando-o-muse/" hreflang="pt-BR">Portuguese original</a>.</p><p>Today was my first day using Muse for an entire workday, with tasks I already had in the queue: checking an inventory of apps, researching a keyboard, and preparing posts for Instagram. It was work I would have done by hand or left for later.</p>
-
-<p>Muse is Meta’s personal artificial intelligence agent. Receives orders via conversation and can use its own browser and connected apps to perform multi-step tasks. <a href="https://ai.meta.com/muse/">Official Muse page</a>.</p>
-
-<p>What interested me was finding out how much of the execution I could delegate and which decisions would continue to depend on me.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/meu-primeiro-dia-usando-o-muse.webp" alt="Person in front of a notebook and robot hold a to-do list, with a musical keyboard, cell phone and social media symbols in the background, in blue lines on a dark blue background." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>Illustration generated by Muse.</figcaption>
-</figure>
-
-<h2 id="the-morning-started-with-a-spreadsheet-of-1588-apps">The morning started with a spreadsheet of 1,588 apps</h2>
-
-<p>I had an inventory from my Apple account with 1,588 apps purchased between 2010 and 2026. I wanted to know which ones still appeared in the store and which declared compatibility with the version of iOS I used as a reference.</p>
-
-<p>Muse started with a partial screening, I asked for full verification, and it presented a classification of 1,588 based on queries to the Brazilian App Store, using iOS 27.2.1 reported in the session as a reference. The totals returned by the agent were:</p>
-
-<ul>
-  <li><strong>680 classified as compatible (42.8%)</strong></li>
-  <li><strong>548 removed or not found (34.5%)</strong></li>
-  <li><strong>354 to be confirmed (22.3%)</strong></li>
-  <li><strong>6 non-iOS (0.4%)</strong></li>
-  <li><strong>0 requiring newer iOS</strong></li>
-</ul>
-
-<p>The biggest requirement found in the query was iOS 27.0, in GarageBand. To confirm that an old app still works for me, I need to check that I can download it through my account, install it, and use the features I need. <a href="https://apps.apple.com/br/app/garageband/id408709785">GarageBand on the Brazilian App Store</a>.</p>
-
-<p>According to Muse’s explanation, many of the 354 “to be confirmed” cases involved differences in the developer’s name. They continue to need revision. Likewise, “removed or not found” does not, in itself, allow you to distinguish between store withdrawal, region difference or an unmatched search.</p>
-
-<p>Triage left me with a list of cases to manually investigate. Among the applications I want to recover are the Moog synthesizers that I acquired in 2020 and 2021. I registered these acquisitions and the tests I intend to do in <a href="https://www.gpupo.com/en/gear/six-families-of-electronic-instruments/#rediscovering-the-synthesizers-i-already-own">Six families of electronic instruments</a>.</p>
-
-<h2 id="synthesizers-firmware-and-a-knob">Synthesizers, firmware and a knob</h2>
-
-<p>In the middle of the day, the topic changed completely. I was researching the M-Vave SMK-37 and the fm1-dock firmware, and I wanted to know two things in a Facebook group: if anyone had already used the fm1-dock, and if there was an image of someone changing the keyboard knob.</p>
-
-<p>Muse brought a report from a user who had wheel calibration problems after installing fm1-dock on the SMK-37 Elite and another whose Chrome crashed while trying to record. When searching for the knob, the closest result was a post asking where to buy the part. The query did not locate a photo of the exchange in that group.</p>
-
-<p>Outside the group, I brought a post with ten orange knobs and suggestions on MicroKorg compatible parts, including the 20 mm MF-A01 reference and fitting adaptations. These are indications of a user report. I still need to check the axis and dimensions of my keyboard before purchasing or adapting any parts.</p>
-
-<p>Knowing where the search was done helps me decide whether it’s worth looking for the photo elsewhere or checking the fit directly on the keyboard.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/meu-primeiro-dia-usando-o-muse-bancada.webp" alt="Top view of a desk with application inventory, compact musical keyboard, cell phone and five publishing cards." width="1600" height="900" loading="lazy" decoding="async" />
-  <figcaption>AI-generated editorial illustration for this article.</figcaption>
-</figure>
-
-<h2 id="instagram-has-become-the-afternoon-job">Instagram has become the afternoon job</h2>
-
-<p>I publish first on gpupo.com and use Instagram as secondary distribution. I asked Muse to look at my profile, @gpupog. In that session’s consultation, he recorded 478 posts, 339 followers and 1,076 followed accounts. The 12 most recent posts had 21 likes. A reel appeared with 1,533 views; the others analyzed, between 19 and 81.</p>
-
-<p>In the comparison he presented, there were six articles on the site without a corresponding version identified on Instagram. The most recent publication located on the profile was from November 18th.</p>
-
-<p>The proposal I chose to try was to use Instagram to spark interest in the article, without trying to reproduce it in its entirety. A carousel of five slides — hook, problem, central idea with example, practical consequence and call to text —, accompanied by a short caption and story with a direct link. I still don’t have results to say whether this format will bring more readers to the site.</p>
-
-<h2 id="publish-for-real--and-discover-the-limits">Publish for real — and discover the limits</h2>
-
-<p>Then came the part I most wanted to test: publishing. Muse prepared the scripts for three posts and generated the images of the carousels in the same blue pen drawing style as the website’s illustrations.</p>
-
-<p>The first article I uploaded to Instagram, <a href="https://www.gpupo.com/en/tech/when-the-attacker-also-has-an-ai-agent/">When the attacker also has an AI agent</a>, went live as a single image. Then I asked for the complete carousel: he generated the other four slides, published the five-slide carousel and deleted the single post so as not to duplicate it. The article link was to the bio and to a story with a link sticker.</p>
-
-<p>And here the real limits appeared, which are worth recording:</p>
-
-<ol>
-  <li><strong>The article link needed another path.</strong> In the publication we made, the address in the caption or drawn on the image did not offer a clickable path to the article. We use the bio and story link sticker.</li>
-  <li><strong>The connection did not resolve all of the bio maintenance.</strong> With several articles in the queue, I decided to return to using the site’s home page as a destination. The specific link to article #1 remained pending: in that connection, the agent was unable to remove it and indicated manual removal in the application.</li>
-  <li><strong>Story scheduling was left out.</strong> Muse reported that this feature required a higher plan in the publishing service used. Posts #2 and #3 in the feed were scheduled for December 10th and 11th, at 10am, but the corresponding stories were to be published at that time. This limit pertains to the configuration used, not necessarily to all ways of scheduling a story.</li>
-</ol>
-
-<p>To plan the next publication, I need to know in advance what the connection allows me to do and which steps require my participation.</p>
-
-<h2 id="whats-left-of-the-first-day">What’s left of the first day</h2>
-
-<p>At the end of the day, the balance was concrete: an inventory of 1,588 apps classified, with 354 cases yet to be confirmed, a documented hardware survey, three ready-made Instagram scripts, a post published as a carousel, a story live, and two scheduled posts.</p>
-
-<p>None of this was “Muse did it all themselves.” At each stage there was a decision of mine: check all the apps or just the recent ones, publish the cover or wait for the carousel, delete the single post, keep the bio on the home page, approve each image before scheduling. The agent did the heavy lifting and gave me back the decisions in the right size — one at a time, with the context for me to decide.</p>
-
-<p>Decisions changed places in the flow. Instead of assembling each image, I needed to check if it served the article and decide when to publish.</p>
-
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>Making software just got easier. Maintaining software remains difficult.</title>
-      <link>https://www.gpupo.com/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Technology</category>
-      <description>When an application created with AI starts to support company processes, the challenge changes: ensuring continuity, security and conditions for other people to assume its maintenance.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/fazer-software-ficou-facil-manter-software-continua-dificil/" hreflang="pt-BR">Portuguese original</a>.</p><p>There is an important difference between software that works and software that a company depends on to function. A recent consulting conversation got me thinking about what happens when that transition begins with an application developed with artificial intelligence by someone outside of software engineering.</p>
-
-<p>A field professional, knowledgeable about a company’s operational problems, began developing an application with the help of AI. His initial intention was pragmatic: to solve a daily difficulty.</p>
-
-<p>The initiative grew. The application incorporated functionalities and now has the potential to meet the needs of different departments. Those who lived with the problem daily found a way to try a solution.</p>
-
-<p>I consider this excellent news. But it is precisely at this moment that another job begins: establishing conditions so that the software can be maintained.</p>
-
-<p>It led me to think about the transition that can happen when an initiative like this gains users and responsibilities.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/fazer-software-ficou-facil-manter-software-continua-dificil.webp" alt="A hand fits the connector of a module connected to three others on a bench with tools and an open notebook." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>AI-generated editorial illustration for this article.</figcaption>
-</figure>
-
-<h2 id="the-rapprochement-between-the-problem-and-the-solution">The rapprochement between the problem and the solution</h2>
-
-<p>Building software involves translating the knowledge of those who experience a problem into behaviors that an application can execute. Business analysts, product professionals, and developers participate in this translation, each from a different perspective.</p>
-
-<p>In the situation I met, the field professional started experimenting with the help of AI. He brought to the development the knowledge of those who lived with the problem and was able to incorporate functionalities as the initiative grew.</p>
-
-<p>Domain knowledge gained another form of expression: software.</p>
-
-<p>My interpretation is that this type of initiative can change the timing and nature of experts’ participation. Instead of starting by implementing a demand, we may be called upon to take care of a solution that already exists and already has value for someone.</p>
-
-<h2 id="the-moment-an-application-becomes-infrastructure">The moment an application becomes infrastructure</h2>
-
-<p>While an application solves an individual problem, the impact of its unavailability may be limited. This depends on the data and the task involved: even a one-person tool can produce relevant consequences.</p>
-
-<p>When other departments become dependent on it, new commitments arise. Information is stored, processes are modified and decisions begin to use the data produced by the system. People may abandon previous tools because the application took over that function.</p>
-
-<p>Dependence is built through everyday use. There doesn’t need to be a meeting in which someone declares that the prototype has become a critical system.</p>
-
-<p>To evaluate this passage, I would start by asking a few questions:</p>
-
-<ul>
-  <li>Who controls the source code, infrastructure, credentials and data?</li>
-  <li>Where are architectural decisions and business rules recorded?</li>
-  <li>Who is responsible for security and updating the facilities?</li>
-  <li>How to recover the system and data after a failure?</li>
-  <li>How to check if a change compromised existing functionalities?</li>
-  <li>Could someone else take over maintenance and carry out an implementation?</li>
-  <li>What permissions and agreements govern use, modification and possible commercial exploitation?</li>
-</ul>
-
-<p>The current operation of the application does not answer these questions. They help distinguish a successful demonstration from an operation that the organization can sustain.</p>
-
-<h2 id="artificial-intelligence-has-lowered-the-barrier-to-getting-started">Artificial intelligence has lowered the barrier to getting started</h2>
-
-<p>In the situation reported, AI made it possible to start a project that the professional wanted to build. This does not allow us to conclude how much time or money was saved, nor whether the entire life cycle cost decreased in the same proportion.</p>
-
-<p>The first version can be built with few users, few integrations and little history to preserve. As it is used, it starts to accumulate commitments.</p>
-
-<p>A feature needs to keep working because someone depends on it. A data structure cannot be replaced without considering historical information. An integration needs to be preserved because another system uses it.</p>
-
-<p>Each previous decision starts to influence the following ones. AI can help investigate dependencies, propose changes, and produce tests, but someone still needs to define acceptance criteria and check the results. I explore what happens when these proposals arrive faster than the team can handle them in <a href="https://www.gpupo.com/en/tech/finding-problems-is-no-longer-the-problem/">Finding problems is no longer the problem</a>.</p>
-
-<p>It is in this sense that I find it easier to start. After the first version, commitments with those who already use the software enter the account.</p>
-
-<h2 id="engineering-after-creation">Engineering after creation</h2>
-
-<p>I believe that a growing portion of technology work may involve applications built by people who deeply understand a problem, but not necessarily all the consequences of the technical decisions made.</p>
-
-<p>In some cases, engineers’ starting point may be an application in use, with accumulated users, expectations and decisions. The first conversation then starts to include what people already do with it and how much they depend on it.</p>
-
-<p>In these cases, I would start by understanding the value that has already been produced and the dependencies that have formed. Then, I would evaluate architecture, data, access, deployment and recovery.</p>
-
-<p>In some projects, it may be necessary to reorganize the code. In others, preserve what works and replace components gradually. Rewriting everything also has a cost: it requires rebuilding behaviors and rules that may only be visible in daily use.</p>
-
-<p>The challenge is to create conditions for evolution without destroying the value of the initiative. I do not consider it reasonable to respond to expanding access to development by trying to reestablish old entry barriers.</p>
-
-<h2 id="governance-proportional-to-dependence">Governance proportional to dependence</h2>
-
-<p>Not every application needs to be born with sophisticated architecture, extensive documentation or infrastructure prepared for thousands of users. Requiring this of an experiment can consume resources before we know whether it solves a useful problem.</p>
-
-<p>However, the greater the organization’s dependence, the greater the rigor with which the software is treated. An experiment and a system responsible for billing cannot assume the same operating conditions.</p>
-
-<p>My criteria would be the impact of use and the consequences of a failure. I would look to find out what data is involved, how long the process tolerates being stopped and if there is a working alternative. The origin of the code, with or without AI, does not replace this assessment.</p>
-
-<p>[NIST’s <a href="https://doi.org/10.6028/NIST.SP.800-218" title="NIST SP 800-218 — Secure Software Development Framework, versão 1.1">Secure Software Development Framework, version 1.1</a> provides a reference for security: defining responsibilities, securing code, verifying software, and responding to vulnerabilities throughout the lifecycle. My proposal is to use these practices according to the context and risk, without transforming each experiment into a large-scale implementation.</p>
-
-<p>When an application begins to support other people’s work, I would prioritize making its access recoverable by the organization, identifying someone responsible for the operation, and verifying how to restore data and publish a known version. A backup that has never been verified for restoration leaves an important question open.</p>
-
-<h2 id="software-needs-to-outlive-its-creator">Software needs to outlive its creator</h2>
-
-<p>One concern I have when developing systems is the possibility that someone else will need to take over the work. This influences how I organize repositories, document decisions, structure configurations, and establish deployment mechanisms.</p>
-
-<p>The continuity of an organization should not depend exclusively on the availability, memory or disposition of one person.</p>
-
-<p>With AI-assisted development, knowledge can be distributed across conversations with different models, instructions provided during construction, code generated, and decisions never recorded outside of these sessions.</p>
-
-<p>The source code may be available without the knowledge required to operate it being equally available. Therefore, I consider it useful to check whether someone who was not involved in the creation can prepare the environment, understand a business rule and publish a change safely.</p>
-
-<p>I use the same question to evaluate the handover of work between teams. The criteria is what the next person can do with the delivery they received.</p>
-
-<h2 id="software-requires-patience">Software requires patience</h2>
-
-<p>I often say that making the first version of a software is the easy part. The difficult part is to continue taking care of him.</p>
-
-<p>Maintaining software requires a willingness that goes beyond the enthusiasm of creation: revisiting old decisions, understanding changes in the business, correcting errors, updating dependencies, dealing with limitations and preparing other people to continue the work.</p>
-
-<p>It requires longsuffering. I use the word to describe this willingness to care for a long time, even when the novelty has worn off and the work consists of preserving something that remains useful.</p>
-
-<p>Perhaps this is a skill that we will need to value even more as AI expands access to creating applications.</p>
-
-<h2 id="the-future-of-software-engineering">The future of software engineering</h2>
-
-<p>I don’t believe that expanding access to development makes software engineering any less necessary. My hypothesis is that it can change what we expect from engineers.</p>
-
-<p>If more people can build applications that are used, we will have more applications to evaluate, integrate, protect, sustain and evolve. Scarcity can move from the ability to produce code to the ability to take responsibility for it.</p>
-
-<p>For a company faced with this situation, I would start with a concrete question: if the creator of this application was not available tomorrow, who would be able to keep it running?</p>
-
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>Finding problems is no longer the problem</title>
-      <link>https://www.gpupo.com/en/tech/finding-problems-is-no-longer-the-problem/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/tech/finding-problems-is-no-longer-the-problem/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Technology</category>
-      <description>Agents can expand diagnosis faster than the capacity for intervention. How to bring discovery, decision, execution and verification closer together without creating a backlog factory.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/encontrar-problemas-deixou-de-ser-o-problema/" hreflang="pt-BR">Portuguese original</a>.</p><p><strong>When the ability to diagnose grows faster than the ability to resolve, artificial intelligence can turn into a to-do factory.</strong></p>
-
-<p>For much of my career, finding problems in systems required considerable effort: investigating behaviors, understanding architectures, analyzing logs, reproducing failures, and studying dependencies. Part of the value of a consultancy was in identifying what the organization could not yet see.</p>
-
-<p>This work remains relevant. But the possibility of expanding the investigation with agents leads me to another question: what happens when discovery becomes faster than treatment?</p>
-
-<p>I am not saying that every diagnosis has become easy or that agents replace a specialized evaluation. My hypothesis is more limited: in certain situations, the bottleneck can migrate from investigation to decision and execution.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="A magnifying glass magnifies chips from a high pile. On the right, a conference-marked sheet sits next to a toolbox." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>AI-generated editorial illustration for this article.</figcaption>
-</figure>
-
-<h2 id="the-problem-starts-after-diagnosis">The problem starts after diagnosis</h2>
-
-<p>In a recent security consulting conversation, we discussed incorporating testing agents into the development routine. We evaluated ARTEX as an automated investigation tool in an environment separate from the real operation.</p>
-
-<p>ARTEX is an AI-driven intrusion testing platform. The conversation focused on evaluating the proposal, without any execution or measurement that I can report. <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" title="Microsoft Security — análise da plataforma ARTEX">Microsoft Technical Analysis</a>.</p>
-
-<p>During the conversation, an observation came up: running the tool was perhaps the simplest part. Each discovery would require analysis and decision. Some could require architectural changes; others, code changes, dependencies or infrastructure.</p>
-
-<p>An investigation could produce more work than the team could absorb in the same interval. This possibility, still unmeasured in this case, is the starting point of the reflection.</p>
-
-<p>The ability to identify does not automatically produce the ability to resolve.</p>
-
-<h2 id="the-economics-of-diagnostics-are-changing">The economics of diagnostics are changing</h2>
-
-<p>We can use agents to explore more components, repeat assessments, and organize evidence. The effective gain depends on the tool, the environment and the verification of the findings.</p>
-
-<p>Even as analysis speeds up, modifying a system may continue to require:</p>
-
-<ul>
-  <li>understand business rules;</li>
-  <li>review architectural decisions;</li>
-  <li>preserve compatibility and historical data;</li>
-  <li>coordinate teams;</li>
-  <li>test consequences;</li>
-  <li>prepare deployment and recovery.</li>
-</ul>
-
-<p>Discovery produces knowledge. The resolution changes a system that already has commitments. These compromises don’t go away because the analysis tool has improved.</p>
-
-<h2 id="the-diagnostic-debt">The diagnostic debt</h2>
-
-<p>I call operational debt the accumulation of postponed activities that make it difficult to complete a process.</p>
-
-<p>Here I use <strong>diagnosis debt</strong> for another perspective: identified problems that have not yet received a decision or treatment compatible with their relevance. It is an analogy of this text, not a standardized metric.</p>
-
-<p>A potential vulnerability, a document inconsistency, and an architectural suggestion add knowledge, but do not have the same nature or urgency. Each discovery needs to be examined: does it actually exist? What is the impact? Does it require intervention? Who can decide?</p>
-
-<p>Fixing it immediately is not the only legitimate outcome. We can rule out a false positive, accept a risk by a competent authority, mitigate its consequences or postpone treatment with conditions for review.</p>
-
-<p>Debt appears when the decision does not happen or when a necessary action remains pending without responsible and without follow-up. I do not consider the mere knowledge of a limitation an automatic obligation to eliminate it.</p>
-
-<h2 id="the-paradox-of-observability">The paradox of observability</h2>
-
-<p>The same question can be asked of observability. Identifying inefficient queries, redundant operations, or unusual patterns helps you understand the system. But a panel does not, by itself, make the changes that its reading suggests.</p>
-
-<p>An organization can expand visibility without expanding response. There will be more evidence, perhaps even interpretations produced by agents, while decisions continue to wait for space in the team.</p>
-
-<p>I don’t see this as an argument for observing less. I see a reason to connect each relevant finding to a decision process, without turning every deviation into an immediate change request.</p>
-
-<h2 id="a-to-do-factory">A to-do factory</h2>
-
-<p>Consider two hypothetical situations, with constant monthly rates and counting unique finds, without duplicates:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Monthly indicator</th>
-      <th style="text-align: right">Before</th>
-      <th style="text-align: right">After</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Problems identified and validated</td>
-      <td style="text-align: right">20</td>
-      <td style="text-align: right">100</td>
-    </tr>
-    <tr>
-      <td>Problems resolved</td>
-      <td style="text-align: right">15</td>
-      <td style="text-align: right">30</td>
-    </tr>
-    <tr>
-      <td>Net addition to the queue</td>
-      <td style="text-align: right">5</td>
-      <td style="text-align: right">70</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>In this model, there are no other closures, such as risk acceptance or disposal. The monthly balance is the difference between validated and resolved problems: <strong>20 − 15 = 5</strong> and <strong>100 − 30 = 70</strong>. The numbers are not results of the consultancy.</p>
-
-<p>The resolution capacity doubled, but the discovery capacity increased five times. The team resolves more and accumulates issues more quickly.</p>
-
-<p>This does not demonstrate that the system has become less secure. Some of the problems may be old and have only recently been discovered. The increase in the queue reveals a need to manage knowledge, not necessarily an equivalent increase in exposure.</p>
-
-<p>Without prioritization, responsible parties and treatment decisions, the agent starts to produce work faster than the organization can forward it.</p>
-
-<h2 id="the-report-as-a-consultancy-product">The report as a consultancy product</h2>
-
-<p>An independent diagnosis may be exactly what the organization needs. I do not consider that every consultancy should undertake implementation, nor that a report without immediate execution is no longer valuable.</p>
-
-<p>But, when the objective is to modify the system, the quality of the analysis is not enough to demonstrate results. Someone needs to decide, organize capacity and verify the intervention.</p>
-
-<p>My hypothesis is that the abundance of diagnoses may increase the relative relevance of this monitoring:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Dimension</th>
-      <th>Diagnostic emphasis</th>
-      <th>Emphasis on execution</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Objective</td>
-      <td>Understanding the situation</td>
-      <td>Bring about a definite change</td>
-    </tr>
-    <tr>
-      <td>Delivery</td>
-      <td>Evidence and recommendations</td>
-      <td>Monitored and verified intervention</td>
-    </tr>
-    <tr>
-      <td>Unit of work</td>
-      <td>Finding analyzed</td>
-      <td>Problem addressed or decision formalized</td>
-    </tr>
-    <tr>
-      <td>Prioritization</td>
-      <td>Sort discoveries</td>
-      <td>Organize intervention capacity</td>
-    </tr>
-    <tr>
-      <td>Result to be evaluated</td>
-      <td>Quality and usefulness of the diagnosis</td>
-      <td>Effect and consequences of change</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>These emphases can coexist, with distinct contractual responsibilities. Bringing investigation and execution closer together should not compromise the independence of an assessment that needs to be independent.</p>
-
-<h2 id="bring-discovery-closer-to-resolution">Bring discovery closer to resolution</h2>
-
-<p>In the conversation, we discussed an incremental flow: investigating the authorized environment and forwarding relevant findings for validation and treatment before waiting for a final report with all the findings.</p>
-
-<p>After a revised change, the evaluation environment would be updated and the test repeated. The proposal can be represented like this:</p>
-
-<ol>
-  <li>Investigate the authorized environment and identify a finding.</li>
-  <li>Validate your evidence and its impact.</li>
-  <li>Define the treatment: correct, mitigate, accept, postpone or discard.</li>
-  <li>When there is intervention, prepare, review and test the change.</li>
-  <li>Update the evaluation environment and check the result and possible regressions.</li>
-  <li>If the result is not confirmed, resume treatment; if so, record evidence and residual risks.</li>
-  <li>Continue the investigation, preserving the reference of the evaluated version.</li>
-</ol>
-
-<p>Acceptance and postponement need to register responsible party and review conditions. Descartes need justification. These outcomes also fuel the continuity of the flow, without implementing a correction.</p>
-
-<p>It is a proposed flow, not a description of an already implemented system. The discovery starts to feed a process of decision and change.</p>
-
-<p>This does not require stopping all investigation at every inconsistency. Coverage, criticality, quality of evidence and intervention capacity need to guide referrals. It is also necessary to preserve which version was evaluated: continually changing the target without recording its configuration can make it difficult to reproduce the findings.</p>
-
-<h2 id="the-research-environment-also-needs-engineering">The research environment also needs engineering</h2>
-
-<p>In the case of security, the assessment environment needs to have an authorized scope and explicit limits. Separation from the actual operation is part of the proposal discussed, not an automatic guarantee of absence of risk.</p>
-
-<p>I would define targets, credentials, connectivity, test data and recovery. An isolated environment that maintains production access or can reach external systems continues to have effects beyond your machines.</p>
-
-<p>The representation also needs to be appropriate to the question. Different configurations and dependencies can make a test unrepresentative; copying data and secrets indiscriminately creates another exposure.</p>
-
-<p>The tool is a component. Building conditions to investigate, interpret what the test represents and record its limitations also requires engineering.</p>
-
-<h2 id="agents-that-produce-work-for-other-agents">Agents that produce work for other agents</h2>
-
-<p>We can distribute functions between agents or stages of a flow:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Function</th>
-      <th>Proposed liability</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Research</td>
-      <td>Produce initial hypotheses and evidence</td>
-    </tr>
-    <tr>
-      <td>Validation</td>
-      <td>Examine evidence and reduce false positives</td>
-    </tr>
-    <tr>
-      <td>Impact analysis</td>
-      <td>Identify consequences and dependencies</td>
-    </tr>
-    <tr>
-      <td>Implementation</td>
-      <td>Prepare a change proposal</td>
-    </tr>
-    <tr>
-      <td>Review</td>
-      <td>Evaluate the code and possible side effects</td>
-    </tr>
-    <tr>
-      <td>Verification</td>
-      <td>Repeat the tests and examine the result</td>
-    </tr>
-    <tr>
-      <td>Coordination</td>
-      <td>Monitor states, responsible parties and priorities</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>These are logical responsibilities, not the requirement to execute seven agents. An investigator can create hundreds of finds; an implementer can create dozens of changes; the reviewer may generate new problems to deal with.</p>
-
-<p>Multiplying agents does not solve the ability to complete. It also does not guarantee independence: different models may repeat the same misinterpretation.</p>
-
-<p>I would separate permissions, preserve evidence, and define criteria external to the executing agent for actions that require approval. Audit records and verifiable results need to support the closure, rather than relying solely on the statement of the change agent.</p>
-
-<h2 id="the-importance-of-limiting-work-in-progress">The importance of limiting work in progress</h2>
-
-<p><a href="https://kanbanguides.org/the-kanban-guide" title="The Kanban Guide — definição e controle do trabalho em andamento">Kanban Guide</a> deals with controlling work started and not yet completed, within defined flow limits. I apply this perspective to the queues between discovery, triage, and remediation.</p>
-
-<p>It is not enough to limit the number of code changes if discoveries continue to arrive without analysis. We need to look at the queues separately and decide which activities can start with the available capacity.</p>
-
-<p>If the review queue is full, I would reserve capacity to check in for fixes that are already in progress. If the backlog is in triage, I would adjust the frequency of assessments that can be rescheduled.</p>
-
-<p>This should not suspend essential monitoring or prevent escalation of an urgent risk. Controls need to anticipate exceptions and distinguish ongoing detection from assessments that can be scheduled.</p>
-
-<p>The objective is to preserve the ability to finish and prevent the priority from changing with each new report.</p>
-
-<h2 id="not-everything-that-can-be-improved-needs-to-be-improved-now">Not everything that can be improved needs to be improved now</h2>
-
-<p>A technically correct recommendation is not necessarily the best intervention at that moment. The organization needs to consider impact, possible or observed exploitation, dependencies, cost of change, and recoverability.</p>
-
-<p><a href="https://www.cisa.gov/sites/default/files/publications/cisa-ssvc-guide%20508c.pdf" title="CISA — Stakeholder-Specific Vulnerability Categorization Guide">CISA’s SSVC methodology</a> provides a reference for prioritizing vulnerability responses according to explicit criteria. It’s not a blueprint for all software improvements, but it exemplifies the difference between finding a flaw and deciding your response in context.</p>
-
-<p>I would distinguish unacceptable risk, impact on current objectives, relevant opportunity, justifiable postponement and changes whose cost is not yet sustainable.</p>
-
-<p>Risk acceptance must have an authorized person and conditions for review. “It doesn’t fit now” should not become a permanent classification that no one re-examines.</p>
-
-<p>Agents can organize alternatives. Relevance criteria must come from the organization, not just the technical preference of the model.</p>
-
-<h2 id="the-resolution-also-needs-to-be-proven">The resolution also needs to be proven</h2>
-
-<p>Making a change does not demonstrate that the problem has disappeared. A failure may continue along another path, or the intervention may introduce regressions.</p>
-
-<p>I would maintain distinct states:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Status</th>
-      <th>Meaning</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Identified</td>
-      <td>There is a hypothesis or initial evidence</td>
-    </tr>
-    <tr>
-      <td>Validated</td>
-      <td>The existence was confirmed within the evaluated scope</td>
-    </tr>
-    <tr>
-      <td>Prioritized</td>
-      <td>Relevance and routing are defined</td>
-    </tr>
-    <tr>
-      <td>Under treatment</td>
-      <td>An intervention is being prepared or implemented</td>
-    </tr>
-    <tr>
-      <td>Change applied</td>
-      <td>A change was made with the intention of addressing the problem</td>
-    </tr>
-    <tr>
-      <td>Verified</td>
-      <td>There is evidence of the verification result and limits</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>I prefer “change applied” to “corrected” before verification, so as not to anticipate the conclusion. Acceptance, mitigation, postponement and false positives require their own records.</p>
-
-<p>A check in the lab does not prove that the same version was deployed in production. Monitoring needs to distinguish environments and confirm the configuration actually used, according to process authorizations.</p>
-
-<h2 id="measure-resolution-not-just-discovery">Measure resolution, not just discovery</h2>
-
-<p>Counting findings, reports or changes helps to understand the activity. To evaluate the result, I would add:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Indicator</th>
-      <th>What allows you to investigate</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Validation fee</td>
-      <td>Which unique findings are confirmed</td>
-    </tr>
-    <tr>
-      <td>Time until decision</td>
-      <td>Waiting between discovery and forwarding</td>
-    </tr>
-    <tr>
-      <td>Stock and age of backlogs</td>
-      <td>Accumulation and remaining untreated</td>
-    </tr>
-    <tr>
-      <td>Resolution time</td>
-      <td>Duration of the intervention until its result is verified</td>
-    </tr>
-    <tr>
-      <td>Verification Fee</td>
-      <td>Which changes have had their effectiveness examined</td>
-    </tr>
-    <tr>
-      <td>Recidivism</td>
-      <td>Reappearance of treated problems</td>
-    </tr>
-    <tr>
-      <td>Regressions</td>
-      <td>New problems associated with interventions</td>
-    </tr>
-    <tr>
-      <td>Residual risk</td>
-      <td>Exhibition that remains, with its uncertainties</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Definitions need to be consistent: duplicates are not new problems, a change in status is not resolution, and residual risk does not necessarily reduce to a count.</p>
-
-<p>It is also possible to improve numbers by closing items without evidence or choosing only the easiest ones. I would look at impact and quality of closures, not just their quantity.</p>
-
-<h2 id="the-automation-dilemma">The automation dilemma</h2>
-
-<p>Automating investigation can shift effort to interpretation, prioritization, coordination and oversight. This is the pattern I try to understand: the execution of a step accelerates, while its consequences continue to require work in the following steps.</p>
-
-<p>In <a href="https://www.gpupo.com/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/">Making software became easy. Maintaining software remains difficult.</a>, I discuss the responsibility that remains after creation. In <a href="https://www.gpupo.com/en/tech/security-theater-in-the-age-of-ai-agents/">Security Theater in the Age of AI Agents</a>, I examine the limit of treating repeated approvals as sufficient oversight.</p>
-
-<p>Here, the question is how to prevent a greater ability to diagnose from just changing the location of the bottleneck. I do not consider this consequence inevitable; it depends on how we organize the complete process.</p>
-
-<h2 id="the-future-of-technical-consultancy">The future of technical consultancy</h2>
-
-<p>I believe that part of the value of consultancy can shift towards understanding the context, evaluating alternatives and monitoring changes. It’s a hypothesis about the service, not a prediction demonstrated by a tool or conversation.</p>
-
-<p>An organization may only need an independent assessment. Another may need help turning the diagnosis into a small set of viable interventions. Recognizing this difference helps define scope and responsibility.</p>
-
-<p>For execution-oriented work, I would look for a deliverable that relates findings to decisions, responsible parties, interventions and evidence of the outcome. Not every discovery needs to become a correction, but no relevant discovery should go unaddressed just because the report was delivered.</p>
-
-<h2 id="from-the-abundance-of-discoveries-to-the-capacity-for-transformation">From the abundance of discoveries to the capacity for transformation</h2>
-
-<p>Before increasing the frequency of reviews, I would look at the queue that already exists. What findings are still awaiting decision? Who can refer them? What evidence will be enough to confirm that the treatment worked?</p>
 
 ]]></content:encoded>
     </item>

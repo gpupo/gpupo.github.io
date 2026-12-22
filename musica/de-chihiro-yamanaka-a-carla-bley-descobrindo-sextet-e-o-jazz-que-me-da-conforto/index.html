@@ -158,7 +158,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -348,6 +348,10 @@
       <li>
         <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
       </li>
+      
+      
+    
+      
       
       
     
@@ -1176,7 +1180,7 @@
   <div class="post-body editorial-writing-body" itemprop="text">
     <p>Começou quase por acaso.</p>
 
-<p>Eu estava ouvindo <strong>Chihiro Yamanaka</strong> e parei em <strong>“Lawns”</strong>. A gravação havia
+<p>Eu estava ouvindo <strong>Chihiro Yamanaka</strong> e parei em <strong><a class="streaming-track" href="https://open.spotify.com/search/Chihiro%20Yamanaka%20Lawns" data-streaming-track="" data-artist="Chihiro Yamanaka" data-title="Lawns">“Lawns”</a></strong>. A gravação havia
 sido lançada como single de antecipação de <em>Happy-Go-Lucky</em>, álbum anunciado
 para 30 de setembro de 2026 pela
 <a href="https://www.universal-music.co.jp/chihiro-yamanaka/news/2026-08-19/">Universal Music Japan</a>.</p>
@@ -1244,7 +1248,7 @@ pouco o espaço em volta. Tem complexidade, mas não me transmite pressa. Há
 groove, harmonia, silêncio e espaço suficiente para eu permanecer dentro da
 música.</p>
 
-<p>“Lawns” foi a primeira faixa que me causou essa sensação. Ouvindo <em>Sextet</em>,
+<p><a class="streaming-track" href="https://open.spotify.com/search/Carla%20Bley%20Lawns" data-streaming-track="" data-artist="Carla Bley" data-title="Lawns">“Lawns”</a> foi a primeira faixa que me causou essa sensação. Ouvindo <em>Sextet</em>,
 percebi que ela estava espalhada pelo disco.</p>
 
 <p>Talvez seja uma das coisas que procuro no jazz sem saber exatamente que estou
@@ -1626,6 +1630,10 @@ pequeno espaço de estabilidade que estava faltando.</p>
       <li>
         <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
       </li>
+      
+      
+    
+      
       
       
     
@@ -2370,6 +2378,29 @@ pequeno espaço de estabilidade que estava faltando.</p>
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Fechar">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Buscar em</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/br/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

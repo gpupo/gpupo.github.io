@@ -29,7 +29,7 @@ Agora apareceu tocando numa música que ele nunca compôs.
 ## Uma música imaginada para Tenório
 
 Encontrei o **45trio** e três faixas chamaram minha atenção quase ao mesmo
-tempo: **“#Tenorio”**, **“Saudade Vem Correndo”** e **“#Hutson”**.
+tempo: **<a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Tenorio" data-streaming-track data-artist="45trio" data-title="#Tenorio">“#Tenorio”</a>**, **<a class="streaming-track" href="https://open.spotify.com/search/45trio%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="45trio" data-title="Saudade Vem Correndo">“Saudade Vem Correndo”</a>** e **<a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Hutson" data-streaming-track data-artist="45trio" data-title="#Hutson">“#Hutson”</a>**.
 
 Comecei por “#Tenorio” porque reconheci o nome. Imaginei que fosse uma versão de
 alguma composição do pianista brasileiro. Não era.
@@ -69,6 +69,8 @@ Primeiro, “#Tenorio”, uma música nova feita a partir da lembrança de um m�
 Depois, as duas versões de “Nebulosa”: a do 45trio e a de Tenório Jr. e Seu
 Conjunto.
 
+As duas gravações de “Nebulosa” · <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Nebulosa" data-streaming-track data-artist="45trio" data-title="Nebulosa">45trio — Nebulosa</a> · <a class="streaming-track" href="https://open.spotify.com/search/Ten%C3%B3rio%20Jr.%20e%20Seu%20Conjunto%20Nebulosa" data-streaming-track data-artist="Tenório Jr. e Seu Conjunto" data-title="Nebulosa">Tenório Jr. e Seu Conjunto — Nebulosa</a>
+
 A homenagem passou a funcionar como uma porta de retorno. O trio não me levou
 somente para sua própria discografia. Levou-me de volta a 1964 e a um disco que
 eu ainda não havia escutado dessa maneira.
@@ -87,9 +89,11 @@ coisas demais de fora.
 Outra das faixas que me trouxe até o grupo foi **“Saudade Vem Correndo”**. A
 composição de Luiz Bonfá e Maria Toledo foi gravada por Stan Getz e Luiz Bonfá
 em 1963 e reapareceu, décadas mais tarde, no sample usado por J Dilla em
-**“Runnin’”**, do The Pharcyde. A
+**<a class="streaming-track" href="https://open.spotify.com/search/The%20Pharcyde%20Runnin%E2%80%99" data-streaming-track data-artist="The Pharcyde" data-title="Runnin’">“Runnin’”</a>**, do The Pharcyde. A
 [própria apresentação da versão do 45trio](https://flower-r.com/45trio-3/)
 explicita essa ligação com o hip-hop.
+
+A gravação de 1963 · <a class="streaming-track" href="https://open.spotify.com/search/Stan%20Getz%20Luiz%20Bonf%C3%A1%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="Stan Getz Luiz Bonfá" data-title="Saudade Vem Correndo">Stan Getz Luiz Bonfá – Saudade Vem Correndo</a>
 
 Minha escuta começou então a desenhar um percurso improvável:
 

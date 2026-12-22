@@ -22,7 +22,7 @@ A conversa podia ter parado ali. Mas eu não conhecia Edu Lobo.
 
 E foi assim que uma aula de inglês acabou abrindo mais uma trilha na minha educação musical.
 
-*Talking Standards, Vol. 2* já apontava nessa direção. Ao contrário do primeiro volume, o disco mergulha no repertório brasileiro: “De Volta pro Aconchego”, “Tarde”, “Desafinado”, “Insensatez”, “Papel Machê”.
+*Talking Standards, Vol. 2* já apontava nessa direção. Ao contrário do primeiro volume, o disco mergulha no repertório brasileiro: <a class="streaming-track" href="https://open.spotify.com/search/Nelson%20Faria%20e%20Sandro%20Haick%20De%20Volta%20pro%20Aconchego" data-streaming-track data-artist="Nelson Faria e Sandro Haick" data-title="De Volta pro Aconchego">“De Volta pro Aconchego”</a>, <a class="streaming-track" href="https://open.spotify.com/search/Nelson%20Faria%20e%20Sandro%20Haick%20Tarde" data-streaming-track data-artist="Nelson Faria e Sandro Haick" data-title="Tarde">“Tarde”</a>, <a class="streaming-track" href="https://open.spotify.com/search/Nelson%20Faria%20e%20Sandro%20Haick%20Desafinado" data-streaming-track data-artist="Nelson Faria e Sandro Haick" data-title="Desafinado">“Desafinado”</a>, <a class="streaming-track" href="https://open.spotify.com/search/Nelson%20Faria%20e%20Sandro%20Haick%20Insensatez" data-streaming-track data-artist="Nelson Faria e Sandro Haick" data-title="Insensatez">“Insensatez”</a>, <a class="streaming-track" href="https://open.spotify.com/search/Nelson%20Faria%20e%20Sandro%20Haick%20Papel%20Mach%C3%AA" data-streaming-track data-artist="Nelson Faria e Sandro Haick" data-title="Papel Machê">“Papel Machê”</a>.
 
 Tom Jobim, portanto, já estava no caminho.
 
@@ -41,7 +41,7 @@ No artigo, Marcel conta que ouviu o disco enquanto acompanhava Betis × Barcelon
 
 Agora tenho um disco novo para ouvir.
 
-São dez músicas, entre elas “Pra Dizer Adeus”, de Edu Lobo e Torquato Neto, e “Chovendo na Roseira”, de Tom Jobim. Como estou estudando baixo, fui naturalmente procurar os músicos envolvidos.
+São dez músicas, entre elas <a class="streaming-track" href="https://open.spotify.com/search/Edu%20Lobo%20e%20Tom%20Jobim%20Pra%20Dizer%20Adeus" data-streaming-track data-artist="Edu Lobo e Tom Jobim" data-title="Pra Dizer Adeus">“Pra Dizer Adeus”</a>, de Edu Lobo e Torquato Neto, e <a class="streaming-track" href="https://open.spotify.com/search/Edu%20Lobo%20e%20Tom%20Jobim%20Chovendo%20na%20Roseira" data-streaming-track data-artist="Edu Lobo e Tom Jobim" data-title="Chovendo na Roseira">“Chovendo na Roseira”</a>, de Tom Jobim. Como estou estudando baixo, fui naturalmente procurar os músicos envolvidos.
 
 Os [créditos por faixa](https://discografia.discosdobrasil.com.br/discos/edu-tom-tom-edu) já me deram uma primeira pista: Sérgio Barrozo toca em “Pra Dizer Adeus”; Luiz Alves aparece em “Chovendo na Roseira”.
 

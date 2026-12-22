@@ -71,7 +71,7 @@ On the way back, a pickup entered the crosswalk without signaling. The driver sa
 
 I stopped at the bakery. I bought corn bread, a guava-filled doughnut, twisted fried pastries, and bread rolls.
 
-I feel good walking around the neighborhood. In “New York State of Mind,” [Billy Joel sings](https://www.billyjoel.com/song/new-york-state-mind-10/) about taking a Greyhound along the Hudson River Line.
+I feel good walking around the neighborhood. In <a class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">“New York State of Mind,”</a> [Billy Joel sings](https://www.billyjoel.com/song/new-york-state-mind-10/) about taking a Greyhound along the Hudson River Line.
 
 His landscape is different, of course, but I recognize something of that feeling: moving through a familiar place without needing to arrive anywhere extraordinary, simply being there. For me it was those streets, the walk home, and, by coincidence, Billy Joel himself accompanying me in the bag.
 

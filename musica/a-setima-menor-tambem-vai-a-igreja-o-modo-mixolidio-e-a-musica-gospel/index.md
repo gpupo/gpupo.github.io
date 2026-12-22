@@ -141,11 +141,15 @@ O contraste agora é entre Fá natural e Fá sustenido, a sétima de Sol maior. 
 
 ### 1. Paperback Writer — The Beatles
 
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Paperback%20Writer" data-streaming-track data-artist="The Beatles" data-title="Paperback Writer">Buscar “Paperback Writer”</a>
+
 A [análise do Hooktheory](https://www.hooktheory.com/theorytab/view/the-beatles/paperback-writer) classifica a introdução e o verso em **Sol mixolídio**.
 
 É um ponto de partida para relacionar riff, voz e harmonia. Quero procurar o Fá natural em relação ao centro em Sol, em vez de apenas tocar uma escala sobre a gravação. Na guitarra, o exercício pode começar com frases curtas que alternem as notas do acorde de G e essa sétima menor.
 
 ### 2. My Generation — The Who
+
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Who%20My%20Generation" data-streaming-track data-artist="The Who" data-title="My Generation">Buscar “My Generation”</a>
 
 O [TheoryTab de *My Generation*](https://www.hooktheory.com/theorytab/view/the-who/my-generation) também adota **Sol mixolídio** nas seções transcritas.
 
@@ -153,11 +157,15 @@ Aqui, a proposta é observar como repetição e ritmo dão identidade ao materia
 
 ### 3. Get Back — The Beatles
 
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Get%20Back" data-streaming-track data-artist="The Beatles" data-title="Get Back">Buscar “Get Back”</a>
+
 Nas [notas de Alan W. Pollack](https://www.recmusicbeatles.com/public/files/gb.html), a canção aparece como uma variedade mixolídia de **Lá maior**, próxima de um blues estilizado. O autor destaca a melodia em torno das notas de A7 e a ênfase na sétima menor.
 
 O esquema da introdução passa por A, G e D: I, ♭VII e IV. Posso experimentar esse movimento e ouvir o papel de Sol natural em relação a Lá.
 
 ### 4. Reelin' in the Years — Steely Dan
+
+<a class="streaming-track" href="https://open.spotify.com/search/Steely%20Dan%20Reelin%27%20in%20the%20Years" data-streaming-track data-artist="Steely Dan" data-title="Reelin&#39; in the Years">Buscar “Reelin&#39; in the Years”</a>
 
 A [leitura do Hooktheory](https://www.hooktheory.com/theorytab/view/steely-dan/reelin-in-the-years) usa **Lá mixolídio** como referência para as seções analisadas.
 
@@ -165,11 +173,15 @@ Quero usar essa indicação para procurar o Sol natural e observar sua relação
 
 ### 5. All Right Now — Free
 
+<a class="streaming-track" href="https://open.spotify.com/search/Free%20All%20Right%20Now" data-streaming-track data-artist="Free" data-title="All Right Now">Buscar “All Right Now”</a>
+
 O [TheoryTab de *All Right Now*](https://www.hooktheory.com/theorytab/view/free/all-right-now) identifica **Lá mixolídio no verso e no refrão**.
 
 Uma pergunta para a escuta é como o riff mantém Lá como referência e como Sol natural participa desse ambiente. Na guitarra, A, C♯, E e G formam um conjunto inicial para explorar a relação entre a tríade maior e a sétima menor. É um recorte para experimentar, não uma transcrição do riff ou do solo.
 
 ### 6. Fire on the Mountain — Grateful Dead
+
+<a class="streaming-track" href="https://open.spotify.com/search/Grateful%20Dead%20Fire%20on%20the%20Mountain" data-streaming-track data-artist="Grateful Dead" data-title="Fire on the Mountain">Buscar “Fire on the Mountain”</a>
 
 A [transcrição consultada no Hooktheory](https://www.hooktheory.com/theorytab/view/grateful-dead/fire-on-the-mountain) classifica o **refrão em Si mixolídio**. Nesse centro, a sétima menor é Lá natural, em contraste com o Lá♯ de Si maior.
 
@@ -177,11 +189,15 @@ A proposta de estudo é trabalhar pequenas células e repeti-las com alteraçõe
 
 ### 7. Runnin' Down a Dream — Tom Petty and the Heartbreakers
 
+<a class="streaming-track" href="https://open.spotify.com/search/Tom%20Petty%20and%20the%20Heartbreakers%20Runnin%27%20Down%20a%20Dream" data-streaming-track data-artist="Tom Petty and the Heartbreakers" data-title="Runnin&#39; Down a Dream">Buscar “Runnin&#39; Down a Dream”</a>
+
 Esta é uma boa faixa para testar o limite de um rótulo. O [Hooktheory indica Mi mixolídio](https://www.hooktheory.com/theorytab/view/tom-petty-and-the-heartbreakers/runnin-down-a-dream), mas [Desi Serna descreve uma combinação de materiais em torno de Mi](https://www.guitarmusictheory.com/runnin-down-a-dream-how-does-this-song-work/): o riff inicial usa a escala blues menor, a voz ajuda a estabelecer o caráter maior e outras seções incorporam acordes do campo menor.
 
 Aqui eu começaria pelo riff e pela diferença entre Sol e Sol♯, além do Ré natural. A pergunta deixa de ser “qual escala serve para tudo?” e passa a ser “qual material aparece neste trecho?”.
 
 ### 8. Cinnamon Girl — Neil Young
+
+<a class="streaming-track" href="https://open.spotify.com/search/Neil%20Young%20Cinnamon%20Girl" data-streaming-track data-artist="Neil Young" data-title="Cinnamon Girl">Buscar “Cinnamon Girl”</a>
 
 O [TheoryTab de *Cinnamon Girl*](https://www.hooktheory.com/theorytab/view/neil-young/cinnamon-girl) classifica as seções analisadas em **Ré mixolídio**, incluindo material que a própria página marca como empréstimo harmônico.
 
@@ -189,11 +205,15 @@ Para isolar a cor, posso começar com D e C e comparar Dó natural com Dó♯ so
 
 ### 9. Saturday Night's Alright (For Fighting) — Elton John
 
+<a class="streaming-track" href="https://open.spotify.com/search/Elton%20John%20Saturday%20Night%27s%20Alright%20%28For%20Fighting%29" data-streaming-track data-artist="Elton John" data-title="Saturday Night&#39;s Alright (For Fighting)">Buscar “Saturday Night&#39;s Alright (For Fighting)”</a>
+
 A [análise consultada no Hooktheory](https://www.hooktheory.com/theorytab/view/elton-john/saturday-nights-alright-for-fighting) adota **Dó mixolídio** como referência.
 
 É uma oportunidade para voltar ao exemplo do começo: Si bemol no lugar de Si natural. Quero procurar essa diferença na relação entre melodia e harmonia, prestando atenção ao trecho que está sendo analisado. A presença do Si bemol não elimina tensão, direção ou resolução; apenas muda uma das relações possíveis com Dó.
 
 ### 10. You Really Got Me — The Kinks
+
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Kinks%20You%20Really%20Got%20Me" data-streaming-track data-artist="The Kinks" data-title="You Really Got Me">Buscar “You Really Got Me”</a>
 
 A [página do Hooktheory](https://www.hooktheory.com/theorytab/view/the-kinks/you-really-got-me) distingue **Sol mixolídio no verso, Lá mixolídio no pré-refrão e Ré mixolídio no refrão**. Portanto, chamar a música inteira apenas de Sol mixolídio esconderia parte da organização apresentada nessa análise.
 
@@ -253,9 +273,9 @@ Reuni uma playlist para acompanhar este estudo:
 
 | Música | Artista | O que quero observar |
 |---|---|---|
-| **This Train** | Sister Rosetta Tharpe | A relação entre guitarra e voz numa interpretação gospel |
-| **Oh Happy Day** | Edwin Hawkins Singers | Diálogo entre solista e coro, ritmo e construção coletiva |
-| **All Blues** | Miles Davis | A sétima menor em um contexto de blues e as mudanças de material na improvisação |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20This%20Train" data-streaming-track data-artist="Sister Rosetta Tharpe" data-title="This Train">This Train</a>** | Sister Rosetta Tharpe | A relação entre guitarra e voz numa interpretação gospel |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Edwin%20Hawkins%20Singers%20Oh%20Happy%20Day" data-streaming-track data-artist="Edwin Hawkins Singers" data-title="Oh Happy Day">Oh Happy Day</a>** | Edwin Hawkins Singers | Diálogo entre solista e coro, ritmo e construção coletiva |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20All%20Blues" data-streaming-track data-artist="Miles Davis" data-title="All Blues">All Blues</a>** | Miles Davis | A sétima menor em um contexto de blues e as mudanças de material na improvisação |
 
 *All Blues* não é gospel. Entra como comparação de escuta, não como exemplo de uma composição restrita a uma única escala mixolídia. Para isolar a diferença entre Si e Si bemol, o exercício sobre C e C7 é mais direto.
 

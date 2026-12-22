@@ -38,7 +38,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/">Quando o usuário final escreve o firmware do sintetizador</a> </h2>
         
-        <p>Do meu teste no emulador aos projetos para o M-VAVE FM-1 e o SMK-37, um retrato dos firmwares da comunidade em dezembro de 2026.</p>
+        <p>Como usuários do M-VAVE FM-1 e do SMK-37 fizeram um piano elétrico, um seletor de sintetizadores e um programa para combinar timbres ao vivo.</p>
         
       </div>
     </article>

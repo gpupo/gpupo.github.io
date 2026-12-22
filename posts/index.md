@@ -162,6 +162,40 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-17T00:00:00-03:00">
+              17/12/2026
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#retrospectiva-2026">Retrospectiva 2026</a>
+              
+              <a class="article-tag" href="/posts/tags/#tecnologia">Tecnologia</a>
+              
+              <a class="article-tag" href="/posts/tags/#agentes-de-ia">Agentes de IA</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/retrospectiva-tecnologia-2026/">Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA</a></h4>
+          
+          <p class="post-archive-summary">O teste de pilotagem da Orion, o caminho do dinheiro depois de uma fraude no Pix e o que ainda precisei conferir depois de delegar uma planilha a um agente.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-12-15T00:00:00-03:00">
               15/12/2026
             </time>

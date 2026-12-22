@@ -26,16 +26,16 @@ A lista reúne dez faixas que ele vinha ouvindo nos meses anteriores, na ordem e
 
 | Artista | Faixa | Pista de escuta |
 |---|---|---|
-| Fright Years | [Dye Star][dye-star] | Melodia e interpretação vocal |
-| Dromia | [Languish][languish] | A atmosfera que me lembrou Nirvana |
-| Station Model Violence | [Learn to Hate][learn-to-hate] | Timbres e combinação das guitarras |
-| Sarah Julia | [Wishing Stone][wishing-stone] | Harmonias vocais |
-| popfree | [Giving Up][giving-up] | A sonoridade que Beato associa a Sunny Day Real Estate |
-| Heavy Weighs the King | [Humble][humble] | Interpretação vocal |
-| Karnivool | [Aozora][aozora] | A parte da bateria |
-| deary | [Blue Ribbon][blue-ribbon] | Textura e ambiência |
-| Arkayla | [Run Kid][run-kid] | A passagem para uma levada de ska na segunda estrofe |
-| ena mori | [19 Underground][underground] | Mudanças inesperadas ao longo da faixa |
+| Fright Years | <a class="streaming-track" href="https://open.spotify.com/search/Fright%20Years%20Dye%20Star" data-streaming-track data-artist="Fright Years" data-title="Dye Star">Dye Star</a> · [Referência][dye-star] | Melodia e interpretação vocal |
+| Dromia | <a class="streaming-track" href="https://open.spotify.com/search/Dromia%20Languish" data-streaming-track data-artist="Dromia" data-title="Languish">Languish</a> · [Referência][languish] | A atmosfera que me lembrou Nirvana |
+| Station Model Violence | <a class="streaming-track" href="https://open.spotify.com/search/Station%20Model%20Violence%20Learn%20to%20Hate" data-streaming-track data-artist="Station Model Violence" data-title="Learn to Hate">Learn to Hate</a> · [Referência][learn-to-hate] | Timbres e combinação das guitarras |
+| Sarah Julia | <a class="streaming-track" href="https://open.spotify.com/search/Sarah%20Julia%20Wishing%20Stone" data-streaming-track data-artist="Sarah Julia" data-title="Wishing Stone">Wishing Stone</a> · [Referência][wishing-stone] | Harmonias vocais |
+| popfree | <a class="streaming-track" href="https://open.spotify.com/search/popfree%20Giving%20Up" data-streaming-track data-artist="popfree" data-title="Giving Up">Giving Up</a> · [Referência][giving-up] | A sonoridade que Beato associa a Sunny Day Real Estate |
+| Heavy Weighs the King | <a class="streaming-track" href="https://open.spotify.com/search/Heavy%20Weighs%20the%20King%20Humble" data-streaming-track data-artist="Heavy Weighs the King" data-title="Humble">Humble</a> · [Referência][humble] | Interpretação vocal |
+| Karnivool | <a class="streaming-track" href="https://open.spotify.com/search/Karnivool%20Aozora" data-streaming-track data-artist="Karnivool" data-title="Aozora">Aozora</a> · [Referência][aozora] | A parte da bateria |
+| deary | <a class="streaming-track" href="https://open.spotify.com/search/deary%20Blue%20Ribbon" data-streaming-track data-artist="deary" data-title="Blue Ribbon">Blue Ribbon</a> · [Referência][blue-ribbon] | Textura e ambiência |
+| Arkayla | <a class="streaming-track" href="https://open.spotify.com/search/Arkayla%20Run%20Kid" data-streaming-track data-artist="Arkayla" data-title="Run Kid">Run Kid</a> · [Referência][run-kid] | A passagem para uma levada de ska na segunda estrofe |
+| ena mori | <a class="streaming-track" href="https://open.spotify.com/search/ena%20mori%2019%20Underground" data-streaming-track data-artist="ena mori" data-title="19 Underground">19 Underground</a> · [Referência][underground] | Mudanças inesperadas ao longo da faixa |
 
 “Aozora” saiu como single em setembro de 2025 e entrou em *In Verses*, álbum de 2026. A data do primeiro lançamento da faixa é útil para quem quiser usar a lista como ponto de partida para pesquisar novidades. [Single de Karnivool][aozora] · [In Verses][in-verses]
 

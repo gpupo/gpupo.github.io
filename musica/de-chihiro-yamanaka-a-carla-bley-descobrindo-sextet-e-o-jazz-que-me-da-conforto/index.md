@@ -11,7 +11,7 @@ Tags: Jazz, Carla Bley, Chihiro Yamanaka, Sextet, Escuta, Streaming
 
 Começou quase por acaso.
 
-Eu estava ouvindo **Chihiro Yamanaka** e parei em **“Lawns”**. A gravação havia
+Eu estava ouvindo **Chihiro Yamanaka** e parei em **<a class="streaming-track" href="https://open.spotify.com/search/Chihiro%20Yamanaka%20Lawns" data-streaming-track data-artist="Chihiro Yamanaka" data-title="Lawns">“Lawns”</a>**. A gravação havia
 sido lançada como single de antecipação de *Happy-Go-Lucky*, álbum anunciado
 para 30 de setembro de 2026 pela
 [Universal Music Japan](https://www.universal-music.co.jp/chihiro-yamanaka/news/2026-08-19/).
@@ -67,7 +67,7 @@ pouco o espaço em volta. Tem complexidade, mas não me transmite pressa. Há
 groove, harmonia, silêncio e espaço suficiente para eu permanecer dentro da
 música.
 
-“Lawns” foi a primeira faixa que me causou essa sensação. Ouvindo *Sextet*,
+<a class="streaming-track" href="https://open.spotify.com/search/Carla%20Bley%20Lawns" data-streaming-track data-artist="Carla Bley" data-title="Lawns">“Lawns”</a> foi a primeira faixa que me causou essa sensação. Ouvindo *Sextet*,
 percebi que ela estava espalhada pelo disco.
 
 Talvez seja uma das coisas que procuro no jazz sem saber exatamente que estou

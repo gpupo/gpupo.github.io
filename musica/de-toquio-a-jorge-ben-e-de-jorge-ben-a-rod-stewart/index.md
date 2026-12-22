@@ -58,6 +58,8 @@ Ele ouviu e me contou outra história.
 — Você conhece a história dessa música com Rod Stewart?
 
 Eu conhecia **“Da Ya Think I’m Sexy?”**, claro. Mas nunca tinha colocado as duas
+
+Para ouvir lado a lado · <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Taj%20Mahal" data-streaming-track data-artist="45trio" data-title="Taj Mahal">45trio — Taj Mahal</a> · <a class="streaming-track" href="https://open.spotify.com/search/Jorge%20Ben%20Taj%20Mahal" data-streaming-track data-artist="Jorge Ben" data-title="Taj Mahal">Jorge Ben — Taj Mahal</a> · <a class="streaming-track" href="https://open.spotify.com/search/Rod%20Stewart%20Da%20Ya%20Think%20I%E2%80%99m%20Sexy%3F" data-streaming-track data-artist="Rod Stewart" data-title="Da Ya Think I’m Sexy?">Rod Stewart — Da Ya Think I’m Sexy?</a>
 músicas lado a lado.
 
 A sequência ganhou então mais uma seta:

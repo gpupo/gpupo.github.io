@@ -266,11 +266,11 @@ Quero ouvir estas músicas em sequência, observando as diferenças entre o repe
 
 | Música | Artista | O que observar |
 |---|---|---|
-| **Wade in the Water** | The Staple Singers | Repetição e fraseado na interpretação de um spiritual |
-| **Precious Lord, Take My Hand** | Mahalia Jackson | Expressividade vocal |
-| **For Every Mountain** | Kurt Carr & The Kurt Carr Singers | Repetição e construção de intensidade |
-| **So What** | Miles Davis | Os centros dóricos e o desenvolvimento das frases |
-| **Impressions** | John Coltrane | Improvisação sobre a estrutura modal também usada em *So What* |
+| **<a class="streaming-track" href="https://open.spotify.com/search/The%20Staple%20Singers%20Wade%20in%20the%20Water" data-streaming-track data-artist="The Staple Singers" data-title="Wade in the Water">Wade in the Water</a>** | The Staple Singers | Repetição e fraseado na interpretação de um spiritual |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Mahalia%20Jackson%20Precious%20Lord%2C%20Take%20My%20Hand" data-streaming-track data-artist="Mahalia Jackson" data-title="Precious Lord, Take My Hand">Precious Lord, Take My Hand</a>** | Mahalia Jackson | Expressividade vocal |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Kurt%20Carr%20%26%20The%20Kurt%20Carr%20Singers%20For%20Every%20Mountain" data-streaming-track data-artist="Kurt Carr &amp; The Kurt Carr Singers" data-title="For Every Mountain">For Every Mountain</a>** | Kurt Carr & The Kurt Carr Singers | Repetição e construção de intensidade |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20So%20What" data-streaming-track data-artist="Miles Davis" data-title="So What">So What</a>** | Miles Davis | Os centros dóricos e o desenvolvimento das frases |
+| **<a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">Impressions</a>** | John Coltrane | Improvisação sobre a estrutura modal também usada em *So What* |
 
 As três primeiras entram como referências de escuta do repertório religioso, **não como exemplos comprovados de composições integralmente dóricas**. A análise de David Sharp também aponta a [estrutura harmônica compartilhada por *So What* e *Impressions*](https://newyorkjazzworkshop.com/jazz-for-piano/our-analysis/so-what/).
 

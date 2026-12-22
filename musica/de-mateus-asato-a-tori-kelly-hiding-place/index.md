@@ -38,7 +38,7 @@ A entrevista foi o caminho até o disco. Isso não significa que Mateus tenha to
 
 ## Never Alone e Psalm 42: ouvir a harmonia
 
-**“Never Alone” e “Psalm 42” foram meus pontos de atenção no álbum**, especialmente para observar as progressões harmônicas e a composição. Além de conhecer a voz de Tori, comecei a me interessar por como os acordes se encadeiam e como cada música passa de uma parte para outra.
+**<a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Kirk%20Franklin%20Never%20Alone" data-streaming-track data-artist="Tori Kelly Kirk Franklin" data-title="Never Alone">“Never Alone”</a> e <a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Psalm%2042" data-streaming-track data-artist="Tori Kelly" data-title="Psalm 42">“Psalm 42”</a> foram meus pontos de atenção no álbum**, especialmente para observar as progressões harmônicas e a composição. Além de conhecer a voz de Tori, comecei a me interessar por como os acordes se encadeiam e como cada música passa de uma parte para outra.
 
 As cifras que tenho separado para estudo ajudam a acompanhar esse percurso. Em “Never Alone”, a ficha distingue verso, pré-refrão, refrão e ponte, além de indicar uma mudança de tom no final. Em “Psalm 42”, ela permite acompanhar os versos, a ponte e as retomadas do refrão. Uso essas divisões como apoio para voltar à gravação e ouvir o que muda entre as partes.
 

@@ -86,7 +86,7 @@ motorista me viu, reduziu e passou devagar.
 Parei na padaria. Comprei broa de milho, sonho com recheio de goiabada, cueca
 virada e pão francês.
 
-Eu me sinto bem andando pelo bairro. Em “New York State of Mind”, [Billy Joel
+Eu me sinto bem andando pelo bairro. Em <a class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">“New York State of Mind”</a>, [Billy Joel
 canta](https://www.billyjoel.com/song/new-york-state-mind-10/): “I'm just
 taking a Greyhound on the Hudson River Line”.
 

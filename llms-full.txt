@@ -2,6 +2,16 @@
 
 [Site guide](https://www.gpupo.com/llms.txt) · [English archive](https://www.gpupo.com/en/archive/)
 
+- [What I’m listening to in week 52 of 2026 — six albums between groove and experimentation](https://www.gpupo.com/en/music/what-im-listening-to-2026-week-52/) — [Markdown](https://www.gpupo.com/en/music/what-im-listening-to-2026-week-52/index.md)
+- [When an AI agent installs its own attacker](https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/) — [Markdown](https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/index.md)
+- [I bought a book about the future of work. Then came generative AI](https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/) — [Markdown](https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/index.md)
+- [Empoeirado, Ed Motta’s playlists before playlists](https://www.gpupo.com/en/music/empoeirado-ed-mottas-playlists-before-playlists/) — [Markdown](https://www.gpupo.com/en/music/empoeirado-ed-mottas-playlists-before-playlists/index.md)
+- [When end users write synthesizer firmware](https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/) — [Markdown](https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/index.md)
+- [The age of apps built by end users](https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/) — [Markdown](https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/index.md)
+- [Technology in 2026, from a return to the Moon to AI agents](https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/) — [Markdown](https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/index.md)
+- [Hearing chord functions, from a WhatsApp voice message to keyboard practice](https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/) — [Markdown](https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/index.md)
+- [Is the bread good? A way to think about artificial intelligence](https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/) — [Markdown](https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/index.md)
+- [Learning to play drums with my fingers](https://www.gpupo.com/en/music/learning-to-play-drums-with-my-fingers/) — [Markdown](https://www.gpupo.com/en/music/learning-to-play-drums-with-my-fingers/index.md)
 - [OWASP Noir: which routes changed before deployment?](https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/) — [Markdown](https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/index.md)
 - [From gesture to prompt: a dashboard to guide changes with agents](https://www.gpupo.com/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/) — [Markdown](https://www.gpupo.com/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/index.md)
 - [If AI composed with you, what exactly is yours?](https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/) — [Markdown](https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/index.md)

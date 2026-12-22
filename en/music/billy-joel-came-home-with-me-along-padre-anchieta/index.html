@@ -168,7 +168,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -454,7 +454,7 @@
 
 <p>I stopped at the bakery. I bought corn bread, a guava-filled doughnut, twisted fried pastries, and bread rolls.</p>
 
-<p>I feel good walking around the neighborhood. In “New York State of Mind,” <a href="https://www.billyjoel.com/song/new-york-state-mind-10/">Billy Joel sings</a> about taking a Greyhound along the Hudson River Line.</p>
+<p>I feel good walking around the neighborhood. In <a class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track="" data-artist="Billy Joel" data-title="New York State of Mind">“New York State of Mind,”</a> <a href="https://www.billyjoel.com/song/new-york-state-mind-10/">Billy Joel sings</a> about taking a Greyhound along the Hudson River Line.</p>
 
 <p>His landscape is different, of course, but I recognize something of that feeling: moving through a familiar place without needing to arrive anywhere extraordinary, simply being there. For me it was those streets, the walk home, and, by coincidence, Billy Joel himself accompanying me in the bag.</p>
 
@@ -662,6 +662,29 @@
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Search on</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

@@ -168,7 +168,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -416,7 +416,7 @@
 </h2>
     
 
-<p>I found <strong>45trio</strong>, and three tracks caught my attention almost together: <strong>“#Tenorio,” “Saudade Vem Correndo,”</strong> and <strong>“#Hutson.”</strong></p>
+<p>I found <strong>45trio</strong>, and three tracks caught my attention almost together: <strong><a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Tenorio" data-streaming-track="" data-artist="45trio" data-title="#Tenorio">“#Tenorio,”</a> <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Saudade%20Vem%20Correndo" data-streaming-track="" data-artist="45trio" data-title="Saudade Vem Correndo">“Saudade Vem Correndo,”</a></strong> and <strong><a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Hutson" data-streaming-track="" data-artist="45trio" data-title="#Hutson">“#Hutson.”</a></strong></p>
 
 <p>I began with “#Tenorio” because I recognized the name. I imagined it was a version of a Brazilian pianist’s composition. It was not.</p>
 
@@ -444,6 +444,8 @@
 
 <p>First, “#Tenorio,” a new song made from a musician’s memory. Then both “Nebulosa” versions: 45trio’s and Tenório Jr. e Seu Conjunto’s.</p>
 
+<p>Both recordings of “Nebulosa” · <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Nebulosa" data-streaming-track="" data-artist="45trio" data-title="Nebulosa">45trio — Nebulosa</a> · <a class="streaming-track" href="https://open.spotify.com/search/Ten%C3%B3rio%20Jr.%20e%20Seu%20Conjunto%20Nebulosa" data-streaming-track="" data-artist="Tenório Jr. e Seu Conjunto" data-title="Nebulosa">Tenório Jr. e Seu Conjunto — Nebulosa</a></p>
+
 <p>The tribute became a door back. The trio led me beyond its own discography, back to 1964 and a record I had not yet heard this way.</p>
 <h2 id="a-japanese-trio-with-many-geographies">
   
@@ -458,7 +460,9 @@
 
 <p>That helped me understand why calling it only Japanese jazz leaves too much out.</p>
 
-<p>Another track that brought me to the group was <strong>“Saudade Vem Correndo.”</strong> Luiz Bonfá and Maria Toledo’s composition was recorded by Stan Getz and Luiz Bonfá in 1963 and reappeared decades later in J Dilla’s sample for The Pharcyde’s <strong>“Runnin’.”</strong> <a href="https://flower-r.com/45trio-3/">45trio’s version presentation</a> makes that hip-hop connection explicit.</p>
+<p>Another track that brought me to the group was <strong>“Saudade Vem Correndo.”</strong> Luiz Bonfá and Maria Toledo’s composition was recorded by Stan Getz and Luiz Bonfá in 1963 and reappeared decades later in J Dilla’s sample for The Pharcyde’s <strong><a class="streaming-track" href="https://open.spotify.com/search/The%20Pharcyde%20Runnin%E2%80%99" data-streaming-track="" data-artist="The Pharcyde" data-title="Runnin’">“Runnin’.”</a></strong> <a href="https://flower-r.com/45trio-3/">45trio’s version presentation</a> makes that hip-hop connection explicit.</p>
+
+<p>The 1963 recording · <a class="streaming-track" href="https://open.spotify.com/search/Stan%20Getz%20Luiz%20Bonf%C3%A1%20Saudade%20Vem%20Correndo" data-streaming-track="" data-artist="Stan Getz Luiz Bonfá" data-title="Saudade Vem Correndo">Stan Getz Luiz Bonfá – Saudade Vem Correndo</a></p>
 
 <p>My listening began drawing an unlikely path:</p>
 
@@ -700,6 +704,29 @@
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Search on</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

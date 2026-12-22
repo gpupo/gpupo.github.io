@@ -168,7 +168,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -436,7 +436,7 @@
   <p><a href="https://www.youtube.com/watch?v=fUTpQfnoGnE">Open on YouTube</a></p>
 </details>
 
-<p>Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival’s entire crowd that I place before him by association. Nor was the show merely the “The Star-Spangled Banner” excerpt that often represents Woodstock: Bethel Woods records the set from <strong>9 a.m. to 11:15 a.m.</strong></p>
+<p>Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival’s entire crowd that I place before him by association. Nor was the show merely the <a class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track="" data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> excerpt that often represents Woodstock: Bethel Woods records the set from <strong>9 a.m. to 11:15 a.m.</strong></p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-vassoura-de-jimi-hendrix-e-woodstock-caneta-azul.webp" alt="Blue ballpoint drawing on notebook paper: a boy plays a broom as a guitar; beside him, Jimi Hendrix plays a white guitar left-handed at Woodstock." width="1536" height="1024" loading="lazy" decoding="async" />
@@ -723,6 +723,29 @@ Gilmar Pupo · gpupo.com</p></li>
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Search on</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

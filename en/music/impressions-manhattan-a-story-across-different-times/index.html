@@ -168,7 +168,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -401,6 +401,8 @@
 
 <iframe src="https://www.youtube-nocookie.com/embed/7O0RPdI2vR8" title="Wes Montgomery — Impressions live on Jazz Prisma, 1965" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
 
+<p><a class="streaming-track" href="https://open.spotify.com/search/Wes%20Montgomery%20Impressions%20Jazz%20Prisma%201965" data-streaming-track="" data-artist="Wes Montgomery" data-title="Impressions Jazz Prisma 1965">Wes Montgomery — Impressions</a></p>
+
 <p>The music transformed before me while remaining the same.</p>
 
 <p>That guidance changed how I heard the recording. I noticed how Wes told the story. Moving from a single line to octaves and chords became, for me, a change of texture, density, and perspective beyond technical demonstration. As though the same idea were narrated three times in different voices.</p>
@@ -447,6 +449,8 @@
 
 <iframe src="https://www.youtube-nocookie.com/embed/NACtkYkOHOA" title="John Coltrane — Impressions" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
 
+<p><a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track="" data-artist="John Coltrane" data-title="Impressions">John Coltrane — Impressions</a></p>
+
 <p>In 1965, Wes took the composition to guitar. His European tour discography records the April 4 <em>Jazz Prisma</em> performance in Brussels, with Harold Mabern on piano, Arthur Harper on bass, and Jimmy Lovelace on drums.</p>
 
 <p>Decades later, in 1996, Eric Johnson released <em>Manhattan</em> on <a href="https://www.ericjohnson.com/venus-isle"><em>Venus Isle</em></a>.</p>
@@ -454,6 +458,8 @@
 <p>André had also recommended <em>Manhattan</em> for investigating Wes’s influence. I began hearing it constantly.</p>
 
 <iframe src="https://www.youtube-nocookie.com/embed/reHoA0xxo_o" title="Eric Johnson — Manhattan" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<p><a class="streaming-track" href="https://open.spotify.com/search/Eric%20Johnson%20Manhattan" data-streaming-track="" data-artist="Eric Johnson" data-title="Manhattan">Eric Johnson — Manhattan</a></p>
 <h2 id="what-i-began-hearing-in-manhattan">
   
   
@@ -702,6 +708,29 @@
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Search on</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

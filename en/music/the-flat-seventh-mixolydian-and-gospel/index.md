@@ -144,11 +144,15 @@ F natural contrasts with G major's F-sharp. G, C, F are I, IV, ♭VII. This stud
 
 ### 1. Paperback Writer — The Beatles
 
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Paperback%20Writer" data-streaming-track data-artist="The Beatles" data-title="Paperback Writer">Search for “Paperback Writer”</a>
+
 [Hooktheory](https://www.hooktheory.com/theorytab/view/the-beatles/paperback-writer) classifies intro and verse in **G Mixolydian**.
 
 I want F natural against G's center in riff, voice, and harmony, rather than simply playing a scale over it. Guitar study can alternate G chord tones and the minor seventh in short phrases.
 
 ### 2. My Generation — The Who
+
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Who%20My%20Generation" data-streaming-track data-artist="The Who" data-title="My Generation">Search for “My Generation”</a>
 
 [TheoryTab](https://www.hooktheory.com/theorytab/view/the-who/my-generation) also uses **G Mixolydian** in transcribed sections.
 
@@ -156,11 +160,15 @@ Observe repetition and rhythm giving identity. Separately, compare F-sharp and F
 
 ### 3. Get Back — The Beatles
 
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Get%20Back" data-streaming-track data-artist="The Beatles" data-title="Get Back">Search for “Get Back”</a>
+
 [Alan W. Pollack](https://www.recmusicbeatles.com/public/files/gb.html) describes a Mixolydian variety of **A major**, near stylized blues, highlighting A7-centered melody and minor seventh.
 
 The intro passes A, G, D: I, ♭VII, IV. I can hear G natural's role relative to A.
 
 ### 4. Reelin' in the Years — Steely Dan
+
+<a class="streaming-track" href="https://open.spotify.com/search/Steely%20Dan%20Reelin%27%20in%20the%20Years" data-streaming-track data-artist="Steely Dan" data-title="Reelin&#39; in the Years">Search for “Reelin&#39; in the Years”</a>
 
 [Hooktheory](https://www.hooktheory.com/theorytab/view/steely-dan/reelin-in-the-years) uses **A Mixolydian** for analyzed sections.
 
@@ -168,11 +176,15 @@ I want G natural's relationship to chords and guitar phrases, not assuming the s
 
 ### 5. All Right Now — Free
 
+<a class="streaming-track" href="https://open.spotify.com/search/Free%20All%20Right%20Now" data-streaming-track data-artist="Free" data-title="All Right Now">Search for “All Right Now”</a>
+
 [TheoryTab](https://www.hooktheory.com/theorytab/view/free/all-right-now) identifies **A Mixolydian in verse and chorus**.
 
 How does the riff retain A, and how does G natural participate? A, C-sharp, E, G begin exploring major triad/minor seventh, not transcribing riff or solo.
 
 ### 6. Fire on the Mountain — Grateful Dead
+
+<a class="streaming-track" href="https://open.spotify.com/search/Grateful%20Dead%20Fire%20on%20the%20Mountain" data-streaming-track data-artist="Grateful Dead" data-title="Fire on the Mountain">Search for “Fire on the Mountain”</a>
 
 [Hooktheory's transcription](https://www.hooktheory.com/theorytab/view/grateful-dead/fire-on-the-mountain) classifies **B Mixolydian in the chorus**, with A natural rather than B major's A-sharp.
 
@@ -180,11 +192,15 @@ Repeat small cells with rhythmic changes, developing ideas while keeping center 
 
 ### 7. Runnin' Down a Dream — Tom Petty and the Heartbreakers
 
+<a class="streaming-track" href="https://open.spotify.com/search/Tom%20Petty%20and%20the%20Heartbreakers%20Runnin%27%20Down%20a%20Dream" data-streaming-track data-artist="Tom Petty and the Heartbreakers" data-title="Runnin&#39; Down a Dream">Search for “Runnin&#39; Down a Dream”</a>
+
 A useful label-limit test: [Hooktheory says E Mixolydian](https://www.hooktheory.com/theorytab/view/tom-petty-and-the-heartbreakers/runnin-down-a-dream), but [Desi Serna describes mixed E-centered material](https://www.guitarmusictheory.com/runnin-down-a-dream-how-does-this-song-work/): minor blues in the opening riff, a major character established by voice, minor-key chords elsewhere.
 
 Begin with the riff's G/G-sharp distinction and D natural. Ask what material appears in this passage, rather than which scale fits everything.
 
 ### 8. Cinnamon Girl — Neil Young
+
+<a class="streaming-track" href="https://open.spotify.com/search/Neil%20Young%20Cinnamon%20Girl" data-streaming-track data-artist="Neil Young" data-title="Cinnamon Girl">Search for “Cinnamon Girl”</a>
 
 [TheoryTab](https://www.hooktheory.com/theorytab/view/neil-young/cinnamon-girl) classifies analyzed sections in **D Mixolydian**, including material marked borrowed.
 
@@ -192,11 +208,15 @@ Study D and C, comparing C natural and C-sharp against D. This reduction neither
 
 ### 9. Saturday Night's Alright (For Fighting) — Elton John
 
+<a class="streaming-track" href="https://open.spotify.com/search/Elton%20John%20Saturday%20Night%27s%20Alright%20%28For%20Fighting%29" data-streaming-track data-artist="Elton John" data-title="Saturday Night&#39;s Alright (For Fighting)">Search for “Saturday Night&#39;s Alright (For Fighting)”</a>
+
 [Hooktheory](https://www.hooktheory.com/theorytab/view/elton-john/saturday-nights-alright-for-fighting) uses **C Mixolydian**.
 
 Return to B-flat versus B natural, following melody and harmony in the analyzed passage. B-flat does not eliminate tension, direction, or resolution; it changes one relation to C.
 
 ### 10. You Really Got Me — The Kinks
+
+<a class="streaming-track" href="https://open.spotify.com/search/The%20Kinks%20You%20Really%20Got%20Me" data-streaming-track data-artist="The Kinks" data-title="You Really Got Me">Search for “You Really Got Me”</a>
 
 [Hooktheory](https://www.hooktheory.com/theorytab/view/the-kinks/you-really-got-me) distinguishes **G Mixolydian verse, A Mixolydian pre-chorus, D Mixolydian chorus**. Calling it entirely G Mixolydian hides organization.
 
@@ -252,9 +272,9 @@ Mixolydian differs from parallel major by one note. In the [Dorian essay](/en/mu
 
 | Song | Artist | What I want to observe |
 |---|---|---|
-| **This Train** | Sister Rosetta Tharpe | Guitar/voice relationship in gospel |
-| **Oh Happy Day** | Edwin Hawkins Singers | Solo/choir dialogue, rhythm, collective construction |
-| **All Blues** | Miles Davis | Minor seventh in blues and changing improvisational material |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20This%20Train" data-streaming-track data-artist="Sister Rosetta Tharpe" data-title="This Train">This Train</a>** | Sister Rosetta Tharpe | Guitar/voice relationship in gospel |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Edwin%20Hawkins%20Singers%20Oh%20Happy%20Day" data-streaming-track data-artist="Edwin Hawkins Singers" data-title="Oh Happy Day">Oh Happy Day</a>** | Edwin Hawkins Singers | Solo/choir dialogue, rhythm, collective construction |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20All%20Blues" data-streaming-track data-artist="Miles Davis" data-title="All Blues">All Blues</a>** | Miles Davis | Minor seventh in blues and changing improvisational material |
 
 *All Blues* is not gospel, nor restricted to one Mixolydian scale. C/C7 exercises isolate B versus B-flat more directly.
 

@@ -9,6 +9,103 @@
     
     
     <item>
+      <title>When end users write synthesizer firmware</title>
+      <link>https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Musical Gear</category>
+      <description>How M-VAVE FM-1 and SMK-37 users built an electric piano, a synth selector and a program for layering sounds live.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-19T00:00:00-03:00">2026-12-19</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" hreflang="pt-BR">Portuguese original</a>.</p><p>With <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a> installed, I can switch synthesizers from the front panel of the M-VAVE FM-1. On the SMK-37 Pro, <a href="https://github.com/williamteclado/stage37/tree/v1.0">William Teclado’s Stage 37</a> uses the pads to layer sounds like piano and strings. In another project, a program that played a single sine wave became the starting point for an electric piano.</p>
+
+<p>The people behind these projects are users who replaced the <em>firmware</em>, the program stored in the device’s memory that runs when you turn it on. On the FM-1, this program reads the keys and buttons, generates sound and controls the display. Selecting a patch means choosing a sound the program offers. Installing different firmware can change even what a button does.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp" alt="My pink and purple M-VAVE FM-1 on a table, with the display off, eight knobs and two rows of keys along the bottom." width="1360" height="1020" loading="eager" decoding="async" />
+  <figcaption>My first FM-1, photographed on November 11, 2026. Photo from my collection, rotated to make the panel easier to read, reduced and converted to WebP without cropping.</figcaption>
+</figure>
+
+<h2 id="switching-synthesizers-from-the-front-panel">Switching synthesizers from the front panel</h2>
+
+<p>With <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a>, I spread <a href="https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/">eighteen modules across two FM-1s</a>. Each module works as an instrument I can select from the panel. In my tests with version 1.1.2, each unit played one module at a time, and switching cut off any notes still sounding. <a href="https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.3">Version 1.1.3</a> also lets modules use the beat indicators on the SMK-37 pads.</p>
+
+<p>In <a href="https://github.com/williamteclado/stage37/tree/v1.0">Stage 37</a>, William Teclado gave the SMK-37 Pro pads a different job. The top eight select the main sound. The bottom row adds a second layer. Imagine a chorus where the piano keeps playing and the strings come in. According to the documentation for version 1.0, layering an organ with a Leslie effect and a piano can cause clicks as notes pile up with the sustain pedal down. I tested fm1-dock myself. The Stage 37 limitation comes from the author’s account.</p>
+
+<h2 id="from-a-sine-wave-to-an-electric-piano">From a sine wave to an electric piano</h2>
+
+<p>One project that helps put the numbers below in perspective is <a href="https://github.com/zvenson/dinghy">Dinghy</a>. Press a key and it produces a sine wave, a simple sound that serves as a starting point for other instruments.</p>
+
+<p>Dinghy already knows how to read keys and controls, draw on the screen, exchange MIDI messages, send audio over USB and save data to memory. Someone building an electric piano can start with a question much closer to the music. How should the sound of a note change when the player hits the key harder?</p>
+
+<p>In my search for the SMK-37, <strong>41 of 176 entries</strong> listed Dinghy as their base. The piano on my keyboard has Dinghy in its family tree.</p>
+
+<p>Dinghy uses Felucca’s hardware code with adaptations from <a href="https://github.com/isod89/sloop-fm1">SLOOP</a>. Leonardo Mirabal used Dinghy for <a href="https://github.com/leonardoMirabal/frodhes">Frodhes</a>. Aaron Reichow built <a href="https://github.com/areichow/bark-ep">Bark EP</a>, formerly Frodhes-Bark, on top of Frodhes.</p>
+
+<p>It was still called Frodhes-Bark when I installed it on my SMK-37 Pro in November. The next day I tried editing the <em>Warm 77</em> electric piano. The four sliders controlled <em>Tone</em>, <em>Bark</em>, <em>Bell</em> and <em>Hammer</em>. Choosing <em>Warm 77</em> means picking a sound. Deciding that one slider will change how the hammer responds means designing part of the instrument.</p>
+
+<h2 id="how-many-alternatives-are-there-today">How many alternatives are there today?</h2>
+
+<p>On <a href="https://www.gpupo.com/en/gear/156-firmwares-smk37-listening-guide/">December 10</a>, I found 156 entries with downloadable files for the SMK-37 keyboard on mutant.cloud. On December 19, 2026, I ran the search again and added the FM-1. I used the <a href="https://github.com/konsumer/mutantcloud#links">catalog filters</a> to select entries classified as firmware with a file for the device in question.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Search</th>
+      <th style="text-align: right">Entries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=fm1&amp;kind=firmware&amp;file=yes">FM-1</a></td>
+      <td style="text-align: right">951</td>
+    </tr>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=smk37&amp;kind=firmware&amp;file=yes">SMK-37</a></td>
+      <td style="text-align: right">176</td>
+    </tr>
+    <tr>
+      <td>In both searches</td>
+      <td style="text-align: right">86</td>
+    </tr>
+    <tr>
+      <td>Distinct IDs</td>
+      <td style="text-align: right"><strong>1,041</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A net increase of 20 SMK-37 entries in nine days gives a sense of the work involved in keeping up with the catalog. Calling those 20 new instruments would be a stretch. An older project can gain support for another keyboard. Even the <a href="https://mutant.cloud/stock">stock firmware</a> appears in both sets of results.</p>
+
+<p>I saved <a href="https://www.gpupo.com/assets/dados/firmwares-m-vave-2026-12-19.csv">the results of both searches as a CSV</a>. Each row represents one catalog ID. In the <code class="language-plaintext highlighter-rouge">fm1</code> and <code class="language-plaintext highlighter-rouge">smk37</code> columns, 1 means present and 0 means absent. The <code class="language-plaintext highlighter-rouge">base</code> column reproduces the catalog entry when available. This snapshot lets you check the counts. It tells us little about how many musicians use each program or which hardware revisions they tested it on.</p>
+
+<h2 id="what-felucca-gave-the-developers-who-came-next">What Felucca gave the developers who came next</h2>
+
+<p>Leo Kuroshita published the <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Felucca source code</a> with interface tests. Joakim Eriksson wrote <a href="https://github.com/joakimeriksson/fm1-emu/tree/5c6ed85df0b0bf6f0a400ce0887750707c7509ed">fm1-emu</a>, an <em>emulator</em> that reproduces the behavior of the FM-1 on a computer. Together they make it possible to test a variation on Felucca without the device on your desk.</p>
+
+<p>In my experiment, changing the default tempo from 120 to 100 BPM caused five test groups to fail. Felucca used the same value to restore the initial settings and in <a href="https://github.com/hugelton/Felucca/blob/a4f007c9211ea5b37298c01ff6d73430fe2cb96a/tests/ui_test.c#L2212-L2229">a test that stepped from 120 to 121 BPM</a>. The corrected version used 100 BPM only at startup and kept 120 as the default elsewhere. All 119 test groups passed on the computer, and the simulated display read 100 BPM.</p>
+
+<figure class="editorial-photo">
+  <div class="fm1-module-gallery">
+    <a href="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp"><img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp" width="240" height="240" loading="lazy" decoding="async" alt="Felucca’s ANALOG ACID screen showing 120 beside the metronome." /><span>Felucca 1.8.1 · 120 BPM</span></a>
+    <a href="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp"><img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp" width="240" height="240" loading="lazy" decoding="async" alt="The same screen in the local version with 100 beside the metronome." /><span>tempo100 · 100 BPM</span></a>
+  </div>
+  <figcaption>Screenshots from my test in <a href="https://github.com/joakimeriksson/fm1-emu/tree/5c6ed85df0b0bf6f0a400ce0887750707c7509ed">Joakim Eriksson’s fm1-emu</a>, 2.5 seconds into each run. Interface from <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Leo Kuroshita’s Felucca</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL 3.0</a>. Lossless WebP conversion.</figcaption>
+</figure>
+
+<h2 id="where-ai-agents-come-in">Where AI agents come in</h2>
+
+<p><a href="https://github.com/ruppert/fmini-1#3-credits">Guilherme Ruppert credits Claude on FMini-1</a>, a Minimoog-inspired synthesizer I <a href="https://www.gpupo.com/en/gear/turning-my-fm1-into-a-minimoog-inspired-synth/">installed when my FM-1 arrived</a>. <a href="https://github.com/hugelton/Felucca">Felucca</a> documents the use of agents for programming, testing, documentation, translation and maintenance. The catalog doesn’t say how many other authors did the same.</p>
+
+<h2 id="what-happens-to-saved-songs">What happens to saved songs</h2>
+
+<p>As of December 2026, Felucca 1.x is in maintenance mode. The team presents <a href="https://github.com/hugelton/Fune">Fune</a> as its successor and <a href="https://github.com/hugelton/Felucca">warns that songs, saved patches and plugins from Felucca can’t yet be transferred to it</a>.</p>
+
+<p>If you’re working on an arrangement, it’s worth keeping the firmware version with the project and checking that you can reopen it before switching programs. The community has found plenty of ways to make the same keyboard play something different. To finish a song, it also matters that you can get back to yesterday’s sound.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
       <title>I turned a Raspberry Pi 3B+ into a USB MIDI hub for my synthesizers</title>
       <link>https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/</guid>
@@ -1928,49 +2025,6 @@
 <p>The photographs help reconstruct what the objects looked like, but they are not quite the heart of the memory. What remains is the feeling of being at the beginning, trying to make music with what I had.</p>
 
 <p>Perhaps that is what makes a first rig unforgettable. It was not the best setup I would ever own. It was the one with which everything began.</p>
-]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>A new section for musical gear</title>
-      <link>https://www.gpupo.com/en/gear/a-new-section-for-musical-gear/</link>
-      <guid isPermaLink="true">https://www.gpupo.com/en/gear/a-new-section-for-musical-gear/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
-      <category>Musical Gear</category>
-      <description>Gear holds stories too. This section is about instruments, choices, deals, modifications, and musical memories.</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-10-03T00:00:00-03:00">2026-10-03</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/" hreflang="pt-BR">Portuguese original</a>.</p><p>I decided to open a new section here on the site: <strong>Musical Gear</strong>.</p>
-
-<figure class="editorial-photo">
-  <img src="https://www.gpupo.com/assets/images/abri-uma-editoria-para-falar-de-equipamento-musical/guitar-amplifier.webp" alt="Guitar amplifiers of different sizes and colors stand together on a rug." width="1280" height="854" loading="lazy" decoding="async" />
-  <figcaption>A collection of guitar amplifiers. Salvador Calyso / <a href="https://commons.wikimedia.org/wiki/File:JesseNabers-6_crop.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
-</figure>
-
-<p>The idea is simple. Over the years, guitars, basses, pedals, amplifiers, synthesizers, mixers, accessories, and a fair number of cables, parts, power supplies, pickups, and small improvised solutions have passed through my hands.</p>
-
-<p>Some equipment stayed. Some was sold. Some I wish I had kept. With other pieces, I can barely remember why I decided to buy them.</p>
-
-<p>There are also stories that do not fit into a specification sheet: a deal that worked out, an instrument bought at a particular stage of life, a modification that looked great on paper, an old pedal I now try to identify from memory, or simply something I learned after using a piece of equipment for a long time.</p>
-
-<p>I want to keep those stories.</p>
-
-<p>This section is not intended as a review catalog or a technical guide. I am not a luthier, an audio engineer, or a musical equipment specialist. I am an amateur musician, and I like this stuff.</p>
-
-<p>I like researching an instrument before buying it. Comparing versions. Finding out where it was made. Understanding its electronics. Replacing a pickup. Thinking about whether a modification should be reversible. Looking up the price of used gear. Trying to understand why something that worked well twenty years ago is still interesting today.</p>
-
-<p>I also want to record the deals: how much I paid, what the equipment was worth at the time, why I bought it, why I sold it, and, above all, what I would do differently looking back some time later.</p>
-
-<p>There is an element of memory in all this too.</p>
-
-<p>Instruments and equipment end up marking periods of our lives. Sometimes I remember a band because of a bass; a house because of an amplifier; an entire phase because of a guitar leaning in a corner of the bedroom.</p>
-
-<p>Perhaps that mixture is exactly what interests me: <strong>equipment as a technical object, a musical tool, and an object of memory</strong>.</p>
-
-<p>I also plan to record experiences closer to the world of guitar tech: electronics, pickups, potentiometers, hardware, maintenance, small modifications, and attempts to solve problems without turning every instrument into an endless project.</p>
-
-<p>Whenever I reach a technical conclusion, I will try to make its basis clear. The same goes for personal experience, memory, or an amateur musician’s opinion.</p>
-
-<p>That is how <strong>Musical Gear</strong> begins: as an archive of the things I have used, bought, sold, modified, researched, and still want to understand, with less emphasis on declaring which equipment is best.</p>
 ]]></content:encoded>
     </item>
     

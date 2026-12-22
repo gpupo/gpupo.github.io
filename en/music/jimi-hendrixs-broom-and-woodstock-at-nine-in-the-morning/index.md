@@ -41,7 +41,7 @@ In another note that day, I returned to Hendrix's Woodstock performance. Thinkin
   <p><a href="https://www.youtube.com/watch?v=fUTpQfnoGnE">Open on YouTube</a></p>
 </details>
 
-Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival's entire crowd that I place before him by association. Nor was the show merely the “The Star-Spangled Banner” excerpt that often represents Woodstock: Bethel Woods records the set from **9 a.m. to 11:15 a.m.**
+Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival's entire crowd that I place before him by association. Nor was the show merely the <a class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> excerpt that often represents Woodstock: Bethel Woods records the set from **9 a.m. to 11:15 a.m.**
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-vassoura-de-jimi-hendrix-e-woodstock-caneta-azul.webp" alt="Blue ballpoint drawing on notebook paper: a boy plays a broom as a guitar; beside him, Jimi Hendrix plays a white guitar left-handed at Woodstock." width="1536" height="1024" loading="lazy" decoding="async">

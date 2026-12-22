@@ -14,6 +14,34 @@ blues, jazz e algumas descobertas pelo caminho.
 <ul class="editorial-list music-index-list" role="list">
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/o-que-estou-ouvindo-2026-semana-52/">O que estou ouvindo na semana 52 de 2026: seis discos entre o groove e a experimentação</a> </h2>
+      
+      <p class="music-index-summary">Da guitarra de Larry Carlton ao trio que Ed Motta quis sugerir com instrumentos eletrônicos, o que estou ouvindo nos arranjos de seis discos.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/o-que-estou-ouvindo-2026-semana-52/larry-carlton-1987.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-22T00:00:00-03:00">22/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
+      <h2 class="music-index-title no_anchor"><a href="/musica/empoeirado-ed-motta/">Empoeirado: as playlists do Ed Motta antes das playlists</a> </h2>
+      
+      <p class="music-index-summary">Ed Motta apresentava raridades de sua coleção em um programa de rádio na internet. Ouça 34 edições do Empoeirado e explore as 171 faixas do arquivo.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/empoeirado-ed-motta/empoeirado-ed-motta.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-21T00:00:00-03:00">21/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
       <h2 class="music-index-title no_anchor"><a href="/musica/funcao-no-ouvido-app-teclado/">Função no ouvido: do áudio no WhatsApp à prática de harmonia no teclado</a> </h2>
       
       <p class="music-index-summary">Pelo WhatsApp, pedi à Mira, minha agente no Muse, um jogo para aprender a reconhecer de ouvido a função dos acordes. A ideia veio de um áudio do meu professor.</p>

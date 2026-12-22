@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-21T18:15:27-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-22T10:24:27-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.</p>
 
 <p>Sete anos depois, <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">meu professor de inglês, Marcel, e eu pedimos a um agente de IA que criasse um jogo sobre verbos auxiliares</a>. Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.</p>
 
@@ -262,7 +262,103 @@
 
 <p>Remover a skill não desfaz as ações que ela já executou. Nas amostras analisadas, o código encerrava a execução no macOS e no Linux sem uma unidade do Windows montada. Outras campanhas podem ter alvos diferentes.</p>
 
-<p><strong>Ensinar uma nova habilidade a um agente também é uma decisão de segurança.</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Segurança" /><category term="Cadeia de suprimentos de software" /><category term="Automação" /><summary type="html"><![CDATA[Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
+<p><strong>Ensinar uma nova habilidade a um agente também é uma decisão de segurança.</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Segurança" /><category term="Cadeia de suprimentos de software" /><category term="Automação" /><summary type="html"><![CDATA[Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA</title><link href="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/" rel="alternate" type="text/html" title="Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/retrospectiva-tecnologia-2026</id><content type="html" xml:base="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/"><![CDATA[<p>Quando um projeto de software prevê que alguém vai assumir o controle se a automação falhar, vale imaginar a tela que essa pessoa vai encontrar. Ela consegue ver o que aconteceu até ali? Ainda dá tempo de intervir?</p>
+
+<p>Na viagem da Artemis II à Lua, a NASA reservou parte do quarto dia de voo para um <a href="https://www.nasa.gov/blogs/missions/2026/04/04/artemis-ii-flight-day-4-crew-completes-manual-piloting-demonstration/">teste de pilotagem manual</a>. Durante 41 minutos, Christina Koch e Jeremy Hansen se revezaram nos controles da cápsula Orion. A equipe em terra queria saber como a nave respondia aos comandos em dois modos de operação dos propulsores.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" alt="A parte iluminada da Terra forma um arco azul e branco atrás do horizonte da Lua, com crateras em primeiro plano." width="1536" height="1024" loading="eager" decoding="async" />
+  <figcaption><em>Earthset</em>, vista da janela da Orion em 6 de abril de 2026, durante o sobrevoo da Lua pela Artemis II. NASA / <a href="https://commons.wikimedia.org/wiki/File:Earthset_%28art002e009288%29.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Earthset_%28art002e009288%29.jpg#Licensing">domínio público nos EUA</a>. Foto reduzida e convertida para WebP, sem recorte.</figcaption>
+</figure>
+
+<p>Dois dias depois do teste, a tripulação fotografou a Terra desaparecendo atrás da Lua. Os quatro astronautas <a href="https://www.nasa.gov/mission/artemis-ii/">partiram em 1º de abril e voltaram ao Pacífico no dia 10</a>. Foi a primeira viagem tripulada às proximidades da Lua em mais de meio século.</p>
+
+<p>Na Terra, houve quem precisasse seguir o dinheiro de um Pix depois de um golpe, descobrir onde uma biblioteca de software comprometida tinha sido instalada ou conferir uma tarefa que um agente de IA já dava por encerrada. São algumas das histórias desta retrospectiva, que vai até 17 de dezembro.</p>
+
+<h2 id="o-dinheiro-já-saiu-da-conta-que-recebeu-o-pix">O dinheiro já saiu da conta que recebeu o Pix</h2>
+
+<p>Imagine descobrir um golpe minutos depois de fazer um Pix. Quando o banco recebe a contestação, o dinheiro já passou por outras duas contas. Onde procurar o saldo para devolver à vítima?</p>
+
+<p>Até a ampliação do Mecanismo Especial de Devolução (MED), a busca ficava restrita à primeira conta. Em 2 de fevereiro, <a href="https://www.bcb.gov.br/detalhenoticia/20817/nota">o Banco Central tornou obrigatório o rastreamento dos possíveis caminhos do dinheiro</a> para os participantes abrangidos pela regra. A busca pode continuar nas contas seguintes. <a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med">Quanto a vítima recupera depende também do saldo disponível</a>.</p>
+
+<p>Em 6 de novembro, o Pix processou <a href="https://www.bcb.gov.br/detalhenoticia/21320/noticia">319,7 milhões de transações em um único dia</a>. Esse número dá uma ideia da escala do sistema. Para avaliar a mudança de fevereiro, eu procuraria saber em quantas fraudes confirmadas foi possível recuperar algum valor depois que a primeira conta ficou vazia.</p>
+
+<h2 id="o-que-cabe-num-computador-e-o-que-cabe-na-rede-elétrica">O que cabe num computador e o que cabe na rede elétrica</h2>
+
+<p>Em março, a Apple apresentou o <a href="https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/">MacBook Neo, com preço inicial de US$ 599 nos Estados Unidos</a>. A empresa equipou o notebook com o A18 Pro, processador da família do iPhone.</p>
+
+<p>Em julho, a <a href="https://www.trendforce.com/presscenter/news/20260730-13158.html">TrendForce estimava que a oferta de memória DRAM ficaria abaixo da demanda em 2026</a>. Em setembro, <a href="https://www.trendforce.com/research/download/RP260916TA">a consultoria relatou</a> que a procura por memória para servidores de IA restringia a oferta para fabricantes de PCs e celulares. Mesmo quando usam componentes diferentes, um notebook e um servidor podem disputar capacidade de produção.</p>
+
+<p>Para quem comprava os servidores, havia ainda a questão de onde ligá-los. Em abril, a Agência Internacional de Energia (AIE) divulgou <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">o balanço de 2025</a>. Naquele ano, o consumo mundial de eletricidade dos data centers cresceu 17%. Nos centros dedicados à IA, o aumento foi de 50%.</p>
+
+<p>Para 2026, <a href="https://www.iea.org/reports/powering-artificial-intelligence/executive-summary">a AIE estimou despesas de capital superiores a US$ 700 bilhões</a> entre os maiores operadores de data centers, principalmente em novas instalações. O relatório descreve filas para conectar esses projetos à rede elétrica. Dá para ter os servidores entregues e ainda precisar esperar pela energia.</p>
+
+<h2 id="carros-elétricos-e-sinal-de-celular-na-estrada">Carros elétricos e sinal de celular na estrada</h2>
+
+<p>No primeiro trimestre, as vendas de carros elétricos <a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">caíram 8% no mundo e cresceram 75% na América Latina</a>, em comparação com o mesmo período de 2025. As quedas na China e nos Estados Unidos pesaram na média mundial. Quem planejava abrir uma oficina para atender esses carros no Brasil ainda precisaria descobrir quantos circulavam na sua cidade.</p>
+
+<p>No caso da telefonia móvel, dá para acompanhar a expansão trecho a trecho. Em maio, <a href="https://www.gov.br/anatel/pt-br/assuntos/noticias/leilao-da-anatel-garante-r-2-bilhoes-em-investimentos-para-levar-sinal-de-celular-e-internet-a-rodovias-e-cidades-do-interior/">a Anatel leiloou frequências de 700 MHz</a>. As operadoras assumiram o compromisso de levar 4G ou tecnologia superior a 864 localidades desassistidas e a cerca de 6,5 mil quilômetros de rodovias federais até 2030. O trecho onde a ligação cai hoje pode estar no edital e continuar sem sinal por anos.</p>
+
+<h2 id="o-que-uma-configuração-consegue-proteger">O que uma configuração consegue proteger</h2>
+
+<p>Em março, <a href="https://www.gov.br/anpd/pt-br/assuntos/eca-digital">o ECA Digital entrou em vigor no Brasil</a>. Entre as questões que chegaram às equipes de produto está a aferição de idade. Se o serviço precisa confirmar que alguém atingiu determinada idade, quais dados precisa coletar para fazer essa verificação? Quais pode descartar em seguida?</p>
+
+<p>Em agosto, <a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act">começaram a valer as regras de transparência do artigo 50 do AI Act europeu</a>. Em situações previstas no regulamento, o fornecedor precisa marcar o conteúdo gerado por IA de maneira que máquinas possam identificá-lo. Já quem divulga um <em>deepfake</em> pode ter de informar as pessoas sobre a manipulação. Uma marca no arquivo e um aviso para o leitor cumprem funções diferentes.</p>
+
+<p>Em setembro, esbarrei no alcance de uma configuração no meu próprio site. A <a href="https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/">Cloudflare passou a oferecer controles</a> que permitiam separar busca e treinamento mesmo para alguns robôs que fazem as duas coisas. Escolhi permitir a indexação e a consulta por agentes e restringir o treinamento de modelos com os textos.</p>
+
+<p>Quando <a href="/posts/cloudflare-busca-treinamento-agentes-gpupo-com/">conferi o DNS do gpupo.com</a>, descobri que a política escolhida no painel ainda não se aplicava ao endereço principal do site.</p>
+
+<h2 id="mais-código-para-revisar-corrigir-e-manter">Mais código para revisar, corrigir e manter</h2>
+
+<p>Em outubro, o <a href="https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">Octoverse do GitHub</a> registrou recordes de <em>commits</em> e envios de código no período de outubro de 2025 a setembro de 2026. Quanto tempo levou para esse código chegar a quem usa o software?</p>
+
+<p>Em fevereiro, a <a href="https://metr.org/blog/2026-02-24-uplift-update/">METR já havia explicado por que precisou rever seu experimento sobre produtividade</a>. Alguns programadores se recusavam a participar se tivessem de executar parte das tarefas sem IA. Entre os que usavam vários agentes ao mesmo tempo, até medir o tempo gasto em cada tarefa ficou difícil.</p>
+
+<p>Numa equipe, eu incluiria nessa conta o tempo que o código passou esperando revisão e as vezes em que voltou para correção. Em agosto, <a href="/posts/vibe-coding-nao-elimina-engenharia/">escrevi sobre uma dúvida que aparecia depois que o aplicativo já funcionava</a>. Era seguro colocar dados reais ali?</p>
+
+<p>Uma parte da resposta depende de saber o que foi instalado junto com o aplicativo. Em maio, um invasor publicou no npm <a href="https://tanstack.com/blog/npm-supply-chain-compromise-postmortem">84 versões maliciosas de 42 pacotes do TanStack</a> em seis minutos. Para descobrir se alguma delas chegou à produção, a equipe precisava conferir também as dependências indiretas, aquelas que vieram junto com outras bibliotecas.</p>
+
+<p>Em novembro, <a href="https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">o CERT-EU relatou o uso do ARTEX em ataques</a>. Em dezembro, <a href="/posts/quando-o-atacante-tambem-tem-um-agente-de-ia/">escrevi sobre os testes de Fabio Akita em laboratório</a> com essa ferramenta que usa agentes de IA para investigar vulnerabilidades. Uma medida que eu acompanharia em 2027 é o tempo entre a confirmação de uma falha prioritária e a correção da última instalação afetada.</p>
+
+<p>Às vezes, o que dificulta a manutenção é conseguir uma janela para interromper o serviço. Em novembro, o <a href="https://www.postgresql.org/docs/release/19.0/">PostgreSQL 19</a> ganhou uma opção para quem precisa reorganizar uma tabela e recuperar espaço. Com o comando <code class="language-plaintext highlighter-rouge">REPACK (CONCURRENTLY)</code>, a aplicação pode continuar lendo e gravando dados durante o trabalho.</p>
+
+<h2 id="da-promessa-dos-agentes-à-minha-planilha">Da promessa dos agentes à minha planilha</h2>
+
+<p>Em julho de 2025, escrevi na newsletter <em>Bora Gil RePensar</em> sobre <a href="https://pt.linkedin.com/pulse/al%C3%A9m-dos-copilotos-era-agentes-de-ia-gilmar-pupo-cz2if">a autonomia dos agentes de IA</a>. Um dos exemplos que dei foi analisar uma planilha.</p>
+
+<p>Em 2026, o lugar onde o agente executa esse trabalho passou a fazer parte da escolha. Em fevereiro, <a href="https://steipete.me/posts/2026/openclaw">Peter Steinberger anunciou que o OpenClaw seguiria aberto sob uma fundação</a>. Em maio, o Google apresentou <a href="https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/">agentes com ambiente de execução gerenciado na API do Gemini</a>. Em setembro, a Meta apresentou o <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Muse</a> e a OpenAI, os <a href="https://openai.com/pt-BR/index/introducing-dots/">dots</a>. Nos dois últimos anúncios, o assistente pessoal tinha à disposição um computador na nuvem, com navegador e acesso a aplicativos conectados.</p>
+
+<p>Para quem experimentava mais de uma ferramenta, parte do trabalho era levar as instruções de uma para outra. Em outubro, <a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox">Agent Skills e Open Responses entraram na Agentic AI Foundation</a>. O primeiro projeto trata de organizar instruções reutilizáveis. O segundo propõe um formato comum para aplicações conversarem com modelos.</p>
+
+<p>Em dezembro, <a href="/posts/meu-primeiro-dia-usando-o-muse/">passei um dia trabalhando com o Muse</a>. Entreguei a ele uma planilha com 1.588 aplicativos que adquiri na App Store desde 2010. Eu queria voltar a tocar alguns sintetizadores da Moog. <a href="/equipamento-musical/familias-de-instrumentos-eletronicos/#redescobrindo-os-sintetizadores-que-já-possuo">No meu histórico de compras</a> estavam o Minimoog Model D, de março de 2020, e o Animoog, de maio de 2021.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/familias-de-instrumentos-eletronicos/minimoog-model-d.webp" alt="Minimoog com gabinete de madeira, teclado e painel preto inclinado, cheio de botões e chaves." width="596" height="344" loading="lazy" decoding="async" />
+  <figcaption>O instrumento que a Moog recriou no <a href="https://apps.apple.com/br/app/minimoog-model-d-synthesizer/id1339418001">aplicativo Minimoog Model D</a>. Foto de Krash / <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG#Licensing">domínio público</a>. Conversão para WebP, sem recorte.</figcaption>
+</figure>
+
+<p>Depois de consultar a loja brasileira, o Muse classificou 680 aplicativos como compatíveis com a versão do iOS que usei como referência. Deixou 354 a confirmar e identificou seis de outras plataformas. Os outros 548 ficaram na categoria <strong>“removido ou não encontrado”</strong>.</p>
+
+<p>O Animoog ajuda a entender por que a distinção importa. A <a href="https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840620-the-original-animoog-app-is-unavailable-in-the-app-store">Moog retirou o aplicativo original de venda</a> quando lançou o Animoog Z. Mesmo assim, orienta quem já o adquiriu a procurar o aplicativo no histórico da conta.</p>
+
+<p>A consulta do Muse me ajudou a organizar a lista. Para saber se consigo tocar o Animoog hoje, ainda preciso tentar baixá-lo pela minha conta e testá-lo no meu aparelho.</p>
+
+<h2 id="quando-o-próprio-usuário-faz-o-aplicativo">Quando o próprio usuário faz o aplicativo</h2>
+
+<p>Em dezembro, usei um agente para procurar aplicativos que outras pessoas fizeram anos atrás. Na aula de inglês, Marcel, meu professor, e eu pedimos a um agente que criasse um jogo para usarmos ali mesmo.</p>
+
+<p>Mostrei ao Marcel dois aplicativos que fiz para estudar música. Um deles, o <em>Função no ouvido</em>, nasceu de um áudio sobre harmonia que encaminhei pelo WhatsApp à Mira, minha agente no Muse. Pedi um jogo para treinar o ouvido e um link para abrir no celular.</p>
+
+<p>Sugeri que fizéssemos algo parecido para estudar inglês. Marcel escolheu uma dificuldade dos alunos com os verbos auxiliares. Descrevemos o exercício a um agente de IA e continuamos a aula. Antes do fim, cada um abriu o <em>Auxiliary Verb</em> no próprio computador. Segundo o jogo, acertamos dez de doze questões.</p>
+
+<p>Marcel contestou o gabarito. Uma das frases que o jogo rejeitava era <em>She does speak three languages.</em> Se alguém acabou de duvidar que ela fale três idiomas, o <em>does</em> serve justamente para dar ênfase à resposta.</p>
+
+<p>Conversamos sobre usar amarelo para uma resposta que funcionaria em outro contexto. Ficou como ideia.</p>
+
+<p>Em <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">A era dos aplicativos feitos pelo usuário final</a>, chamei isso de <strong>software de audiência unitária</strong>. Dificilmente eu abriria um projeto de software para resolver a dúvida de um aluno. Dessa vez, criar e testar a primeira versão coube no tempo que já tínhamos reservado para estudar.</p>
+
+<p>Se o Marcel quiser usar o jogo com várias turmas durante um semestre, vai precisar pensar em quem revisa as questões, se vale a pena guardar o progresso dos alunos e quem mantém o aplicativo. Para uma aula, a decisão era bem mais simples. Valia a pena fazer um jogo que talvez só usássemos uma vez? A discussão sobre o <em>does</em> já valeu a rodada.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Retrospectiva 2026" /><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Infraestrutura" /><category term="Segurança" /><category term="Direitos digitais" /><summary type="html"><![CDATA[O teste de pilotagem da Orion, o caminho do dinheiro depois de uma fraude no Pix e o que ainda precisei conferir depois de delegar uma planilha a um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
 
 <h2 id="da-conversa-ao-jogo">Da conversa ao jogo</h2>
 
@@ -928,179 +1024,4 @@ deve gravar nos arquivos.
 
 <p>Não instalei aplicativo nenhum no iOS. Abri a versão web do Muse no navegador do computador e autorizei a conexão pelo aplicativo do WhatsApp no iPhone. Foi só isso.</p>
 
-<p>Agora consigo falar com ela direto pelo WhatsApp. As conversas de lá ficam num chat separado, e o que eu peço por lá volta por lá mesmo.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Muse" /><category term="Memória" /><category term="Personalização" /><summary type="html"><![CDATA[Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A liquidez da informação na era da inteligência artificial</title><link href="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/" rel="alternate" type="text/html" title="A liquidez da informação na era da inteligência artificial" /><published>2026-12-09T00:00:00-03:00</published><updated>2026-12-09T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial</id><content type="html" xml:base="https://www.gpupo.com/posts/a-liquidez-da-informacao-na-era-da-inteligencia-artificial/"><![CDATA[<p><strong>E se a informação não precisasse nascer organizada para terminar organizada?</strong></p>
-
-<p>Em muitos sistemas de informação, começamos identificando os dados necessários, definimos estruturas para armazená-los e construímos interfaces para que as pessoas alimentem essas estruturas. O formulário representa essa lógica: antes de entregar a informação ao computador, o usuário precisa distribuí-la entre os campos esperados.</p>
-
-<p>Essa abordagem tem uma finalidade legítima. Precisamos de informações que possam ser relacionadas, verificadas e utilizadas em processos administrativos, financeiros ou operacionais. Mas a organização exigida na entrada também pode dificultar a coleta.</p>
-
-<p>Uma conversa recente de consultoria sobre técnicos de campo me levou a reconsiderar onde esse esforço deveria acontecer. Minha proposta é explorar a IA para receber informações próximas de sua forma original e estruturar o que for necessário depois, mantendo critérios de confirmação. Não se trata de uma solução que eu já tenha implementado e avaliado nessa empresa.</p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" alt="Uma forma de onda, uma foto de uma placa industrial e um caderno se ligam por linhas azuis a uma tabela com campos marcados e pendentes." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>Ilustração editorial gerada por IA para este artigo.</figcaption>
-</figure>
-
-<h2 id="quando-registrar-o-trabalho-compete-com-executar-o-trabalho">Quando registrar o trabalho compete com executar o trabalho</h2>
-
-<p>Na conversa, discutimos as dificuldades de uma empresa para organizar as informações produzidas por seus técnicos de campo.</p>
-
-<p>Para examinar o problema, imagine um profissional responsável pela manutenção de uma máquina industrial. Durante um atendimento, ele precisa diagnosticar a falha, identificar componentes, executar procedimentos, registrar horas, fotografar o equipamento e produzir um relatório.</p>
-
-<p>Para a organização, esses registros podem alimentar o acompanhamento de custos, o planejamento de manutenções, o histórico dos equipamentos e o faturamento dos serviços.</p>
-
-<p>Para o técnico, registrar tudo isso exige um trabalho adicional: interromper a execução, acessar sistemas, preencher campos, classificar fotos e elaborar documentos.</p>
-
-<p>Nesse cenário, o registro pode acabar postergado. Fotografias permanecem no celular, informações circulam por mensagens e relatórios aguardam elaboração. Parte do conhecimento fica na memória de quem realizou o atendimento.</p>
-
-<p>É a contradição que me interessa: a maneira como o sistema exige a organização da informação pode dificultar sua obtenção.</p>
-
-<h2 id="a-estrutura-como-condição-de-entrada">A estrutura como condição de entrada</h2>
-
-<p>Quando projetamos um sistema a partir de entidades, atributos, relacionamentos e restrições, suas interfaces frequentemente refletem essas decisões.</p>
-
-<p>Se precisamos armazenar o número de série, criamos um campo. Se precisamos identificar um componente, oferecemos uma lista. Se precisamos registrar um procedimento, pedimos uma descrição num formulário.</p>
-
-<p>O usuário passa a fazer duas coisas: comunicar o que aconteceu e classificar essa comunicação segundo as categorias do sistema. Precisa reconhecer os campos correspondentes e adaptar seu relato ao modelo definido durante o desenvolvimento.</p>
-
-<p>Esse esforço pode ser adequado para uma operação e desnecessariamente trabalhoso para outra. Minha pergunta é se precisamos exigir toda essa transformação no momento do registro.</p>
-
-<h2 id="a-liquidez-da-informação">A liquidez da informação</h2>
-
-<p>Tenho pensado em um conceito que chamo de <strong>liquidez da informação</strong>. Uso a expressão, neste texto, para descrever a capacidade de uma informação transitar entre representações antes de adquirir a estrutura exigida por determinada finalidade.</p>
-
-<p>Um relato pode começar como áudio, tornar-se uma transcrição, ser interpretado como um conjunto de eventos, alimentar registros num banco de dados e depois compor um relatório. Não precisa permanecer vinculado ao formato em que nasceu.</p>
-
-<p>Com auxílio de IA, podemos experimentar entradas mais próximas da comunicação utilizada durante o trabalho: áudios, fotos, anotações e mensagens. Ao final, o processo ainda pode exigir dados estruturados.</p>
-
-<p>A informação pode nascer desestruturada sem permanecer assim. O que proponho mudar é o momento em que exigimos sua organização e quem assume cada parte desse esforço.</p>
-
-<h2 id="o-mesmo-trabalho-outra-interface">O mesmo trabalho, outra interface</h2>
-
-<p>No cenário do técnico, em vez de preencher todo o formulário depois da manutenção, ele poderia registrar uma mensagem de voz como esta:</p>
-
-<blockquote>
-  <p>Identifiquei uma falha no sistema de refrigeração. Substituí o componente danificado, revisei as conexões e realizei os testes de funcionamento. O equipamento voltou a operar normalmente.</p>
-</blockquote>
-
-<p>Esse é um exemplo hipotético, não uma transcrição do atendimento discutido na consultoria. O técnico poderia acrescentar uma foto da etiqueta do componente e imagens do equipamento.</p>
-
-<p>Um agente poderia propor um registro separando:</p>
-
-<ul>
-  <li>diagnóstico relatado;</li>
-  <li>componente substituído, quando identificado no relato ou nas imagens;</li>
-  <li>procedimentos informados;</li>
-  <li>evidências anexadas;</li>
-  <li>resultado relatado dos testes;</li>
-  <li>condição operacional informada;</li>
-  <li>dados ainda pendentes de identificação ou confirmação.</li>
-</ul>
-
-<p>A mensagem não identifica a máquina, o componente, os testes executados ou o tempo gasto. O agente precisaria solicitar essas informações ou consultar uma fonte autorizada, em vez de completar as lacunas por plausibilidade.</p>
-
-<p>O técnico informou que realizou testes e que o equipamento voltou a operar. O registro deve atribuir essa informação ao relato. Se o processo exigir confirmação do resultado dos testes, o agente ainda precisa pedir a evidência correspondente.</p>
-
-<p>O técnico continuaria responsável por comunicar o trabalho com precisão. Parte da tarefa de distribuir o relato entre campos seria assumida pelo sistema.</p>
-
-<h2 id="da-interface-estática-à-interface-adaptativa">Da interface estática à interface adaptativa</h2>
-
-<p>Um formulário define antecipadamente o que espera receber. Ele pode oferecer preenchimento automático, campos condicionais e consultas a outros registros; essas capacidades não dependem necessariamente de IA.</p>
-
-<p>O que um agente acrescentaria, nesta proposta, é a possibilidade de interpretar materiais variados antes de decidir o que perguntar. Com acesso autorizado ao cadastro do equipamento, aos documentos e ao contexto do atendimento, poderia comparar o que recebeu com o que o processo exige.</p>
-
-<p>Se o número de série já estiver confirmado numa ordem de serviço vinculada, não haveria motivo para solicitá-lo novamente. Se houver duas máquinas possíveis, a interação deveria se concentrar nessa ambiguidade.</p>
-
-<p>Diferentes pessoas poderiam percorrer caminhos diferentes para chegar a registros compatíveis com a mesma estrutura. A interface pode se adaptar sem que o modelo de dados perca rigor.</p>
-
-<h2 id="a-informação-como-matéria-prima-reutilizável">A informação como matéria-prima reutilizável</h2>
-
-<p>Uma descrição de manutenção pode conter elementos úteis para diferentes processos:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Finalidade</th>
-      <th>Informação que pode ser aproveitada, quando disponível</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Atendimento técnico</td>
-      <td>Diagnóstico e procedimentos realizados</td>
-    </tr>
-    <tr>
-      <td>Gestão financeira</td>
-      <td>Horas e materiais explicitamente registrados</td>
-    </tr>
-    <tr>
-      <td>Gestão de ativos</td>
-      <td>Falhas e componentes substituídos</td>
-    </tr>
-    <tr>
-      <td>Engenharia</td>
-      <td>Condições operacionais e ocorrências para análise posterior</td>
-    </tr>
-    <tr>
-      <td>Atendimento ao cliente</td>
-      <td>Informações confirmadas para o relatório do serviço</td>
-    </tr>
-    <tr>
-      <td>Gestão do conhecimento</td>
-      <td>Experiências que possam orientar outros atendimentos</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Preservar o material original permite considerar outras representações sem pedir que a pessoa reescreva tudo para cada departamento.</p>
-
-<p>Isso não significa que o relato inicial contenha todos os dados. Não se pode extrair o tempo de trabalho de uma mensagem que não o informa, nem transformar uma ocorrência isolada em um padrão de defeitos. Alguns dados precisam ser complementados; algumas conclusões exigem outros registros.</p>
-
-<p>A oportunidade é reduzir o registro repetido daquilo que já foi comunicado, respeitando as permissões de acesso de cada processo. O destino também importa. Um relato suficiente para o histórico da máquina pode deixar o financeiro esperando pelas horas trabalhadas.</p>
-
-<h2 id="estrutura-tardia-não-significa-ausência-de-estrutura">Estrutura tardia não significa ausência de estrutura</h2>
-
-<p>Interpretar conteúdo livre não elimina a necessidade de esquemas, regras de negócio, restrições de integridade e validação.</p>
-
-<p>Uma foto pode ser lida incorretamente. Um áudio pode ser ambíguo. O modelo pode produzir uma interpretação inadequada e apresentá-la num formato perfeitamente válido. A <a href="https://developers.openai.com/api/docs/guides/structured-outputs" title="OpenAI — Structured model outputs: conformidade ao esquema e limites de correção dos valores">documentação de saídas estruturadas da OpenAI</a>, por exemplo, distingue a conformidade ao esquema da possibilidade de erros nos valores produzidos.</p>
-
-<p>Por isso, considero útil separar quatro estados:</p>
-
-<ul>
-  <li><strong>Original:</strong> o que foi efetivamente comunicado ou registrado.</li>
-  <li><strong>Interpretado:</strong> o que o agente compreendeu a partir desse material.</li>
-  <li><strong>Estruturado:</strong> o que foi organizado segundo o modelo de dados.</li>
-  <li><strong>Validado:</strong> o que passou pelos critérios de confirmação do processo.</li>
-</ul>
-
-<p>Esses estados não precisam ser uma sequência rígida para o documento inteiro. Um registro pode ter a identificação do equipamento validada e o componente substituído ainda pendente. A confirmação deve acompanhar cada informação relevante, com seu critério e sua origem.</p>
-
-<p>Uma estrutura válida não torna verdadeiro o seu conteúdo.</p>
-
-<h2 id="preservar-a-origem-da-informação">Preservar a origem da informação</h2>
-
-<p>Eu projetaria essa transformação de modo a manter a relação entre o registro e a fonte que o originou, dentro das políticas de acesso e retenção da organização.</p>
-
-<p>Se uma mensagem se torna um registro técnico, deve ser possível descobrir quais trechos sustentam seus campos, o que foi inferido e o que alguém confirmou depois. A <a href="https://www.w3.org/TR/prov-overview/" title="W3C — PROV: representação e intercâmbio de informações de proveniência">família de especificações PROV, do W3C</a>, oferece uma referência para representar a proveniência de dados e as atividades envolvidas em sua produção. Não é preciso adotar toda essa especificação para reconhecer a necessidade de rastrear as transformações.</p>
-
-<p>Essa relação permite revisar interpretações, corrigir classificações e produzir outras representações. Também ajuda a evitar que a revisão de um modelo apague o registro anterior sem deixar histórico.</p>
-
-<p>Preservar a origem não significa guardar todos os áudios e fotos para sempre. Eu definiria quais materiais precisam ser retidos, por quanto tempo e quem pode acessá-los. A rastreabilidade também precisa respeitar esses limites.</p>
-
-<p>Um valor desconhecido deve ficar identificado como tal. Se for obrigatório para concluir a operação, o sistema precisa manter o atendimento pendente e direcionar a pergunta a quem pode responder.</p>
-
-<h2 id="nem-tudo-precisa-ser-uma-conversa">Nem tudo precisa ser uma conversa</h2>
-
-<p>Não considero que formulários devam desaparecer. Selecionar uma opção, preencher um campo ou pressionar um botão pode ser mais rápido e confiável do que conversar com um agente.</p>
-
-<p>Algumas informações precisam ser capturadas com precisão na origem. Leituras de sensores, identificação por código de barras e escolhas entre opções conhecidas podem ser entradas melhores do que uma descrição livre.</p>
-
-<p>A proposta é ampliar o repertório: combinar formulários, sensores, documentos, conversas, fotografias, APIs e agentes conforme a tarefa.</p>
-
-<p>Para experimentar esse caminho, eu escolheria um tipo de atendimento e compararia o processo atual com o registro assistido. Observaria o esforço do técnico, as correções exigidas, os dados que continuam faltando e o trabalho de validação transferido a outras pessoas. Reduzir o preenchimento não ajuda se o esforço apenas reaparece, maior, na revisão.</p>
-
-<h2 id="o-ser-humano-não-precisa-pensar-como-um-banco-de-dados">O ser humano não precisa pensar como um banco de dados</h2>
-
-<p>Se o sistema aceita um relato livre, a engenharia passa a cuidar de como interpretá-lo, confirmar o que importa e registrar suas origens. Também precisa oferecer um caminho quando o modelo erra, uma integração falha ou o técnico prefere preencher diretamente os campos.</p>
-
-<p>Antes de pedir outro formulário ao técnico, eu verificaria quanto do que precisamos ele já comunicou e o que ainda falta para transformar esse material em um registro confiável.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Sistemas de informação" /><category term="Engenharia de software" /><category term="Dados estruturados" /><category term="Experiência do usuário" /><summary type="html"><![CDATA[E se a informação não precisasse nascer organizada para terminar organizada? Uma proposta para receber relatos, áudios e fotos sem abrir mão de validação e rastreabilidade.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-liquidez-da-informacao-na-era-da-inteligencia-artificial.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>Agora consigo falar com ela direto pelo WhatsApp. As conversas de lá ficam num chat separado, e o que eu peço por lá volta por lá mesmo.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Muse" /><category term="Memória" /><category term="Personalização" /><summary type="html"><![CDATA[Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

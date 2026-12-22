@@ -158,7 +158,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=3ad17f4" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
 
 
 <script type="application/ld+json">
@@ -348,6 +348,10 @@
       <li>
         <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
       </li>
+      
+      
+    
+      
       
       
     
@@ -1536,27 +1540,27 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Wade in the Water</strong></td>
+      <td><strong><a class="streaming-track" href="https://open.spotify.com/search/The%20Staple%20Singers%20Wade%20in%20the%20Water" data-streaming-track="" data-artist="The Staple Singers" data-title="Wade in the Water">Wade in the Water</a></strong></td>
       <td>The Staple Singers</td>
       <td>Repetição e fraseado na interpretação de um spiritual</td>
     </tr>
     <tr>
-      <td><strong>Precious Lord, Take My Hand</strong></td>
+      <td><strong><a class="streaming-track" href="https://open.spotify.com/search/Mahalia%20Jackson%20Precious%20Lord%2C%20Take%20My%20Hand" data-streaming-track="" data-artist="Mahalia Jackson" data-title="Precious Lord, Take My Hand">Precious Lord, Take My Hand</a></strong></td>
       <td>Mahalia Jackson</td>
       <td>Expressividade vocal</td>
     </tr>
     <tr>
-      <td><strong>For Every Mountain</strong></td>
+      <td><strong><a class="streaming-track" href="https://open.spotify.com/search/Kurt%20Carr%20%26%20The%20Kurt%20Carr%20Singers%20For%20Every%20Mountain" data-streaming-track="" data-artist="Kurt Carr &amp; The Kurt Carr Singers" data-title="For Every Mountain">For Every Mountain</a></strong></td>
       <td>Kurt Carr &amp; The Kurt Carr Singers</td>
       <td>Repetição e construção de intensidade</td>
     </tr>
     <tr>
-      <td><strong>So What</strong></td>
+      <td><strong><a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20So%20What" data-streaming-track="" data-artist="Miles Davis" data-title="So What">So What</a></strong></td>
       <td>Miles Davis</td>
       <td>Os centros dóricos e o desenvolvimento das frases</td>
     </tr>
     <tr>
-      <td><strong>Impressions</strong></td>
+      <td><strong><a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track="" data-artist="John Coltrane" data-title="Impressions">Impressions</a></strong></td>
       <td>John Coltrane</td>
       <td>Improvisação sobre a estrutura modal também usada em <em>So What</em></td>
     </tr>
@@ -1816,6 +1820,10 @@
       <li>
         <a href="/posts/#posts-archive-2026-q4">2026 Q4</a>
       </li>
+      
+      
+    
+      
       
       
     
@@ -2560,6 +2568,29 @@
 
     
   </div>
+
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Fechar">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label">Buscar em</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/br/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+<script src="/assets/js/streaming-dialog.js" defer></script>
 
   
 </body>

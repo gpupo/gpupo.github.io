@@ -41,7 +41,7 @@ The interview was my route to the record. That does not mean Mateus played on *H
 
 ## Never Alone and Psalm 42: hearing the harmony
 
-**“Never Alone” and “Psalm 42” became my focal points**, especially for harmonic progressions and songwriting. Beyond getting to know Tori's voice, I became interested in how chords connect and how each song moves between sections.
+**<a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Kirk%20Franklin%20Never%20Alone" data-streaming-track data-artist="Tori Kelly Kirk Franklin" data-title="Never Alone">“Never Alone”</a> and <a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Psalm%2042" data-streaming-track data-artist="Tori Kelly" data-title="Psalm 42">“Psalm 42”</a> became my focal points**, especially for harmonic progressions and songwriting. Beyond getting to know Tori's voice, I became interested in how chords connect and how each song moves between sections.
 
 The charts I have set aside help follow that path. In “Never Alone,” the sheet distinguishes verse, pre-chorus, chorus, and bridge, and indicates a key change at the end. In “Psalm 42,” it follows verses, bridge, and returning choruses. I use those divisions to return to the recording and hear what changes between parts.
 

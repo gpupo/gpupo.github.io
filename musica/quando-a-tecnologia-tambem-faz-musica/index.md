@@ -20,7 +20,7 @@ A série saiu em 2021 pela Apple TV+. São seis episódios de pouco mais de meia
 
 ## Auto-Tune e a voz que T-Pain procurava
 
-Andy Hildebrand, inventor do Auto-Tune, conta no primeiro episódio que trabalhava com processamento de sinais na indústria petrolífera. Quando ajustou a correção de afinação para agir quase instantaneamente, as transições entre as notas passaram a soar artificiais. É o efeito que ficou conhecido na voz de Cher em “Believe”. [Andy Hildebrand em entrevista à NOVA](https://www.pbs.org/wgbh/nova/tech/auto-tune.html).
+Andy Hildebrand, inventor do Auto-Tune, conta no primeiro episódio que trabalhava com processamento de sinais na indústria petrolífera. Quando ajustou a correção de afinação para agir quase instantaneamente, as transições entre as notas passaram a soar artificiais. É o efeito que ficou conhecido na voz de Cher em <a class="streaming-track" href="https://open.spotify.com/search/Cher%20Believe" data-streaming-track data-artist="Cher" data-title="Believe">“Believe”</a>. [Andy Hildebrand em entrevista à NOVA](https://www.pbs.org/wgbh/nova/tech/auto-tune.html).
 
 <figure class="editorial-photo">
   <a href="https://en.wikipedia.org/wiki/File:Autotuneevo6.jpg">
@@ -37,13 +37,13 @@ Sean Ono Lennon também conta que seu pai se incomodava ao ouvir a própria voz 
 
 No episódio sobre sampling, Paul McCartney relembra os experimentos com gravadores de rolo no sótão da casa de sua então namorada. Ele se descreve como uma espécie de professor maluco, brincando com fitas magnéticas.
 
-Em “Tomorrow Never Knows”, de *Revolver* (1966), várias fitas rodavam ao mesmo tempo. Na mesa de som, era possível fazer cada fragmento entrar e sair enquanto a música tocava. McCartney também lembra dos engenheiros de Abbey Road de jaleco e da época em que os jovens Beatles mal tinham acesso à sala de controle. Gostei de juntar essas duas cenas. A mesa que ficava do outro lado da porta acabou nas mãos de gente que [a tocava como parte do arranjo](/musica/o-estudio-tambem-compoe/). [The Beatles, “Tomorrow Never Knows”](https://www.thebeatles.com/tomorrow-never-knows).
+Em <a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Tomorrow%20Never%20Knows" data-streaming-track data-artist="The Beatles" data-title="Tomorrow Never Knows">“Tomorrow Never Knows”</a>, de *Revolver* (1966), várias fitas rodavam ao mesmo tempo. Na mesa de som, era possível fazer cada fragmento entrar e sair enquanto a música tocava. McCartney também lembra dos engenheiros de Abbey Road de jaleco e da época em que os jovens Beatles mal tinham acesso à sala de controle. Gostei de juntar essas duas cenas. A mesa que ficava do outro lado da porta acabou nas mãos de gente que [a tocava como parte do arranjo](/musica/o-estudio-tambem-compoe/). [The Beatles, “Tomorrow Never Knows”](https://www.thebeatles.com/tomorrow-never-knows).
 
 O episódio também passa pelos Beastie Boys e pelo trabalho de DJ Premier. Gostei de vê-lo escolher um sample. Antes de procurar um lugar para aquele fragmento na batida, ele presta atenção à sensação que o som traz. É um [trabalho de escuta](/musica/antes-de-compor-aprender-a-ouvir/).
 
 ## O espaço em volta da voz de Amy Winehouse
 
-No episódio sobre reverberação, Mark Ronson conta que Amy Winehouse lhe mostrou gravações das Shangri-Las. Ao trabalhar em “Back to Black”, ele procurou recriar parte daquela atmosfera com reverberação no piano, na percussão e em outros elementos.
+No episódio sobre reverberação, Mark Ronson conta que Amy Winehouse lhe mostrou gravações das Shangri-Las. Ao trabalhar em <a class="streaming-track" href="https://open.spotify.com/search/Amy%20Winehouse%20Back%20to%20Black" data-streaming-track data-artist="Amy Winehouse" data-title="Back to Black">“Back to Black”</a>, ele procurou recriar parte daquela atmosfera com reverberação no piano, na percussão e em outros elementos.
 
 Ronson descreve a sensação de aumentar o reverb de uma voz como se o ambiente crescesse e a pessoa parecesse cada vez menor dentro dele. Essa imagem me ajudou a entender como o espaço em torno da voz pode sugerir solidão.
 
@@ -58,9 +58,9 @@ A série visita as câmaras subterrâneas de reverberação do Capitol Studios e
 
 ## Um som para começar a música
 
-Gary Numan conta que a hostilidade de parte do público e da crítica ao sintetizador o incentivou a fazer um disco de rock sem guitarras. Desse período saiu *The Pleasure Principle* (1979), com “Cars”. [*The Pleasure Principle* — Apple Music](https://music.apple.com/us/album/the-pleasure-principle-bonus-tracks/251652523).
+Gary Numan conta que a hostilidade de parte do público e da crítica ao sintetizador o incentivou a fazer um disco de rock sem guitarras. Desse período saiu *The Pleasure Principle* (1979), com <a class="streaming-track" href="https://open.spotify.com/search/Gary%20Numan%20Cars" data-streaming-track data-artist="Gary Numan" data-title="Cars">“Cars”</a>. [*The Pleasure Principle* — Apple Music](https://music.apple.com/us/album/the-pleasure-principle-bonus-tracks/251652523).
 
-Nick Rhodes, do Duran Duran, diz que sempre se viu como sintetista. Ao mostrar o Roland Jupiter-8, conta que “Save a Prayer” começou com uma sequência eletrônica. Os acordes de guitarra e a melodia vocal vieram depois. Achei interessante ouvir como [uma sequência já podia dar uma direção à música](/musica/a-interface-tambem-faz-parte-do-instrumento/).
+Nick Rhodes, do Duran Duran, diz que sempre se viu como sintetista. Ao mostrar o Roland Jupiter-8, conta que <a class="streaming-track" href="https://open.spotify.com/search/Duran%20Duran%20Save%20a%20Prayer" data-streaming-track data-artist="Duran Duran" data-title="Save a Prayer">“Save a Prayer”</a> começou com uma sequência eletrônica. Os acordes de guitarra e a melodia vocal vieram depois. Achei interessante ouvir como [uma sequência já podia dar uma direção à música](/musica/a-interface-tambem-faz-parte-do-instrumento/).
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_Synth,_1983_(white_bg).jpg">
@@ -69,7 +69,7 @@ Nick Rhodes, do Duran Duran, diz que sempre se viu como sintetista. Ao mostrar o
   <figcaption><a href="https://en.wikipedia.org/wiki/Roland_Jupiter-8">Roland Jupiter-8</a>. Foto de Ed Uthman via <a href="https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_Synth,_1983_(white_bg).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Cópia otimizada.</figcaption>
 </figure>
 
-McCartney reaparece contando sobre Robert Moog e o uso do sintetizador em “Maxwell’s Silver Hammer”, de *Abbey Road*. Ele passou tanto tempo explorando os sons que irritou os outros Beatles. Achei a cena divertida. Ficar mexendo num equipamento e, algum tempo depois, perceber que ainda falta fazer a música me parece bastante familiar.
+McCartney reaparece contando sobre Robert Moog e o uso do sintetizador em <a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Maxwell%E2%80%99s%20Silver%20Hammer" data-streaming-track data-artist="The Beatles" data-title="Maxwell’s Silver Hammer">“Maxwell’s Silver Hammer”</a>, de *Abbey Road*. Ele passou tanto tempo explorando os sons que irritou os outros Beatles. Achei a cena divertida. Ficar mexendo num equipamento e, algum tempo depois, perceber que ainda falta fazer a música me parece bastante familiar.
 
 O episódio também recupera o trabalho de Wendy Carlos em *Switched-On Bach* e na trilha de *Laranja Mecânica*. Como venho estudando teclado, síntese, sequenciadores e comunicação MIDI entre instrumentos, encontrei aqui algumas boas pistas para continuar ouvindo e estudando.
 

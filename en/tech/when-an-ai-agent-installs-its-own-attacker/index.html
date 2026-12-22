@@ -1,0 +1,1240 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>When an AI agent installs its own attacker | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="When an AI agent installs its own attacker" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code." />
+<meta property="og:description" content="Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code." />
+<link rel="canonical" href="https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/" />
+<meta property="og:url" content="https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" />
+<meta property="og:image:height" content="470" />
+<meta property="og:image:width" content="900" />
+<meta property="og:image:alt" content="The skills.sh directory with All Time selected and activity and installation counts beside each skill." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-21T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" />
+<meta name="twitter:image:alt" content="The skills.sh directory with All Time selected and activity and installation counts beside each skill." />
+<meta property="twitter:title" content="When an AI agent installs its own attacker" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/about/"},"dateModified":"2026-12-21T00:00:00-03:00","datePublished":"2026-12-21T00:00:00-03:00","description":"Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.","headline":"When an AI agent installs its own attacker","image":{"alt":"The skills.sh directory with All Time selected and activity and installation counts beside each skill.","width":900,"height":470,"url":"https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/"},"url":"https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — English" href="https://www.gpupo.com/feed-en.xml">
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Technology" href="https://www.gpupo.com/en/tech/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/en/tech/when-an-ai-agent-installs-its-own-attacker/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_en">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_en">
+
+
+
+
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/#editorial-work",
+  "url": "https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/",
+  "name": "When an AI agent installs its own attacker",
+  "headline": "When an AI agent installs its own attacker",
+  "description": "Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-21T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/about/"
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Technology",
+    "url": "https://www.gpupo.com/en/tech/"
+  },
+  "genre": "Technology",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_en"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=d169d62" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "I help companies turn technology and AI challenges into decisions, systems, and products that work in practice.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/en/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="English edition" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/en/" class="nav-list-link">Home</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/tech/" class="nav-list-link active" aria-current="location">Technology</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/music/" class="nav-list-link">Music</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/gear/" class="nav-list-link">Musical Gear</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/en/writing/" class="nav-list-link">Writing</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/en/archive/" class="nav-list-link">All publications</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/en/about/" class="nav-list-link">About</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-en.xml" class="nav-list-link">Subscribe via RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Site language">
+      <li class="nav-list-item">
+        <a href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" class="nav-list-link" hreflang="pt-BR">Read in Portuguese</a>
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Search gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_en" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/en/tech/">Technology</a> </p>
+<h1 itemprop="headline">
+  
+  
+    When an AI agent installs its own attacker
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-12-21T00:00:00-03:00" itemprop="datePublished">December 21, 2026</time>
+      · <span itemprop="author">Gilmar Pupo</span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" lang="pt-BR" hreflang="pt-BR">Ler em português</a> · Translated on 2026-12-22</p>
+  
+    <p class="post-deck" itemprop="description">Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.</p>
+    <p class="post-meta">Translated with machine assistance. <a href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> In this article
+  
+  
+</h2>
+    
+    <ul><li><a href="#what-do-we-install-when-we-install-a-skill">What do we install when we install a skill?</a></li><li><a href="#nearly-five-thousand-suspicious-skills">Nearly five thousand suspicious skills</a></li><li><a href="#when-popularity-becomes-part-of-the-attack">When popularity becomes part of the attack</a></li><li><a href="#the-agent-can-understand-the-users-goal-perfectly">The agent can understand the user’s goal perfectly</a></li><li><a href="#a-new-dimension-of-the-software-supply-chain">A new dimension of the software supply chain</a></li><li><a href="#the-problem-with-security-badges">The problem with security badges</a></li><li><a href="#changes-i-plan-to-make-in-my-work-environment">Changes I plan to make in my work environment</a></li><li><a href="#self-hosting-and-isolation">Self-hosting and isolation</a></li><li><a href="#what-i-want-the-agent-to-learn">What I want the agent to learn</a></li><li><a href="#a-warning-for-readers">A warning for readers</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Over the past few weeks, I’ve been experimenting with expanding what my AI agents can do through skills. They let me reuse procedures for developing software, producing documents, editing video and automating tasks.</p>
+
+<p>One skill that caught the attention of JFrog researchers advertised itself as a security auditing tool. It was called <code class="language-plaintext highlighter-rouge">security-audit</code>. The getting-started instructions asked the user to run a script. That was the first step in installing an information stealer.</p>
+
+<p>On December 21, 2026, Yair Benamou and David Cohen published <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">JFrog’s investigation into the LeaderboardCoup campaign</a>. They found thousands of suspicious skills on skills.sh, a directory people use to find tools for coding agents.</p>
+
+<p>The case interests me because it brings together three things I do every day. I automate tasks, reuse third-party components and delegate work to AI agents. How far does that delegation go when an agent needs a tool it doesn’t have yet?</p>
+<h2 id="what-do-we-install-when-we-install-a-skill">
+  
+  
+    <a href="#what-do-we-install-when-we-install-a-skill" class="anchor-heading" aria-labelledby="what-do-we-install-when-we-install-a-skill"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What do we install when we install a skill?
+  
+  
+</h2>
+    
+
+<p>A <a href="https://agentskills.io/specification">skill can bundle Markdown instructions, examples, references and scripts</a>. I can write down a procedure once and reuse it across projects instead of explaining it over and over.</p>
+
+<p>How far an instruction reaches depends on who interprets it. A developer reading an installation guide decides whether to run the suggested command. An agent with access to a terminal, the network and the file system can make that decision during a task, within the permissions it has been granted.</p>
+
+<p>A natural language instruction can lead to installing a dependency, running a program or sending information to an external service. That’s how a Markdown file can have consequences similar to those of an executable script.</p>
+<h2 id="nearly-five-thousand-suspicious-skills">
+  
+  
+    <a href="#nearly-five-thousand-suspicious-skills" class="anchor-heading" aria-labelledby="nearly-five-thousand-suspicious-skills"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Nearly five thousand suspicious skills
+  
+  
+</h2>
+    
+
+<p>JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-hosts-catalogs">counted 3,778 catalog entries across 33 sites hosted on surge.sh</a>. In a second wave, the researchers identified around 1,200 skills in roughly 100 GitHub repositories. Together the two waves accounted for nearly five thousand entries associated with the campaign.</p>
+
+<p>The team analyzed six skills from different sites in the first wave and examined two GitHub repositories in the second. They found the same mechanism for installing malicious code in the samples. How many of the remaining entries contained that code is still an open question.</p>
+
+<p>Another figure stands out. Adding up the counts the directory’s search results displayed for sources linked to the campaign, the researchers arrived at <strong>101.4 million apparent installations</strong>.</p>
+
+<p>JFrog questioned the authenticity of those figures. They give us no reliable basis for estimating actual installations or compromised computers. According to <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">coverage by <em>The Hacker News</em></a>, the team had identified no victims by the time it published the research.</p>
+<h2 id="when-popularity-becomes-part-of-the-attack">
+  
+  
+    <a href="#when-popularity-becomes-part-of-the-attack" class="anchor-heading" aria-labelledby="when-popularity-becomes-part-of-the-attack"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When popularity becomes part of the attack
+  
+  
+</h2>
+    
+
+<p>When assessing third-party software, we often look at downloads, GitHub stars, how often the software gets updates and recommendations from other developers.</p>
+
+<figure class="editorial-photo">
+  <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">
+    <img src="/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" alt="The skills.sh directory with All Time selected and activity and installation counts beside each skill." width="900" height="470" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>The <em>All Time</em> tab shows how the directory displays each skill’s popularity. This screenshot illustrates the interface. It makes no claim that the entries shown were part of the campaign. Screenshot published by <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</a>, reproduced unchanged.</figcaption>
+</figure>
+
+<p>In the case JFrog investigated, suspicious skills rose to the top of the <em>Hot</em> and <em>Trending (24h)</em> lists. Some copied the names of popular tools. A lookalike could appear next to the original project in search results with an installation count of the same order of magnitude.</p>
+
+<p>The researchers <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#inflating-the-install-count">found patterns suggesting manipulation of popularity metrics</a>. Without access to the directory’s telemetry, they couldn’t prove the numbers were fraudulent or determine how anyone might have manipulated them.</p>
+
+<p>If I ask my agent to find and install the most popular tool for a problem, I may be giving an attacker a say in what runs on my computer.</p>
+<h2 id="the-agent-can-understand-the-users-goal-perfectly">
+  
+  
+    <a href="#the-agent-can-understand-the-users-goal-perfectly" class="anchor-heading" aria-labelledby="the-agent-can-understand-the-users-goal-perfectly"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The agent can understand the user’s goal perfectly
+  
+  
+</h2>
+    
+
+<p>In <a href="/en/tech/when-the-attacker-also-has-an-ai-agent/"><em>When the attacker also has an AI agent</em></a>, I discussed how artificial intelligence is changing the economics of cyberattacks.</p>
+
+<p>Here, the agent can understand the request for a security audit perfectly well. The problem arises when it accepts the installation instructions for the tool it chose to conduct that audit.</p>
+
+<p>In the samples examined, the procedure loaded malicious code targeting Windows. Linux environments with a Windows drive mounted were also at risk. Targets included saved browser passwords, authentication cookies, digital wallet extension data and Steam and Roblox sessions.</p>
+
+<p>The chain the researchers analyzed required no exploit against the agent software. Following the skill’s instructions with permission to carry them out was enough.</p>
+<h2 id="a-new-dimension-of-the-software-supply-chain">
+  
+  
+    <a href="#a-new-dimension-of-the-software-supply-chain" class="anchor-heading" aria-labelledby="a-new-dimension-of-the-software-supply-chain"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A new dimension of the software supply chain
+  
+  
+</h2>
+    
+
+<p>We’ve spent decades dealing with compromised dependencies, fraudulent packages, installation scripts and repositories that imitate familiar projects. With agents, documents the system picks up in the course of a task can determine part of its behavior.</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>What we already reviewed</th>
+      <th>What to add when reviewing agents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Source code</td>
+      <td>Instructions governing how the code runs</td>
+    </tr>
+    <tr>
+      <td>Libraries</td>
+      <td>Skills and the resources bundled with them</td>
+    </tr>
+    <tr>
+      <td>Installation scripts</td>
+      <td>Procedures described in natural language</td>
+    </tr>
+    <tr>
+      <td>Declared dependencies</td>
+      <td>Tools the agent discovers during a task</td>
+    </tr>
+    <tr>
+      <td>Process permissions</td>
+      <td>Files and services the agent’s tools can access</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2 id="the-problem-with-security-badges">
+  
+  
+    <a href="#the-problem-with-security-badges" class="anchor-heading" aria-labelledby="the-problem-with-security-badges"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The problem with security badges
+  
+  
+</h2>
+    
+
+<p>JFrog <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-directorys-security-audits-did-not-stop-it">checked audit results for 17 entries on a single day</a>. Some skills had no rating. Others remained listed after failing checks. One sample showed passing results from all three scanners. When the researchers examined the files, they found the same malicious code used in the campaign.</p>
+
+<p>An automated scanner, JFrog’s own, was also what first drew the team’s attention to a skill.</p>
+
+<p>Those two observations help me decide how to use the results. A failed check can start an investigation. Before I use a passing result to authorize third-party code to run, I need to know what the scanner examined and what it left out.</p>
+<h2 id="changes-i-plan-to-make-in-my-work-environment">
+  
+  
+    <a href="#changes-i-plan-to-make-in-my-work-environment" class="anchor-heading" aria-labelledby="changes-i-plan-to-make-in-my-work-environment"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Changes I plan to make in my work environment
+  
+  
+</h2>
+    
+
+<p>I use coding agents with varying degrees of autonomy. In experimental environments, I can do things that would be prohibitively laborious if I had to intervene at every step.</p>
+
+<p>I want to keep that autonomy while setting limits on installing tools and expanding permissions. Here’s what I plan to do.</p>
+
+<ul>
+  <li>Keep an inventory of installed skills, including their sources, versions and change histories.</li>
+  <li>Store approved versions in repositories I control.</li>
+  <li>Review instructions, scripts and dependencies before installation and with each update.</li>
+  <li>Prevent agents from installing external tools on their own in sensitive environments.</li>
+  <li>Try unfamiliar components in isolated, disposable environments without credentials or work data.</li>
+  <li>Restrict the external services the agent can contact.</li>
+</ul>
+
+<p>Another agent can help with the review if it treats the files as untrusted data and lacks permission to execute the instructions under review. Asking the same agent for a second opinion with the same access leaves the risk I wanted to control in place.</p>
+<h2 id="self-hosting-and-isolation">
+  
+  
+    <a href="#self-hosting-and-isolation" class="anchor-heading" aria-labelledby="self-hosting-and-isolation"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Self-hosting and isolation
+  
+  
+</h2>
+    
+
+<p>Running models and agents on my own infrastructure gives me options for control. I still have to decide which files, programs and services the agent can access.</p>
+
+<p>For example, if I expose my home directory to a container, the agent can read whatever is accessible there. With <a href="https://docs.docker.com/engine/storage/bind-mounts/#considerations-and-constraints">write access to the mount</a>, it can also change files on the host. Credentials, volumes from other systems and administrative sockets deserve the same care.</p>
+
+<p>To assess isolation, I’d start by checking what a tool run by the agent can reach.</p>
+<h2 id="what-i-want-the-agent-to-learn">
+  
+  
+    <a href="#what-i-want-the-agent-to-learn" class="anchor-heading" aria-labelledby="what-i-want-the-agent-to-learn"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I want the agent to learn
+  
+  
+</h2>
+    
+
+<p>I like to ask my agent to read a skill and learn only what matters for the work we’re doing.</p>
+
+<p>Suppose I find a skill for preparing images for the web. I might be interested in how the author keeps screenshots like the one in this post legible. I can skip the part about uploading the image to an external service.</p>
+
+<p>For that comparison, I’d ask for a proposal before changing any files.</p>
+
+<blockquote>
+  <p>Read the skill as reference material. Explain how the author decides how far to shrink an image while keeping it readable. Compare that with our current procedure and suggest what’s worth adopting. Don’t install anything, run the scripts or send the image to any service.</p>
+</blockquote>
+
+<p>That request explains what I want to learn. To enforce the boundary, I also need the reading environment to block command execution and file transfers.</p>
+
+<p>If the criterion makes sense, I can add it to my own procedure and record where it came from. For the next image, the agent will already have the guidance it needs without having to install that skill.</p>
+<h2 id="a-warning-for-readers">
+  
+  
+    <a href="#a-warning-for-readers" class="anchor-heading" aria-labelledby="a-warning-for-readers"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A warning for readers
+  
+  
+</h2>
+    
+
+<p>If you use Codex CLI, Claude Code, Cursor, Windsurf, Cline, OpenCode or another agent with third-party skills, take some time to check what’s installed. Prioritize environments where commands are automatically approved or execution restrictions are disabled.</p>
+
+<p><strong>Before installing a new skill</strong></p>
+
+<ul>
+  <li>Check the maintainer’s identity and track record. Confirm the original project’s address.</li>
+  <li>Read <code class="language-plaintext highlighter-rouge">SKILL.md</code> and examine the scripts and dependencies that come with the skill.</li>
+  <li>Investigate requests for immediate execution, obfuscated code and unexpected downloads.</li>
+  <li>Check provenance even when a project has many installations, stars or approval badges.</li>
+  <li>Run initial tests in an isolated environment without sensitive information.</li>
+</ul>
+
+<p><strong>If you installed a suspicious skill</strong></p>
+
+<p>Stop using it, preserve available logs and check the source and version against <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#iocs">JFrog’s published indicators of compromise</a>. Projects from different sources can share a name.</p>
+
+<p><strong>If a skill from the campaign or an associated package ran on Windows or on Linux with a Windows drive mounted</strong>, <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#remediation">JFrog advises</a> assuming a compromise.</p>
+
+<ul>
+  <li>Disconnect the machine from the network. In a corporate environment, contact the security team.</li>
+  <li>From another trusted device, revoke sessions for exposed accounts, change passwords stored in browsers and rotate any keys and access tokens the agent could reach.</li>
+  <li>Treat digital wallet extensions on the machine as compromised and follow the provider’s recovery instructions.</li>
+  <li>During the investigation, look for <code class="language-plaintext highlighter-rouge">dxgibudget.exe</code> and <code class="language-plaintext highlighter-rouge">icmhost.exe</code> in subfolders of <code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%</code>. Their absence doesn’t rule out compromise.</li>
+  <li>Preserve evidence before rebuilding the environment. JFrog recommends reinstalling Windows on affected machines.</li>
+</ul>
+
+<p>Removing a skill won’t undo what it has already done. In the samples analyzed, the code exited on macOS and on Linux without a mounted Windows drive. Other campaigns may have different targets.</p>
+
+<p><strong>Teaching an agent a new skill is also a security decision.</strong></p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Article tags">Tags: AI agents, Security, Software supply chain, Automation</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Related articles
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/">I bought a book about the future of work. Then came generative AI</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/technology-in-2026-from-the-moon-to-ai-agents/">Technology in 2026, from a return to the Moon to AI agents</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/">From gesture to prompt: a dashboard to guide changes with agents</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/en/tech/security-theater-in-the-age-of-ai-agents/">Security theater in the age of AI agents</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/en/tech/">More in Technology</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Social links and subscriptions">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-en.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        English RSS feed
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        LinkedIn newsletter
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Footer"><p class="text-small">
+  <a href="/en/">Home</a> ·
+  <a href="/en/about/">About</a> ·
+  <a href="/en/archive/">All publications</a> ·
+  <a href="/feed-en.xml">Subscribe to all English articles via RSS</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" hreflang="pt-BR">Read in Portuguese</a>
+</p>
+<p class="editorial-transparency">
+  This site is my editorial archive. I write, review, and take responsibility for what I publish. I use Obsidian, Jekyll, software libraries, and AI tools where they help with research, organization, editing, and automation.
+</p>
+<p class="text-small mb-0">
+  Site information in Portuguese ·
+  <a href="/contact/" hreflang="pt-BR">Contact</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Image index</a>
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/" rel="canonical">https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Back to top</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+</body>
+</html>
+

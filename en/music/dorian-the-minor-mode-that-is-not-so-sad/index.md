@@ -257,11 +257,11 @@ A small paper difference changes my guitar listening and experimentation.
 
 | Song | Artist | What to observe |
 |---|---|---|
-| **Wade in the Water** | The Staple Singers | Spiritual repetition and phrasing |
-| **Precious Lord, Take My Hand** | Mahalia Jackson | Vocal expression |
-| **For Every Mountain** | Kurt Carr & The Kurt Carr Singers | Repetition and intensity |
-| **So What** | Miles Davis | Dorian centers and phrase development |
-| **Impressions** | John Coltrane | Improvisation on *So What*'s modal structure |
+| **<a class="streaming-track" href="https://open.spotify.com/search/The%20Staple%20Singers%20Wade%20in%20the%20Water" data-streaming-track data-artist="The Staple Singers" data-title="Wade in the Water">Wade in the Water</a>** | The Staple Singers | Spiritual repetition and phrasing |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Mahalia%20Jackson%20Precious%20Lord%2C%20Take%20My%20Hand" data-streaming-track data-artist="Mahalia Jackson" data-title="Precious Lord, Take My Hand">Precious Lord, Take My Hand</a>** | Mahalia Jackson | Vocal expression |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Kurt%20Carr%20%26%20The%20Kurt%20Carr%20Singers%20For%20Every%20Mountain" data-streaming-track data-artist="Kurt Carr &amp; The Kurt Carr Singers" data-title="For Every Mountain">For Every Mountain</a>** | Kurt Carr & The Kurt Carr Singers | Repetition and intensity |
+| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20So%20What" data-streaming-track data-artist="Miles Davis" data-title="So What">So What</a>** | Miles Davis | Dorian centers and phrase development |
+| **<a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">Impressions</a>** | John Coltrane | Improvisation on *So What*'s modal structure |
 
 The first three are religious listening references, **not proven entirely Dorian compositions**. Sharp also identifies [*So What* and *Impressions*' shared harmony](https://newyorkjazzworkshop.com/jazz-for-piano/our-analysis/so-what/).
 
