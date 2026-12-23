@@ -2,6 +2,7 @@
 
 Published: 2023-03-14
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/code-rot-and-cyclomatic-complexity-what-the-metric-shows-and-what-it-doesn-t-show/

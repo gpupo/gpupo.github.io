@@ -2,6 +2,7 @@
 
 Published: 2026-09-06
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/organizing-presets-without-a-warehouse-of-sounds/

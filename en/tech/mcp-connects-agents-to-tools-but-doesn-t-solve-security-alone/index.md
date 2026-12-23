@@ -2,6 +2,7 @@
 
 Published: 2025-06-18
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/mcp-connects-agents-to-tools-but-doesn-t-solve-security-alone/

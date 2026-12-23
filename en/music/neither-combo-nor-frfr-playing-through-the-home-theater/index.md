@@ -2,6 +2,7 @@
 
 Published: 2026-09-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/neither-combo-nor-frfr-playing-through-the-home-theater/

@@ -2,6 +2,7 @@
 
 Published: 2026-09-29
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: escrita
 Content type: essay
 Canonical: https://www.gpupo.com/escrita/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/

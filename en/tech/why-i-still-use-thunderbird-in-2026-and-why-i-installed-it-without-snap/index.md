@@ -2,6 +2,7 @@
 
 Published: 2026-08-12
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/why-i-still-use-thunderbird-in-2026-and-why-i-installed-it-without-snap/

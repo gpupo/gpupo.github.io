@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Gilmar Pupo — Musical Gear</title>
     <link>https://www.gpupo.com/en/gear/</link>
@@ -13,6 +13,7 @@
       <link>https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/when-end-users-write-synthesizer-firmware/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>How M-VAVE FM-1 and SMK-37 users built an electric piano, a synth selector and a program for layering sounds live.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-19T00:00:00-03:00">2026-12-19</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" hreflang="pt-BR">Portuguese original</a>.</p><p>With <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a> installed, I can switch synthesizers from the front panel of the M-VAVE FM-1. On the SMK-37 Pro, <a href="https://github.com/williamteclado/stage37/tree/v1.0">William Teclado’s Stage 37</a> uses the pads to layer sounds like piano and strings. In another project, a program that played a single sine wave became the starting point for an electric piano.</p>
@@ -110,6 +111,7 @@
       <link>https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>The MicroLab now plays the FM1 through the Raspberry Pi. I confirmed sound and recovery of the first route after a reboot, then enabled automatic connections and tested swapping devices.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/raspberry-pi-3b-hub-usb-midi-sintetizadores/" hreflang="pt-BR">Portuguese original</a>.</p><p>I wanted to connect my controllers to my synthesizers and play without leaving a computer in between. After <a href="https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/">installing fm1-dock on my two M-VAVE FM1 units</a>, it was time to build the piece that would connect the setup: a Raspberry Pi dedicated to MIDI.</p>
@@ -235,6 +237,7 @@
       <link>https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>I assembled two instrument selections on my M-VAVE FM-1 units. A map of sound families, eighteen illustrated modules, and the care I took during migration.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-11T00:00:00-03:00">2026-12-11</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/dois-fm1-dezoito-instrumentos-fm1-dock/" hreflang="pt-BR">Portuguese original</a>.</p><p>I have two small M-VAVE FM-1 synthesizers. Together, they now hold eighteen modules ranging from tonewheel organ to FM synthesis, with references including the Minimoog, Prophet-5, Yamaha DX7, and Roland JP-8000. They offer different ways of producing and organizing sounds inside the same two devices.</p>
@@ -677,6 +680,7 @@
       <link>https://www.gpupo.com/en/gear/156-firmwares-smk37-listening-guide/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/156-firmwares-smk37-listening-guide/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>From tonewheel organ to drum machine: a selection of M-VAVE SMK-37 firmware organized around the six electronic instrument families I am studying.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/inventario-firmwares-smk37-seis-familias/" hreflang="pt-BR">Portuguese original</a>.</p><p>The M-VAVE SMK-37 can become an organ, electric piano, synthesizer, or drum machine with a firmware change. When I looked for what was available for the keyboard, I found 156 options on mutant.cloud. I wanted to decide where to start listening.</p>
@@ -800,6 +804,7 @@
       <link>https://www.gpupo.com/en/gear/six-families-of-electronic-instruments/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/six-families-of-electronic-instruments/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>Electromechanical instruments, mono and poly analog synths, digital FM, string machines, and drum machines: a study and listening guide starting from fm1-dock.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/familias-de-instrumentos-eletronicos/" hreflang="pt-BR">Portuguese original</a>.</p><p>While investigating the synthesizers available in <strong><a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a></strong>, I found an opportunity to study electronic instruments and better understand how they produce sound. Joakim Eriksson’s project brings together engines by different authors for the M-VAVE FM-1 and SMK-37 keyboards.</p>
@@ -1618,6 +1623,7 @@
       <link>https://www.gpupo.com/en/gear/preparing-a-raspberry-pi-midi-hub-beatstep-fm1/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/preparing-a-raspberry-pi-midi-hub-beatstep-fm1/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>After installing FMini-1, I started preparing a box to connect controller and synthesizer without the computer. Testing took place on Linux; the Raspberry Pi build was still ahead.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-11-14T00:00:00-03:00">2026-11-14</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/" hreflang="pt-BR">Portuguese original</a>.</p><p><strong>Update, December 12, 2026:</strong> the build is complete, using a Pi 3B+, a MicroLab for the first test, and automatic routing in the final configuration. I described the tests and changes of plan in <a href="https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/">I turned a Raspberry Pi 3B+ into a USB MIDI hub for my synthesizers</a>. The text below preserves the November preparation.</p>
@@ -1702,6 +1708,7 @@
       <link>https://www.gpupo.com/en/gear/turning-my-fm1-into-a-minimoog-inspired-synth/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/turning-my-fm1-into-a-minimoog-inspired-synth/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>I installed FMini-1 on my M-Vave FM-1 to explore different sounds. Before I could play, I had to find out why the device kept disappearing from the installer.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-11-11T00:00:00-03:00">2026-11-11</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/transformando-meu-fm1-num-synth-inspirado-no-minimoog/" hreflang="pt-BR">Portuguese original</a>.</p><figure class="editorial-photo">
@@ -1771,6 +1778,7 @@
       <link>https://www.gpupo.com/en/gear/going-direct-with-the-ampero-one-amp-cab-ir/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/going-direct-with-the-ampero-one-amp-cab-ir/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>My question about going direct with the Ampero One at church: when to use AMP and CAB/IR for bass and guitar, and what a cabinet contributes to the sound.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-10-21T00:00:00-03:00">2026-10-21</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/tocando-em-linha-amp-cab-ir-ou-modelagem-pura/" hreflang="pt-BR">Portuguese original</a>.</p><p>I own a Hotone Ampero One, and I had a question about going direct at church: do I need to simulate an amplifier and cabinet, or can I use compression, EQ, and other effects and send the sound to the mixer?</p>
@@ -1852,6 +1860,7 @@
       <link>https://www.gpupo.com/en/gear/an-instrument-is-more-than-its-setup/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/an-instrument-is-more-than-its-setup/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>Hand pressure, picking strength, and technique change a guitar’s response. A lesson and Bo Diddley’s guitar show why there is no universal setup.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-10-04T00:00:00-03:00">2026-10-04</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/o-instrumento-nao-termina-na-regulagem/" hreflang="pt-BR">Portuguese original</a>.</p><p>During a lesson, my teacher mentioned something that seems strange at first: a guitar can sound perfectly in tune in one person’s hands and slightly out of tune in another’s.</p>
@@ -1928,6 +1937,7 @@
       <link>https://www.gpupo.com/en/gear/my-first-guitar-a-heavy-combo-and-two-used-pedals/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/gear/my-first-guitar-a-heavy-combo-and-two-used-pedals/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Musical Gear</category>
       <description>A Golden guitar, a heavy ATTACK amp, a faulty Oliver DS-10, and a used delay made up my first guitar rig.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-10-03T00:00:00-03:00">2026-10-03</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/equipamento-musical/minha-primeira-guitarra-um-cubo-pesado-e-dois-pedais-usados/" hreflang="pt-BR">Portuguese original</a>.</p><p>I do not have a complete photograph of my first guitar rig set up. I did not keep a receipt, a manual, or a list of every model either. What I have is a few dates, reference images, and memories that gradually come back.</p>

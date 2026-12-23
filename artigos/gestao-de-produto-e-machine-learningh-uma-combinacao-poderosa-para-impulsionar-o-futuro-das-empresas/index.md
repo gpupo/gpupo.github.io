@@ -2,6 +2,7 @@
 
 Published: 2023-02-25
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/artigos/gestao-de-produto-e-machine-learningh-uma-combinacao-poderosa-para-impulsionar-o-futuro-das-empresas/

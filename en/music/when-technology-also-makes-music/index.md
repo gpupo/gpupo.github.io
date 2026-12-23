@@ -2,6 +2,7 @@
 
 Published: 2026-11-30
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/when-technology-also-makes-music/

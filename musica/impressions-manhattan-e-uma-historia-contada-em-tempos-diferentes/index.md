@@ -2,6 +2,7 @@
 
 Published: 2026-10-03
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/impressions-manhattan-e-uma-historia-contada-em-tempos-diferentes/

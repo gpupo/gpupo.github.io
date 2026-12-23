@@ -2,6 +2,7 @@
 
 Published: 2025-07-13
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/posts/alfabetizacao-em-ia/

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Gilmar Pupo — Writing</title>
     <link>https://www.gpupo.com/en/writing/</link>
@@ -13,6 +13,7 @@
       <link>https://www.gpupo.com/en/writing/why-is-writing-simple-lyrics-so-hard/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/why-is-writing-simple-lyrics-so-hard/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>Trying to turn a sentence into two lines showed me how much I still need to learn about choosing words, hearing melody, and leaving space in a song.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/" hreflang="pt-BR">Portuguese original</a>.</p><p>I can spend several paragraphs developing an idea. If a sentence is ambiguous, I can add an example, qualify it, or return to the subject later. In a conversation with my friend Eduardo Hayashi about songwriting and artificial intelligence, I admitted that this ease gets in my way when I try to write lyrics. I want to communicate a feeling in four lines and end up trying to explain it entirely.</p>
@@ -84,6 +85,7 @@
       <link>https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>A conversation with Eduardo Hayashi made me reconsider the place of artificial intelligence in my lyric drafts and in what I still want to learn at the piano.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/" hreflang="pt-BR">Portuguese original</a>.</p><p>I had set myself a rule: write music without help from artificial intelligence. This week, I reconsidered that rule after asking ChatGPT for five ways to say something I had already written. I could imagine lyrics with elaborate sentences. What I struggled with was expressing the same idea in a few words.</p>
@@ -157,6 +159,7 @@
       <link>https://www.gpupo.com/en/writing/publishing-a-book-without-handing-over-the-experience/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/publishing-a-book-without-handing-over-the-experience/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>Returning to Jeff mais leve que o ar, I am trying to decide what it means to publish a book without handing its entire experience to someone else.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-29T00:00:00-03:00">2026-09-29</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/" hreflang="pt-BR">Portuguese original</a>.</p><p>I have been thinking a lot about publishing a book I wrote some years ago.</p>
@@ -350,6 +353,7 @@
       <link>https://www.gpupo.com/en/writing/illustration-brief-jeff-lighter-than-air/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/illustration-brief-jeff-lighter-than-air/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>The studies generated in ChatGPT 5.6 SOL are not part of the book: they are a starting point for hiring an artist and seeking a distinct visual identity.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-29T00:00:00-03:00">2026-09-29</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/briefing-de-ilustracao/" hreflang="pt-BR">Portuguese original</a>.</p><p>I wrote <em>Jeff mais leve que o ar</em> a long time ago. When I decided to return to the book, I first thought of publishing it directly on gpupo.com, chapter by chapter. I decided to postpone that publication.</p>
@@ -589,6 +593,7 @@ Once you have everything, produce an email subject and final email body in Portu
       <link>https://www.gpupo.com/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>A connection between Guimarães Rosa, Billy Joel, and Ariano Suassuna: when a place breaks free of the map and becomes a way of seeing the world.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-28T00:00:00-03:00">2026-09-28</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/o-sertao-de-rosa-a-nova-york-de-billy-joel-e-os-lugares-que-carregamos/" hreflang="pt-BR">Portuguese original</a>.</p><p>Guimarães Rosa’s metaphorical <em>sertão</em> and Billy Joel’s <em>New York State of Mind</em> are of the same nature.</p>
@@ -646,6 +651,7 @@ Once you have everything, produce an email subject and final email body in Portu
       <link>https://www.gpupo.com/en/writing/subtle-mysteries-and-the-strange-comfort-of-blackwater/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/subtle-mysteries-and-the-strange-comfort-of-blackwater/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>After all six volumes, Blackwater earned four stars from me: a saga where the supernatural enters quietly and almost everything finds a way to work out.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-25T00:00:00-03:00">2026-09-25</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/tres-estrelas-e-ainda-lendo-blackwater/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 25, I finished <em>The Rain</em>, the sixth volume of <em>Blackwater</em>, and could finally rate the entire series: four stars.</p>
@@ -697,6 +703,7 @@ Once you have everything, produce an email subject and final email body in Portu
       <link>https://www.gpupo.com/en/writing/what-murakami-changed-in-my-writing/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/writing/what-murakami-changed-in-my-writing/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Writing</category>
       <description>Reviewing my notes and drafts showed me how Murakami changed the way I read, write, and deal with imitation.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-19T00:00:00-03:00">2026-09-19</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/o-que-murakami-mudou-na-minha-escrita/" hreflang="pt-BR">Portuguese original</a>.</p><p>Reviewing the notes I wrote over recent months, I see that Haruki Murakami mattered to how I began thinking about my own writing.</p>

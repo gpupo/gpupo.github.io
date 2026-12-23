@@ -2,6 +2,7 @@
 
 Published: 2026-12-10
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: equipamento
 Content type: essay
 Canonical: https://www.gpupo.com/equipamento-musical/inventario-firmwares-smk37-seis-familias/

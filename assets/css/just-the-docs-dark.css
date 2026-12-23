@@ -8659,6 +8659,14 @@ img.rounded {
   font-size: 0.85rem;
 }
 
+.author-byline {
+  display: block;
+  margin-top: 0.25rem;
+}
+.author-byline a {
+  display: inline;
+}
+
 .post-tldr {
   color: #647782;
   font-size: 0.85rem;

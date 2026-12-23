@@ -2,6 +2,7 @@
 
 Published: 2023-05-19
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/dora-and-space-measure-different-things-and-they-are-not-team-rankings/

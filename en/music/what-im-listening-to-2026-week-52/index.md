@@ -2,6 +2,7 @@
 
 Published: 2026-12-22
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/what-im-listening-to-2026-week-52/

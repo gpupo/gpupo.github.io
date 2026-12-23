@@ -2,6 +2,7 @@
 
 Published: 2026-08-14
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/a-company-can-have-multiple-stages-of-ai-maturity-at-the-same-time/

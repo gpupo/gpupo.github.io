@@ -2,6 +2,7 @@
 
 Published: 2026-05-20
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Canonical: https://www.gpupo.com/notas/2026-05-20-feedback-de-observabilidade-com-ia/
 
 ---

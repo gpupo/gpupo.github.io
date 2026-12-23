@@ -2,6 +2,7 @@
 
 Published: 2026-08-03
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/remapping-caps-lock-to-f8-in-ubuntu-with-keyd/

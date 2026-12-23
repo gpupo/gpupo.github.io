@@ -1,4 +1,243 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-22T10:24:27-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2026-12-23T11:30:30-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">O que acontece quando colocamos agentes de IA na rotina contábil?</title><link href="https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil/" rel="alternate" type="text/html" title="O que acontece quando colocamos agentes de IA na rotina contábil?" /><published>2026-12-23T00:00:00-03:00</published><updated>2026-12-23T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil</id><content type="html" xml:base="https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil/"><![CDATA[<p>Tenho ajudado profissionais de pequenas e médias empresas a incorporar agentes de inteligência artificial em suas rotinas administrativas e financeiras, utilizando ferramentas como o Codex no terminal.</p>
+
+<p>São atividades que envolvem a organização de documentos, a conferência de faturas, a classificação de notas fiscais e o cruzamento de informações com sistemas de gestão.</p>
+
+<p>Ao acompanhar essas experiências, tenho me perguntado até onde podemos delegar essas atividades, como proteger as informações de cada empresa e como reaproveitar o conhecimento adquirido a cada execução.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Adler_Rechnung_Stephenson_27081835.jpg">
+    <img src="/assets/images/agentes-de-ia-na-rotina-contabil/fatura-adler-1835.webp" alt="Fatura manuscrita de 1835, com gravura de uma locomotiva no cabeçalho, descrição dos itens e valores à direita." width="1200" height="1508" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Fatura da locomotiva Adler, emitida por Robert Stephenson and Company em 27 de agosto de 1835. Documento reproduzido por <a href="https://commons.wikimedia.org/wiki/File:Adler_Rechnung_Stephenson_27081835.jpg">Urmelbeauftragter, Wikimedia Commons</a>, em <a href="https://creativecommons.org/publicdomain/mark/1.0/">domínio público</a>. Redimensionado e convertido para WebP.</figcaption>
+</figure>
+
+<h2 id="o-agente-consegue-acessar-mais-do-que-deveria">O agente consegue acessar mais do que deveria?</h2>
+
+<p>O acesso irrestrito ao WhatsApp, por exemplo, pode colocar à disposição de um agente conversas, áudios e documentos que extrapolam o contexto da tarefa administrativa.</p>
+
+<p>É uma mudança importante na relação que temos com o software. Durante décadas, aprendemos a operar aplicativos que ofereciam um conjunto relativamente previsível de funcionalidades. Agora, estamos concedendo ferramentas a sistemas capazes de decidir como utilizá-las.</p>
+
+<p>No terminal, essa diferença fica bastante evidente.</p>
+
+<p>À medida que ampliamos as permissões de um agente para facilitar seu trabalho, podemos colocá-lo em contato com informações que não fazem parte da tarefa.</p>
+
+<p>Isso nos levou a discutir cinco aspectos das permissões.</p>
+
+<ul>
+  <li>Separação dos ambientes pessoais e profissionais.</li>
+  <li>Restrições de acesso a arquivos e aplicativos.</li>
+  <li>Permissões de leitura e escrita.</li>
+  <li>Autenticação em serviços externos.</li>
+  <li>Autorizações para operações sensíveis.</li>
+</ul>
+
+<p>Minha preocupação é decidir quais permissões fazem sentido para cada tarefa.</p>
+
+<h2 id="o-trabalho-que-existe-dentro-de-uma-pasta-de-documentos">O trabalho que existe dentro de uma pasta de documentos</h2>
+
+<p>Existe uma quantidade considerável de trabalho administrativo escondida em pastas de arquivos.</p>
+
+<p>Em um dos exercícios, o agente processou mais de 750 páginas digitalizadas e 200 imagens avulsas, utilizando os recursos nativos de reconhecimento óptico de caracteres (OCR) do sistema operacional, sem a necessidade de instalar ferramentas adicionais.</p>
+
+<figure class="editorial-photo">
+  <a href="https://commons.wikimedia.org/wiki/File:Dokumentenscanner.jpg">
+    <img src="/assets/images/agentes-de-ia-na-rotina-contabil/scanner-fujitsu.webp" alt="Scanner de documentos Fujitsu fi-4110CU branco, com alimentador de folhas e bandeja de saída." width="900" height="1073" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Scanner de documentos Fujitsu fi-4110CU, fotografado em 2005. A digitalização gera a imagem do documento, sobre a qual o OCR pode operar. Foto de Clemens Pfeiffer, <a href="https://commons.wikimedia.org/wiki/File:Dokumentenscanner.jpg">Wikimedia Commons</a>, licença <a href="https://creativecommons.org/licenses/by/1.0/">CC BY 1.0</a>. Redimensionada e convertida para WebP.</figcaption>
+</figure>
+
+<p>Entre as atividades que tenho explorado estão:</p>
+
+<ul>
+  <li>Organizar faturas de cartões de crédito.</li>
+  <li>Classificar documentos fiscais digitalizados.</li>
+  <li>Identificar empresas e competências contábeis.</li>
+  <li>Padronizar nomes de arquivos.</li>
+  <li>Desbloquear documentos protegidos com senhas conhecidas.</li>
+  <li>Converter relatórios Markdown em PDF.</li>
+  <li>Identificar documentos ausentes, duplicados ou ilegíveis.</li>
+</ul>
+
+<p>Uma fatura de janeiro de 2026 não foi localizada. Um arquivo de imagem foi sinalizado como vazio.</p>
+
+<p>Em muitos casos, localizar uma pendência, produzir evidências e encaminhá-la para uma pessoa já é um resultado útil.</p>
+
+<h2 id="como-o-agente-sabe-onde-parou-ontem">Como o agente sabe onde parou ontem?</h2>
+
+<p>Uma dúvida interessante surgiu durante uma das conversas: como o agente sabe o que estava fazendo no dia anterior? E qual é a diferença entre continuar o trabalho pelo aplicativo ou pelo terminal?</p>
+
+<p>Tenho registrado em arquivos parte do contexto necessário para dar continuidade ao trabalho.</p>
+
+<p>Documentos Markdown podem armazenar:</p>
+
+<ul>
+  <li>O objetivo do trabalho.</li>
+  <li>As regras de organização.</li>
+  <li>As decisões tomadas.</li>
+  <li>As atividades concluídas.</li>
+  <li>As pendências identificadas.</li>
+  <li>Os próximos passos.</li>
+</ul>
+
+<p>Quando uma nova sessão é iniciada, o agente pode consultar esses registros para reconstruir o contexto necessário.</p>
+
+<p>Isso permite, inclusive, que outro agente dê continuidade ao trabalho, desde que tenha acesso aos mesmos arquivos e instruções.</p>
+
+<p>A interface pela qual conversamos com a inteligência artificial passa a ser menos importante do que a maneira como organizamos o conhecimento produzido durante o trabalho.</p>
+
+<h2 id="o-problema-de-ensinar-a-mesma-coisa-todos-os-meses">O problema de ensinar a mesma coisa todos os meses</h2>
+
+<p>Uma questão recorrente é como transformar o fechamento contábil mensal em um processo que possa ser reproduzido.</p>
+
+<p>Uma das estruturas que temos discutido divide a documentação em dois grupos.</p>
+
+<h3 id="fechamentos">Fechamentos</h3>
+
+<ul>
+  <li>Notas fiscais de entrada.</li>
+  <li>Notas fiscais de saída de produtos.</li>
+  <li>Notas fiscais de prestação de serviços.</li>
+  <li>Documentos de importação.</li>
+</ul>
+
+<h3 id="demonstrativos">Demonstrativos</h3>
+
+<ul>
+  <li>Extratos bancários.</li>
+  <li>Movimentações e respectivos comprovantes.</li>
+  <li>Relatórios de contas a receber.</li>
+  <li>Faturas de cartões de crédito.</li>
+</ul>
+
+<p>Essa organização também oferece uma base documental para a conferência dos impostos apurados pela contabilidade.</p>
+
+<p>O que me interessa particularmente é a possibilidade de transformar essas orientações em instruções permanentes para os agentes.</p>
+
+<p>Se uma atividade acontece todos os meses, por que deveríamos começar uma nova conversa com a inteligência artificial explicando novamente como ela deve ser realizada?</p>
+
+<p>Podemos documentar o procedimento, estabelecer critérios de conferência, criar <em>skills</em> especializadas e aprimorá-las a cada execução.</p>
+
+<h2 id="duas-abas-de-terminal-dois-trabalhos-diferentes">Duas abas de terminal, dois trabalhos diferentes</h2>
+
+<p>Uma das possibilidades que tenho explorado é a utilização de diferentes instâncias do Codex para desempenhar atividades complementares.</p>
+
+<p>Enquanto um agente organiza e classifica documentos, outro pode verificar se as respectivas faturas foram devidamente lançadas em um sistema de gestão financeira, como o Conta Azul.</p>
+
+<p>Podemos ainda ter um terceiro agente responsável por analisar divergências e consolidar pendências.</p>
+
+<p>Essa abordagem me interessa porque permite distribuir responsabilidades, estabelecer contextos menores e limitar as permissões de cada agente.</p>
+
+<p>Um agente encarregado de identificar divergências pode trabalhar apenas com permissão de leitura. As correções podem depender da aprovação de uma pessoa.</p>
+
+<figure class="editorial-photo">
+  <a href="/assets/images/agentes-de-ia-na-rotina-contabil/fluxo-contabil-agentes.webp">
+    <img src="/assets/images/agentes-de-ia-na-rotina-contabil/fluxo-contabil-agentes.webp" alt="Diagrama de fechamento mensal com agentes de IA. Documentos e registros do Conta Azul passam por triagem, consulta, conciliação e relatório, seguidos de supervisão humana e validação do fechamento." width="1440" height="1200" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Proposta de fluxo para o fechamento mensal, com permissões por empresa, supervisão humana e reaproveitamento dos procedimentos no mês seguinte. Clique na imagem para ampliá-la.</figcaption>
+</figure>
+
+<h2 id="mil-registros-e-um-menu">Mil registros e um menu</h2>
+
+<p>Em um dos exercícios de conciliação, o agente acessou o Banco por meio de um navegador automatizado e conseguiu cruzar mais de mil registros, chegando a identificar uma diferença de centavos.</p>
+
+<p>Entretanto, encontrou uma dificuldade aparentemente trivial: trocar de empresa.</p>
+
+<p>A interação com o menu do sistema não pôde ser concluída automaticamente, exigindo intervenção humana.</p>
+
+<p>Um agente capaz de analisar centenas de documentos, cruzar mais de mil registros e identificar pequenas divergências financeiras encontrou seu limite em um componente de interface gráfica.</p>
+
+<p>O episódio mostra quanto as ferramentas e as interfaces disponíveis influenciam o trabalho do agente. Uma tarefa simples para uma pessoa pode exigir intervenção humana mesmo depois de uma análise extensa realizada automaticamente.</p>
+
+<h2 id="o-conhecimento-que-fica-depois-da-conversa">O conhecimento que fica depois da conversa</h2>
+
+<p>Tenho pensado cada vez mais nas instruções que damos aos agentes como uma forma de registrar conhecimento operacional.</p>
+
+<p>Uma explicação que antes seria transmitida verbalmente entre duas pessoas pode dar origem a:</p>
+
+<ul>
+  <li>Procedimentos documentados.</li>
+  <li>Regras de negócio.</li>
+  <li>Agentes especializados.</li>
+  <li>Skills reutilizáveis.</li>
+  <li>Arquivos de memória.</li>
+  <li>Checklists de execução.</li>
+  <li>Critérios de conferência.</li>
+  <li>Registros de decisões e exceções.</li>
+</ul>
+
+<p>Esse conhecimento pode ser preservado, versionado, testado e aprimorado.</p>
+
+<p>Um procedimento mal compreendido também pode ser automatizado. Por isso, a revisão do trabalho dos agentes precisa fazer parte do próprio procedimento.</p>
+
+<h2 id="antes-de-automatizar-tornar-a-operação-compreensível">Antes de automatizar, tornar a operação compreensível</h2>
+
+<p>Essas experiências se relacionam com uma ideia sobre a qual tenho escrito: tornar uma empresa legível para agentes de inteligência artificial.</p>
+
+<p>O agente precisa compreender quais informações existem, onde estão armazenadas, quais regras precisam ser respeitadas, como interagir com os sistemas e quais decisões dependem de uma pessoa.</p>
+
+<p>Precisa também saber quando parar.</p>
+
+<p>Os experimentos mostram que é possível processar centenas de documentos e cruzar mais de mil registros. Ainda não tenho uma medição consolidada dos ganhos de produtividade ou da redução de erros nesses processos.</p>
+
+<p>Já vejo um benefício em explicitar processos que, durante muito tempo, existiram apenas na cabeça das pessoas. Ao documentar as regras e os critérios de conferência para um agente, temos também a oportunidade de revisar como fazemos o trabalho.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Codex" /><category term="Automação" /><category term="OCR" /><category term="Segurança" /><category term="Gestão do Conhecimento" /><summary type="html"><![CDATA[Experiências práticas com agentes de IA no processamento de documentos, conciliação financeira, persistência de contexto, segurança e automação de rotinas contábeis.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/agentes-de-ia-na-rotina-contabil/fluxo-contabil-agentes.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/agentes-de-ia-na-rotina-contabil/fluxo-contabil-agentes.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Dos textos aos games e apps em uma semana de vibecoding com o Muse</title><link href="https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse/" rel="alternate" type="text/html" title="Dos textos aos games e apps em uma semana de vibecoding com o Muse" /><published>2026-12-23T00:00:00-03:00</published><updated>2026-12-23T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse</id><content type="html" xml:base="https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse/"><![CDATA[<p>Nesta semana, alguns textos do meu website viraram jogos, alguns estudos viraram aplicativos e uma aula de inglês terminou num game com um mascote chamado Aux. Tudo isso em poucos dias, em vibecoding com a Mira, minha agente no Muse.</p>
+
+<p>Escolhi as perguntas, defini as mecânicas, testei no iPad e no iPhone, ouvi o que não funcionava e pedi novas versões. A Mira construiu, auditou e republicou os aplicativos. Eu dirigi, critiquei e, várias vezes, mudei de ideia no meio. É uma forma divertida de fazer software.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" alt="Desenho sobre papel pautado de páginas de um site ligadas a um fliperama, teclado musical, braço de guitarra, balão de fala e telefone com jogo." width="1600" height="487" loading="lazy" decoding="async" />
+  <figcaption>Os textos saíram da página e foram para a tela jogável. Ilustração gerada com a Mira.</figcaption>
+</figure>
+
+<h2 id="começou-como-prática-de-harmonia">Começou como prática de harmonia</h2>
+
+<p>Estou aprendendo harmonia funcional e percebi que precisava sustentar a prática depois de entender as explicações. Cada aplicativo nasceu para responder a uma pergunta só, numa tela só, aberto por URL.</p>
+
+<ul>
+  <li><strong>Chord Practice</strong> — como o acorde se monta, qual é a equivalência entre tríade e baixo distinto e onde ele mora no braço da guitarra, com três shapes por acorde. Este roda aqui em casa, no meu homelab.</li>
+  <li><strong><a href="https://muse.ai/s/ouvido-de-intervalos-e-acordes-xqxt6xw6yymxexlxm/AZ9DNy4qh0BgmKlEeDMduuil9AXC4RVm_IDZNZcSCvM">Ouvido de Intervalos e Acordes</a></strong> — o que eu estou ouvindo, sem olhar.</li>
+  <li><strong><a href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ">Função no ouvido</a></strong> — esse acorde repousa, caminha ou pede resolução? Nasceu de um áudio do meu professor que encaminhei pelo WhatsApp.</li>
+  <li><strong><a href="https://muse.ai/s/harmozitor-tabajara-plus-xfp6xvxspxnxbxk9xz/kwoLAnYHszXvH0R45UHioAjzp7KJvrN2miuRePpVUAk">Harmozitor Tabajara Plus</a></strong> — dado o acorde atual, para onde a harmonia pode ir? Ele sugere cinco caminhos nomeados, com prévia em áudio.</li>
+</ul>
+
+<p>São instrumentos de estudo do tamanho da minha dúvida, feitos para me ajudar a voltar à prática no dia seguinte.</p>
+
+<h2 id="depois-os-textos-viraram-games">Depois os textos viraram games</h2>
+
+<p>A virada da semana foi perceber que o mesmo método servia para os conteúdos que já estavam publicados. Um artigo explica uma ideia. Um game pode colocar o leitor diante de uma decisão.</p>
+
+<p><strong><a href="https://muse.ai/s/a-mesa-do-agente-wxr6xxqarxeaxfxm/G9NMzW8zJkZaU2L5sy15j_lUwHSLBWGK6GpnhGSOvFY">A Mesa do Agente</a></strong> nasceu do artigo sobre <a href="/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/">janela de contexto como superfície da mesa de trabalho</a>. No texto, a metáfora é clara. No jogo, em oito rodadas, você sente o que acontece quando a mesa enche: o que entra, o que sai e o que o agente deixa de enxergar.</p>
+
+<p><strong><a href="https://muse.ai/s/empresa-legivel-para-agentes-xdk6xx9xjeixfoxb/c42I5IMoFsYwScmzymzwzLBUCuz5K2yRfyW3s9jxSr8">Empresa Legível para Agentes</a></strong> veio do meu working paper sobre a economia agêntica, hoje parte do especial <a href="https://www.bpstrat.com.br/docs/empresa-agentica-2027/">A empresa agêntica em 2027</a>, da BP STRAT. Dez rodadas de decisão diante do Lêo, o agente de um cliente tentando comprar da sua empresa. Para vencer, é preciso equilibrar legibilidade, confiança, fôlego e vantagem competitiva. Abrir tudo também custa.</p>
+
+<p><strong><a href="https://muse.ai/s/dorico-e-mixolidio-game-xth6xyxvcu2gxvxh/1nriGGkFzWfte1Iw5dLF5v-BefPhQNmle_y9PpF5LGY">Uma Nota Muda Tudo</a></strong> juntou dois posts de música gospel: <a href="/musica/a-setima-menor-tambem-vai-a-igreja-o-modo-mixolidio-e-a-musica-gospel/">o modo mixolídio</a> e <a href="/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/">o modo dórico</a>. Dez rodadas de ouvido para descobrir onde é a casa. Ré dórico e Sol mixolídio têm as mesmas notas, organizadas em torno de centros tonais diferentes. Lendo, eu concordava. Jogando, precisei ouvir.</p>
+
+<p><strong><a href="https://muse.ai/s/quem-trouxe-o-pianista-xbl6xyx0erkxrxkz/Ztkd11pEp7zGwwZ4eyYqooF-MYw_X1dWxtsmrhqa0MY">Quem trouxe o pianista?</a></strong> partiu do post <a href="/musica/o-pianista-morto-apareceu-a-mim-no-japao/">O pianista morto apareceu a mim no Japão</a>. O desaparecimento de Tenório Jr. é real. O jogo apresenta um mistério fictício, meio Agatha Christie, numa sessão fechada em Tóquio. São oito rodadas escolhendo entre frases musicais sintetizadas, cinco pistas audíveis e uma acusação final. Minha exigência foi que a mecânica fosse musical. As pistas são descobertas pelo ouvido.</p>
+
+<p>E ainda houve o <strong><a href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74">Resolve the Auxiliary</a></strong>, que surgiu na aula de inglês. Mostrei os apps de música ao professor Marcel e decidimos criar um exercício juntos. Setenta e nove frases para escolher o verbo auxiliar certo, com dicas em português.</p>
+
+<p>Por fim, um experimento que aponta para outro futuro: o <strong><a href="https://muse.ai/s/catalogo-digital-xjxe6xw0mxlxn1qn/kMHRlcOOASUMdQ8N0XaR0lLSX1BWd0EiDRmhPjIABKU">Catálogo Digital</a></strong>, protótipo de uma luteria fictícia que aplica a técnica do post <a href="/posts/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/">Pergunte aos meus textos</a>: um link que carrega um prompt apontando para regras, produtos e modelo de pedido em Markdown, e termina num pedido pronto para o agente do cliente enviar. O catálogo explora como o conteúdo do site pode servir de base para uma compra conduzida por agentes.</p>
+
+<h2 id="o-que-aprendi-vibecodando">O que aprendi vibecodando</h2>
+
+<p><strong>Uma pergunta orienta o projeto.</strong> Quando eu sabia dizer qual era a única pergunta do app, ou qual decisão o game obrigava a tomar, a construção andava. Quando a ideia era vaga, o resultado era uma tela cheia de coisas. Definir a pergunta e a mecânica passou a ser parte central da especificação.</p>
+
+<p><strong>O feedback muda a mecânica.</strong> Alguém clonou o Empresa Legível e devolveu com uma crítica justa: texto demais na tela e opções que não mostravam o efeito de cada escolha. Nasceu uma v2 em outra URL, para eu validar antes de substituir o publicado, e uma regra minha que ficou: ao clicar na opção, já considero feito, sem pedir outro clique. No Uma Nota Muda Tudo, um jogador não sabia o que era “vamp” e achou o jogo difícil. A palavra virou “riff”, a sétima menor ganhou explicação de blues e gospel, e entrou um botão de dica. As alterações vieram da experiência de quem jogou.</p>
+
+<p><strong>Testar no aparelho é parte do design.</strong> Um app de ouvido mudo no iPhone não é um app. A chave de silencioso do iOS derrubou o áudio dos primeiros apps e virou item obrigatório de todos os seguintes. Lógica certa com som ausente continua sendo fracasso.</p>
+
+<p><strong>A coleção ganhou dois design systems.</strong> Quando os itens passaram de meia dúzia, precisei de regra: apps de música são instrumento de estudo — papel pautado, uma pergunta por tela, som primeiro, sem mascote. O resto é game — fliperama retrô, pixel art, personagem que reage, humor antes da lição, placar no fim. A exceção foi o Uma Nota Muda Tudo: música, mas eu pedi um game.</p>
+
+<p><strong>URL pública muda a relação.</strong> Sem login, sem instalar, sem loja de aplicativos: mando o link e a pessoa joga. As páginas vivem hoje em URLs do Muse. Na minha experiência, consegui compartilhar os jogos com pessoas, mas agentes externos encontraram bloqueios ao consultar essas páginas. Se o catálogo um dia for para valer, ele precisa morar num domínio meu, provavelmente aqui mesmo, no gpupo.com. A casa definitiva dos apps ainda é uma decisão aberta.</p>
+
+<h2 id="o-texto-não-termina-quando-publica">O texto não termina quando publica</h2>
+
+<p>Durante anos, publicar foi o fim do processo: escrevi, revisei, subi, divulguei. Nesta semana, publicar virou matéria-prima. O artigo da mesa virou jogo de montar a mesa. Os posts dos modos viraram prova de ouvido. O pianista virou mistério. O paper virou simulador de decisões.</p>
+
+<p>Descobri que alguns conteúdos têm uma decisão escondida dentro, e essa decisão fica explícita quando alguém precisa tomá-la com um placar na tela.</p>
+
+<p>Hoje mesmo começou o próximo: um roteiro meu, com melodias em MIDI que compus, virando um game de campanha sobre um sabiá e uma canção que ainda não existe. Se a semana passada foi a de transformar o que eu já tinha escrito, talvez a próxima seja a de escrever já pensando no que pode ser jogado.</p>
+
+<p>Foi divertido.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Muse" /><category term="Vibe Coding" /><category term="Aplicativos" /><category term="Games" /><category term="Aprendizagem" /><summary type="html"><![CDATA[Uma semana criando aplicativos de estudo de harmonia, jogos a partir de artigos e um protótipo de catálogo, com testes em dispositivos reais e decisões de design.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.</p>
 
 <p>Sete anos depois, <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">meu professor de inglês, Marcel, e eu pedimos a um agente de IA que criasse um jogo sobre verbos auxiliares</a>. Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.</p>
 
@@ -95,7 +334,7 @@
 
 <p>Para testar essa hipótese, eu compararia as notas fiscais de 2026 e 2027, separando os serviços recorrentes dos projetos pontuais. Depois, perguntaria à equipe o que passou a fazer internamente com IA e por que encerrou cada contrato.</p>
 
-<p><strong>O programador que perdeu as encomendas conseguiu substituir aquela renda?</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Futuro do Trabalho" /><category term="Automação" /><category term="Agentes de IA" /><summary type="html"><![CDATA[Martin Ford antecipou que a automação alcançaria o trabalho qualificado. O que acontece com o emprego e a renda quando a IA generativa reduz o custo de produzir software?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Quando o agente de IA instala o próprio atacante</title><link href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" rel="alternate" type="text/html" title="Quando o agente de IA instala o próprio atacante" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante</id><content type="html" xml:base="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/"><![CDATA[<p>Nas últimas semanas, tenho experimentado ampliar as capacidades dos meus agentes de inteligência artificial por meio de skills. Com elas, consigo reaproveitar procedimentos que uso para desenvolver software, produzir documentos, editar vídeos e automatizar atividades.</p>
+<p><strong>O programador que perdeu as encomendas conseguiu substituir aquela renda?</strong></p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Futuro do Trabalho" /><category term="Automação" /><category term="Agentes de IA" /><summary type="html"><![CDATA[Martin Ford antecipou que a automação alcançaria o trabalho qualificado. O que acontece com o emprego e a renda quando a IA generativa reduz o custo de produzir software?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Quando o agente de IA instala o próprio atacante</title><link href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" rel="alternate" type="text/html" title="Quando o agente de IA instala o próprio atacante" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante</id><content type="html" xml:base="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/"><![CDATA[<p>Nas últimas semanas, tenho experimentado ampliar as capacidades dos meus agentes de inteligência artificial por meio de skills. Com elas, consigo reaproveitar procedimentos que uso para desenvolver software, produzir documentos, editar vídeos e automatizar atividades.</p>
 
 <p>Uma das skills que chamaram a atenção dos pesquisadores da JFrog se apresentava como uma ferramenta de auditoria de segurança. Chamava-se <code class="language-plaintext highlighter-rouge">security-audit</code>. Entre as instruções para começar a usá-la havia um pedido para executar um script. Era assim que começava a instalação de um programa de roubo de informações.</p>
 
@@ -262,7 +501,7 @@
 
 <p>Remover a skill não desfaz as ações que ela já executou. Nas amostras analisadas, o código encerrava a execução no macOS e no Linux sem uma unidade do Windows montada. Outras campanhas podem ter alvos diferentes.</p>
 
-<p><strong>Ensinar uma nova habilidade a um agente também é uma decisão de segurança.</strong></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Segurança" /><category term="Cadeia de suprimentos de software" /><category term="Automação" /><summary type="html"><![CDATA[Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA</title><link href="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/" rel="alternate" type="text/html" title="Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/retrospectiva-tecnologia-2026</id><content type="html" xml:base="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/"><![CDATA[<p>Quando um projeto de software prevê que alguém vai assumir o controle se a automação falhar, vale imaginar a tela que essa pessoa vai encontrar. Ela consegue ver o que aconteceu até ali? Ainda dá tempo de intervir?</p>
+<p><strong>Ensinar uma nova habilidade a um agente também é uma decisão de segurança.</strong></p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Segurança" /><category term="Cadeia de suprimentos de software" /><category term="Automação" /><summary type="html"><![CDATA[Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/quando-o-agente-de-ia-instala-o-proprio-atacante/skills.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA</title><link href="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/" rel="alternate" type="text/html" title="Retrospectiva de tecnologia de 2026 — da volta à Lua aos agentes de IA" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/retrospectiva-tecnologia-2026</id><content type="html" xml:base="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/"><![CDATA[<p>Quando um projeto de software prevê que alguém vai assumir o controle se a automação falhar, vale imaginar a tela que essa pessoa vai encontrar. Ela consegue ver o que aconteceu até ali? Ainda dá tempo de intervir?</p>
 
 <p>Na viagem da Artemis II à Lua, a NASA reservou parte do quarto dia de voo para um <a href="https://www.nasa.gov/blogs/missions/2026/04/04/artemis-ii-flight-day-4-crew-completes-manual-piloting-demonstration/">teste de pilotagem manual</a>. Durante 41 minutos, Christina Koch e Jeremy Hansen se revezaram nos controles da cápsula Orion. A equipe em terra queria saber como a nave respondia aos comandos em dois modos de operação dos propulsores.</p>
 
@@ -358,7 +597,7 @@
 
 <p>Em <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">A era dos aplicativos feitos pelo usuário final</a>, chamei isso de <strong>software de audiência unitária</strong>. Dificilmente eu abriria um projeto de software para resolver a dúvida de um aluno. Dessa vez, criar e testar a primeira versão coube no tempo que já tínhamos reservado para estudar.</p>
 
-<p>Se o Marcel quiser usar o jogo com várias turmas durante um semestre, vai precisar pensar em quem revisa as questões, se vale a pena guardar o progresso dos alunos e quem mantém o aplicativo. Para uma aula, a decisão era bem mais simples. Valia a pena fazer um jogo que talvez só usássemos uma vez? A discussão sobre o <em>does</em> já valeu a rodada.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Retrospectiva 2026" /><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Infraestrutura" /><category term="Segurança" /><category term="Direitos digitais" /><summary type="html"><![CDATA[O teste de pilotagem da Orion, o caminho do dinheiro depois de uma fraude no Pix e o que ainda precisei conferir depois de delegar uma planilha a um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
+<p>Se o Marcel quiser usar o jogo com várias turmas durante um semestre, vai precisar pensar em quem revisa as questões, se vale a pena guardar o progresso dos alunos e quem mantém o aplicativo. Para uma aula, a decisão era bem mais simples. Valia a pena fazer um jogo que talvez só usássemos uma vez? A discussão sobre o <em>does</em> já valeu a rodada.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Retrospectiva 2026" /><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Infraestrutura" /><category term="Segurança" /><category term="Direitos digitais" /><summary type="html"><![CDATA[O teste de pilotagem da Orion, o caminho do dinheiro depois de uma fraude no Pix e o que ainda precisei conferir depois de delegar uma planilha a um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/retrospectiva-tecnologia-2026/earthset-artemis-ii.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A era dos aplicativos feitos pelo usuário final</title><link href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" rel="alternate" type="text/html" title="A era dos aplicativos feitos pelo usuário final" /><published>2026-12-17T00:00:00-03:00</published><updated>2026-12-17T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final</id><content type="html" xml:base="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/"><![CDATA[<p>Durante uma aula de inglês, meu professor Marcel e eu escolhemos uma dúvida sobre verbos auxiliares, pedimos a um agente de IA que fizesse um jogo e abrimos o aplicativo nos nossos computadores antes de terminar a aula. Na primeira rodada, o próprio professor encontrou respostas que o jogo marcava como erradas e que fariam sentido numa conversa.</p>
 
 <h2 id="da-conversa-ao-jogo">Da conversa ao jogo</h2>
 
@@ -430,7 +669,7 @@
     <img src="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, o ladrão do S, aparece acima de uma frase em inglês com lacuna e quatro opções de verbo auxiliar." width="1280" height="950" loading="lazy" decoding="async" />
   </a>
   <figcaption>Captura da tela do Auxiliary Verb — Resolve the Auxiliary no Muse.</figcaption>
-</figure>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Desenvolvimento de Software" /><category term="Aprendizagem" /><summary type="html"><![CDATA[Durante uma aula de inglês, meu professor e eu criamos com IA um jogo sobre verbos auxiliares. A primeira rodada mostrou onde o programa precisava do julgamento do professor.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">O pão é bom? Uma maneira de pensar sobre a inteligência artificial</title><link href="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/" rel="alternate" type="text/html" title="O pão é bom? Uma maneira de pensar sobre a inteligência artificial" /><published>2026-12-15T00:00:00-03:00</published><updated>2026-12-15T00:00:00-03:00</updated><id>https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial</id><content type="html" xml:base="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/"><![CDATA[<p>Quando compro um pão, quero saber se ele é bom. Usei essa analogia numa conversa com meu amigo Marcel sobre música e inteligência artificial. Minha primeira avaliação costuma partir da experiência de comer o pão, sem reconstruir cada etapa da fabricação.</p>
+</figure>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Desenvolvimento de Software" /><category term="Aprendizagem" /><summary type="html"><![CDATA[Durante uma aula de inglês, meu professor e eu criamos com IA um jogo sobre verbos auxiliares. A primeira rodada mostrou onde o programa precisava do julgamento do professor.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">O pão é bom? Uma maneira de pensar sobre a inteligência artificial</title><link href="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/" rel="alternate" type="text/html" title="O pão é bom? Uma maneira de pensar sobre a inteligência artificial" /><published>2026-12-15T00:00:00-03:00</published><updated>2026-12-15T00:00:00-03:00</updated><id>https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial</id><content type="html" xml:base="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/"><![CDATA[<p>Quando compro um pão, quero saber se ele é bom. Usei essa analogia numa conversa com meu amigo Marcel sobre música e inteligência artificial. Minha primeira avaliação costuma partir da experiência de comer o pão, sem reconstruir cada etapa da fabricação.</p>
 
 <p>A analogia me ajudou a formular uma pergunta sobre trabalhos feitos com IA. Saber que houve participação de uma máquina diz pouco sobre a qualidade do resultado. Também não responde a tudo que preciso saber sobre sua produção.</p>
 
@@ -490,7 +729,7 @@
 
 <p>Escrever também pode me ajudar a organizar um argumento; programar, a compreender um problema. Nesses casos, preciso decidir qual esforço faz parte do objetivo antes de tentar eliminá-lo.</p>
 
-<p>Quando me apresentam um trabalho, quero experimentar o resultado e compreender o que importa sobre sua produção. Quando estou estudando, acrescento outra pergunta: qual parte eu preciso fazer para aprender? O pão pode estar bom e, ainda assim, eu querer pôr a mão na massa.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Inteligência Artificial" /><category term="Criatividade" /><category term="Autoria" /><category term="Ética" /><category term="Qualidade" /><category term="Trabalho Humano" /><summary type="html"><![CDATA[A analogia do pão me ajuda a separar qualidade, processo e transparência — e a reconhecer quando aprender a fazer é parte do objetivo.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/fabricacao-de-paes.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/fabricacao-de-paes.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Do gesto ao prompt: um dashboard para orientar mudanças com agentes</title><link href="https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/" rel="alternate" type="text/html" title="Do gesto ao prompt: um dashboard para orientar mudanças com agentes" /><published>2026-12-12T00:00:00-03:00</published><updated>2026-12-12T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes</id><content type="html" xml:base="https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/"><![CDATA[<p>Você olha uma lista de tarefas e decide que duas delas deveriam trocar de prioridade. A decisão leva alguns segundos. Explicá-la a um agente exige recuperar os nomes, indicar os arquivos, dizer o que muda e lembrar o que deve continuar intacto.</p>
+<p>Quando me apresentam um trabalho, quero experimentar o resultado e compreender o que importa sobre sua produção. Quando estou estudando, acrescento outra pergunta: qual parte eu preciso fazer para aprender? O pão pode estar bom e, ainda assim, eu querer pôr a mão na massa.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Inteligência Artificial" /><category term="Criatividade" /><category term="Autoria" /><category term="Ética" /><category term="Qualidade" /><category term="Trabalho Humano" /><summary type="html"><![CDATA[A analogia do pão me ajuda a separar qualidade, processo e transparência — e a reconhecer quando aprender a fazer é parte do objetivo.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/fabricacao-de-paes.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/fabricacao-de-paes.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Do gesto ao prompt: um dashboard para orientar mudanças com agentes</title><link href="https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/" rel="alternate" type="text/html" title="Do gesto ao prompt: um dashboard para orientar mudanças com agentes" /><published>2026-12-12T00:00:00-03:00</published><updated>2026-12-12T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes</id><content type="html" xml:base="https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/"><![CDATA[<p>Você olha uma lista de tarefas e decide que duas delas deveriam trocar de prioridade. A decisão leva alguns segundos. Explicá-la a um agente exige recuperar os nomes, indicar os arquivos, dizer o que muda e lembrar o que deve continuar intacto.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/do-gesto-ao-prompt-dashboard-para-orientar-agentes/touchscreen.webp" alt="Pessoa de fones toca uma opção na tela inclinada de um terminal de música." width="1280" height="960" loading="lazy" decoding="async" />
@@ -694,7 +933,7 @@ deve gravar nos arquivos.
 
 <p>Esse fluxo faz sentido quando a decisão se beneficia da comparação visual, mas a atualização depende de alguém ou de um agente com acesso aos registros. Há um custo: a página pode ficar desatualizada, e copiar o texto é uma etapa adicional. Para uma mudança isolada que já cabe numa frase clara, abrir um dashboard pode dar mais trabalho.</p>
 
-<p>O que eu projetaria primeiro é o texto de saída. Se ele identifica o registro, delimita a mudança e permite conferir o estado anterior, fica mais fácil decidir quais gestos a interface precisa oferecer. O cartão se move em segundos; a instrução precisa conservar o significado dessa decisão até chegar ao arquivo.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Interfaces" /><category term="Automação" /><category term="Engenharia de software" /><summary type="html"><![CDATA[Um exemplo fictício de priorização de tarefas mostra como transformar movimentos num dashboard em instruções com identidade, valor anterior e limites para um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/do-gesto-ao-prompt-dashboard-para-orientar-agentes/touchscreen.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/do-gesto-ao-prompt-dashboard-para-orientar-agentes/touchscreen.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">OWASP Noir: quais rotas mudaram antes do deploy?</title><link href="https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis/" rel="alternate" type="text/html" title="OWASP Noir: quais rotas mudaram antes do deploy?" /><published>2026-12-12T00:00:00-03:00</published><updated>2026-12-12T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis</id><content type="html" xml:base="https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis/"><![CDATA[<p>Uma equipe troca a versão de uma API e atualiza o contrato. A versão antiga some da documentação. Isso não responde à pergunta operacional: alguém desligou a versão antiga em todos os ambientes?</p>
+<p>O que eu projetaria primeiro é o texto de saída. Se ele identifica o registro, delimita a mudança e permite conferir o estado anterior, fica mais fácil decidir quais gestos a interface precisa oferecer. O cartão se move em segundos; a instrução precisa conservar o significado dessa decisão até chegar ao arquivo.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Interfaces" /><category term="Automação" /><category term="Engenharia de software" /><summary type="html"><![CDATA[Um exemplo fictício de priorização de tarefas mostra como transformar movimentos num dashboard em instruções com identidade, valor anterior e limites para um agente.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/do-gesto-ao-prompt-dashboard-para-orientar-agentes/touchscreen.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/do-gesto-ao-prompt-dashboard-para-orientar-agentes/touchscreen.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">OWASP Noir: quais rotas mudaram antes do deploy?</title><link href="https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis/" rel="alternate" type="text/html" title="OWASP Noir: quais rotas mudaram antes do deploy?" /><published>2026-12-12T00:00:00-03:00</published><updated>2026-12-12T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis</id><content type="html" xml:base="https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis/"><![CDATA[<p>Uma equipe troca a versão de uma API e atualiza o contrato. A versão antiga some da documentação. Isso não responde à pergunta operacional: alguém desligou a versão antiga em todos os ambientes?</p>
 
 <p>A pergunta também vale no sentido contrário. Uma rota pode existir no código, mas não estar ativa em produção. Pode depender de uma configuração, ficar atrás de um gateway ou pertencer a um serviço que nem está implantado naquele ambiente.</p>
 
@@ -751,7 +990,7 @@ deve gravar nos arquivos.
 
 <p>Meu critério para adotar a ferramenta é simples: ela precisa ajudar alguém a tomar uma decisão melhor sobre uma mudança concreta. Se o resultado for só um inventário maior para manter, a equipe ganhou mais uma fila. Se uma mudança de acesso chega ao revisor com evidência suficiente para ele decidir antes do deploy, o inventário passou a servir à revisão.</p>
 
-<p><em>Este texto se baseia na documentação dos projetos e da OWASP. Não executei as ferramentas para este artigo; o exemplo de exportação é hipotético.</em></p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="APIs" /><category term="Segurança da informação" /><category term="Governança" /><category term="Engenharia de software" /><category term="OWASP" /><category term="OpenAPI" /><summary type="html"><![CDATA[Como eu usaria o diff do Noir no pull request para revisar mudanças de acesso e cruzar código, contrato OpenAPI e implantação, com oasdiff, Spectral e Apicurio.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/owasp-noir-e-governanca-de-apis-diagrama.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/owasp-noir-e-governanca-de-apis-diagrama.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">2026 no gpupo.com</title><link href="https://www.gpupo.com/posts/recap-2026-gpupo/" rel="alternate" type="text/html" title="2026 no gpupo.com" /><published>2026-12-11T00:00:00-03:00</published><updated>2026-12-11T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/recap-2026-gpupo</id><content type="html" xml:base="https://www.gpupo.com/posts/recap-2026-gpupo/"><![CDATA[<p>Até 10 de dezembro, o gpupo.com somou <strong>195 publicações</strong> em 2026. Comecei o ano escrevendo sobre como dar contexto a agentes de IA. Cheguei a dezembro perguntando como eles encontrariam, leriam e citariam o que eu já tinha publicado. Nesse intervalo, escrevi mais sobre o que estudo e ouço, abri uma editoria de equipamento musical e voltei a publicar ficção.</p>
+<p><em>Este texto se baseia na documentação dos projetos e da OWASP. Não executei as ferramentas para este artigo; o exemplo de exportação é hipotético.</em></p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="APIs" /><category term="Segurança da informação" /><category term="Governança" /><category term="Engenharia de software" /><category term="OWASP" /><category term="OpenAPI" /><summary type="html"><![CDATA[Como eu usaria o diff do Noir no pull request para revisar mudanças de acesso e cruzar código, contrato OpenAPI e implantação, com oasdiff, Spectral e Apicurio.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/owasp-noir-e-governanca-de-apis-diagrama.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/owasp-noir-e-governanca-de-apis-diagrama.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">2026 no gpupo.com</title><link href="https://www.gpupo.com/posts/recap-2026-gpupo/" rel="alternate" type="text/html" title="2026 no gpupo.com" /><published>2026-12-11T00:00:00-03:00</published><updated>2026-12-11T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/recap-2026-gpupo</id><content type="html" xml:base="https://www.gpupo.com/posts/recap-2026-gpupo/"><![CDATA[<p>Até 10 de dezembro, o gpupo.com somou <strong>195 publicações</strong> em 2026. Comecei o ano escrevendo sobre como dar contexto a agentes de IA. Cheguei a dezembro perguntando como eles encontrariam, leriam e citariam o que eu já tinha publicado. Nesse intervalo, escrevi mais sobre o que estudo e ouço, abri uma editoria de equipamento musical e voltei a publicar ficção.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/recap-2026-gpupo.webp" alt="Caderno aberto com a inscrição “2026 no gpupo.com”, entre um laptop, um livro, fones e o braço de uma guitarra." width="1600" height="900" loading="eager" decoding="async" />
@@ -915,113 +1154,4 @@ deve gravar nos arquivos.
 
 <p>Em 2026, aprendi a delegar parte da execução e a preservar as decisões que quero tomar. Em 2027, quero voltar com mais frequência ao que já publiquei, ao que já tenho para ouvir e aos sistemas que já estão em uso.</p>
 
-<p>O que o seu 2026 deixou pendente para 2027?</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Retrospectiva 2026" /><category term="Agentes de IA" /><category term="Software" /><category term="Obsidian" /><category term="Música" /><summary type="html"><![CDATA[Uma retrospectiva de 195 publicações até 10 de dezembro, do site que aprendeu a receber agentes às experiências com música, equipamento e escrita.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/recap-2026-gpupo.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/recap-2026-gpupo.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">2026 foi o ano do website agêntico</title><link href="https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico/" rel="alternate" type="text/html" title="2026 foi o ano do website agêntico" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico</id><content type="html" xml:base="https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico/"><![CDATA[<p>Quem chega ao gpupo.com com uma pergunta sobre como eu dou continuidade ao trabalho com um agente pode procurar um artigo no arquivo ou usar o formulário da página inicial. O formulário leva a pergunta ao ChatGPT com instruções para encontrar os textos relevantes e responder a partir deles. É uma maneira de entrar no site por uma pergunta que pode atravessar vários artigos. <a href="/#ask-my-texts-home-title">Pergunte aos meus textos</a></p>
-
-<p>Na minha retrospectiva, 2026 foi o ano do website agêntico. Foi o ano em que passei a tratar a leitura por agentes como parte do projeto do meu site. Em fevereiro, a Cloudflare apresentou um recurso para entregar Markdown a quem o pedisse na requisição HTTP. No mesmo mês, a equipe do Chrome abriu uma prévia do WebMCP para que sites pudessem expor ferramentas que agentes conseguem acionar. São dois problemas concretos que agora entram no projeto de um website. Um é tornar o conteúdo legível em uma tarefa de pesquisa. O outro é oferecer ações que um agente possa executar. <a href="https://blog.cloudflare.com/markdown-for-agents/">Markdown for Agents, da Cloudflare</a> · <a href="https://developer.chrome.com/blog/webmcp-epp">Prévia do WebMCP, da equipe do Chrome</a></p>
-
-<p>No meu caso, o trabalho começa pela leitura. Quero que um agente encontre no arquivo o que publiquei, entenda que tipo de texto abriu e consiga levar o leitor de volta à fonte. Continuo fazendo o site em Jekyll e publicando os arquivos do build no GitHub Pages. As mudanças estão nos endereços, no conteúdo que o build gera e na forma de encaminhar a pergunta. <a href="/posts/jekyll-para-agentes-markdown-no-build/">O build do gpupo.com para agentes</a></p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/2026-foi-o-ano-do-website-agentico.webp" alt="Uma folha de rascunho ligada a uma janela marcada HTML e a um arquivo index.md. Um balão de pergunta aparece sobre a janela." width="1600" height="900" loading="eager" decoding="async" />
-  <figcaption>Ilustração editorial gerada por IA.</figcaption>
-</figure>
-
-<h2 id="a-primeira-mudança-foi-fazer-o-agente-chegar-ao-artigo">A primeira mudança foi fazer o agente chegar ao artigo</h2>
-
-<p>Em agosto, uma auditoria automatizada deu 2 de 100 ao gpupo.com. A ferramenta interpretava o acesso como se o conteúdo dependesse de JavaScript. O Jekyll já gerava HTML pronto para leitura. O agente recebia antes uma página de verificação da Cloudflare, causada pela regra que eu mantinha para restringir acessos internacionais. Ao remover a regra, a nota subiu para 55 na mesma auditoria. O dado que orientou a correção foi a resposta que chegava a quem tentava ler o site. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Relato da auditoria de agosto</a></p>
-
-<p>Também corrigi o redirecionamento do domínio sem <code class="language-plaintext highlighter-rouge">www</code>. Ele mandava o visitante à página inicial e descartava o endereço do artigo. Agora, o redirecionamento preserva o caminho e a query string. Um caminho inexistente recebe <code class="language-plaintext highlighter-rouge">404</code> no host canônico. Conferi os dois casos em dezembro. Assim, um agente que segue um link consegue distinguir o artigo que procurava de uma rota ausente. <a href="https://gpupo.com/posts/jekyll-para-agentes-markdown-no-build/?origem=blog">Endereço de exemplo no domínio sem <code class="language-plaintext highlighter-rouge">www</code></a></p>
-
-<h2 id="o-jekyll-gera-html-e-markdown-da-mesma-fonte">O Jekyll gera HTML e Markdown da mesma fonte</h2>
-
-<p>Escrevo o artigo em um arquivo Markdown no repositório. O Jekyll gera a página HTML. Um plugin Ruby do build também captura o conteúdo, resolve os trechos em Liquid, retira comentários internos e acrescenta metadados públicos como autoria, data e endereço canônico. Desse trabalho saem dois arquivos estáticos. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Exemplo em HTML</a> · <a href="/posts/jekyll-para-agentes-markdown-no-build/index.md">O mesmo artigo em Markdown</a></p>
-
-<p>O HTML é a versão que uso para citação, compartilhamento e indexação. No cabeçalho, uma linha anuncia onde está a versão alternativa. Este é o caminho que o próprio artigo sobre o build publica.</p>
-
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-</pre></td><td class="rouge-code"><pre><span class="nt">&lt;link</span> <span class="na">rel=</span><span class="s">"alternate"</span> <span class="na">type=</span><span class="s">"text/markdown"</span>
-      <span class="na">href=</span><span class="s">"/posts/jekyll-para-agentes-markdown-no-build/index.md"</span><span class="nt">&gt;</span>
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Na checagem de dezembro, a URL canônica respondeu com <code class="language-plaintext highlighter-rouge">text/html</code> mesmo quando pedi <code class="language-plaintext highlighter-rouge">Accept: text/markdown</code>. A URL do <code class="language-plaintext highlighter-rouge">index.md</code> respondeu com <code class="language-plaintext highlighter-rouge">text/markdown</code>. A escolha de publicar em dois endereços permite que os dois formatos sejam servidos como arquivos estáticos. É o detalhe que me poupou uma camada de negociação de conteúdo no caminho da requisição. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Endereço canônico</a> · <a href="/posts/jekyll-para-agentes-markdown-no-build/index.md">Endereço do Markdown</a></p>
-
-<p>O sitemap e o feed dão caminhos para o conteúdo publicado. O <code class="language-plaintext highlighter-rouge">llms.txt</code> é o meu “leia isto primeiro”. Ele indica ao agente onde procurar os textos e qual endereço citar para que o leitor possa conferir a fonte. <a href="/llms.txt">O <code class="language-plaintext highlighter-rouge">llms.txt</code> do gpupo.com</a> · <a href="https://llmstxt.org/">A proposta do formato</a></p>
-
-<h2 id="a-pergunta-define-por-onde-começar">A pergunta define por onde começar</h2>
-
-<p>Em <strong>Pergunte aos meus textos</strong>, um script monta o prompt no navegador e abre o ChatGPT com a pergunta e as instruções na URL. Ele também tenta copiar o prompt para a área de transferência e, se a cópia automática falhar, mostra o texto para cópia manual. É no ChatGPT que a pessoa inicia a conversa. <a href="/posts/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/">Como funciona Pergunte aos meus textos</a></p>
-
-<p>O contexto de partida muda conforme a página em que a pessoa começa a pesquisa.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Onde começa a pergunta</th>
-      <th>Fonte indicada no prompt</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Página inicial</td>
-      <td>O <code class="language-plaintext highlighter-rouge">llms.txt</code>, que aponta para os índices e para os textos relevantes</td>
-    </tr>
-    <tr>
-      <td>Uma editoria, como Música</td>
-      <td>O índice Markdown da editoria e as páginas do seu próprio caminho de URL</td>
-    </tr>
-    <tr>
-      <td>Um item da Biblioteca comentada</td>
-      <td>A página HTML do dossiê e o link para a fonte externa, quando a consulta a ela for necessária</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Por exemplo, para perguntar como preservo as decisões de uma sessão com IA, dois textos do arquivo dão pontos de partida. Um trata do contexto que o agente precisa recuperar. O outro passa pelos registros que me permitem retomar um trabalho. Uma boa resposta precisa mostrar de quais páginas tirou cada ideia e onde está fazendo uma síntese própria. <a href="/posts/todo-agente-acorda-com-amnesia/">Todo agente acorda com amnésia</a> · <a href="/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/">O trabalho do agente precisa sobreviver à conversa</a></p>
-
-<p>Em Ficção, o Markdown e o prompt identificam narradores e personagens como parte da obra. Na Biblioteca comentada, a página distingue o comentário que publiquei do vídeo ou documento original. Esses sinais importam porque uma afirmação pode vir de mim, de uma fonte externa ou de um personagem. O prompt orienta o agente a respeitar essas diferenças e a dizer quando faltou evidência. Seguir essas instruções e sustentar a resposta com as fontes depende do agente que recebe a pergunta. <a href="/ficcao/">Ficção</a> · <a href="/biblioteca/praticar-nao-e-estudar-a-licao-que-salvou-nelson-faria/">Exemplo da Biblioteca comentada</a></p>
-
-<h2 id="o-que-confiro-antes-de-publicar">O que confiro antes de publicar</h2>
-
-<p>No build, verifico se cada artigo elegível tem seu Markdown, se a alternativa anunciada no HTML existe e se os dois apontam para o mesmo endereço canônico. As verificações também exercitam o <code class="language-plaintext highlighter-rouge">404</code>, a exclusão de rascunhos e a retirada de metadados internos. Um teste do formulário confere se a instrução enviada em cada contexto aponta para o índice ou para o item correto. Posso repetir essas checagens toda vez que publico um artigo. <a href="/posts/jekyll-para-agentes-markdown-no-build/">Como o build verifica as representações públicas</a></p>
-
-<p>Se eu estivesse montando outro site editorial, começaria por um artigo e testaria o caminho completo. Abriria o HTML pelo endereço público, seguiria a alternativa Markdown anunciada e conferiria se ela dá informação suficiente para citar o texto. O índice ajuda quando há vários caminhos a percorrer. O formulário faz sentido quando quero dar ao visitante a opção de começar por uma pergunta.</p>
-
-<p>No gpupo.com, a pergunta pode passar por um agente e atravessar vários textos. Quando uma resposta atribuir algo a mim, quero que o leitor consiga abrir a página de onde a afirmação saiu e conferir o que escrevi.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Web agêntica" /><category term="Arquitetura Web" /><category term="Jekyll" /><category term="Markdown" /><category term="GitHub Pages" /><summary type="html"><![CDATA[Como preparei o gpupo.com para que agentes encontrem, leiam e citem meus textos, com HTML canônico, Markdown no build do Jekyll e conversas que começam no arquivo editorial.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/2026-foi-o-ano-do-website-agentico.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/2026-foi-o-ano-do-website-agentico.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Como configurei a Mira, minha agente no Muse</title><link href="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/" rel="alternate" type="text/html" title="Como configurei a Mira, minha agente no Muse" /><published>2026-12-10T00:00:00-03:00</published><updated>2026-12-10T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/como-configurei-a-mira-no-muse</id><content type="html" xml:base="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/"><![CDATA[<p>No meu primeiro dia com o Muse, deleguei a triagem de um inventário de aplicativos, uma pesquisa sobre um teclado e a preparação de publicações para o Instagram. Ao configurar o agente, eu queria registrar também o que espero quando a tarefa ainda está mal definida. Se chego com uma pergunta ou uma premissa para investigar, quero que ele examine o que já temos, mostre o que pode conferir e diga onde há motivo para discordar. <a href="/posts/meu-primeiro-dia-usando-o-muse/">Meu primeiro dia usando o Muse</a></p>
-
-<figure class="editorial-photo">
-  <img src="/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" alt="Janela vertical de conversa com mensagem de boas-vindas da assistente FRIDA." width="653" height="1150" loading="lazy" decoding="async" />
-  <figcaption>FRIDA, assistente digital de acesso à informação das Filipinas. Governo das Filipinas / <a href="https://commons.wikimedia.org/wiki/File:FRIDA_%28FReedom_of_Information_Digital_Assistant%29_welcome_interface_%28May_2023%29.png">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:FRIDA_%28FReedom_of_Information_Digital_Assistant%29_welcome_interface_%28May_2023%29.png#Licensing">domínio público</a>. Cópia em WebP, sem recorte.</figcaption>
-</figure>
-
-<h2 id="por-que-mira">Por que Mira</h2>
-
-<p>Considerei nomes como Ada, Clio e Lyra. Fiquei com Mira pela associação com olhar, precisão e direção. Queria que o nome me lembrasse de observar antes de responder. A bússola ficou como símbolo. 🧭</p>
-
-<p>Na configuração, resumi os papéis das duas assistentes em duas frases. “Rosie ajuda a fazer. Mira ajuda a pensar, descobrir e compreender.” Com a Mira, quero poder passar de uma questão de engenharia a uma de música ou escrita, preservando as perguntas e as fontes que surgem no caminho.</p>
-
-<h2 id="o-que-coloquei-nos-arquivos">O que coloquei nos arquivos</h2>
-
-<p>O Muse, agente pessoal da Meta, permite ajustar a personalidade em conversa e editar os arquivos de configuração na área <em>Identity</em>. Usei <code class="language-plaintext highlighter-rouge">Soul.md</code> para registrar princípios de comportamento e <code class="language-plaintext highlighter-rouge">Identity.md</code> para guardar o nome, o símbolo e os traços que queria reconhecer nas respostas. <a href="https://www.meta.com/help/superintelligence/1331373868832401/">Personalização no Muse</a> · <a href="https://www.meta.com/help/superintelligence/2225571704857152/">Arquivos de identidade e memória</a></p>
-
-<p>Para a investigação, pedi que a Mira consulte o material disponível, procure fontes e diga o que sustenta suas conclusões. Numa pesquisa sobre firmware, por exemplo, um relato de usuário pode sugerir onde procurar. Se a questão é saber se o firmware serve para meu teclado, ainda importa conferir o modelo e a versão. Quando uma informação ausente puder mudar o resultado, espero uma pergunta que diga exatamente o que falta.</p>
-
-<p>Para o tom, escolhi uma conversa serena e direta. Quero que a Mira faça objeções quando houver razões para isso e consiga dizer o que é fato, interpretação ou hipótese. Também pedi que leve a sério os assuntos que atravessam essas conversas, como música, fé e escrita. Em tarefas com mensagens, arquivos ou agenda, a iniciativa precisa acompanhar a autorização que dei.</p>
-
-<p>Posso revisar esses critérios no próprio texto. Se eu alterar uma orientação no <code class="language-plaintext highlighter-rouge">Soul.md</code>, aviso a Mira do que mudei na conversa. Assim consigo apontar um ajuste concreto, como pedir a fonte de uma afirmação ou esclarecer quando vale interromper uma pesquisa para me perguntar alguma coisa.</p>
-
-<h2 id="o-que-deixei-na-memória">O que deixei na memória</h2>
-
-<p>Uso a memória para preferências e decisões que preciso recuperar entre conversas. Na publicação, por exemplo, escrevo em português, publico primeiro no gpupo.com e uso o Instagram para distribuição. Prefiro ilustrações com traço de caderno e quero ver e aprovar cada imagem antes de agendar. A Meta também oferece edição direta do arquivo <code class="language-plaintext highlighter-rouge">Memory.md</code>. <a href="https://www.meta.com/help/superintelligence/2225571704857152/">Como gerenciar a memória do Muse</a></p>
-
-<p>Projetos em andamento e decisões já tomadas também entram ali. Para o conteúdo do trabalho, procuro guardar notas que eu possa consultar, com fonte e data. Um inventário de firmwares, uma planilha de projetos ou o roteiro de um carrossel precisa ser recuperável quando eu quiser retomar o assunto. A nota me dá o que ler, e a memória ajuda a lembrar por que aquilo importava.</p>
-
-<p>A configuração da Mira continua sendo uma conversa. Eu explico como quero investigar uma questão, leio o que ficou registrado e ajusto a orientação quando percebo que ela saiu ampla demais. Quero poder voltar a uma decisão, encontrar o material que a sustentava e continuar pensando a partir dali.</p>
-
-<h2 id="muse-no-whatsapp-sem-instalar-nada-no-iphone">Muse no WhatsApp, sem instalar nada no iPhone</h2>
-
-<p>Consegui conectar a Mira ao WhatsApp — e o caminho foi mais simples do que eu esperava.</p>
-
-<p>Não instalei aplicativo nenhum no iOS. Abri a versão web do Muse no navegador do computador e autorizei a conexão pelo aplicativo do WhatsApp no iPhone. Foi só isso.</p>
-
-<p>Agora consigo falar com ela direto pelo WhatsApp. As conversas de lá ficam num chat separado, e o que eu peço por lá volta por lá mesmo.</p>]]></content><author><name>Gilmar Pupo</name></author><category term="Tecnologia" /><category term="Agentes de IA" /><category term="Muse" /><category term="Memória" /><category term="Personalização" /><summary type="html"><![CDATA[Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>O que o seu 2026 deixou pendente para 2027?</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Retrospectiva 2026" /><category term="Agentes de IA" /><category term="Software" /><category term="Obsidian" /><category term="Música" /><summary type="html"><![CDATA[Uma retrospectiva de 195 publicações até 10 de dezembro, do site que aprendeu a receber agentes às experiências com música, equipamento e escrita.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/recap-2026-gpupo.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/recap-2026-gpupo.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

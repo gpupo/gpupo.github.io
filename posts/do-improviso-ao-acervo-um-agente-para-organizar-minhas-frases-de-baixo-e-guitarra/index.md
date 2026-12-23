@@ -2,6 +2,7 @@
 
 Published: 2026-10-15
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/posts/do-improviso-ao-acervo-um-agente-para-organizar-minhas-frases-de-baixo-e-guitarra/

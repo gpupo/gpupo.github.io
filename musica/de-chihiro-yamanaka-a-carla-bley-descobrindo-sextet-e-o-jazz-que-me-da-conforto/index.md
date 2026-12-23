@@ -2,6 +2,7 @@
 
 Published: 2026-09-25
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/de-chihiro-yamanaka-a-carla-bley-descobrindo-sextet-e-o-jazz-que-me-da-conforto/

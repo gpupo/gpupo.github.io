@@ -2,6 +2,7 @@
 
 Published: 2026-08-05
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/bora-radar-what-i-learned-from-publishing-26-issues-with-gemini-and-notebooklm/

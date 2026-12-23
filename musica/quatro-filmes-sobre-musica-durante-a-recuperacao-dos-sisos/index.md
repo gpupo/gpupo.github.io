@@ -2,6 +2,7 @@
 
 Published: 2026-09-11
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/quatro-filmes-sobre-musica-durante-a-recuperacao-dos-sisos/

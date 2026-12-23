@@ -2,6 +2,7 @@
 
 Published: 2026-09-29
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: ficcao
 Content type: book
 Canonical: https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/
@@ -49,6 +50,7 @@ de entrada para acompanhar as decisões do projeto.
         </p>
         <h3 class="no_anchor"><a href="/ficcao/jeff-mais-leve-que-o-ar/briefing-de-ilustracao/">O briefing de ilustração de Jeff mais leve que o ar</a></h3>
         
+        
         <p>Os estudos gerados no ChatGPT 5.6 SOL não fazem parte do livro: são um ponto de partida para contratar um artista e buscar uma identidade visual própria.</p>
         
       </article>
@@ -64,6 +66,7 @@ de entrada para acompanhar as decisões do projeto.
           
         </p>
         <h3 class="no_anchor"><a href="/escrita/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/">Como você publicaria um livro sem entregar a experiência para outra pessoa?</a></h3>
+        
         
         <p>Ao retomar Jeff mais leve que o ar, tento decidir o que significa publicar um livro sem entregar a outra pessoa toda a experiência da obra.</p>
         

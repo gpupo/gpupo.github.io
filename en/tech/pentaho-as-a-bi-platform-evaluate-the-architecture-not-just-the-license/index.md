@@ -2,6 +2,7 @@
 
 Published: 2015-08-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/pentaho-as-a-bi-platform-evaluate-the-architecture-not-just-the-license/

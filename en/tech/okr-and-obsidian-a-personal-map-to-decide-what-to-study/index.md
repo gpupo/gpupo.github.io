@@ -2,6 +2,7 @@
 
 Published: 2026-08-27
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/okr-and-obsidian-a-personal-map-to-decide-what-to-study/

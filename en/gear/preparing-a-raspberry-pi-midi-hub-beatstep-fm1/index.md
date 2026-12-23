@@ -2,6 +2,7 @@
 
 Published: 2026-11-14
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: gear_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/gear/preparing-a-raspberry-pi-midi-hub-beatstep-fm1/

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Gilmar Pupo — Technology</title>
     <link>https://www.gpupo.com/en/tech/</link>
@@ -13,6 +13,7 @@
       <link>https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/when-an-ai-agent-installs-its-own-attacker/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" hreflang="pt-BR">Portuguese original</a>.</p><p>Over the past few weeks, I’ve been experimenting with expanding what my AI agents can do through skills. They let me reuse procedures for developing software, producing documents, editing video and automating tasks.</p>
@@ -192,6 +193,7 @@
       <link>https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/a-book-about-the-future-of-work-and-then-generative-ai/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>Martin Ford saw automation reaching skilled work. What happens to jobs and incomes when generative AI lowers the cost of making software?</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 23, 2019, I bought Martin Ford’s <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, the Portuguese edition of <em>Rise of the Robots</em>. I wanted to try to predict which jobs would survive automation.</p>
@@ -301,6 +303,7 @@
       <link>https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>My English teacher and I built a game about auxiliary verbs with AI during class. The first round showed where the game needed a teacher’s judgment.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" hreflang="pt-BR">Portuguese original</a>.</p><p>During an English lesson, my teacher Marcel and I picked a question about auxiliary verbs, asked an AI agent to build a game and opened the app on our computers before class was over. In the first round, Marcel spotted answers the game marked wrong that would make sense in conversation.</p>
@@ -387,6 +390,7 @@
       <link>https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/technology-in-2026-from-the-moon-to-ai-agents/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>Orion’s piloting test, the trail of money after a Pix scam and what I still had to check after handing a spreadsheet to an agent.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/retrospectiva-tecnologia-2026/" hreflang="pt-BR">Portuguese original</a>.</p><p>When a software project assumes someone will take over if automation fails, it’s worth picturing the screen that person will see. Can they tell what’s happened so far? Is there still time to intervene?</p>
@@ -496,6 +500,7 @@
       <link>https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/is-the-bread-good-a-way-to-think-about-ai/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>A loaf of bread helps me separate quality, process and transparency, and recognize when learning to make something is part of the goal.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-15T00:00:00-03:00">2026-12-15</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/artigos/o-pao-e-bom-uma-maneira-de-pensar-sobre-inteligencia-artificial/" hreflang="pt-BR">Portuguese original</a>.</p><p>When I buy a loaf of bread, I want to know if it’s good. I used that analogy in a conversation with my friend Marcel about music and artificial intelligence. I usually start by tasting the bread. I can do that without retracing every step the baker took.</p>
@@ -568,6 +573,7 @@
       <link>https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/owasp-noir-which-routes-changed-before-deployment/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>How I would use Noir&apos;s diff in a pull request to review access changes and compare code, the OpenAPI contract, and deployment records with oasdiff, Spectral, and Apicurio.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/owasp-noir-e-governanca-de-apis/" hreflang="pt-BR">Portuguese original</a>.</p><p>A team changes the version of an API and updates the contract. The old version disappears from the documentation. This doesn’t answer the operational question: did someone turn off the old version in all environments?</p>
@@ -637,6 +643,7 @@
       <link>https://www.gpupo.com/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/from-gesture-to-prompt-a-dashboard-to-guide-changes-with-agents/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>A fictional example of task prioritization shows how to transform movements on a dashboard into instructions with identity, previous value and limits for an agent.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/" hreflang="pt-BR">Portuguese original</a>.</p><p>You look at a list of tasks and decide that two of them should swap priorities. The decision takes a few seconds. Explaining it to an agent requires retrieving the names, indicating the files, saying what changes and remembering what should remain intact.</p>
@@ -853,6 +860,7 @@ deve gravar nos arquivos.
       <link>https://www.gpupo.com/en/tech/2026-on-gpupo-com/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/2026-on-gpupo-com/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>A look back at 195 publications through December 10, from a website that learned to welcome agents to experiments with music, gear, and writing.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-11T00:00:00-03:00">2026-12-11</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/recap-2026-gpupo/" hreflang="pt-BR">Portuguese original</a>.</p><p>As of December 10, gpupo.com had <strong>195 publications</strong> in 2026. I started the year writing about how to give context to AI agents. I reached December asking how they would find, read and cite what I had already published. In between, I wrote more about what I study and listen to, opened a section about musical gear and started publishing fiction again.</p>
@@ -1030,6 +1038,7 @@ deve gravar nos arquivos.
       <link>https://www.gpupo.com/en/tech/how-i-set-up-mira-my-muse-agent/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/how-i-set-up-mira-my-muse-agent/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>I used personality, identity and memory files to record how I want Mira to research, question assumptions and make decisions in Muse.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/como-configurei-a-mira-no-muse/" hreflang="pt-BR">Portuguese original</a>.</p><p>On my first day with Muse, I was delegated sorting through an inventory of apps, researching a keyboard, and preparing posts for Instagram. When configuring the agent, I wanted to also record what I expect when the task is still poorly defined. If I arrive with a question or a premise to investigate, I want him to examine what we already have, show what he can check, and say where there is reason to disagree. <a href="https://www.gpupo.com/en/tech/my-first-day-using-muse/">My first day using Muse</a></p>
@@ -1080,6 +1089,7 @@ deve gravar nos arquivos.
       <link>https://www.gpupo.com/en/tech/2026-was-the-year-of-the-agentic-website/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/tech/2026-was-the-year-of-the-agentic-website/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>How I prepared gpupo.com for agents to find, read and cite my texts, with canonical HTML, Markdown in the Jekyll build and conversations that start in the editorial file.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-13T00:00:00-03:00">2026-12-13</time>. <a href="https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agentico/" hreflang="pt-BR">Portuguese original</a>.</p><p>Anyone who comes to gpupo.com with a question about how I continue working with an agent can search for an article in the archive or use the form on the home page. The form takes the question to ChatGPT with instructions to find the relevant texts and respond from there. It’s a way to enter the site with a question that can cross several articles. <a href="https://www.gpupo.com/#ask-my-texts-home-title">Ask my texts</a></p>

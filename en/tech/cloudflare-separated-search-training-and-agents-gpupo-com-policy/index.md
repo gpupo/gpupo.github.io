@@ -2,6 +2,7 @@
 
 Published: 2026-09-16
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/cloudflare-separated-search-training-and-agents-gpupo-com-policy/

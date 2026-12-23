@@ -2,6 +2,7 @@
 
 Published: 2023-04-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/artigos/como-aplico-a-cultura-saudavel-no-ambiente-de-trabalho-e-o-uso-consciente-da-tecnologia/

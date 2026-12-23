@@ -2,6 +2,7 @@
 
 Published: 2026-12-11
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: gear_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/

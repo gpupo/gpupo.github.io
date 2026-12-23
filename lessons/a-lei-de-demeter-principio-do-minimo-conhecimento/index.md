@@ -2,6 +2,7 @@
 
 Published: 2023-05-25
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/lessons/a-lei-de-demeter-principio-do-minimo-conhecimento/

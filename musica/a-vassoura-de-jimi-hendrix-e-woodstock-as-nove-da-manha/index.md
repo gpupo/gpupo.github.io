@@ -2,6 +2,7 @@
 
 Published: 2026-10-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/a-vassoura-de-jimi-hendrix-e-woodstock-as-nove-da-manha/

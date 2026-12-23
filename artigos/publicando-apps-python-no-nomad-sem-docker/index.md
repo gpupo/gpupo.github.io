@@ -2,6 +2,7 @@
 
 Published: 2026-08-05
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/artigos/publicando-apps-python-no-nomad-sem-docker/

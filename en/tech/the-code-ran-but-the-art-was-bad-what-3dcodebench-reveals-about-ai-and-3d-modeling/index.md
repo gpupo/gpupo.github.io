@@ -2,6 +2,7 @@
 
 Published: 2026-08-06
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/the-code-ran-but-the-art-was-bad-what-3dcodebench-reveals-about-ai-and-3d-modeling/

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Gilmar Pupo — Music</title>
     <link>https://www.gpupo.com/en/music/</link>
@@ -13,6 +13,7 @@
       <link>https://www.gpupo.com/en/music/what-im-listening-to-2026-week-52/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/what-im-listening-to-2026-week-52/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>From Larry Carlton’s guitar to the trio Ed Motta imagined with electronic instruments, here’s what I’m listening for in the arrangements on six albums.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/musica/o-que-estou-ouvindo-2026-semana-52/" hreflang="pt-BR">Portuguese original</a>.</p><p>On “I’ll Be Around,” I’m listening to how Larry Carlton makes his guitar sing. On John Scofield’s “Techno,” I want to follow what the bass and drums do during the guitar solo.</p>
@@ -86,6 +87,7 @@
       <link>https://www.gpupo.com/en/music/empoeirado-ed-mottas-playlists-before-playlists/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/empoeirado-ed-mottas-playlists-before-playlists/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>Ed Motta shared rare records from his collection on an internet radio show. Listen to 34 episodes of Empoeirado and explore the archive’s 171 tracks.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/musica/empoeirado-ed-motta/" hreflang="pt-BR">Portuguese original</a>.</p><p>I discovered a lot of good music through Ed Motta’s playlists.</p>
@@ -633,6 +635,7 @@
       <link>https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>A voice message from my teacher gave me an idea. I asked Mira, my agent in Muse, for a game to help me recognize chord functions by ear.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/musica/funcao-no-ouvido-app-teclado/" hreflang="pt-BR">Portuguese original</a>.</p><p>If the music stopped on this chord, would it feel over? Or would I still be waiting for the next one?</p>
@@ -690,6 +693,7 @@
       <link>https://www.gpupo.com/en/music/learning-to-play-drums-with-my-fingers/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/learning-to-play-drums-with-my-fingers/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>Exploring the pads on my SP-404A brought back a memory of a drummer in Cascavel. I want to start with kick, snare and hi-hat and listen to my timing.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-15T00:00:00-03:00">2026-12-15</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/musica/aprendendo-a-tocar-bateria-com-os-dedos/" hreflang="pt-BR">Portuguese original</a>.</p><p>Many years ago, at a church convention in Cascavel, I met a musician who played the drums with his hands. He played the kit without sticks, and he was very good. I remembered him during a conversation with my friend Marcel about the English names for the parts of a drum kit.</p>
@@ -794,6 +798,7 @@ Kick:    X  .  .  .  X  .  .  .
       <link>https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/if-ai-composed-with-you-what-is-yours/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>A question about registering music led me to separate authorship, evidence, royalty collection, and distribution, and consider what to keep when using AI creatively.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/se-a-ia-compos-com-voce-o-que-exatamente-e-seu/" hreflang="pt-BR">Portuguese original</a>.</p><p>The other day, I saw a songwriter ask on Threads whether she needed to register her songs before posting acoustic versions on YouTube. Would the channel’s videos and dates show the songs were hers?</p>
@@ -952,6 +957,7 @@ Kick:    X  .  .  .  X  .  .  .
       <link>https://www.gpupo.com/en/music/highly-classified-groove-horns-and-studio-curiosity/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/highly-classified-groove-horns-and-studio-curiosity/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>Returning to Lou Marini and Misha Segal’s record led me to bassist credits and stories of programming, speech, and arrangement becoming compositions.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/highly-classified-lou-marini-misha-segal-groove-estudio/" hreflang="pt-BR">Portuguese original</a>.</p><p>I have repeatedly enjoyed <strong>Lou Marini and Misha Segal</strong>’s <em>Highly Classified</em>. Groove, horn arrangements, electric bass, keyboards, and electronics made me want to know more.</p>
@@ -1199,6 +1205,7 @@ Kick:    X  .  .  .  X  .  .  .
       <link>https://www.gpupo.com/en/music/what-i-listened-to-in-2026/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/what-i-listened-to-in-2026/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>My Apple Music year moved through Studio Ghibli themes, John Field’s nocturnes, Japanese jazz, and Larry Carlton’s guitar.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/o-que-ouvi-em-2026/" hreflang="pt-BR">Portuguese original</a>.</p><p>My six most-played tracks in 2026 tied at 36 plays each. All come from <em>Studio Ghibli Sleep</em>, by Jiro Setsuko and collaborators, including the <em>When Marnie Was There</em> theme, “Heartbroken Kiki,” and “Sheeta’s Decision.” By listening time, another figure appears: Larry Carlton led artists with 1,764 minutes. <a href="https://classical.music.apple.com/br/album/1684228295">Studio Ghibli Sleep</a></p>
@@ -1247,6 +1254,7 @@ Kick:    X  .  .  .  X  .  .  .
       <link>https://www.gpupo.com/en/music/discovering-music-beyond-popularity-algorithms/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/discovering-music-beyond-popularity-algorithms/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>A Dromia track in Rick Beato’s selection made me consider discovering music through sound, live performances, and recording credits.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/" hreflang="pt-BR">Portuguese original</a>.</p><p>Dromia’s “Languish” reminded me of Nirvana at low speed. I reached it through Rick Beato’s <em>My Top 10 Songs of 2026</em>. Introducing the band, he said it had 89 monthly Spotify listeners. That was the number he cited then. What made me curious was the route to the music. How many recordings I would enjoy stay far from my recommendations? <a href="https://www.youtube.com/watch?v=gWbsAA5WqTI&amp;t=120s">Rick Beato introduces Dromia</a> · <a href="https://audiomack.com/dromia/song/languish">Dromia’s “Languish”</a></p>
@@ -1572,6 +1580,7 @@ Kick:    X  .  .  .  X  .  .  .
       <link>https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>A conversation with Eduardo Hayashi about piano polyrhythm, keeping the pulse, and studying without turning learning into a race.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/" hreflang="pt-BR">Portuguese original</a>.</p><p>My friend Eduardo Hayashi was practicing a piano passage in which the right hand plays four notes in the same interval as the left hand’s three. Each hand’s notes need equal spacing. He had faced a similar difficulty with three against two. Now he needed another way to keep the two rhythms together.</p>
@@ -1670,6 +1679,7 @@ TA ta |  TA ta |  TA ta ta
       <link>https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/</link>
       <guid isPermaLink="true">https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
       <category>Music</category>
       <description>A passage I played on bass at church made me hear how a sustained note changes its role when the harmony moves around it.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/" hreflang="pt-BR">Portuguese original</a>.</p><p>Playing bass at church, I held the tonic note when the other musicians moved to the fourth-degree chord. I had heard the idea in another arrangement and wanted to try it in ours. I liked the result and wanted to understand what I had heard.</p>

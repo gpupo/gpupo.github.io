@@ -38,6 +38,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/">Quando o usuário final escreve o firmware do sintetizador</a> </h2>
         
+        
         <p>Como usuários do M-VAVE FM-1 e do SMK-37 fizeram um piano elétrico, um seletor de sintetizadores e um programa para combinar timbres ao vivo.</p>
         
       </div>
@@ -56,6 +57,7 @@ essas coisas.
       <div>
         
         <h2 class="no_anchor"><a href="/equipamento-musical/raspberry-pi-3b-hub-usb-midi-sintetizadores/">Transformei um Raspberry Pi 3B+ em um hub USB MIDI para meus sintetizadores</a> </h2>
+        
         
         <p>O MicroLab já toca o FM1 pelo Raspberry Pi. Validei som e retorno da primeira rota após reinício; depois adotei conexões automáticas e testei a troca de aparelhos.</p>
         
@@ -76,6 +78,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/dois-fm1-dezoito-instrumentos-fm1-dock/">Dois pequenos sintetizadores, dezoito instrumentos: meu laboratório com o fm1-dock</a> </h2>
         
+        
         <p>Montei duas seleções de instrumentos nos meus M-VAVE FM-1. Um mapa das famílias sonoras, dezoito módulos ilustrados e os cuidados que tomei na migração.</p>
         
       </div>
@@ -94,6 +97,7 @@ essas coisas.
       <div>
         
         <h2 class="no_anchor"><a href="/equipamento-musical/inventario-firmwares-smk37-seis-familias/">156 firmwares para o SMK-37 e um roteiro de escuta</a> </h2>
+        
         
         <p>Do órgão de rodas tonais à caixa de ritmos, uma seleção de firmwares para o M-VAVE SMK-37 pelas seis famílias de instrumentos eletrônicos que estou estudando.</p>
         
@@ -114,6 +118,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/familias-de-instrumentos-eletronicos/">Seis famílias de instrumentos eletrônicos: do Hammond B3 ao Yamaha DX7</a> </h2>
         
+        
         <p>Eletromecânicos, analógicos mono e polifônicos, digitais FM, máquinas de cordas e de ritmo: um roteiro de estudo e escuta a partir do fm1-dock.</p>
         
       </div>
@@ -132,6 +137,7 @@ essas coisas.
       <div>
         
         <h2 class="no_anchor"><a href="/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/">Preparando um hub MIDI com Raspberry Pi para ligar o BeatStep ao FM-1</a> </h2>
+        
         
         <p>Depois de instalar o FMini-1, comecei a preparar uma caixa para ligar controlador e sintetizador sem o computador. Os testes passaram pelo Linux; a montagem no Raspberry ainda está por fazer.</p>
         
@@ -152,6 +158,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/transformando-meu-fm1-num-synth-inspirado-no-minimoog/">Transformando meu FM-1 num synth inspirado no Minimoog</a> </h2>
         
+        
         <p>Instalei o FMini-1 no meu M-Vave FM-1 para explorar outros timbres. Até conseguir tocar, precisei descobrir por que o aparelho desaparecia do instalador.</p>
         
       </div>
@@ -170,6 +177,7 @@ essas coisas.
       <div>
         
         <h2 class="no_anchor"><a href="/equipamento-musical/tocando-em-linha-amp-cab-ir-ou-modelagem-pura/">Tocando em linha com a Ampero One: quando usar AMP e CAB/IR?</a> </h2>
+        
         
         <p>Minha dúvida ao tocar em linha com a Ampero One: quando usar AMP e CAB/IR no baixo e na guitarra, e como a caixa participa do timbre ao ligar a pedaleira à mesa.</p>
         
@@ -190,6 +198,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/o-instrumento-nao-termina-na-regulagem/">O instrumento não termina na regulagem</a> </h2>
         
+        
         <p>A pressão da mão, a força da palhetada e a técnica mudam a resposta da guitarra. Uma lembrança de aula e a guitarra de Bo Diddley mostram por que não existe regulagem universal.</p>
         
       </div>
@@ -209,6 +218,7 @@ essas coisas.
         
         <h2 class="no_anchor"><a href="/equipamento-musical/minha-primeira-guitarra-um-cubo-pesado-e-dois-pedais-usados/">Minha primeira guitarra, um cubo pesado e dois pedais usados</a> </h2>
         
+        
         <p>Uma Golden, um cubo ATTACK pesado, um Oliver DS-10 defeituoso e um delay usado formaram meu primeiro equipamento de guitarra.</p>
         
       </div>
@@ -227,6 +237,7 @@ essas coisas.
       <div>
         
         <h2 class="no_anchor"><a href="/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/">Abri uma editoria para falar de equipamento musical</a> </h2>
+        
         
         <p>Equipamentos também guardam histórias. Este texto apresenta uma nova editoria sobre instrumentos, escolhas, negociações, modificações e memória musical.</p>
         

@@ -27,6 +27,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
         
         <h2 class="no_anchor"><a href="/biblioteca/praticar-nao-e-estudar-a-licao-que-salvou-nelson-faria/">Praticar NÃO é estudar: a lição que salvou Nelson Faria</a> </h2>
         
+        
         <p>Nelson Faria compartilha sua jornada de superação de dúvidas sobre talento e revela lições fundamentais sobre estudo musical e persistência.</p>
         
       </div>
@@ -43,6 +44,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
       <div>
         
         <h2 class="no_anchor"><a href="/biblioteca/sobre-a-proposta-de-rejeicao-de-llms-ia-generativa-na-medida-do-possivel-tiago-vaz-debian/">Sobre a proposta de rejeição de LLMs (IA “generativa”), na medida do possível, Tiago Vaz (Debian)</a> </h2>
+        
         
         <p>A proposta no Debian visa restringir LLMs para proteger a comunidade e evitar que membros sejam excluídos do fluxo de desenvolvimento.</p>
         
@@ -61,6 +63,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
         
         <h2 class="no_anchor"><a href="/biblioteca/the-owasp-llm-top-10-has-a-few-surprises-for-you/">The OWASP LLM Top 10 has a few surprises for you</a> </h2>
         
+        
         <p>Novo ranking OWASP LLM Top 10 2026 destaca riscos crescentes de agentes autônomos e discrepâncias entre percepções de profissionais e dados reais de incidentes.</p>
         
       </div>
@@ -77,6 +80,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
       <div>
         
         <h2 class="no_anchor"><a href="/biblioteca/troquei-o-celular-por-cozy-games-e-meu-cerebro-agradeceu-psicologa-explica/">Troquei o celular por Cozy Games (e meu cérebro agradeceu) | Psicóloga Explica</a> </h2>
+        
         
         <p>Os Cozy Games funcionam como abrigos virtuais que restauram a saúde mental ao oferecerem controle previsível e tarefas acolhedoras, contrastando com o esgotamento digital do mundo real.</p>
         
@@ -95,6 +99,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
         
         <h2 class="no_anchor"><a href="/biblioteca/shipping-a-button-in-2026/">Shipping a button in 2026…</a> </h2>
         
+        
         <p>Vídeo cômico satirizando a cultura moderna de desenvolvimento de software com suas tendências exageradas, burocracia e decisões absurdas de arquitetura.</p>
         
       </div>
@@ -111,6 +116,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
       <div>
         
         <h2 class="no_anchor"><a href="/biblioteca/o-que-faz-um-guitarrista-de-jazz-ser-tao-especial-10-habilidades-essenciais/">O que faz um GUITARRISTA de JAZZ ser tão ESPECIAL? - 10 Habilidades Essenciais</a> </h2>
+        
         
         <p>O jazz desenvolve dez habilidades essenciais que transformam um guitarrista em um músico muito mais completo e versátil.</p>
         
@@ -129,6 +135,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
         
         <h2 class="no_anchor"><a href="/biblioteca/aula-03-criando-ideias-e-motivos-ritmicos-com-arpejos-e-escalas/">Aula 03 - Criando ideias e motivos rítmicos com arpejos e escalas</a> </h2>
         
+        
         <p>Aula sobre desenvolvimento melódico para criação de frases e solos</p>
         
       </div>
@@ -145,6 +152,7 @@ a contribuição editorial e indica o caminho para o conteúdo original.
       <div>
         
         <h2 class="no_anchor"><a href="/biblioteca/coach-wooden-original-course-feb-19-2002/">Coach Wooden Original Course Feb. 19, 2002</a> </h2>
+        
         
         <p>Lendário treinador John Wooden detalha sua famosa Pirâmide do Sucesso baseada em esforço pessoal, entusiasmo e paz de espírito plena.</p>
         

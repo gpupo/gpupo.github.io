@@ -2,6 +2,7 @@
 
 Published: 2026-09-29
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: writing_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/writing/publishing-a-book-without-handing-over-the-experience/

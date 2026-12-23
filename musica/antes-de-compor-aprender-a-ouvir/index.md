@@ -2,6 +2,7 @@
 
 Published: 2026-12-04
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/antes-de-compor-aprender-a-ouvir/

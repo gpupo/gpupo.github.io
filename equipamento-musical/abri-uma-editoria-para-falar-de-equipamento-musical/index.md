@@ -2,6 +2,7 @@
 
 Published: 2026-10-03
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: equipamento
 Content type: essay
 Canonical: https://www.gpupo.com/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/

@@ -2,6 +2,7 @@
 
 Published: 2023-06-01
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/elegant-code-for-whom-internal-quality-needs-to-support-a-decision/

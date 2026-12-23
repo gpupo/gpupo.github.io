@@ -2,6 +2,7 @@
 
 Published: 2026-08-25
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/

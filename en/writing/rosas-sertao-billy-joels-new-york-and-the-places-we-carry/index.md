@@ -2,6 +2,7 @@
 
 Published: 2026-09-28
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: writing_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/

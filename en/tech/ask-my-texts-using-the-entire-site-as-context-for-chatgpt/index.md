@@ -2,6 +2,7 @@
 
 Published: 2026-09-02
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/ask-my-texts-using-the-entire-site-as-context-for-chatgpt/

@@ -2,6 +2,7 @@
 
 Published: 2026-06-12
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Canonical: https://www.gpupo.com/notas/2026-06-12-ia-e-multiplos-agentes/
 
 ---

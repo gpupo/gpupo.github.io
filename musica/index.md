@@ -14,7 +14,10 @@ blues, jazz e algumas descobertas pelo caminho.
 <ul class="editorial-list music-index-list" role="list">
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-que-estou-ouvindo-2026-semana-52/">O que estou ouvindo na semana 52 de 2026: seis discos entre o groove e a experimentação</a> </h2>
+      
+      
       
       <p class="music-index-summary">Da guitarra de Larry Carlton ao trio que Ed Motta quis sugerir com instrumentos eletrônicos, o que estou ouvindo nos arranjos de seis discos.</p>
       
@@ -28,7 +31,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/empoeirado-ed-motta/">Empoeirado: as playlists do Ed Motta antes das playlists</a> </h2>
+      
+      
       
       <p class="music-index-summary">Ed Motta apresentava raridades de sua coleção em um programa de rádio na internet. Ouça 34 edições do Empoeirado e explore as 171 faixas do arquivo.</p>
       
@@ -42,7 +48,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/funcao-no-ouvido-app-teclado/">Função no ouvido: do áudio no WhatsApp à prática de harmonia no teclado</a> </h2>
+      
+      
       
       <p class="music-index-summary">Pelo WhatsApp, pedi à Mira, minha agente no Muse, um jogo para aprender a reconhecer de ouvido a função dos acordes. A ideia veio de um áudio do meu professor.</p>
       
@@ -56,7 +65,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/aprendendo-a-tocar-bateria-com-os-dedos/">Aprendendo a tocar bateria com os dedos</a> </h2>
+      
+      
       
       <p class="music-index-summary">A lembrança de um baterista em Cascavel voltou enquanto eu explorava os pads do SP-404A. Quero começar com bumbo, caixa e chimbal e ouvir melhor minha relação com o ritmo.</p>
       
@@ -70,7 +82,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/se-a-ia-compos-com-voce-o-que-exatamente-e-seu/">Se a IA compôs com você, o que exatamente é seu?</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma pergunta sobre registrar músicas me levou a separar autoria, prova, arrecadação e distribuição — e a pensar no que preciso guardar quando uso IA na criação.</p>
       
@@ -84,7 +99,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/highly-classified-lou-marini-misha-segal-groove-estudio/">Highly Classified: groove, metais e curiosidade pelo estúdio</a> </h2>
+      
+      
       
       <p class="music-index-summary">Tenho voltado ao disco de Lou Marini e Misha Segal. O groove me levou aos créditos dos baixistas e às histórias de como programação, fala e arranjos entraram nas composições.</p>
       
@@ -98,7 +116,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-que-ouvi-em-2026/">O que ouvi em 2026</a> </h2>
+      
+      
       
       <p class="music-index-summary">Meu ano no Apple Music passou por temas do Studio Ghibli, pelos noturnos de John Field, pelo jazz japonês e pela guitarra de Larry Carlton.</p>
       
@@ -112,7 +133,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/">Como descobrir música fora dos algoritmos de popularidade</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma faixa do Dromia na seleção de Rick Beato me levou a pensar em como descobrir música por sonoridade, apresentações ao vivo e créditos de gravação.</p>
       
@@ -126,7 +150,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma conversa com Eduardo Hayashi sobre polirritmia no piano, a dificuldade de manter o pulso e a vontade de estudar sem transformar o aprendizado em corrida.</p>
       
@@ -140,7 +167,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/">Aprender a música pelo ouvido e explicá-la pela teoria</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma conversa com Eduardo Hayashi e um exercício ao teclado me ajudaram a pensar em como aproximar a escuta, a prática e o vocabulário da harmonia.</p>
       
@@ -154,7 +184,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/">A mesma nota não é sempre a mesma nota</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma passagem no baixo, na igreja, me fez ouvir como uma nota sustentada muda de papel quando a harmonia muda ao redor dela.</p>
       
@@ -168,7 +201,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/um-ano-descobrindo-musica-atraves-do-cinema-2026/">Um ano descobrindo música através do cinema</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma retrospectiva pessoal de 14 produções cinematográficas sobre música, passando pelo rock, blues, gospel, jazz, piano clássico e produção musical.</p>
       
@@ -182,7 +218,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/playlist-tecnologia-e-criatividade-musical/">Playlist — Tecnologia e criatividade musical</a> </h2>
+      
+      
       
       <p class="music-index-summary">Cinquenta músicas para explorar Auto-Tune, sampling, reverberação, sintetizadores, baterias eletrônicas e distorção, com uma playlist no YouTube Music.</p>
       
@@ -196,7 +235,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/a-tecnologia-transforma-quem-cria/">A tecnologia transforma quem cria</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma reflexão sobre como instrumentos, interfaces, ambientes e tecnologias transformam a percepção, as habilidades e o comportamento de quem cria.</p>
       
@@ -210,7 +252,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/a-interface-tambem-faz-parte-do-instrumento/">A interface também faz parte do instrumento</a> </h2>
+      
+      
       
       <p class="music-index-summary">Como as interfaces dos instrumentos musicais influenciam o comportamento, a experimentação sonora e o processo criativo, a partir das diferentes abordagens de Robert Moog e Don Buchla.</p>
       
@@ -224,7 +269,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/antes-de-compor-aprender-a-ouvir/">Antes de compor, aprender a ouvir</a> </h2>
+      
+      
       
       <p class="music-index-summary">O que a cultura do sampling nos ensina sobre escuta, criatividade, pesquisa musical e a capacidade de descobrir novas possibilidades em sons que já existem.</p>
       
@@ -238,7 +286,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/quando-o-musico-aprende-com-a-maquina/">Quando o músico aprende com a máquina</a> </h2>
+      
+      
       
       <p class="music-index-summary">Como as baterias eletrônicas transformaram a execução humana e o que a trajetória de Questlove, Roger Linn e J Dilla nos ensina sobre tecnologia e criatividade.</p>
       
@@ -252,7 +303,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-estudio-tambem-compoe/">O estúdio também compõe</a> </h2>
+      
+      
       
       <p class="music-index-summary">Como a organização do estúdio, os equipamentos e as limitações tecnológicas influenciam o processo de composição e a descoberta de novos sons.</p>
       
@@ -266,7 +320,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/grateful-dead-improvisacao-tecnologia-liberdade-criativa/">Grateful Dead: improvisação, tecnologia e liberdade criativa</a> </h2>
+      
+      
       
       <p class="music-index-summary">Reflexões sobre improvisação coletiva, engenharia de áudio, comunidades e autonomia a partir do documentário Long Strange Trip, sobre a trajetória do Grateful Dead.</p>
       
@@ -280,7 +337,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/distorcao-quando-o-defeito-se-torna-linguagem-musical/">Distorção: quando o defeito se torna linguagem musical</a> </h2>
+      
+      
       
       <p class="music-index-summary">Reflexões sobre distorção, experimentação sonora e o valor das imperfeições a partir das entrevistas do último episódio de Watch the Sound with Mark Ronson.</p>
       
@@ -294,7 +354,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/quando-a-tecnologia-tambem-faz-musica/">Quando a tecnologia também faz música</a> </h2>
+      
+      
       
       <p class="music-index-summary">Cinco episódios de Watch the Sound with Mark Ronson e algumas descobertas sobre a relação entre engenharia, experimentação e criatividade musical.</p>
       
@@ -308,7 +371,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/agente-ia-cifras-kindle/">Usando meu agente de IA para enviar cifras pro meu Kindle</a> </h2>
+      
+      
       
       <p class="music-index-summary">Como os testes no Kindle mudaram a diagramação de um repertório de 25 hinos da Harpa Cristã, até caber um hino por página com os graus acima da letra.</p>
       
@@ -322,7 +388,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/harpa-crista-repertorio-estudo-cifras/">Harpa Cristã: hinos conhecidos e uma nova atenção às cifras</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma seleção de 25 hinos para estudar por graus, acompanhar o canto e revisar cifras sem transformar leituras prováveis em certezas.</p>
       
@@ -336,7 +405,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/de-mateus-asato-a-tori-kelly-hiding-place/">De Mateus Asato a Tori Kelly: outra entrada para o gospel</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma entrevista de Mateus Asato me levou a Hiding Place, de Tori Kelly. Never Alone e Psalm 42 chamaram minha atenção para as progressões harmônicas e a composição.</p>
       
@@ -350,7 +422,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/">O menor que não é tão triste: o modo dórico e a música gospel</a> </h2>
+      
+      
       
       <p class="music-index-summary">A sexta maior do dórico mudou minha maneira de ouvir um centro menor e me levou a comparar os exercícios na guitarra, o vamp gospel e o jazz modal.</p>
       
@@ -364,7 +439,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/a-setima-menor-tambem-vai-a-igreja-o-modo-mixolidio-e-a-musica-gospel/">A sétima menor também vai à igreja: o modo mixolídio e a música gospel</a> </h2>
+      
+      
       
       <p class="music-index-summary">Da guitarra de Sister Rosetta Tharpe a dez faixas de rock: um estudo da sétima menor, com playlist e exercícios para ouvir o mixolídio sem reduzir cada música a uma escala.</p>
       
@@ -378,7 +456,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-dawless-de-mccartney-e-o-meu/">O DAWless de McCartney e o meu</a> </h2>
+      
+      
       
       <p class="music-index-summary">O gravador de quatro pistas usado por Paul McCartney em casa me fez olhar de outro jeito para meu Zoom H5 e pensar numa música gravada sem computador.</p>
       
@@ -392,7 +473,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/linhas-botoes-ovelhas-e-a-vida-comum/">Linhas, botões, ovelhas e a vida comum</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma lembrança da minha cunhada, Paul McCartney aprendendo a tosquiar ovelhas e uma frase de Jeff Buckley sobre a vida cotidiana e a arte.</p>
       
@@ -406,7 +490,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/a-vassoura-de-jimi-hendrix-e-woodstock-as-nove-da-manha/">A vassoura de Jimi Hendrix e Woodstock às nove da manhã</a> </h2>
+      
+      
       
       <p class="music-index-summary">A leitura da biografia de Charles R. Cross me deixou com duas cenas de Hendrix: a infância antes da primeira guitarra e um Woodstock bem diferente da multidão que costumo imaginar.</p>
       
@@ -420,7 +507,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/impressions-manhattan-e-uma-historia-contada-em-tempos-diferentes/">Impressions e Manhattan: uma história contada em tempos diferentes</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma indicação de aula, a guitarra de Wes Montgomery e um disco de John Coltrane encontrado no sebo fizeram gravações de 1961, 1962, 1965 e 1996 se encontrarem na mesma escuta.</p>
       
@@ -434,7 +524,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/quando-o-cd-barato-comeca-a-virar-objeto-de-colecao/">Quando o CD barato começa a virar objeto de coleção</a> </h2>
+      
+      
       
       <p class="music-index-summary">Um vídeo do Skylabs Audio me fez pensar no momento em que uma mídia antiga deixa de ser apenas uma forma simples de ouvir música e passa a ser objeto de desejo.</p>
       
@@ -448,7 +541,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/de-toquio-a-jorge-ben-e-de-jorge-ben-a-rod-stewart/">De Tóquio a Jorge Ben, e de Jorge Ben a Rod Stewart</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma versão de “Taj Mahal” pelo 45trio me levou de volta a Jorge Ben; uma conversa durante a aula de inglês acrescentou Rod Stewart ao caminho.</p>
       
@@ -462,7 +558,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-pianista-morto-apareceu-a-mim-no-japao/">O pianista morto apareceu a mim no Japão</a> </h2>
+      
+      
       
       <p class="music-index-summary">Depois de conhecer Tenório Jr. pelo documentário Atiraram no Pianista, encontrei sua música novamente numa homenagem do trio japonês 45trio.</p>
       
@@ -476,7 +575,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-que-um-exercicio-de-triades-me-fez-entender-sobre-enclosure/">O que um exercício de tríades me fez entender sobre enclosure</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma folha enviada pelo meu professor me levou das aproximações cromáticas à pergunta que passou a orientar meu estudo: em qual nota quero chegar?</p>
       
@@ -490,7 +592,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/de-chihiro-yamanaka-a-carla-bley-descobrindo-sextet-e-o-jazz-que-me-da-conforto/">De Chihiro Yamanaka a Carla Bley: descobrindo Sextet e o jazz que me dá conforto</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma gravação de “Lawns” abriu o caminho até Sextet, de Carla Bley, e até os nomes que o streaming deixou fora da tela.</p>
       
@@ -504,7 +609,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/billy-joel-voltou-comigo-pela-padre-anchieta/">Billy Joel voltou comigo pela Padre Anchieta</a> </h2>
+      
+      
       
       <p class="music-index-summary">No terceiro dia de remédios para labirintite, caminhei devagar até o sebo do bairro e voltei com CDs, DVDs, doces e a sensação de habitar novamente minhas ruas.</p>
       
@@ -518,7 +626,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/do-video-da-fender-a-20-musicas-cinco-baixistas-para-entender-o-precision-bass/">Do vídeo da Fender a 20 músicas: cinco baixistas para entender o Precision Bass</a> </h2>
+      
+      
       
       <p class="music-index-summary">Um vídeo sobre os 75 anos do P-Bass me levou a James Jamerson, Lee Sklar, Freddie Washington, Bob Glaub e Geezer Butler — e a uma playlist para estudar o instrumento.</p>
       
@@ -532,7 +643,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/quando-a-musica-vinha-numa-sacola-de-plastico/">Quando a música vinha numa sacola de plástico</a> </h2>
+      
+      
       
       <p class="music-index-summary">Em 1994, quatro CDs de uma locadora, um tape deck e uma fita cassete eram meu sistema de descoberta musical.</p>
       
@@ -546,7 +660,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/de-nelson-faria-a-edu-lobo-uma-descoberta-na-aula-de-ingles/">De Nelson Faria a Edu Lobo: uma descoberta na aula de inglês</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma ficha de Talking Standards, Vol. 2 levou a uma conversa com meu professor de inglês e me apresentou o disco de Edu Lobo com Tom Jobim.</p>
       
@@ -560,7 +677,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/quatro-filmes-sobre-musica-durante-a-recuperacao-dos-sisos/">Quatro filmes sobre música durante a recuperação dos sisos</a> </h2>
+      
+      
       
       <p class="music-index-summary">O registro dos quatro filmes sobre música que assisti enquanto me recuperava da extração dos sisos.</p>
       
@@ -574,7 +694,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/usando-o-codex-para-cuidar-das-minhas-tablaturas/">Usando o Codex para cuidar das minhas tablaturas</a> </h2>
+      
+      
       
       <p class="music-index-summary">O que estou aprendendo ao usar o Codex para organizar e revisar minhas partituras sem delegar a ele as decisões musicais.</p>
       
@@ -588,7 +711,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/nem-cubo-nem-frfr-tocando-com-o-home-theater/">Nem cubo nem FRFR: tocando com o home theater</a> </h2>
+      
+      
       
       <p class="music-index-summary">Por que estou testando a Ampero One no home theater da sala antes de comprar uma caixa FRFR — e o que ainda preciso avaliar.</p>
       
@@ -602,7 +728,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/como-estou-organizando-presets-sem-transformar-a-pedaleira-num-deposito-de-sons/">Como estou organizando presets sem transformar a pedaleira num depósito de sons</a> </h2>
+      
+      
       
       <p class="music-index-summary">O que estou aprendendo ao organizar os bancos da Ampero One e construir um aplicativo para enxergar o que existe em cada preset.</p>
       
@@ -616,7 +745,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/perfect-harmony/">Perfect Harmony e as camadas da música gospel</a> </h2>
+      
+      
       
       <p class="music-index-summary">Uma memória de Perfect Harmony e das camadas de tradição, resistência e comunidade presentes na música gospel.</p>
       
@@ -630,7 +762,10 @@ blues, jazz e algumas descobertas pelo caminho.
   </li>
 <li>
     <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/musica-repertorio-e-o-tal-do-ego-off/">Música, repertório e o tal do “Ego Off”</a> </h2>
+      
+      
       
       <p class="music-index-summary">Um workshop sobre repertório, improvisação, identidade musical e a maturidade de tocar exatamente aquilo que a música pede.</p>
       

@@ -2,6 +2,7 @@
 
 Published: 2026-12-22
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/o-que-estou-ouvindo-2026-semana-52/

@@ -2,6 +2,7 @@
 
 Published: 2026-12-12
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: gear_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/gear/raspberry-pi-3b-usb-midi-hub-synthesizers/

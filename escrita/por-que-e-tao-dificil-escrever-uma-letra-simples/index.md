@@ -2,6 +2,7 @@
 
 Published: 2026-12-09
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: escrita
 Content type: essay
 Canonical: https://www.gpupo.com/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/

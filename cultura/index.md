@@ -28,6 +28,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-que-estou-ouvindo-2026-semana-52/">O que estou ouvindo na semana 52 de 2026: seis discos entre o groove e a experimentação</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-21" data-editorial="musica">
@@ -36,6 +37,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/empoeirado-ed-motta/">Empoeirado: as playlists do Ed Motta antes das playlists</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-19" data-editorial="equipamento">
@@ -44,6 +46,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/">Quando o usuário final escreve o firmware do sintetizador</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-17" data-editorial="musica">
@@ -52,6 +55,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/funcao-no-ouvido-app-teclado/">Função no ouvido: do áudio no WhatsApp à prática de harmonia no teclado</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-15" data-editorial="musica">
@@ -60,6 +64,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/aprendendo-a-tocar-bateria-com-os-dedos/">Aprendendo a tocar bateria com os dedos</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-12" data-editorial="equipamento">
@@ -68,6 +73,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/raspberry-pi-3b-hub-usb-midi-sintetizadores/">Transformei um Raspberry Pi 3B+ em um hub USB MIDI para meus sintetizadores</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-12" data-editorial="musica">
@@ -76,6 +82,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/se-a-ia-compos-com-voce-o-que-exatamente-e-seu/">Se a IA compôs com você, o que exatamente é seu?</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-12" data-editorial="musica">
@@ -84,6 +91,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/highly-classified-lou-marini-misha-segal-groove-estudio/">Highly Classified: groove, metais e curiosidade pelo estúdio</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-11" data-editorial="equipamento">
@@ -92,6 +100,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/dois-fm1-dezoito-instrumentos-fm1-dock/">Dois pequenos sintetizadores, dezoito instrumentos: meu laboratório com o fm1-dock</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="equipamento">
@@ -100,6 +109,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/inventario-firmwares-smk37-seis-familias/">156 firmwares para o SMK-37 e um roteiro de escuta</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="musica">
@@ -108,6 +118,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-que-ouvi-em-2026/">O que ouvi em 2026</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-10" data-editorial="musica">
@@ -116,6 +127,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/como-descobrir-musica-fora-dos-algoritmos-de-popularidade/">Como descobrir música fora dos algoritmos de popularidade</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="equipamento">
@@ -124,6 +136,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/familias-de-instrumentos-eletronicos/">Seis famílias de instrumentos eletrônicos: do Hammond B3 ao Yamaha DX7</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
@@ -132,6 +145,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-segredo-para-tocar-rapido-e-tocar-devagar/">O segredo para tocar rápido é tocar devagar</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
@@ -140,6 +154,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/">Aprender a música pelo ouvido e explicá-la pela teoria</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="musica">
@@ -148,6 +163,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/a-mesma-nota-nao-e-sempre-a-mesma-nota/">A mesma nota não é sempre a mesma nota</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="escrita">
@@ -156,6 +172,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/">Por que é tão difícil escrever uma letra simples?</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-09" data-editorial="escrita">
@@ -164,6 +181,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/">Inteligência artificial, arte e o valor da caminhada</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-07" data-editorial="musica">
@@ -172,6 +190,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/um-ano-descobrindo-musica-atraves-do-cinema-2026/">Um ano descobrindo música através do cinema</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-07" data-editorial="musica">
@@ -180,6 +199,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/playlist-tecnologia-e-criatividade-musical/">Playlist — Tecnologia e criatividade musical</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-06" data-editorial="musica">
@@ -188,6 +208,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/a-tecnologia-transforma-quem-cria/">A tecnologia transforma quem cria</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-05" data-editorial="musica">
@@ -196,6 +217,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/a-interface-tambem-faz-parte-do-instrumento/">A interface também faz parte do instrumento</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-04" data-editorial="musica">
@@ -204,6 +226,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/antes-de-compor-aprender-a-ouvir/">Antes de compor, aprender a ouvir</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-03" data-editorial="musica">
@@ -212,6 +235,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/quando-o-musico-aprende-com-a-maquina/">Quando o músico aprende com a máquina</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-02" data-editorial="musica">
@@ -220,6 +244,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-estudio-tambem-compoe/">O estúdio também compõe</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-01" data-editorial="musica">
@@ -228,6 +253,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/grateful-dead-improvisacao-tecnologia-liberdade-criativa/">Grateful Dead: improvisação, tecnologia e liberdade criativa</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-12-01" data-editorial="musica">
@@ -236,6 +262,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/distorcao-quando-o-defeito-se-torna-linguagem-musical/">Distorção: quando o defeito se torna linguagem musical</a></h3>
+              
             </div>
           </article>
         </li></ol>
@@ -247,6 +274,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/quando-a-tecnologia-tambem-faz-musica/">Quando a tecnologia também faz música</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-11-20" data-editorial="musica">
@@ -255,6 +283,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/agente-ia-cifras-kindle/">Usando meu agente de IA para enviar cifras pro meu Kindle</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-11-19" data-editorial="musica">
@@ -263,6 +292,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/harpa-crista-repertorio-estudo-cifras/">Harpa Cristã: hinos conhecidos e uma nova atenção às cifras</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-11-14" data-editorial="equipamento">
@@ -271,6 +301,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/">Preparando um hub MIDI com Raspberry Pi para ligar o BeatStep ao FM-1</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-11-11" data-editorial="equipamento">
@@ -279,6 +310,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/transformando-meu-fm1-num-synth-inspirado-no-minimoog/">Transformando meu FM-1 num synth inspirado no Minimoog</a></h3>
+              
             </div>
           </article>
         </li></ol>
@@ -290,6 +322,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/tocando-em-linha-amp-cab-ir-ou-modelagem-pura/">Tocando em linha com a Ampero One: quando usar AMP e CAB/IR?</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-21" data-editorial="musica">
@@ -298,6 +331,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/de-mateus-asato-a-tori-kelly-hiding-place/">De Mateus Asato a Tori Kelly: outra entrada para o gospel</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-14" data-editorial="musica">
@@ -306,6 +340,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/">O menor que não é tão triste: o modo dórico e a música gospel</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-14" data-editorial="musica">
@@ -314,6 +349,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/a-setima-menor-tambem-vai-a-igreja-o-modo-mixolidio-e-a-musica-gospel/">A sétima menor também vai à igreja: o modo mixolídio e a música gospel</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-11" data-editorial="musica">
@@ -322,6 +358,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-dawless-de-mccartney-e-o-meu/">O DAWless de McCartney e o meu</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-11" data-editorial="musica">
@@ -330,6 +367,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/linhas-botoes-ovelhas-e-a-vida-comum/">Linhas, botões, ovelhas e a vida comum</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-07" data-editorial="musica">
@@ -338,6 +376,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/a-vassoura-de-jimi-hendrix-e-woodstock-as-nove-da-manha/">A vassoura de Jimi Hendrix e Woodstock às nove da manhã</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-04" data-editorial="equipamento">
@@ -346,6 +385,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/o-instrumento-nao-termina-na-regulagem/">O instrumento não termina na regulagem</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-03" data-editorial="equipamento">
@@ -354,6 +394,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/minha-primeira-guitarra-um-cubo-pesado-e-dois-pedais-usados/">Minha primeira guitarra, um cubo pesado e dois pedais usados</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-03" data-editorial="equipamento">
@@ -362,6 +403,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/equipamento-musical/" aria-label="Ver índice de Equipamento musical">[Equipamento musical]</a>
               <h3 class="no_anchor"><a href="/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/">Abri uma editoria para falar de equipamento musical</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-03" data-editorial="musica">
@@ -370,6 +412,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/impressions-manhattan-e-uma-historia-contada-em-tempos-diferentes/">Impressions e Manhattan: uma história contada em tempos diferentes</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-10-02" data-editorial="musica">
@@ -378,6 +421,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/quando-o-cd-barato-comeca-a-virar-objeto-de-colecao/">Quando o CD barato começa a virar objeto de coleção</a></h3>
+              
             </div>
           </article>
         </li></ol>
@@ -389,6 +433,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/jeff-mais-leve-que-o-ar/">Jeff mais leve que o ar</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-29" data-editorial="musica">
@@ -397,6 +442,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/de-toquio-a-jorge-ben-e-de-jorge-ben-a-rod-stewart/">De Tóquio a Jorge Ben, e de Jorge Ben a Rod Stewart</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-29" data-editorial="escrita">
@@ -405,6 +451,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/ficcao/jeff-mais-leve-que-o-ar/briefing-de-ilustracao/">O briefing de ilustração de Jeff mais leve que o ar</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-29" data-editorial="escrita">
@@ -413,6 +460,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/">Como você publicaria um livro sem entregar a experiência para outra pessoa?</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-28" data-editorial="escrita">
@@ -421,6 +469,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/o-sertao-de-rosa-a-nova-york-de-billy-joel-e-os-lugares-que-carregamos/">O sertão de Rosa, a Nova York de Billy Joel e os lugares que carregamos</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-27" data-editorial="musica">
@@ -429,6 +478,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-pianista-morto-apareceu-a-mim-no-japao/">O pianista morto apareceu a mim no Japão</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-26" data-editorial="ficcao">
@@ -437,6 +487,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/o-homem-que-nao-terceirizava/">O homem que não terceirizava</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-26" data-editorial="ficcao">
@@ -445,6 +496,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/musculatura-emprestada/">Musculatura emprestada</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="ficcao">
@@ -453,6 +505,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/o-mundo-gira-devagar/">O mundo gira devagar</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="ficcao">
@@ -461,6 +514,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/nao-esquece-dessa-musica/">Não esquece dessa música</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="ficcao">
@@ -469,6 +523,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/mas-deixa-ai/">Mas deixa aí</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="musica">
@@ -477,6 +532,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/o-que-um-exercicio-de-triades-me-fez-entender-sobre-enclosure/">O que um exercício de tríades me fez entender sobre enclosure</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="musica">
@@ -485,6 +541,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/de-chihiro-yamanaka-a-carla-bley-descobrindo-sextet-e-o-jazz-que-me-da-conforto/">De Chihiro Yamanaka a Carla Bley: descobrindo Sextet e o jazz que me dá conforto</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="musica">
@@ -493,6 +550,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/billy-joel-voltou-comigo-pela-padre-anchieta/">Billy Joel voltou comigo pela Padre Anchieta</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-25" data-editorial="escrita">
@@ -501,6 +559,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/tres-estrelas-e-ainda-lendo-blackwater/">Os mistérios sutis e o estranho conforto de Blackwater</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-21" data-editorial="musica">
@@ -509,6 +568,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/do-video-da-fender-a-20-musicas-cinco-baixistas-para-entender-o-precision-bass/">Do vídeo da Fender a 20 músicas: cinco baixistas para entender o Precision Bass</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-20" data-editorial="musica">
@@ -517,6 +577,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/quando-a-musica-vinha-numa-sacola-de-plastico/">Quando a música vinha numa sacola de plástico</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-19" data-editorial="escrita">
@@ -525,6 +586,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
               <h3 class="no_anchor"><a href="/escrita/o-que-murakami-mudou-na-minha-escrita/">O que Murakami mudou na minha escrita: ritmo, imitação e memória</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-15" data-editorial="musica">
@@ -533,6 +595,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/de-nelson-faria-a-edu-lobo-uma-descoberta-na-aula-de-ingles/">De Nelson Faria a Edu Lobo: uma descoberta na aula de inglês</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-11" data-editorial="musica">
@@ -541,6 +604,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/quatro-filmes-sobre-musica-durante-a-recuperacao-dos-sisos/">Quatro filmes sobre música durante a recuperação dos sisos</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-08" data-editorial="musica">
@@ -549,6 +613,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/usando-o-codex-para-cuidar-das-minhas-tablaturas/">Usando o Codex para cuidar das minhas tablaturas</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-07" data-editorial="musica">
@@ -557,6 +622,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/nem-cubo-nem-frfr-tocando-com-o-home-theater/">Nem cubo nem FRFR: tocando com o home theater</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-06" data-editorial="musica">
@@ -565,6 +631,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/como-estou-organizando-presets-sem-transformar-a-pedaleira-num-deposito-de-sons/">Como estou organizando presets sem transformar a pedaleira num depósito de sons</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-03" data-editorial="musica">
@@ -573,6 +640,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/perfect-harmony/">Perfect Harmony e as camadas da música gospel</a></h3>
+              
             </div>
           </article>
         </li><li class="culture-archive-entry" data-date="2026-09-02" data-editorial="ficcao">
@@ -581,6 +649,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/protocolo-de-silencio/">Protocolo de Silêncio</a></h3>
+              
             </div>
           </article>
         </li></ol>
@@ -592,6 +661,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
               <h3 class="no_anchor"><a href="/musica/musica-repertorio-e-o-tal-do-ego-off/">Música, repertório e o tal do “Ego Off”</a></h3>
+              
             </div>
           </article>
         </li></ol>
@@ -603,6 +673,7 @@ escuto, estudo, uso e escrevo.
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/ficcao/" aria-label="Ver índice de Ficção">[Ficção]</a>
               <h3 class="no_anchor"><a href="/ficcao/o-ventilador-com-defeito/">O ventilador com defeito</a></h3>
+              
             </div>
           </article>
         </li></ol>

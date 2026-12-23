@@ -2,6 +2,7 @@
 
 Published: 2026-09-28
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: escrita
 Content type: essay
 Canonical: https://www.gpupo.com/escrita/o-sertao-de-rosa-a-nova-york-de-billy-joel-e-os-lugares-que-carregamos/

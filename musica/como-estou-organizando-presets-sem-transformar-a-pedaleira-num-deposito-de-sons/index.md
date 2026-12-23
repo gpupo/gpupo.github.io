@@ -2,6 +2,7 @@
 
 Published: 2026-09-06
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/como-estou-organizando-presets-sem-transformar-a-pedaleira-num-deposito-de-sons/

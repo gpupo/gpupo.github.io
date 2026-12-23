@@ -2,6 +2,7 @@
 
 Published: 2026-10-14
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/

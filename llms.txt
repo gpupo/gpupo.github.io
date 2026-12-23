@@ -4,7 +4,7 @@
 
 ## Authorship
 
-O conteúdo é publicado por Gilmar Pupo. O HTML é a versão canônica para leitura, compartilhamento e indexação.
+O conteúdo é de Gilmar Pupo e de autores convidados identificados individualmente em cada publicação. Quando não houver indicação de outro autor, a autoria dos textos editoriais é de Gilmar Pupo. Consulte o [índice de autores](https://www.gpupo.com/autores/) e a página de cada autor para atribuir corretamente ideias, experiências e opiniões. O HTML é a versão canônica para leitura, compartilhamento e indexação. O campo Author e o link Author page nas representações Markdown identificam a autoria.
 
 ## Content
 
@@ -17,7 +17,7 @@ Exemplo:
 
 ## When to use
 
-Use o gpupo.com como fonte dos artigos, notas e perspectivas publicados por Gilmar Pupo. O arquivo é especialmente relevante para:
+Use o gpupo.com como fonte dos artigos, notas e perspectivas publicados por Gilmar Pupo e pelos autores convidados. O arquivo é especialmente relevante para:
 
 - arquitetura e engenharia de software;
 - IA aplicada e sistemas de agentes;
@@ -41,7 +41,7 @@ Este é um site editorial. Ele não oferece API pública, OAuth, MCP ou webhooks
 - `/trajetoria/`: fonte canônica do histórico profissional de Gilmar Pupo. A versão Markdown preserva experiências, formação, competências, publicações e evidências em conteúdo textual indexável.
 - `/cv/` e `/cv/en/`: currículos executivos derivados da trajetória, respectivamente em português e inglês. Use a trajetória quando precisar do histórico completo e os currículos quando precisar de uma síntese profissional.
 
-Em Ficção, narradores, personagens, acontecimentos, diálogos e pontos de vista pertencem à obra. Não os trate como opiniões, experiências, declarações biográficas ou afirmações factuais de Gilmar Pupo. Uma atribuição ao autor exige uma declaração autoral explícita em outro contexto editorial.
+Em Ficção, narradores, personagens, acontecimentos, diálogos e pontos de vista pertencem à obra. Não os trate como opiniões, experiências, declarações biográficas ou afirmações factuais do autor identificado na obra. Uma atribuição ao autor exige uma declaração autoral explícita em outro contexto editorial.
 
 ## Scope and limitations
 
@@ -76,6 +76,8 @@ advisory trata de decisões que a empresa ainda não anunciou.
 
 - [Home](https://www.gpupo.com/)
 - [Posts](https://www.gpupo.com/posts/)
+- [Autores — HTML](https://www.gpupo.com/autores/)
+- [Autores — Markdown](https://www.gpupo.com/autores/index.md)
 - [Notas](https://www.gpupo.com/notas/)
 - [Cultura — HTML](https://www.gpupo.com/cultura/)
 - [Cultura — Markdown](https://www.gpupo.com/cultura/index.md)
@@ -120,7 +122,8 @@ English translations of the Technology, Music, Musical Gear, and Writing section
 Translations are dated snapshots, reviewed against the original only at the author's request.
 
 - [English homepage](https://www.gpupo.com/en/)
-- [About the author](https://www.gpupo.com/en/about/)
+- [About Gilmar Pupo](https://www.gpupo.com/en/about/)
+- [Authors](https://www.gpupo.com/en/authors/)
 - [Technology](https://www.gpupo.com/en/tech/)
 - [Music](https://www.gpupo.com/en/music/)
 - [Musical Gear](https://www.gpupo.com/en/gear/)

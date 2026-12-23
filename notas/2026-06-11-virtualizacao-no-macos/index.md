@@ -2,6 +2,7 @@
 
 Published: 2026-06-11
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Canonical: https://www.gpupo.com/notas/2026-06-11-virtualizacao-no-macos/
 
 ---

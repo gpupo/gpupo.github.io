@@ -2,6 +2,7 @@
 
 Published: 2026-11-24
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/posts/bases-obsidian-organizar-notas-agentes-ia/

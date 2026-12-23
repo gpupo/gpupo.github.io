@@ -2,6 +2,7 @@
 
 Published: 2026-08-29
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/musica-repertorio-e-o-tal-do-ego-off/

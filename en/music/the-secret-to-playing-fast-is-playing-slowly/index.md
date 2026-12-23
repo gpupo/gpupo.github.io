@@ -2,6 +2,7 @@
 
 Published: 2026-12-09
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/the-secret-to-playing-fast-is-playing-slowly/

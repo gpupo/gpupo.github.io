@@ -2,6 +2,7 @@
 
 Published: 2023-04-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/conscientious-use-of-technology-at-work-starts-with-the-design-of-the-work/

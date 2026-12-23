@@ -2,6 +2,7 @@
 
 Published: 2025-08-04
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/posts/simplicidade-robustez-e-custo/

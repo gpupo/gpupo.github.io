@@ -2,6 +2,7 @@
 
 Published: 2023-03-18
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/artigos/o-perigo-das-informacoes-expostas-em-notas-fiscais-e-cupons-fiscais/

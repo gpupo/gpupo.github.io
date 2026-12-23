@@ -2,6 +2,7 @@
 
 Published: 2026-11-14
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: equipamento
 Content type: essay
 Canonical: https://www.gpupo.com/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/

@@ -2,6 +2,7 @@
 
 Published: 2026-12-08
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/when-the-scam-starts-with-an-invitation-to-the-board/

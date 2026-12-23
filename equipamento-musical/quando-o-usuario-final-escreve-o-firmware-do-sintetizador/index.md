@@ -2,6 +2,7 @@
 
 Published: 2026-12-19
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: equipamento
 Content type: essay
 Canonical: https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/

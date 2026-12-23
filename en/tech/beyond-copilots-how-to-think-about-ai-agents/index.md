@@ -2,6 +2,7 @@
 
 Published: 2025-07-16
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/beyond-copilots-how-to-think-about-ai-agents/

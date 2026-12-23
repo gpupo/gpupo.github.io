@@ -2,6 +2,7 @@
 
 Published: 2026-12-09
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/

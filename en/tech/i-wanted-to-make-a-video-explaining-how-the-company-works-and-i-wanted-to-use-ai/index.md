@@ -2,6 +2,7 @@
 
 Published: 2026-10-09
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/i-wanted-to-make-a-video-explaining-how-the-company-works-and-i-wanted-to-use-ai/

@@ -2,6 +2,7 @@
 
 Published: 2024-05-07
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tecnologia
 Content type: article
 Canonical: https://www.gpupo.com/posts/fronteiras-entre-digital-e-fisico/

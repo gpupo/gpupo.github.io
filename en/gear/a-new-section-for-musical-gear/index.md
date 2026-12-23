@@ -2,6 +2,7 @@
 
 Published: 2026-10-03
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: gear_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/gear/a-new-section-for-musical-gear/

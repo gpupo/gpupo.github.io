@@ -2,6 +2,7 @@
 
 Published: 2026-10-04
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: gear_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/gear/an-instrument-is-more-than-its-setup/

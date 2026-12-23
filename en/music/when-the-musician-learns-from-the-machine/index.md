@@ -2,6 +2,7 @@
 
 Published: 2026-12-03
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: music_en
 Content type: essay
 Canonical: https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/

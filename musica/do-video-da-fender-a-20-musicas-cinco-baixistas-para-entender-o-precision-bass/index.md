@@ -2,6 +2,7 @@
 
 Published: 2026-09-21
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: musica
 Content type: essay
 Canonical: https://www.gpupo.com/musica/do-video-da-fender-a-20-musicas-cinco-baixistas-para-entender-o-precision-bass/

@@ -2,6 +2,7 @@
 
 Published: 2026-09-11
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/how-i-manage-my-personal-notes-in-2026-q3-the-basics-of-taking-notes-and-keeping-records/

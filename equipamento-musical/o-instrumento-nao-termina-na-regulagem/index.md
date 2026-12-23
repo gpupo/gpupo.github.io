@@ -2,6 +2,7 @@
 
 Published: 2026-10-04
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: equipamento
 Content type: essay
 Canonical: https://www.gpupo.com/equipamento-musical/o-instrumento-nao-termina-na-regulagem/

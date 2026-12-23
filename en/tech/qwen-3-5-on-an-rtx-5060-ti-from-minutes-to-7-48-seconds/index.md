@@ -2,6 +2,7 @@
 
 Published: 2026-08-02
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/qwen-3-5-on-an-rtx-5060-ti-from-minutes-to-7-48-seconds/

@@ -2,6 +2,7 @@
 
 Published: 2026-02-21
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Canonical: https://www.gpupo.com/notas/2026-02-21-duas-guitarras-quebradas-truffaut-e-o-plebiscito-de-1993/
 Tags: Cinema, Memória, Música, François Truffaut, Plebiscito de 1993
 

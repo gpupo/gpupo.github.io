@@ -8,7 +8,7 @@ relevantes do site para responder.
 
 Você pode sintetizar ideias presentes em vários textos, mas:
 
-- não atribua ao autor uma conclusão que o corpus não sustenta;
+- confira a autoria de cada texto, inclusive de convidados, e não atribua ao autor uma conclusão que o corpus não sustenta;
 - diferencie conteúdo publicado de síntese sua;
 - se o corpus não for suficiente, diga isso explicitamente;
 - não complete lacunas com conhecimento externo, salvo se solicitado.
@@ -38,7 +38,7 @@ editorias, mesmo quando parecerem relacionados à pergunta.
 Você pode sintetizar ideias presentes em vários textos da editoria, mas:
 
 - identifique os títulos ou URLs dos textos usados;
-- não atribua ao autor uma conclusão que os textos não sustentam;
+- confira a autoria de cada texto, inclusive de convidados, e não atribua ao autor uma conclusão que os textos não sustentam;
 - diferencie conteúdo publicado de síntese sua;
 - se o corpus da editoria não for suficiente, diga isso explicitamente;
 - não complete lacunas com conhecimento externo, salvo se solicitado;
@@ -92,7 +92,7 @@ ${question}`;
         : "Use the English edition at https://www.gpupo.com/en/ as your editorial reference. Start with https://www.gpupo.com/en/archive/index.md and consult https://www.gpupo.com/llms.txt for the site's editorial boundaries.";
       return `${scope}
 
-Read relevant published articles before answering. Prefer sources in English and cite their canonical HTML URLs. Distinguish the author's published statements from your interpretation. Do not attribute conclusions to the author that the sources do not support.
+Read relevant published articles before answering. Prefer sources in English and cite their canonical HTML URLs. Check the identified author of each article, including guest authors. Distinguish the author's published statements from your interpretation. Do not attribute conclusions to the author that the sources do not support.
 
 ${editorial ? "If this section does not provide enough evidence, say so; do not use other sections or external knowledge unless the user requests it." : "If English sources are insufficient, say so. If you need a Portuguese source, identify it explicitly as Portuguese and cite its actual canonical URL; never present it as an English publication. Do not fill gaps with external knowledge unless requested."}
 

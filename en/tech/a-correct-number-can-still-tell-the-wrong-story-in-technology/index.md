@@ -2,6 +2,7 @@
 
 Published: 2026-08-13
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/a-correct-number-can-still-tell-the-wrong-story-in-technology/

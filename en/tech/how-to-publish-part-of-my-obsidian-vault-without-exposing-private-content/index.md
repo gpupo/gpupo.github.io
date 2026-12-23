@@ -2,6 +2,7 @@
 
 Published: 2026-03-10
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: tech_en
 Content type: article
 Canonical: https://www.gpupo.com/en/tech/how-to-publish-part-of-my-obsidian-vault-without-exposing-private-content/

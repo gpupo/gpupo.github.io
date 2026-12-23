@@ -2,6 +2,7 @@
 
 Published: 2026-09-29
 Author: Gilmar Pupo
+Author page: https://www.gpupo.com/autores/gilmar-pupo/
 Editorial: escrita
 Content type: essay
 Canonical: https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/briefing-de-ilustracao/
