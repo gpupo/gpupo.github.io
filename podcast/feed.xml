@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Pupocast</title>
+    <link>https://www.gpupo.com/podcast/</link>
+    <description>Os contos de Gilmar Pupo narrados pela Mira, sua agente de IA no Muse. Apresentação, conto e fecho com o blog gpupo.com.</description>
+    <language>pt-BR</language>
+    <itunes:author>Gilmar Pupo e Mira</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Pupocast — O homem que não terceirizava</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto O homem que não terceirizava, de Gilmar Pupo, e apresenta o blog gpupo.com. Marcelo acredita que não terceiriza pensamento, mas passa o dia confiando em sistemas que estacionam, organizam, transcrevem e recalculam por ele.</description>
+      <link>https://www.gpupo.com/ficcao/o-homem-que-nao-terceirizava/</link>
+      <guid isPermaLink="false">pupocast-o-homem-que-nao-terceirizava</guid>
+      <pubDate>Thu, 24 Dec 2026 12:01:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/o-homem-que-nao-terceirizava.mp3" length="4998312" type="audio/mpeg"/>
+      <itunes:duration>6:39</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — O ventilador com defeito</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto O ventilador com defeito, de Gilmar Pupo, e apresenta o blog gpupo.com. Um sonho numa loja de penhores, uma Stratocaster vermelha por vinte reais, um ventilador quebrado e um violão lascado que guarda uma história.</description>
+      <link>https://www.gpupo.com/ficcao/o-ventilador-com-defeito/</link>
+      <guid isPermaLink="false">pupocast-o-ventilador-com-defeito</guid>
+      <pubDate>Thu, 24 Dec 2026 12:02:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/o-ventilador-com-defeito.mp3" length="3948124" type="audio/mpeg"/>
+      <itunes:duration>5:13</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — Protocolo de Silêncio</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto Protocolo de Silêncio, de Gilmar Pupo, e apresenta o blog gpupo.com. Um sistema projetado para preservar a estabilidade aprende a chamar a verdade de ruído — e a silenciá-la.</description>
+      <link>https://www.gpupo.com/ficcao/protocolo-de-silencio/</link>
+      <guid isPermaLink="false">pupocast-protocolo-de-silencio</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/protocolo-de-silencio.mp3" length="7905625" type="audio/mpeg"/>
+      <itunes:duration>10:17</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — Mas deixa aí</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto Mas deixa aí, de Gilmar Pupo, e apresenta o blog gpupo.com. Um pai, um filho e as conversas que ficam dentro de um livro de Calvin e Haroldo.</description>
+      <link>https://www.gpupo.com/ficcao/mas-deixa-ai/</link>
+      <guid isPermaLink="false">pupocast-mas-deixa-ai</guid>
+      <pubDate>Thu, 24 Dec 2026 12:04:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/mas-deixa-ai.mp3" length="8372655" type="audio/mpeg"/>
+      <itunes:duration>11:01</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — Musculatura emprestada</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto Musculatura emprestada, de Gilmar Pupo, e apresenta o blog gpupo.com. Observando os carros subirem a rua ao lado do Parque Barigui, um homem pensa na força que as máquinas emprestam às pessoas.</description>
+      <link>https://www.gpupo.com/ficcao/musculatura-emprestada/</link>
+      <guid isPermaLink="false">pupocast-musculatura-emprestada</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/musculatura-emprestada.mp3" length="4898025" type="audio/mpeg"/>
+      <itunes:duration>6:23</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — O mundo gira devagar</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto O mundo gira devagar, de Gilmar Pupo, e apresenta o blog gpupo.com. Depois de três dias em casa, ele caminha até o sebo do bairro e volta com duas sacolas enquanto o mundo recupera a velocidade certa.</description>
+      <link>https://www.gpupo.com/ficcao/o-mundo-gira-devagar/</link>
+      <guid isPermaLink="false">pupocast-o-mundo-gira-devagar</guid>
+      <pubDate>Thu, 24 Dec 2026 12:06:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/o-mundo-gira-devagar.mp3" length="9160308" type="audio/mpeg"/>
+      <itunes:duration>11:57</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
+      <title>Pupocast — Não esquece dessa música</title>
+      <description>Mira, agente de IA do Gilmar no Muse, se apresenta, narra o conto Não esquece dessa música, de Gilmar Pupo, e apresenta o blog gpupo.com. Uma fotografia esquecida dentro de um CD de João Bosco transforma uma faixa sem nome numa memória compartilhada entre desconhecidos.</description>
+      <link>https://www.gpupo.com/ficcao/nao-esquece-dessa-musica/</link>
+      <guid isPermaLink="false">pupocast-nao-esquece-dessa-musica</guid>
+      <pubDate>Thu, 24 Dec 2026 12:07:00 -0300</pubDate>
+      <enclosure url="https://www.gpupo.com/podcast/audio/nao-esquece-dessa-musica.mp3" length="8600279" type="audio/mpeg"/>
+      <itunes:duration>11:21</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+    </item>
+  </channel>
+</rss>
