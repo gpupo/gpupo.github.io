@@ -46,7 +46,7 @@ Também não acho que a resposta seja rodar um scanner, receber uma tela verde e
 
 Para projetos pequenos, eu começaria buscando algumas propriedades básicas.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Edifício em corte com fundações, infraestrutura e verificações de segurança, desempenho, dados, compatibilidade e qualidade." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Confiabilidade surge da combinação de arquitetura, segurança, testes, operação e observação; nenhum selo isolado cobre o sistema inteiro.</figcaption>
 </figure>

@@ -25,7 +25,7 @@ That processor belongs to another generation of hardware, another performance ex
 
 When I look at my timeline about artificial intelligence, sometimes I get exactly the same feeling.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/ia-mercado-de-usados.png" alt="Old computer with fourth generation Core i7 label, Intel processor and notebook with AI architecture next to a timeline from 2018 to 2026" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>A technique can remain valid even when the solution layer in which it lives changes.</figcaption>
 </figure>

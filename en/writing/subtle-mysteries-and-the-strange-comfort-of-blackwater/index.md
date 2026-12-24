@@ -13,7 +13,7 @@ Source updated: 2026-10-21
 
 ---
 
-On September 25, I finished *The Rain*, the sixth volume of *Blackwater*, and could finally rate the entire series: four stars.
+On September 25, I finished *The Rain*, the sixth volume of <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Blackwater+Michael+McDowell" data-book-link data-title="Blackwater" data-author="Michael McDowell" data-query="Blackwater Michael McDowell">Blackwater</a></em>, and could finally rate the entire series: four stars.
 
 What stayed with me was not a major twist at the end. It was the way the supernatural entered the Caskey family's routine without announcing every mystery, and the unexpected comfort of following a story where almost everything finds a way to work out.
 

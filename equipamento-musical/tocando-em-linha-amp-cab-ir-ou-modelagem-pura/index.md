@@ -27,7 +27,7 @@ Compressor, EQ, chorus e redução de ruído podem entrar nas duas cadeias.
 
 AMP simula o amplificador ou pré. CAB simula a caixa e seus alto-falantes, geralmente com a coloração de uma microfonação. Um IR de caixa é outra forma de representar essa resposta: ele pode trazer a coloração da caixa e da microfonação, mas, sozinho, não reproduz a saturação do amplificador.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/equipamento-musical/tocando-em-linha/ampero-editor.webp" alt="Ampero Editor com a cadeia de efeitos no alto e os controles de um compressor abaixo" width="591" height="338" loading="lazy">
   <figcaption>Ampero Editor 1.2.9: os blocos AMP, IR e CAB aparecem separados na cadeia de efeitos.</figcaption>
 </figure>

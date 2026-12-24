@@ -23,7 +23,7 @@ In the analyzed configuration, a single hierarchical `Crew` brought together 12 
 
 I do not treat this case as a benchmark. It is the observation of a specific configuration and a proposal that was still under discussion. What he changed was my way of naming responsibilities.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/agent-crew-flow-orchestration.png" alt="Sketch-style diagram showing agents and tools distributed around a flow with execution and validation steps" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>A visual reading of the composition: agents interpret and decide, the flow coordinates steps and the software executes and verifies concrete operations.</figcaption>
 </figure>

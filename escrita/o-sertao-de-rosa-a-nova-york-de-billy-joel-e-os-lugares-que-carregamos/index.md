@@ -10,7 +10,7 @@ Tags: Guimarães Rosa, Billy Joel, Ariano Suassuna, Literatura, Música, Leitura
 
 ---
 
-O sertão metafórico de Guimarães Rosa e o *New York State of Mind*, de Billy
+O sertão metafórico de Guimarães Rosa e o <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em>, de Billy
 Joel, são da mesma natureza.
 
 Nos dois casos, **o lugar não é necessariamente o lugar**.

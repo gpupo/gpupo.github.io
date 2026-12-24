@@ -50,7 +50,7 @@ Porque o problema não é simplesmente **testar mais**.
 
 O problema é não saber exatamente **o que deveria ter sido projetado corretamente desde o começo**.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-engenharia-inspecao.jpg" alt="Maquete de um edifício de concreto sendo examinada com lupa, paquímetro e nível." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Uma interface que parece pronta não mostra se as decisões estruturais foram tomadas nem quais margens ainda existem.</figcaption>
 </figure>

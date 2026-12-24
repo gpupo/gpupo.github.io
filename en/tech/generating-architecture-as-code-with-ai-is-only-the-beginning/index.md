@@ -27,7 +27,7 @@ Instead of just looking at **what the company is doing with AI**, we can look at
 
 Architecture as Code is a good example.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/architecture-as-code-ia-governanca.png" alt="Architecture as Code flow in which AI interprets code and configurations, an architect reviews the model, and the pipeline applies policies before deployment" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>AI to interpret, software to verify and people to decide.</figcaption>
 </figure>

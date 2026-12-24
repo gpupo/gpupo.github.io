@@ -37,7 +37,7 @@ O resultado me lembra sonoridades do blues, do rock, do soul e de algumas verten
 
 A história da música gospel afro-americana está profundamente ligada à história do blues.
 
-Na introdução de *The Cambridge Companion to Blues and Gospel Music*, [Allan Moore descreve essa ligação](https://www.cambridge.org/core/books/abs/cambridge-companion-to-blues-and-gospel-music/surveying-the-field-our-knowledge-of-blues-and-gospel-music/2CC4E0A63C1BDC624B54C1E73F5EB137): os dois gêneros emergiram de tradições orais da cultura afro-americana, respondendo a experiências nos campos secular e religioso. O autor usa o canto e a guitarra do Rev. Gary Davis para mostrar como as fronteiras entre essas categorias podem ser difíceis de traçar.
+Na introdução de <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=The+Cambridge+Companion+to+Blues+and+Gospel+Music" data-book-link data-title="The Cambridge Companion to Blues and Gospel Music" data-author="" data-query="The Cambridge Companion to Blues and Gospel Music">The Cambridge Companion to Blues and Gospel Music</a></em>, [Allan Moore descreve essa ligação](https://www.cambridge.org/core/books/abs/cambridge-companion-to-blues-and-gospel-music/surveying-the-field-our-knowledge-of-blues-and-gospel-music/2CC4E0A63C1BDC624B54C1E73F5EB137): os dois gêneros emergiram de tradições orais da cultura afro-americana, respondendo a experiências nos campos secular e religioso. O autor usa o canto e a guitarra do Rev. Gary Davis para mostrar como as fronteiras entre essas categorias podem ser difíceis de traçar.
 
 Não se trata simplesmente de dizer que o gospel copiou o blues ou vice-versa, mas de reconhecer tradições que cresceram em diálogo. Essa atenção às camadas da escuta também aparece em [*Perfect Harmony e as camadas da música gospel*](/musica/perfect-harmony/).
 
@@ -142,7 +142,7 @@ O contraste agora é entre Fá natural e Fá sustenido, a sétima de Sol maior. 
 
 ### 1. Paperback Writer — The Beatles
 
-<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Paperback%20Writer" data-streaming-track data-artist="The Beatles" data-title="Paperback Writer">Buscar “Paperback Writer”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Paperback%20Writer" data-streaming-track data-artist="The Beatles" data-title="Paperback Writer">Buscar “Paperback Writer”</a>
 
 A [análise do Hooktheory](https://www.hooktheory.com/theorytab/view/the-beatles/paperback-writer) classifica a introdução e o verso em **Sol mixolídio**.
 
@@ -150,7 +150,7 @@ A [análise do Hooktheory](https://www.hooktheory.com/theorytab/view/the-beatles
 
 ### 2. My Generation — The Who
 
-<a class="streaming-track" href="https://open.spotify.com/search/The%20Who%20My%20Generation" data-streaming-track data-artist="The Who" data-title="My Generation">Buscar “My Generation”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Who%20My%20Generation" data-streaming-track data-artist="The Who" data-title="My Generation">Buscar “My Generation”</a>
 
 O [TheoryTab de *My Generation*](https://www.hooktheory.com/theorytab/view/the-who/my-generation) também adota **Sol mixolídio** nas seções transcritas.
 
@@ -158,7 +158,7 @@ Aqui, a proposta é observar como repetição e ritmo dão identidade ao materia
 
 ### 3. Get Back — The Beatles
 
-<a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Get%20Back" data-streaming-track data-artist="The Beatles" data-title="Get Back">Buscar “Get Back”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Get%20Back" data-streaming-track data-artist="The Beatles" data-title="Get Back">Buscar “Get Back”</a>
 
 Nas [notas de Alan W. Pollack](https://www.recmusicbeatles.com/public/files/gb.html), a canção aparece como uma variedade mixolídia de **Lá maior**, próxima de um blues estilizado. O autor destaca a melodia em torno das notas de A7 e a ênfase na sétima menor.
 
@@ -166,7 +166,7 @@ O esquema da introdução passa por A, G e D: I, ♭VII e IV. Posso experimentar
 
 ### 4. Reelin' in the Years — Steely Dan
 
-<a class="streaming-track" href="https://open.spotify.com/search/Steely%20Dan%20Reelin%27%20in%20the%20Years" data-streaming-track data-artist="Steely Dan" data-title="Reelin&#39; in the Years">Buscar “Reelin&#39; in the Years”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Steely%20Dan%20Reelin%27%20in%20the%20Years" data-streaming-track data-artist="Steely Dan" data-title="Reelin&#39; in the Years">Buscar “Reelin&#39; in the Years”</a>
 
 A [leitura do Hooktheory](https://www.hooktheory.com/theorytab/view/steely-dan/reelin-in-the-years) usa **Lá mixolídio** como referência para as seções analisadas.
 
@@ -174,7 +174,7 @@ Quero usar essa indicação para procurar o Sol natural e observar sua relação
 
 ### 5. All Right Now — Free
 
-<a class="streaming-track" href="https://open.spotify.com/search/Free%20All%20Right%20Now" data-streaming-track data-artist="Free" data-title="All Right Now">Buscar “All Right Now”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Free%20All%20Right%20Now" data-streaming-track data-artist="Free" data-title="All Right Now">Buscar “All Right Now”</a>
 
 O [TheoryTab de *All Right Now*](https://www.hooktheory.com/theorytab/view/free/all-right-now) identifica **Lá mixolídio no verso e no refrão**.
 
@@ -182,7 +182,7 @@ Uma pergunta para a escuta é como o riff mantém Lá como referência e como So
 
 ### 6. Fire on the Mountain — Grateful Dead
 
-<a class="streaming-track" href="https://open.spotify.com/search/Grateful%20Dead%20Fire%20on%20the%20Mountain" data-streaming-track data-artist="Grateful Dead" data-title="Fire on the Mountain">Buscar “Fire on the Mountain”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Grateful%20Dead%20Fire%20on%20the%20Mountain" data-streaming-track data-artist="Grateful Dead" data-title="Fire on the Mountain">Buscar “Fire on the Mountain”</a>
 
 A [transcrição consultada no Hooktheory](https://www.hooktheory.com/theorytab/view/grateful-dead/fire-on-the-mountain) classifica o **refrão em Si mixolídio**. Nesse centro, a sétima menor é Lá natural, em contraste com o Lá♯ de Si maior.
 
@@ -190,7 +190,7 @@ A proposta de estudo é trabalhar pequenas células e repeti-las com alteraçõe
 
 ### 7. Runnin' Down a Dream — Tom Petty and the Heartbreakers
 
-<a class="streaming-track" href="https://open.spotify.com/search/Tom%20Petty%20and%20the%20Heartbreakers%20Runnin%27%20Down%20a%20Dream" data-streaming-track data-artist="Tom Petty and the Heartbreakers" data-title="Runnin&#39; Down a Dream">Buscar “Runnin&#39; Down a Dream”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Tom%20Petty%20and%20the%20Heartbreakers%20Runnin%27%20Down%20a%20Dream" data-streaming-track data-artist="Tom Petty and the Heartbreakers" data-title="Runnin&#39; Down a Dream">Buscar “Runnin&#39; Down a Dream”</a>
 
 Esta é uma boa faixa para testar o limite de um rótulo. O [Hooktheory indica Mi mixolídio](https://www.hooktheory.com/theorytab/view/tom-petty-and-the-heartbreakers/runnin-down-a-dream), mas [Desi Serna descreve uma combinação de materiais em torno de Mi](https://www.guitarmusictheory.com/runnin-down-a-dream-how-does-this-song-work/): o riff inicial usa a escala blues menor, a voz ajuda a estabelecer o caráter maior e outras seções incorporam acordes do campo menor.
 
@@ -198,7 +198,7 @@ Aqui eu começaria pelo riff e pela diferença entre Sol e Sol♯, além do Ré 
 
 ### 8. Cinnamon Girl — Neil Young
 
-<a class="streaming-track" href="https://open.spotify.com/search/Neil%20Young%20Cinnamon%20Girl" data-streaming-track data-artist="Neil Young" data-title="Cinnamon Girl">Buscar “Cinnamon Girl”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Neil%20Young%20Cinnamon%20Girl" data-streaming-track data-artist="Neil Young" data-title="Cinnamon Girl">Buscar “Cinnamon Girl”</a>
 
 O [TheoryTab de *Cinnamon Girl*](https://www.hooktheory.com/theorytab/view/neil-young/cinnamon-girl) classifica as seções analisadas em **Ré mixolídio**, incluindo material que a própria página marca como empréstimo harmônico.
 
@@ -206,7 +206,7 @@ Para isolar a cor, posso começar com D e C e comparar Dó natural com Dó♯ so
 
 ### 9. Saturday Night's Alright (For Fighting) — Elton John
 
-<a class="streaming-track" href="https://open.spotify.com/search/Elton%20John%20Saturday%20Night%27s%20Alright%20%28For%20Fighting%29" data-streaming-track data-artist="Elton John" data-title="Saturday Night&#39;s Alright (For Fighting)">Buscar “Saturday Night&#39;s Alright (For Fighting)”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Elton%20John%20Saturday%20Night%27s%20Alright%20%28For%20Fighting%29" data-streaming-track data-artist="Elton John" data-title="Saturday Night&#39;s Alright (For Fighting)">Buscar “Saturday Night&#39;s Alright (For Fighting)”</a>
 
 A [análise consultada no Hooktheory](https://www.hooktheory.com/theorytab/view/elton-john/saturday-nights-alright-for-fighting) adota **Dó mixolídio** como referência.
 
@@ -214,7 +214,7 @@ A [análise consultada no Hooktheory](https://www.hooktheory.com/theorytab/view/
 
 ### 10. You Really Got Me — The Kinks
 
-<a class="streaming-track" href="https://open.spotify.com/search/The%20Kinks%20You%20Really%20Got%20Me" data-streaming-track data-artist="The Kinks" data-title="You Really Got Me">Buscar “You Really Got Me”</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Kinks%20You%20Really%20Got%20Me" data-streaming-track data-artist="The Kinks" data-title="You Really Got Me">Buscar “You Really Got Me”</a>
 
 A [página do Hooktheory](https://www.hooktheory.com/theorytab/view/the-kinks/you-really-got-me) distingue **Sol mixolídio no verso, Lá mixolídio no pré-refrão e Ré mixolídio no refrão**. Portanto, chamar a música inteira apenas de Sol mixolídio esconderia parte da organização apresentada nessa análise.
 
@@ -274,9 +274,9 @@ Reuni uma playlist para acompanhar este estudo:
 
 | Música | Artista | O que quero observar |
 |---|---|---|
-| **<a class="streaming-track" href="https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20This%20Train" data-streaming-track data-artist="Sister Rosetta Tharpe" data-title="This Train">This Train</a>** | Sister Rosetta Tharpe | A relação entre guitarra e voz numa interpretação gospel |
-| **<a class="streaming-track" href="https://open.spotify.com/search/Edwin%20Hawkins%20Singers%20Oh%20Happy%20Day" data-streaming-track data-artist="Edwin Hawkins Singers" data-title="Oh Happy Day">Oh Happy Day</a>** | Edwin Hawkins Singers | Diálogo entre solista e coro, ritmo e construção coletiva |
-| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20All%20Blues" data-streaming-track data-artist="Miles Davis" data-title="All Blues">All Blues</a>** | Miles Davis | A sétima menor em um contexto de blues e as mudanças de material na improvisação |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20This%20Train" data-streaming-track data-artist="Sister Rosetta Tharpe" data-title="This Train">This Train</a>** | Sister Rosetta Tharpe | A relação entre guitarra e voz numa interpretação gospel |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Edwin%20Hawkins%20Singers%20Oh%20Happy%20Day" data-streaming-track data-artist="Edwin Hawkins Singers" data-title="Oh Happy Day">Oh Happy Day</a>** | Edwin Hawkins Singers | Diálogo entre solista e coro, ritmo e construção coletiva |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20All%20Blues" data-streaming-track data-artist="Miles Davis" data-title="All Blues">All Blues</a>** | Miles Davis | A sétima menor em um contexto de blues e as mudanças de material na improvisação |
 
 *All Blues* não é gospel. Entra como comparação de escuta, não como exemplo de uma composição restrita a uma única escala mixolídia. Para isolar a diferença entre Si e Si bemol, o exercício sobre C e C7 é mais direto.
 

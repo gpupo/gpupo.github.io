@@ -13,7 +13,7 @@ Source updated: 2026-10-26
 
 ---
 
-Today I read Charles R. Cross's *Room Full of Mirrors*, in its Brazilian edition, and made notes on passages that caught my attention. One was far from the stage: the boy pretending to play guitar with a broom. I also noted that the old instrument that followed is called an acoustic guitar in the book and had only one string. That persistence before the electric guitar made me stop.
+Today I read Charles R. Cross's <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Room+Full+of+Mirrors+Charles+R.+Cross" data-book-link data-title="Room Full of Mirrors" data-author="Charles R. Cross" data-query="Room Full of Mirrors Charles R. Cross">Room Full of Mirrors</a></em>, in its Brazilian edition, and made notes on passages that caught my attention. One was far from the stage: the boy pretending to play guitar with a broom. I also noted that the old instrument that followed is called an acoustic guitar in the book and had only one string. That persistence before the electric guitar made me stop.
 
 <figure class="editorial-photo">
   <img src="/assets/images/jimi-hendrix-uma-sala-cheia-de-espelhos-capa.jpg" alt="Cover of the Brazilian edition of Charles R. Cross's Jimi Hendrix — Uma sala cheia de espelhos." width="1000" height="1000" loading="lazy" decoding="async">
@@ -42,7 +42,7 @@ In another note that day, I returned to Hendrix's Woodstock performance. Thinkin
   <p><a href="https://www.youtube.com/watch?v=fUTpQfnoGnE">Open on YouTube</a></p>
 </details>
 
-Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival's entire crowd that I place before him by association. Nor was the show merely the <a class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> excerpt that often represents Woodstock: Bethel Woods records the set from **9 a.m. to 11:15 a.m.**
+Forty thousand is still an enormous audience. The contrast is between the actual performance and the festival's entire crowd that I place before him by association. Nor was the show merely the <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> excerpt that often represents Woodstock: Bethel Woods records the set from **9 a.m. to 11:15 a.m.**
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-vassoura-de-jimi-hendrix-e-woodstock-caneta-azul.webp" alt="Blue ballpoint drawing on notebook paper: a boy plays a broom as a guitar; beside him, Jimi Hendrix plays a white guitar left-handed at Woodstock." width="1536" height="1024" loading="lazy" decoding="async">

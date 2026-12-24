@@ -15,7 +15,7 @@ Source updated: 2026-10-21
 
 It began almost by chance.
 
-I was listening to **Chihiro Yamanaka** and stopped at **<a class="streaming-track" href="https://open.spotify.com/search/Chihiro%20Yamanaka%20Lawns" data-streaming-track data-artist="Chihiro Yamanaka" data-title="Lawns">“Lawns”</a>.** The recording had been released as an advance single from *Happy-Go-Lucky*, announced for September 30, 2026, by [Universal Music Japan](https://www.universal-music.co.jp/chihiro-yamanaka/news/2026-08-19/).
+I was listening to **Chihiro Yamanaka** and stopped at **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Chihiro%20Yamanaka%20Lawns" data-streaming-track data-artist="Chihiro Yamanaka" data-title="Lawns">“Lawns”</a>.** The recording had been released as an advance single from *Happy-Go-Lucky*, announced for September 30, 2026, by [Universal Music Japan](https://www.universal-music.co.jp/chihiro-yamanaka/news/2026-08-19/).
 
 Some songs pass; others interrupt what I am doing a little. “Lawns” was one of those.
 
@@ -52,7 +52,7 @@ Not necessarily calm jazz. Nor simply something soft for the background.
 
 It demands attention while seeming to organize the surrounding space. It has complexity without communicating hurry. There is groove, harmony, silence, and enough room to remain inside the music.
 
-<a class="streaming-track" href="https://open.spotify.com/search/Carla%20Bley%20Lawns" data-streaming-track data-artist="Carla Bley" data-title="Lawns">“Lawns”</a> first gave me that feeling. Hearing *Sextet*, I found it spread through the record.
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Carla%20Bley%20Lawns" data-streaming-track data-artist="Carla Bley" data-title="Lawns">“Lawns”</a> first gave me that feeling. Hearing *Sextet*, I found it spread through the record.
 
 Perhaps that is something I seek in jazz without knowing: music that can offer comfort within vertigo without eliminating it.
 

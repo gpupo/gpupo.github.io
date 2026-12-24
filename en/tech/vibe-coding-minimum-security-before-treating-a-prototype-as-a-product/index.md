@@ -51,7 +51,7 @@ I also don't think the answer is to run a scanner, get a green screen, and consi
 
 For small projects, I would start by looking for some basic properties.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Reliability arises from the combination of architecture, security, testing, operation and observation; no single seal covers the entire system.</figcaption>
 </figure>

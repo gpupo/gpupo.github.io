@@ -29,7 +29,7 @@ The question appears early:
 
 Without a previous version recorded, an investigation begins. With it, we can compare the current state with a point that had already been validated.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/versionar-e-criar-checkpoints.png" alt="Hand-drawn schematic shows versions of packages A and B composing a known state of a stack." width="802" height="593" loading="lazy" decoding="async">
   <figcaption>A checkpoint can record which versions of components formed a known state of the project.</figcaption>
 </figure>

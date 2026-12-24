@@ -14,7 +14,7 @@ Nos últimos dias, pedi a um agente de inteligência artificial que me ajudasse 
 
 A experiência rendeu uma conversa sobre poesia, repertório e processos de composição. A conversa tomou uma direção que eu ainda não tinha planejado quando comecei a pesquisa. Fiz um jogo educativo no Muse.
 
-<a class="btn game-link" href="https://muse.ai/s/o-sabia-e-a-cancao-que-ainda-d25c8a47-or6x0xb1xbwxbh0/y1G5ABExGAsnFVh5kwgRpec398VnfhzVY_wPvRh54mw" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar O Sabiá e a Canção que Ainda Não Existe</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/o-sabia-e-a-cancao-que-ainda-d25c8a47-or6x0xb1xbwxbh0/y1G5ABExGAsnFVh5kwgRpec398VnfhzVY_wPvRh54mw" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar O Sabiá e a Canção que Ainda Não Existe</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 
 
 O jogo nasceu de uma pergunta que tem me acompanhado também fora da música: quando é conveniente entregar uma atividade à inteligência artificial e quando faz mais sentido continuar executando essa atividade justamente porque quero aprender a fazê-la?
@@ -87,7 +87,7 @@ Quando o objetivo é aprender, uma ferramenta deve ser avaliada também pela hab
 
 ## Rick Rubin, Tolkien e as pequenas coisas
 
-Comecei a ler *[O ato criativo: Uma forma de ser](https://sextante.com.br/products/o-ato-criativo)*, de Rick Rubin, na tradução de Beatriz Medina.
+Comecei a ler <em><a data-component="UI-001" class="streaming-track" href="https://sextante.com.br/products/o-ato-criativo" data-book-link data-title="O ato criativo" data-author="Rick Rubin" data-query="O ato criativo Rick Rubin">O ato criativo: Uma forma de ser</a></em>, de Rick Rubin, na [tradução de Beatriz Medina](https://sextante.com.br/products/o-ato-criativo).
 
 No primeiro capítulo, tive uma impressão curiosa, que registrei em minhas notas de leitura:
 
@@ -126,7 +126,7 @@ Fazer o jogo também foi uma maneira de transformar uma reflexão abstrata sobre
 
 O jogo está disponível e ainda está em desenvolvimento.
 
-<a class="btn game-link" href="https://muse.ai/s/o-sabia-e-a-cancao-que-ainda-d25c8a47-or6x0xb1xbwxbh0/y1G5ABExGAsnFVh5kwgRpec398VnfhzVY_wPvRh54mw" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar O Sabiá e a Canção que Ainda Não Existe</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/o-sabia-e-a-cancao-que-ainda-d25c8a47-or6x0xb1xbwxbh0/y1G5ABExGAsnFVh5kwgRpec398VnfhzVY_wPvRh54mw" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar O Sabiá e a Canção que Ainda Não Existe</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 
 
 Experimente com o som ativado.

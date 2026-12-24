@@ -70,7 +70,7 @@ Isso não significa que o dórico seja necessariamente triste, esperançoso ou m
 
 A relação entre gospel e blues oferece um contexto para essa investigação, mas não comprova, sozinha, a presença do dórico numa canção. Em [*Perfect Harmony e as camadas da música gospel*](/musica/perfect-harmony/), o foco está nessas camadas de tradição e comunidade, antes de entrar na análise de escalas.
 
-Em [*The Rise of Gospel Blues*](https://academic.oup.com/book/48063), o historiador Michael W. Harris acompanha a formação do gospel blues nas igrejas negras urbanas pela trajetória de Thomas A. Dorsey. O livro trata da aproximação entre textos religiosos e linguagem musical do blues.
+Em <em><a data-component="UI-001" class="streaming-track" href="https://academic.oup.com/book/48063" data-book-link data-title="The Rise of Gospel Blues" data-author="Michael W. Harris" data-query="The Rise of Gospel Blues Michael W. Harris">The Rise of Gospel Blues</a></em>, o historiador Michael W. Harris acompanha a formação do gospel blues nas igrejas negras urbanas pela trajetória de Thomas A. Dorsey. O livro trata da aproximação entre textos religiosos e linguagem musical do blues.
 
 Essa história me interessa porque a linguagem do blues não cabe necessariamente numa única escala. O [Open Music Theory descreve suas inflexões melódicas e a relação entre terças maiores e menores](https://viva.pressbooks.pub/openmusictheory/chapter/blues-melodies-and-the-blues-scale/), que não se reduzem à escolha entre uma escala maior e uma menor.
 
@@ -124,7 +124,7 @@ No gospel afro-americano, o *vamp* pode designar tanto um pequeno padrão repeti
 
 Em [*Analyzing Gospel*](https://online.ucpress.edu/jams/article/72/1/181/109694/Analyzing-Gospel), Braxton D. Shelley analisa como repetição e intensificação organizam essas seções. No caso de Richard Smallwood, ele acompanha mudanças de textura, modulações e participação da congregação.
 
-Seu livro [*Healing for the Soul*](https://academic.oup.com/book/39448) também examina essa relação entre os ciclos musicais e a experiência religiosa.
+Seu livro <em><a data-component="UI-001" class="streaming-track" href="https://academic.oup.com/book/39448" data-book-link data-title="Healing for the Soul" data-author="Braxton D. Shelley" data-query="Healing for the Soul Braxton D. Shelley">Healing for the Soul</a></em> também examina essa relação entre os ciclos musicais e a experiência religiosa.
 
 Isso pede um cuidado com a comparação que estou fazendo: o vamp não precisa manter a harmonia imóvel. A repetição pode conviver com mudanças de tonalidade, novas vozes e outros recursos de intensificação.
 
@@ -267,11 +267,11 @@ Quero ouvir estas músicas em sequência, observando as diferenças entre o repe
 
 | Música | Artista | O que observar |
 |---|---|---|
-| **<a class="streaming-track" href="https://open.spotify.com/search/The%20Staple%20Singers%20Wade%20in%20the%20Water" data-streaming-track data-artist="The Staple Singers" data-title="Wade in the Water">Wade in the Water</a>** | The Staple Singers | Repetição e fraseado na interpretação de um spiritual |
-| **<a class="streaming-track" href="https://open.spotify.com/search/Mahalia%20Jackson%20Precious%20Lord%2C%20Take%20My%20Hand" data-streaming-track data-artist="Mahalia Jackson" data-title="Precious Lord, Take My Hand">Precious Lord, Take My Hand</a>** | Mahalia Jackson | Expressividade vocal |
-| **<a class="streaming-track" href="https://open.spotify.com/search/Kurt%20Carr%20%26%20The%20Kurt%20Carr%20Singers%20For%20Every%20Mountain" data-streaming-track data-artist="Kurt Carr &amp; The Kurt Carr Singers" data-title="For Every Mountain">For Every Mountain</a>** | Kurt Carr & The Kurt Carr Singers | Repetição e construção de intensidade |
-| **<a class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20So%20What" data-streaming-track data-artist="Miles Davis" data-title="So What">So What</a>** | Miles Davis | Os centros dóricos e o desenvolvimento das frases |
-| **<a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">Impressions</a>** | John Coltrane | Improvisação sobre a estrutura modal também usada em *So What* |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Staple%20Singers%20Wade%20in%20the%20Water" data-streaming-track data-artist="The Staple Singers" data-title="Wade in the Water">Wade in the Water</a>** | The Staple Singers | Repetição e fraseado na interpretação de um spiritual |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Mahalia%20Jackson%20Precious%20Lord%2C%20Take%20My%20Hand" data-streaming-track data-artist="Mahalia Jackson" data-title="Precious Lord, Take My Hand">Precious Lord, Take My Hand</a>** | Mahalia Jackson | Expressividade vocal |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Kurt%20Carr%20%26%20The%20Kurt%20Carr%20Singers%20For%20Every%20Mountain" data-streaming-track data-artist="Kurt Carr &amp; The Kurt Carr Singers" data-title="For Every Mountain">For Every Mountain</a>** | Kurt Carr & The Kurt Carr Singers | Repetição e construção de intensidade |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Miles%20Davis%20So%20What" data-streaming-track data-artist="Miles Davis" data-title="So What">So What</a>** | Miles Davis | Os centros dóricos e o desenvolvimento das frases |
+| **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">Impressions</a>** | John Coltrane | Improvisação sobre a estrutura modal também usada em *So What* |
 
 As três primeiras entram como referências de escuta do repertório religioso, **não como exemplos comprovados de composições integralmente dóricas**. A análise de David Sharp também aponta a [estrutura harmônica compartilhada por *So What* e *Impressions*](https://newyorkjazzworkshop.com/jazz-for-piano/our-analysis/so-what/).
 

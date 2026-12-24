@@ -10,7 +10,7 @@ Tags: Blackwater, Michael McDowell, Literatura, Leitura, Goodreads
 
 ---
 
-No dia 25 de setembro, terminei *A chuva*, o sexto volume de *Blackwater*, e
+No dia 25 de setembro, terminei *A chuva*, o sexto volume de <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Blackwater+Michael+McDowell" data-book-link data-title="Blackwater" data-author="Michael McDowell" data-query="Blackwater Michael McDowell">Blackwater</a></em>, e
 finalmente consegui dar uma nota para a série inteira: quatro estrelas.
 
 O que ficou da leitura não foi uma grande reviravolta no final. Foi a maneira

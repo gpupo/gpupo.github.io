@@ -26,7 +26,7 @@ Não trato esse caso como benchmark. Ele é a observação de uma configuração
 específica e de uma proposta que ainda estava em discussão. O que ele mudou foi
 minha forma de nomear as responsabilidades.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/agent-crew-flow-orchestration.png" alt="Diagrama em estilo de esboço mostrando agentes e ferramentas distribuídos ao redor de um fluxo com etapas de execução e validação" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Uma leitura visual da composição: agentes interpretam e decidem, o fluxo coordena etapas e o software executa e verifica operações concretas.</figcaption>
 </figure>

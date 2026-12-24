@@ -21,7 +21,7 @@ AOE2 is our *cozy game*. It's not relaxing in the traditional sense: there's an 
 
 While managing my population, I realized that some of my current work with AI agents produces a similar feeling. That feeling helped me name a problem I have been seeing: when parallel capacity increases, coordination starts to eat into the advantage it created.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/age-of-empires-ii-vila-coordenacao.jpg" alt="City from Age of Empires II surrounded by water, with a fortress, turquoise domed buildings, cavalry, villagers and onagers distributed throughout the streets." width="1920" height="1080" loading="lazy" decoding="async">
   <figcaption>More units expand the city's capacity and also the work needed to maintain the economy, defense and movement in the same direction.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ Before starting another run I would check:
 
 If those answers aren't clear, adding another agent just adds to the work in progress. Sometimes the appropriate decision is not to open a new execution. It's ending something that no longer makes sense.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/age-of-empires-ii-batalha-coordenacao.jpg" alt="Blue and green armies fight around an Age of Empires II walled city, with cavalry, infantry and siege engines near a bridge." width="1920" height="1080" loading="lazy" decoding="async">
   <figcaption>During battle, activity is evident. Orders, groups and priorities determine whether it becomes progress.</figcaption>
 </figure>

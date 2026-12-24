@@ -161,7 +161,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=5734323" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=e5267a8ac826bd888b69af6eb4528a234d6ecdc6" defer></script>
 
 
 <script type="application/ld+json">
@@ -1163,7 +1163,7 @@
   
 
   <div class="post-body editorial-writing-body" itemprop="text">
-    <p>O sertão metafórico de Guimarães Rosa e o <em>New York State of Mind</em>, de Billy
+    <p>O sertão metafórico de Guimarães Rosa e o <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track="" data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em>, de Billy
 Joel, são da mesma natureza.</p>
 
 <p>Nos dois casos, <strong>o lugar não é necessariamente o lugar</strong>.</p>
@@ -1392,6 +1392,7 @@ geografia.</p>
   <a href="/privacy/">Privacidade</a> ·
   <a href="/imagens/">MOC de imagens</a> ·
   <a href="/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/" lang="en" hreflang="en">English</a>
+  
 </p>
 
 <span class="canonical-link">
@@ -2178,6 +2179,33 @@ geografia.</p>
   </div>
 
   
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Fechar">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label"
+    data-album="Buscar álbum em"
+    data-artist="Buscar artista em">Buscar em</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/br/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+
+  
+  
+    <script src="/assets/js/editorial-dialogs.js" defer></script>
   
 </body>
 </html>

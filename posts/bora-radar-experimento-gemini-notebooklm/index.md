@@ -64,7 +64,7 @@ o resultado começava a se parecer com uma curadoria.
 O dashboard do projeto ajuda a enxergar o que uma edição isolada não mostra: a
 mudança gradual do foco editorial ao longo do ano.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/bora-radar-evolucao-2025.svg" alt="Infográfico com a evolução das 26 edições do Bora Radar em quatro atos: sinais, agentes, ecossistema e fundamentos." loading="lazy">
   <figcaption>A linha do tempo vai da capacidade dos modelos à confiabilidade dos sistemas ao redor deles.</figcaption>
 </figure>
@@ -88,7 +88,7 @@ O fluxo abaixo resume a divisão de trabalho. A IA fazia a pesquisa, a síntese 
 a adaptação de formato; a curadoria humana decidia o que merecia entrar na
 edição e como o assunto deveria ser explicado.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/bora-radar-pipeline-editorial.svg" alt="Diagrama do pipeline editorial do Bora Radar, com cinco etapas: fontes, Gemini, curadoria, NotebookLM e saídas multimídia." loading="lazy">
   <figcaption>Uma fonte canônica permitia derivar texto, podcast e vídeo sem reconstruir o conteúdo a cada vez.</figcaption>
 </figure>

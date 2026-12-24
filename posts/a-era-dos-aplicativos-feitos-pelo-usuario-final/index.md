@@ -57,7 +57,10 @@ Quero ver o que acontece quando o aluno precisa escolher os exemplos, explicar a
 
 O [catálogo de microaplicativos](/short/apps/) reúne os três jogos.
 
-[Função no ouvido](https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ) propõe reconhecer de ouvido se um acorde repousa, caminha ou pede resolução.
+Função no ouvido propõe reconhecer de ouvido se um acorde repousa, caminha ou pede resolução.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
 
 <figure class="editorial-photo">
   <a href="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/funcao-no-ouvido.webp">
@@ -73,7 +76,10 @@ O [catálogo de microaplicativos](/short/apps/) reúne os três jogos.
   </a>
   <figcaption>Captura da tela do Harmozitor Tabajara Plus no Muse.</figcaption>
 </figure>
-[Auxiliary Verb — Resolve the Auxiliary](https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74) traz o Aux, o ladrão do S, para praticar os verbos auxiliares em inglês.
+Auxiliary Verb — Resolve the Auxiliary traz o Aux, o ladrão do S, para praticar os verbos auxiliares em inglês.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Auxiliary Verb — Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
 
 <figure class="editorial-photo">
   <a href="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">

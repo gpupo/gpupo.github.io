@@ -171,7 +171,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=5734323" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=e5267a8ac826bd888b69af6eb4528a234d6ecdc6" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 
   <div class="post-body editorial-writing-body" itemprop="text">
-    <p>On “I’ll Be Around,” I’m listening to how Larry Carlton makes his guitar sing. On John Scofield’s “Techno,” I want to follow what the bass and drums do during the guitar solo.</p>
+    <p>On “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20I%E2%80%99ll%20Be%20Around" data-streaming-track="" data-artist="Larry Carlton" data-title="I’ll Be Around">I’ll Be Around</a>,” I’m listening to how Larry Carlton makes his guitar sing. On John Scofield’s “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Techno" data-streaming-track="" data-artist="John Scofield" data-title="Techno">Techno</a>,” I want to follow what the bass and drums do during the guitar solo.</p>
 
 <p>Both records interest me for much the same reasons, whether I’m studying guitar or electric bass. Then there’s a third record made entirely from samples. What brings me back to that one is the arrangement. When does a new sound come in? How long can you repeat the same motif?</p>
 
@@ -418,7 +418,7 @@
 
 <p>Carlton puts the guitar out front on songs I associate with Philadelphia soul and the songwriting team of Kenny Gamble and Leon Huff. <a href="https://www.jazztimes.com/reviews/albums/larry-carlton-plays-the-sounds-of-philadelphia-a-tribute-to-kenny-gamble-and-leon-huff/">JazzTimes on the song selection</a>.</p>
 
-<p>On “I’ll Be Around” and “You Make Me Feel Brand New,” what interests me most is how expressive a guitar can be with a melody written for the voice. I want to hear where Carlton uses vibrato, when he plays in octaves and how he varies the dynamics within a single phrase.</p>
+<p>On “I’ll Be Around” and “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20You%20Make%20Me%20Feel%20Brand%20New" data-streaming-track="" data-artist="Larry Carlton" data-title="You Make Me Feel Brand New">You Make Me Feel Brand New</a>,” what interests me most is how expressive a guitar can be with a melody written for the voice. I want to hear where Carlton uses vibrato, when he plays in octaves and how he varies the dynamics within a single phrase.</p>
 
 <p><a href="https://music.apple.com/us/album/plays-the-sound-of-philadelphia/881558262">Listen to <em>Plays the Sound of Philadelphia</em> on Apple Music</a></p>
 <h2 id="john-scofield--still-warm-1986">
@@ -432,7 +432,7 @@
 
 <p>Darryl Jones on bass, Omar Hakim on drums and Don Grolnick on keyboards. The lineup of Scofield’s quartet alone makes me curious. <a href="https://wmg.jp/discography/12115">Personnel and track list at Warner Music Japan</a>.</p>
 
-<p>On “Techno” and “Protocol,” I want to follow the bass line to hear how Jones locks in with Hakim’s drums and how much room that leaves for the keyboards and guitar.</p>
+<p>On “Techno” and “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Protocol" data-streaming-track="" data-artist="John Scofield" data-title="Protocol">Protocol</a>,” I want to follow the bass line to hear how Jones locks in with Hakim’s drums and how much room that leaves for the keyboards and guitar.</p>
 <h2 id="the-sound-defects--the-iron-horse-2008">
   
   
@@ -490,7 +490,7 @@
 
 <p>One detail about the recording caught my attention. Ed recorded at home in his apartment. Even though he used electronic instruments, he wanted the feel of a piano, bass and drums trio. <a href="https://www.mps-music.com/releases/toc-toc/">Ed Motta on recording <em>Toc-Toc</em>, on the MPS website</a>.</p>
 
-<p>I want to hear “O Desejo Está Nu” again with that trio in mind. How do the synth bass and programmed drums build the groove? How much room do the keyboards leave for the voice?</p>
+<p>I want to hear “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Ed%20Motta%20O%20Desejo%20Est%C3%A1%20Nu" data-streaming-track="" data-artist="Ed Motta" data-title="O Desejo Está Nu">O Desejo Está Nu</a>” again with that trio in mind. How do the synth bass and programmed drums build the groove? How much room do the keyboards leave for the voice?</p>
 
 <p>On “I’ll Be Around,” I want to hear how the guitar takes the singer’s place. On “O Desejo Está Nu,” I want to figure out how so much harmony fits into a pop song.</p>
 
@@ -672,6 +672,7 @@
   <a href="/contact/" hreflang="pt-BR">Contact</a> ·
   <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
   <a href="/imagens/" hreflang="pt-BR">Image index</a>
+  
 </p>
 
 <span class="canonical-link">
@@ -698,6 +699,33 @@
   </div>
 
   
+  
+  
+    
+<dialog class="streaming-dialog" id="streaming-dialog" aria-labelledby="streaming-dialog-title" aria-describedby="streaming-dialog-artist">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="streaming-dialog-title"></h2>
+      <p id="streaming-dialog-artist"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">×</button>
+    </form>
+  </div>
+  <p class="streaming-dialog-label" id="streaming-dialog-label"
+    data-album="Find this album on"
+    data-artist="Find this artist on">Search on</p>
+  <ul aria-labelledby="streaming-dialog-label">
+    <li><a data-service="spotify" data-search="https://open.spotify.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/spotify.svg" alt="" width="18" height="18">Spotify<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="applemusic" data-search="https://music.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/applemusic.svg" alt="" width="18" height="18">Apple Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="youtubemusic" data-search="https://music.youtube.com/search?q=" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/youtubemusic.svg" alt="" width="18" height="18">YouTube Music<span aria-hidden="true">↗</span></a></li>
+    <li><a data-service="deezer" data-search="https://www.deezer.com/search/" target="_blank" rel="noopener noreferrer"><img src="/assets/images/streaming/deezer.svg" alt="" width="18" height="18">Deezer<span aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
+
+  
+  
+    <script src="/assets/js/editorial-dialogs.js" defer></script>
   
 </body>
 </html>

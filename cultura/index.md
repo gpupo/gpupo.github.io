@@ -40,6 +40,15 @@ escuto, estudo, uso e escrevo.
               
             </div>
           </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-24" data-editorial="escrita">
+          <article>
+            <time datetime="2026-12-24T00:00:00-03:00">24 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
+              <h3 class="no_anchor"><a href="/escrita/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/">O ato criativo não começa quando nos sentamos para criar</a></h3>
+              
+            </div>
+          </article>
         </li><li class="culture-archive-entry" data-date="2026-12-22" data-editorial="musica">
           <article>
             <time datetime="2026-12-22T00:00:00-03:00">22 dez</time>

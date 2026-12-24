@@ -171,7 +171,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=5734323" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=e5267a8ac826bd888b69af6eb4528a234d6ecdc6" defer></script>
 
 
 <script type="application/ld+json">
@@ -466,7 +466,7 @@
 
 <p>When he died in 1998, the set had approximately <strong>90 thousand cards</strong>, most of them handwritten and undated. <a href="https://niklas-luhmann-archiv.de/nachlass/zettelkasten">Niklas Luhmann-Archiv</a> explains that there were two largely separate collections: the first with around 22 to 23 thousand cards and the second with approximately 67 thousand. The slight difference in the first collection’s count appears on the archive’s inventory pages themselves; the numbers are estimates.</p>
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/zettelkasten-niklas-luhmann.webp" alt="A gloved hand holds a handwritten file in front of a drawer of Niklas Luhmann&#x27;s Zettelkasten." width="1134" height="794" loading="lazy" decoding="async" />
   <figcaption>A card from Niklas Luhmann's Zettelkasten. Source: Universität Bielefeld, via <a href="https://publish-01.obsidian.md/access/5687499afc18ad55c69523cc33f5f0a7/Imagens/T_ZT_02.png">image provided</a>.</figcaption>
 </figure>
@@ -541,7 +541,7 @@
 </h2>
     
 
-<p>The contemporary circulation of the method gained a visible milestone in 2017, when <strong>Sönke Ahrens</strong> published <a href="https://www.soenkeahrens.de/de/start"><em>How to Take Smart Notes</em></a> for students, researchers and writers.</p>
+<p>The contemporary circulation of the method gained a visible milestone in 2017, when <a href="https://www.soenkeahrens.de/de/start"><strong>Sönke Ahrens</strong></a> published <em><a data-component="UI-001" class="streaming-track" href="https://www.soenkeahrens.de/de/start" data-book-link="" data-title="How to Take Smart Notes" data-author="Sönke Ahrens" data-query="How to Take Smart Notes Sönke Ahrens">How to Take Smart Notes</a></em> for students, researchers and writers.</p>
 
 <p>Ahrens himself claims that the book reached a larger audience than he had anticipated. In his <a href="https://www.soenkeahrens.de/en/takesmartnotes">current method presentation</a>, he discusses digital implementations and cites tools such as Obsidian, Logseq, Zettlr, and Roam Research.</p>
 
@@ -1243,6 +1243,7 @@
   <a href="/contact/" hreflang="pt-BR">Contact</a> ·
   <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
   <a href="/imagens/" hreflang="pt-BR">Image index</a>
+  
 </p>
 
 <span class="canonical-link">
@@ -1269,6 +1270,59 @@
   </div>
 
   
+  
+    
+
+<dialog class="streaming-dialog" id="book-dialog" aria-labelledby="book-dialog-title" aria-describedby="book-dialog-author">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="book-dialog-title"></h2>
+      <p id="book-dialog-author"></p>
+    </div>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form>
+  </div>
+  <p class="streaming-dialog-label" id="book-dialog-label">Find this book on</p>
+  <ul aria-labelledby="book-dialog-label">
+    
+    <li>
+      <a data-service="amazon" data-search="https://www.amazon.com/s?k=" target="_blank" rel="noopener noreferrer">
+        <span>Amazon</span>
+        <span><span class="sr-only"> (opens in a new tab)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="wikipedia" data-search="https://en.wikipedia.org/wiki/Special:Search?search=" target="_blank" rel="noopener noreferrer">
+        <span>Wikipedia</span>
+        <span><span class="sr-only"> (opens in a new tab)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="google" data-search="https://books.google.com/books?q=" target="_blank" rel="noopener noreferrer">
+        <span>Google Books</span>
+        <span><span class="sr-only"> (opens in a new tab)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="openlibrary" data-search="https://openlibrary.org/search?q=" target="_blank" rel="noopener noreferrer">
+        <span>Open Library</span>
+        <span><span class="sr-only"> (opens in a new tab)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+  </ul>
+</dialog>
+
+  
+  
+  
+    <script src="/assets/js/editorial-dialogs.js" defer></script>
   
 </body>
 </html>

@@ -10,7 +10,7 @@ Tags: Inteligência Artificial, Futuro do Trabalho, Automação, Agentes de IA
 
 ---
 
-Em 23 de setembro de 2019, comprei [*Os robôs e o futuro do emprego*](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/), de Martin Ford. Queria tentar prever quais empregos sobreviveriam à automação.
+Em 23 de setembro de 2019, comprei <em><a data-component="UI-001" class="streaming-track" href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/" data-book-link data-title="Os robôs e o futuro do emprego" data-author="Martin Ford" data-query="Os robôs e o futuro do emprego Martin Ford">Os robôs e o futuro do emprego</a></em>, de Martin Ford ([Record](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/)). Queria tentar prever quais empregos sobreviveriam à automação.
 
 Sete anos depois, [meu professor de inglês, Marcel, e eu pedimos a um agente de IA que criasse um jogo sobre verbos auxiliares](/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/). Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.
 

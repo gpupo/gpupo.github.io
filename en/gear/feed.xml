@@ -1800,7 +1800,7 @@
 
 <p>AMP simulates the amplifier or preamp. CAB simulates the cabinet and its speakers, usually with the coloration of a microphone setup. A cabinet IR is another way of representing that response: it can include cabinet and microphone coloration, but on its own it does not reproduce amplifier saturation.</p>
 
-<figure>
+<figure class="editorial-photo">
   <img src="https://www.gpupo.com/assets/images/equipamento-musical/tocando-em-linha/ampero-editor.webp" alt="Ampero Editor with the effects chain at the top and compressor controls below." width="591" height="338" loading="lazy" />
   <figcaption>Ampero Editor 1.2.9: AMP, IR, and CAB appear as separate blocks in the effects chain.</figcaption>
 </figure>
@@ -1888,7 +1888,7 @@
   <p>“No easy feat, believe me.”</p>
 </blockquote>
 
-<p>The passage is in <em>Ronnie: The Autobiography</em>, chapter “Gunslingers,” p. 258 of the English edition. Wood <a href="https://ronniewood.com/about/">had already played with the Jeff Beck Group and Faces and joined the Rolling Stones in 1975</a>. Even so, he looked at that instrument and recognized a very particular challenge.</p>
+<p>The passage is in <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Ronnie%3A+The+Autobiography+Ronnie+Wood" data-book-link="" data-title="Ronnie: The Autobiography" data-author="Ronnie Wood" data-query="Ronnie: The Autobiography Ronnie Wood">Ronnie: The Autobiography</a></em>, chapter “Gunslingers,” p. 258 of the English edition. Wood <a href="https://ronniewood.com/about/">had already played with the Jeff Beck Group and Faces and joined the Rolling Stones in 1975</a>. Even so, he looked at that instrument and recognized a very particular challenge.</p>
 
 <p>This helps unsettle another common idea: that there is a universally “good” setup.</p>
 

@@ -24,7 +24,7 @@ The series came out on Apple TV+ in 2021: six episodes a little over half an hou
 
 ## Auto-Tune and the voice T-Pain sought
 
-Auto-Tune inventor Andy Hildebrand says he worked in oil-industry signal processing. Setting pitch correction almost instantaneously made note transitions artificial: the effect associated with Cher's <a class="streaming-track" href="https://open.spotify.com/search/Cher%20Believe" data-streaming-track data-artist="Cher" data-title="Believe">“Believe.”</a> [Andy Hildebrand, NOVA interview](https://www.pbs.org/wgbh/nova/tech/auto-tune.html).
+Auto-Tune inventor Andy Hildebrand says he worked in oil-industry signal processing. Setting pitch correction almost instantaneously made note transitions artificial: the effect associated with Cher's <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Cher%20Believe" data-streaming-track data-artist="Cher" data-title="Believe">“Believe.”</a> [Andy Hildebrand, NOVA interview](https://www.pbs.org/wgbh/nova/tech/auto-tune.html).
 
 <figure class="editorial-photo">
   <a href="https://en.wikipedia.org/wiki/File:Autotuneevo6.jpg">
@@ -41,13 +41,13 @@ Sean Ono Lennon says his father disliked hearing his isolated voice and enjoyed 
 
 In the sampling episode, McCartney recalls reel-to-reel experiments in his then-girlfriend's attic, describing himself as a mad professor playing with tape.
 
-On *Revolver*'s <a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Tomorrow%20Never%20Knows" data-streaming-track data-artist="The Beatles" data-title="Tomorrow Never Knows">“Tomorrow Never Knows”</a> (1966), several tapes ran together; the desk brought each fragment in and out. He recalls Abbey Road engineers in lab coats and young Beatles barely accessing the control room. I liked joining those scenes: the desk beyond the door ended in the hands of people [playing it as part of the arrangement](/en/music/the-studio-also-composes/). [The Beatles, “Tomorrow Never Knows”](https://www.thebeatles.com/tomorrow-never-knows).
+On *Revolver*'s <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Tomorrow%20Never%20Knows" data-streaming-track data-artist="The Beatles" data-title="Tomorrow Never Knows">“Tomorrow Never Knows”</a> (1966), several tapes ran together; the desk brought each fragment in and out. He recalls Abbey Road engineers in lab coats and young Beatles barely accessing the control room. I liked joining those scenes: the desk beyond the door ended in the hands of people [playing it as part of the arrangement](/en/music/the-studio-also-composes/). [The Beatles, “Tomorrow Never Knows”](https://www.thebeatles.com/tomorrow-never-knows).
 
 The episode visits the Beastie Boys and DJ Premier. Before fitting a fragment to a beat, Premier attends to the feeling it brings. It is [work in listening](/en/music/before-composing-learn-to-listen/).
 
 ## Space around Amy Winehouse's voice
 
-Ronson says Winehouse showed him Shangri-Las recordings. On <a class="streaming-track" href="https://open.spotify.com/search/Amy%20Winehouse%20Back%20to%20Black" data-streaming-track data-artist="Amy Winehouse" data-title="Back to Black">“Back to Black,”</a> he sought part of that atmosphere through reverb on piano, percussion, and other elements.
+Ronson says Winehouse showed him Shangri-Las recordings. On <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Amy%20Winehouse%20Back%20to%20Black" data-streaming-track data-artist="Amy Winehouse" data-title="Back to Black">“Back to Black,”</a> he sought part of that atmosphere through reverb on piano, percussion, and other elements.
 
 He describes increasing vocal reverb as the room growing while the person becomes smaller. The image helped me understand how surrounding space suggests solitude.
 
@@ -62,9 +62,9 @@ The series visits Capitol Studios' underground echo chambers and Scotland's form
 
 ## A sound to begin a song
 
-Gary Numan says hostility toward synthesizers encouraged him to make a guitar-free rock record. That period produced *The Pleasure Principle* (1979), including <a class="streaming-track" href="https://open.spotify.com/search/Gary%20Numan%20Cars" data-streaming-track data-artist="Gary Numan" data-title="Cars">“Cars.”</a> [Album — Apple Music](https://music.apple.com/us/album/the-pleasure-principle-bonus-tracks/251652523).
+Gary Numan says hostility toward synthesizers encouraged him to make a guitar-free rock record. That period produced <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Gary%20Numan%20The%20Pleasure%20Principle" data-streaming-track data-artist="Gary Numan" data-title="The Pleasure Principle" data-kind="album">The Pleasure Principle</a></em> (1979), including <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Gary%20Numan%20Cars" data-streaming-track data-artist="Gary Numan" data-title="Cars">“Cars.”</a> [Album — Apple Music](https://music.apple.com/us/album/the-pleasure-principle-bonus-tracks/251652523).
 
-Duran Duran's Nick Rhodes says he always considered himself a synthesist. Showing his Roland Jupiter-8, he explains that <a class="streaming-track" href="https://open.spotify.com/search/Duran%20Duran%20Save%20a%20Prayer" data-streaming-track data-artist="Duran Duran" data-title="Save a Prayer">“Save a Prayer”</a> began with an electronic sequence; guitar chords and vocal melody followed. I liked hearing how [a sequence could already direct a song](/en/music/the-interface-is-part-of-the-instrument/).
+Duran Duran's Nick Rhodes says he always considered himself a synthesist. Showing his Roland Jupiter-8, he explains that <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Duran%20Duran%20Save%20a%20Prayer" data-streaming-track data-artist="Duran Duran" data-title="Save a Prayer">“Save a Prayer”</a> began with an electronic sequence; guitar chords and vocal melody followed. I liked hearing how [a sequence could already direct a song](/en/music/the-interface-is-part-of-the-instrument/).
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_Synth,_1983_(white_bg).jpg">
@@ -73,7 +73,7 @@ Duran Duran's Nick Rhodes says he always considered himself a synthesist. Showin
   <figcaption><a href="https://en.wikipedia.org/wiki/Roland_Jupiter-8">Roland Jupiter-8</a>. Photo by Ed Uthman via <a href="https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_Synth,_1983_(white_bg).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Optimized copy.</figcaption>
 </figure>
 
-McCartney returns discussing Robert Moog and the synthesizer on *Abbey Road*'s <a class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Maxwell%E2%80%99s%20Silver%20Hammer" data-streaming-track data-artist="The Beatles" data-title="Maxwell’s Silver Hammer">“Maxwell’s Silver Hammer.”</a> He explored sounds so long that he annoyed the other Beatles. I found it funny: spending time with gear and realizing the music remains unfinished feels familiar.
+McCartney returns discussing Robert Moog and the synthesizer on *Abbey Road*'s <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Beatles%20Maxwell%E2%80%99s%20Silver%20Hammer" data-streaming-track data-artist="The Beatles" data-title="Maxwell’s Silver Hammer">“Maxwell’s Silver Hammer.”</a> He explored sounds so long that he annoyed the other Beatles. I found it funny: spending time with gear and realizing the music remains unfinished feels familiar.
 
 The episode also recovers Wendy Carlos's *Switched-On Bach* and *A Clockwork Orange* soundtrack. Studying keyboard, synthesis, sequencers, and MIDI, I found useful listening and study leads.
 

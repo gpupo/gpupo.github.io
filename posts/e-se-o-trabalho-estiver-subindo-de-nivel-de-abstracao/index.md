@@ -39,7 +39,7 @@ E acho que esse é um bom ponto de partida para discutir o assunto:
 
 Estamos tentando interpretar uma transformação enquanto ela acontece.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/trabalho-nivel-abstracao-agentes.png" alt="Profissional transforma documentos, código e ferramentas dispersos em um sistema organizado ao redor de um agente de IA" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Uma hipótese para observar a mudança: parte do trabalho sai da execução de cada etapa e vai para o desenho do sistema.</figcaption>
 </figure>

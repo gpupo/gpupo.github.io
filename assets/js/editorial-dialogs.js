@@ -1,14 +1,15 @@
-(() => {
-  const dialog = document.getElementById("streaming-dialog");
+document.querySelectorAll("#book-dialog, #streaming-dialog").forEach((dialog) => {
   if (typeof dialog?.showModal !== "function") return;
 
-  const itemTitle = document.getElementById("streaming-dialog-title");
-  const searchLabel = document.getElementById("streaming-dialog-label");
+  const book = dialog.id === "book-dialog";
+  const trigger = book ? "[data-book-link]" : "[data-streaming-track]";
+  const itemTitle = dialog.querySelector("h2");
+  const searchLabel = dialog.querySelector(".streaming-dialog-label");
   const defaultLabel = searchLabel.textContent;
-  const artistName = document.getElementById("streaming-dialog-artist");
+  const artistName = dialog.querySelector(".streaming-dialog-header p");
   const serviceList = dialog.querySelector("ul");
   const services = Array.from(serviceList.querySelectorAll("[data-service]"));
-  const preferenceKey = "gpupo.streaming-service";
+  const preferenceKey = book ? "gpupo.book-service" : "gpupo.streaming-service";
   let preferredService;
   let opener;
 
@@ -18,25 +19,23 @@
     // The selector also works when browser storage is unavailable.
   }
 
-  document.querySelectorAll("[data-streaming-track]").forEach((link) => {
+  document.querySelectorAll(trigger).forEach((link) => {
     link.setAttribute("aria-haspopup", "dialog");
   });
 
   document.addEventListener("click", (event) => {
-    const link = event.target.closest("[data-streaming-track]");
+    const link = event.target.closest(trigger);
     if (!link || event.defaultPrevented || event.button !== 0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
-    const { artist, title, kind, query: customQuery, spotifyUrl } = link.dataset;
+    const { artist = link.dataset.author, title, kind, query: customQuery } = link.dataset;
     const query = encodeURIComponent(customQuery || (artist ? `${artist} ${title}` : title));
     itemTitle.textContent = title;
     searchLabel.textContent = searchLabel.dataset[kind] || defaultLabel;
     artistName.textContent = artist;
     artistName.hidden = !artist;
     services.forEach((service) => {
-      service.href = service.dataset.service === "spotify" && spotifyUrl
-        ? spotifyUrl
-        : service.dataset.search + query;
+      service.href = link.dataset[service.dataset.service + "Url"] || service.dataset.search + query;
     });
 
     const preferred = services.find((service) => service.dataset.service === preferredService);
@@ -73,4 +72,4 @@
   dialog.addEventListener("close", () => {
     opener?.focus();
   });
-})();
+});

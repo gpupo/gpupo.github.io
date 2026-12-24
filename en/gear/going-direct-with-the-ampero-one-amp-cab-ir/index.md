@@ -30,7 +30,7 @@ Compression, EQ, chorus, and noise reduction can fit into either chain.
 
 AMP simulates the amplifier or preamp. CAB simulates the cabinet and its speakers, usually with the coloration of a microphone setup. A cabinet IR is another way of representing that response: it can include cabinet and microphone coloration, but on its own it does not reproduce amplifier saturation.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/equipamento-musical/tocando-em-linha/ampero-editor.webp" alt="Ampero Editor with the effects chain at the top and compressor controls below." width="591" height="338" loading="lazy">
   <figcaption>Ampero Editor 1.2.9: AMP, IR, and CAB appear as separate blocks in the effects chain.</figcaption>
 </figure>

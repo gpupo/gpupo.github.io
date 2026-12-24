@@ -48,7 +48,7 @@ E, principalmente, está emocionalmente interessado em ver aquilo funcionar.
 
 Isso é quase o oposto de um bom teste.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-engenharia-inspecao.jpg" alt="Maquete de um edifício de concreto sendo examinada com lupa, paquímetro e nível." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Clicar no caminho feliz mostra uma parte do sistema; qualidade procura limites, estados intermediários e falhas que a interface não revela.</figcaption>
 </figure>

@@ -19,7 +19,7 @@ In my October 2, 2026 guitar lesson, André Machado recommended [Wes Montgomery'
 
 <iframe src="https://www.youtube-nocookie.com/embed/7O0RPdI2vR8" title="Wes Montgomery — Impressions live on Jazz Prisma, 1965" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/Wes%20Montgomery%20Impressions%20Jazz%20Prisma%201965" data-streaming-track data-artist="Wes Montgomery" data-title="Impressions Jazz Prisma 1965">Wes Montgomery — Impressions</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Wes%20Montgomery%20Impressions%20Jazz%20Prisma%201965" data-streaming-track data-artist="Wes Montgomery" data-title="Impressions Jazz Prisma 1965">Wes Montgomery — Impressions</a>
 
 The music transformed before me while remaining the same.
 
@@ -55,7 +55,7 @@ The *Impressions* track on the album of the same name came from November 1961 Vi
 
 <iframe src="https://www.youtube-nocookie.com/embed/NACtkYkOHOA" title="John Coltrane — Impressions" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">John Coltrane — Impressions</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">John Coltrane — Impressions</a>
 
 In 1965, Wes took the composition to guitar. His European tour discography records the April 4 *Jazz Prisma* performance in Brussels, with Harold Mabern on piano, Arthur Harper on bass, and Jimmy Lovelace on drums.
 
@@ -65,7 +65,7 @@ André had also recommended *Manhattan* for investigating Wes's influence. I beg
 
 <iframe src="https://www.youtube-nocookie.com/embed/reHoA0xxo_o" title="Eric Johnson — Manhattan" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/Eric%20Johnson%20Manhattan" data-streaming-track data-artist="Eric Johnson" data-title="Manhattan">Eric Johnson — Manhattan</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Eric%20Johnson%20Manhattan" data-streaming-track data-artist="Eric Johnson" data-title="Manhattan">Eric Johnson — Manhattan</a>
 
 ## What I began hearing in Manhattan
 

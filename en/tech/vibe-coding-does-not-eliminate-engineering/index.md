@@ -55,7 +55,7 @@ Because the problem is not simply **testing more**.
 
 The problem is not knowing exactly what should have been designed correctly from the beginning.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-engenharia-inspecao.jpg" alt="Model of a concrete building being examined with a magnifying glass, caliper and level." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>An interface that appears ready does not show whether structural decisions have been made or what margins still exist.</figcaption>
 </figure>

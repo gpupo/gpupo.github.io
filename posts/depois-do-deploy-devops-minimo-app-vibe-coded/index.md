@@ -54,7 +54,7 @@ Muito menos sugerir que uma checklist substitui experiência.
 
 Quero mostrar algumas coisas que quem colocou um pequeno software no ar deveria pelo menos conhecer — inclusive para perceber quando chegou a hora de procurar alguém que realmente saiba fazer esse trabalho.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Edifício em corte com fundações, infraestrutura e verificações de segurança, desempenho, dados, compatibilidade e qualidade." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Deploy é uma etapa do ciclo; operar exige caminho de volta, proteção, observabilidade, recuperação e manutenção.</figcaption>
 </figure>

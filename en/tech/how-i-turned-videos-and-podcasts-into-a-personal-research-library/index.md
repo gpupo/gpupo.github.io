@@ -54,7 +54,7 @@ Podcasts require another path. When there is no published transcript, the system
 
 This difference is restricted to ingestion. Once processed, video and podcast are items from the same catalog.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/video-data-product-pipeline.svg" alt="Library pipeline diagram: YouTube goes through yt-dlp, podcasts go through ffmpeg and local Whisper, the two sources converge into a structured transcript and go to analysis with Qwen 3.5." loading="lazy">
   <figcaption>Videos and podcasts have different ingests, but converge on the same transcript, the same local AI pipeline, and the same research artifacts.</figcaption>
 </figure>
@@ -86,7 +86,7 @@ This design keeps transcriptions and analyzes within my infrastructure and makes
 
 The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. For application, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/video-data-product-ia-local.svg" alt="Local architecture diagram: FastAPI and the worker send text and audio to LiteLLM in homelab, which routes requests to Qwen 3.5 and Whisper before returning the results for storage and query." loading="lazy">
   <figcaption>O LiteLLM decouples the application from models: Qwen 3.5 takes care of the semantic artifacts and Whisper of the transcription, both within homelab.</figcaption>
 </figure>

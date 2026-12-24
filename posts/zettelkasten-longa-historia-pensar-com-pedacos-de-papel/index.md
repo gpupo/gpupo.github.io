@@ -106,7 +106,7 @@ cerca de 22 a 23 mil fichas e a segunda com aproximadamente 67 mil. A pequena
 diferença na contagem da primeira coleção aparece nas próprias páginas de
 inventário do arquivo; os números são estimativas.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/zettelkasten-niklas-luhmann.webp" alt="Mão enluvada segura uma ficha manuscrita diante de uma gaveta do Zettelkasten de Niklas Luhmann." width="1134" height="794" loading="lazy" decoding="async">
   <figcaption>Uma ficha do Zettelkasten de Niklas Luhmann. Fonte: Universität Bielefeld, via <a href="https://publish-01.obsidian.md/access/5687499afc18ad55c69523cc33f5f0a7/Imagens/T_ZT_02.png">imagem fornecida</a>.</figcaption>
 </figure>
@@ -181,8 +181,8 @@ encontrar uma relação que ainda não havíamos formulado.
 ## Do papel para o software
 
 A circulação contemporânea do método ganhou um marco visível em 2017, quando
-**Sönke Ahrens** publicou
-[*How to Take Smart Notes*](https://www.soenkeahrens.de/de/start) para
+[**Sönke Ahrens**](https://www.soenkeahrens.de/de/start) publicou
+<em><a data-component="UI-001" class="streaming-track" href="https://www.soenkeahrens.de/de/start" data-book-link data-title="How to Take Smart Notes" data-author="Sönke Ahrens" data-query="How to Take Smart Notes Sönke Ahrens">How to Take Smart Notes</a></em> para
 estudantes, pesquisadores e escritores.
 
 O próprio Ahrens afirma que o livro alcançou um público maior do que havia

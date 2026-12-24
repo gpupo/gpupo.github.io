@@ -196,7 +196,7 @@
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
       <description>Martin Ford saw automation reaching skilled work. What happens to jobs and incomes when generative AI lowers the cost of making software?</description>
-      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 23, 2019, I bought Martin Ford’s <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, the Portuguese edition of <em>Rise of the Robots</em>. I wanted to try to predict which jobs would survive automation.</p>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 23, 2019, I bought Martin Ford’s <a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/"><em>Os robôs e o futuro do emprego</em></a>, the Portuguese edition of <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Rise+of+the+Robots+Martin+Ford" data-book-link="" data-title="Rise of the Robots" data-author="Martin Ford" data-query="Rise of the Robots Martin Ford">Rise of the Robots</a></em>. I wanted to try to predict which jobs would survive automation.</p>
 
 <p>Seven years later, <a href="https://www.gpupo.com/en/tech/the-age-of-apps-built-by-end-users/">my English teacher Marcel and I asked an AI agent to build a game about auxiliary verbs</a>. We carried on with the lesson while it wrote the code. Before class was over, we were already discussing an answer the game marked wrong that Marcel would accept in conversation.</p>
 
@@ -355,7 +355,9 @@
 
 <p>The <a href="https://www.gpupo.com/short/apps/">mini app catalog</a> lists all three games.</p>
 
-<p><a href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ">Função no ouvido</a> asks you to hear whether a chord feels at rest, moves the music along or calls for resolution.</p>
+<p>Função no ouvido asks you to hear whether a chord feels at rest, moves the music along or calls for resolution.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
 
 <figure class="editorial-photo">
   <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/funcao-no-ouvido.webp">
@@ -373,7 +375,9 @@
   <figcaption>Screenshot of Harmozitor Tabajara Plus in Muse.</figcaption>
 </figure>
 
-<p><a href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74">Auxiliary Verb — Resolve the Auxiliary</a> introduces Aux, the S thief, to help you practice English auxiliaries.</p>
+<p>Auxiliary Verb — Resolve the Auxiliary introduces Aux, the S thief, to help you practice English auxiliaries.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play Auxiliary Verb — Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
 
 <figure class="editorial-photo">
   <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">

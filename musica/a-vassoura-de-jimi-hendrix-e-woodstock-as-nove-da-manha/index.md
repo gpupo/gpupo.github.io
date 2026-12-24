@@ -10,7 +10,7 @@ Tags: Jimi Hendrix, Guitarra, Woodstock, Biografia
 
 ---
 
-Hoje li *Jimi Hendrix — Uma sala cheia de espelhos*, de Charles R. Cross, e fiz algumas anotações sobre passagens que me chamaram bastante a atenção. Uma delas ficou longe dos palcos: o menino que fingia tocar guitarra numa vassoura. Anotei também que, no livro, o instrumento velho que veio depois é chamado de violão e tinha apenas uma corda. Foi essa insistência anterior à guitarra elétrica que me fez parar.
+Hoje li <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Jimi+Hendrix+%E2%80%94+Uma+sala+cheia+de+espelhos+Charles+R.+Cross" data-book-link data-title="Jimi Hendrix — Uma sala cheia de espelhos" data-author="Charles R. Cross" data-query="Jimi Hendrix — Uma sala cheia de espelhos Charles R. Cross">Jimi Hendrix — Uma sala cheia de espelhos</a></em>, de Charles R. Cross, e fiz algumas anotações sobre passagens que me chamaram bastante a atenção. Uma delas ficou longe dos palcos: o menino que fingia tocar guitarra numa vassoura. Anotei também que, no livro, o instrumento velho que veio depois é chamado de violão e tinha apenas uma corda. Foi essa insistência anterior à guitarra elétrica que me fez parar.
 
 <figure class="editorial-photo">
   <img src="/assets/images/jimi-hendrix-uma-sala-cheia-de-espelhos-capa.jpg" alt="Capa da edição brasileira de Jimi Hendrix — Uma sala cheia de espelhos, de Charles R. Cross" width="1000" height="1000" loading="lazy" decoding="async">
@@ -39,7 +39,7 @@ O [site oficial de Hendrix](https://www.jimihendrix.com/editorial/jimi-hendrix-l
   <p><a href="https://www.youtube.com/watch?v=fUTpQfnoGnE">Abrir no YouTube</a></p>
 </details>
 
-Quarenta mil pessoas continuam sendo uma plateia imensa. O contraste está entre a apresentação real e a multidão total que, por associação, acabo colocando diante dele. O show também não foi apenas o trecho de <a class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> que costuma representar Woodstock: a programação registrada por Bethel Woods vai das **9h às 11h15**.
+Quarenta mil pessoas continuam sendo uma plateia imensa. O contraste está entre a apresentação real e a multidão total que, por associação, acabo colocando diante dele. O show também não foi apenas o trecho de <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Jimi%20Hendrix%20The%20Star-Spangled%20Banner%20Woodstock%201969" data-streaming-track data-artist="Jimi Hendrix" data-title="The Star-Spangled Banner Woodstock 1969">“The Star-Spangled Banner”</a> que costuma representar Woodstock: a programação registrada por Bethel Woods vai das **9h às 11h15**.
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-vassoura-de-jimi-hendrix-e-woodstock-caneta-azul.webp" alt="Desenho em caneta azul sobre papel de caderno: um menino toca uma vassoura como guitarra; ao lado, Jimi Hendrix toca uma guitarra branca como canhoto em Woodstock" width="1536" height="1024" loading="lazy" decoding="async">

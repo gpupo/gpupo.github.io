@@ -15,7 +15,7 @@ Tags: Artificial intelligence, Future of work, Automation, AI agents
 
 ---
 
-On September 23, 2019, I bought Martin Ford’s [*Os robôs e o futuro do emprego*](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/), the Portuguese edition of *Rise of the Robots*. I wanted to try to predict which jobs would survive automation.
+On September 23, 2019, I bought Martin Ford’s [*Os robôs e o futuro do emprego*](https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/), the Portuguese edition of <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Rise+of+the+Robots+Martin+Ford" data-book-link data-title="Rise of the Robots" data-author="Martin Ford" data-query="Rise of the Robots Martin Ford">Rise of the Robots</a></em>. I wanted to try to predict which jobs would survive automation.
 
 Seven years later, [my English teacher Marcel and I asked an AI agent to build a game about auxiliary verbs](/en/tech/the-age-of-apps-built-by-end-users/). We carried on with the lesson while it wrote the code. Before class was over, we were already discussing an answer the game marked wrong that Marcel would accept in conversation.
 

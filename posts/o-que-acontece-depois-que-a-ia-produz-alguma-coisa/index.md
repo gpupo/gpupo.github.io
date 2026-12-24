@@ -28,7 +28,7 @@ operação real**.
 
 Architecture as Code é um bom exemplo.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/architecture-as-code-ia-governanca.png" alt="Fluxo de Architecture as Code no qual a IA interpreta código e configurações, um arquiteto revisa o modelo e o pipeline aplica políticas antes do deploy" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>IA para interpretar, software para verificar e pessoas para decidir.</figcaption>
 </figure>

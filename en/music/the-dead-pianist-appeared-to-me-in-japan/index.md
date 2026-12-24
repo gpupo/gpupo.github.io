@@ -28,7 +28,7 @@ Now he appeared playing in a song he never composed.
 
 ## A song imagined for Tenório
 
-I found **45trio**, and three tracks caught my attention almost together: **<a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Tenorio" data-streaming-track data-artist="45trio" data-title="#Tenorio">“#Tenorio,”</a> <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="45trio" data-title="Saudade Vem Correndo">“Saudade Vem Correndo,”</a>** and **<a class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Hutson" data-streaming-track data-artist="45trio" data-title="#Hutson">“#Hutson.”</a>**
+I found **45trio**, and three tracks caught my attention almost together: **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Tenorio" data-streaming-track data-artist="45trio" data-title="#Tenorio">“#Tenorio,”</a> <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/45trio%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="45trio" data-title="Saudade Vem Correndo">“Saudade Vem Correndo,”</a>** and **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/45trio%20%23Hutson" data-streaming-track data-artist="45trio" data-title="#Hutson">“#Hutson.”</a>**
 
 I began with “#Tenorio” because I recognized the name. I imagined it was a version of a Brazilian pianist's composition. It was not.
 
@@ -50,7 +50,7 @@ I began listening in two directions.
 
 First, “#Tenorio,” a new song made from a musician's memory. Then both “Nebulosa” versions: 45trio's and Tenório Jr. e Seu Conjunto's.
 
-Both recordings of “Nebulosa” · <a class="streaming-track" href="https://open.spotify.com/search/45trio%20Nebulosa" data-streaming-track data-artist="45trio" data-title="Nebulosa">45trio — Nebulosa</a> · <a class="streaming-track" href="https://open.spotify.com/search/Ten%C3%B3rio%20Jr.%20e%20Seu%20Conjunto%20Nebulosa" data-streaming-track data-artist="Tenório Jr. e Seu Conjunto" data-title="Nebulosa">Tenório Jr. e Seu Conjunto — Nebulosa</a>
+Both recordings of “Nebulosa” · <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/45trio%20Nebulosa" data-streaming-track data-artist="45trio" data-title="Nebulosa">45trio — Nebulosa</a> · <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Ten%C3%B3rio%20Jr.%20e%20Seu%20Conjunto%20Nebulosa" data-streaming-track data-artist="Tenório Jr. e Seu Conjunto" data-title="Nebulosa">Tenório Jr. e Seu Conjunto — Nebulosa</a>
 
 The tribute became a door back. The trio led me beyond its own discography, back to 1964 and a record I had not yet heard this way.
 
@@ -60,9 +60,9 @@ The tribute became a door back. The trio led me beyond its own discography, back
 
 That helped me understand why calling it only Japanese jazz leaves too much out.
 
-Another track that brought me to the group was **“Saudade Vem Correndo.”** Luiz Bonfá and Maria Toledo's composition was recorded by Stan Getz and Luiz Bonfá in 1963 and reappeared decades later in J Dilla's sample for The Pharcyde's **<a class="streaming-track" href="https://open.spotify.com/search/The%20Pharcyde%20Runnin%E2%80%99" data-streaming-track data-artist="The Pharcyde" data-title="Runnin’">“Runnin’.”</a>** [45trio's version presentation](https://flower-r.com/45trio-3/) makes that hip-hop connection explicit.
+Another track that brought me to the group was **“Saudade Vem Correndo.”** Luiz Bonfá and Maria Toledo's composition was recorded by Stan Getz and Luiz Bonfá in 1963 and reappeared decades later in J Dilla's sample for The Pharcyde's **<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/The%20Pharcyde%20Runnin%E2%80%99" data-streaming-track data-artist="The Pharcyde" data-title="Runnin’">“Runnin’.”</a>** [45trio's version presentation](https://flower-r.com/45trio-3/) makes that hip-hop connection explicit.
 
-The 1963 recording · <a class="streaming-track" href="https://open.spotify.com/search/Stan%20Getz%20Luiz%20Bonf%C3%A1%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="Stan Getz Luiz Bonfá" data-title="Saudade Vem Correndo">Stan Getz Luiz Bonfá – Saudade Vem Correndo</a>
+The 1963 recording · <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Stan%20Getz%20Luiz%20Bonf%C3%A1%20Saudade%20Vem%20Correndo" data-streaming-track data-artist="Stan Getz Luiz Bonfá" data-title="Saudade Vem Correndo">Stan Getz Luiz Bonfá – Saudade Vem Correndo</a>
 
 My listening began drawing an unlikely path:
 

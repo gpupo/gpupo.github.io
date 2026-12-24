@@ -36,7 +36,7 @@ Wood's conclusion is brief:
 
 > “No easy feat, believe me.”
 
-The passage is in *Ronnie: The Autobiography*, chapter “Gunslingers,” p. 258 of the English edition. Wood [had already played with the Jeff Beck Group and Faces and joined the Rolling Stones in 1975](https://ronniewood.com/about/). Even so, he looked at that instrument and recognized a very particular challenge.
+The passage is in <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Ronnie%3A+The+Autobiography+Ronnie+Wood" data-book-link data-title="Ronnie: The Autobiography" data-author="Ronnie Wood" data-query="Ronnie: The Autobiography Ronnie Wood">Ronnie: The Autobiography</a></em>, chapter “Gunslingers,” p. 258 of the English edition. Wood [had already played with the Jeff Beck Group and Faces and joined the Rolling Stones in 1975](https://ronniewood.com/about/). Even so, he looked at that instrument and recognized a very particular challenge.
 
 This helps unsettle another common idea: that there is a universally “good” setup.
 

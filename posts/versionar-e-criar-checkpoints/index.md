@@ -33,7 +33,7 @@ A pergunta aparece cedo:
 Sem uma versão anterior registrada, começa uma investigação. Com ela, podemos
 comparar o estado atual com um ponto que já havia sido validado.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/versionar-e-criar-checkpoints.png" alt="Esquema desenhado à mão mostra versões dos pacotes A e B compondo um estado conhecido de uma stack." width="802" height="593" loading="lazy" decoding="async">
   <figcaption>Um checkpoint pode registrar quais versões dos componentes formavam um estado conhecido do projeto.</figcaption>
 </figure>

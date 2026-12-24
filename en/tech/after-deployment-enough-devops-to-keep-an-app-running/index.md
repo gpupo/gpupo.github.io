@@ -55,7 +55,7 @@ It's exactly the opposite.
 
 I want to show you some things that anyone who has launched a small software program should at least know about — including knowing when it's time to look for someone who really knows how to do this job.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Deploy is a step in the cycle; operating requires path back, protection, observability, recovery and maintenance.</figcaption>
 </figure>

@@ -13,7 +13,7 @@ Source updated: 2026-10-26
 
 ---
 
-I listened to an [interview with **Mateus Asato**](https://www.youtube.com/watch?v=Eq2NKEo3Q6o) in which he talked about **Tori Kelly**. I followed the lead and found *Hiding Place*, the album that connected me with her gospel music.
+I listened to an [interview with **Mateus Asato**](https://www.youtube.com/watch?v=Eq2NKEo3Q6o) in which he talked about **Tori Kelly**. I followed the lead and found <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Hiding%20Place" data-streaming-track data-artist="Tori Kelly" data-title="Hiding Place" data-kind="album">Hiding Place</a></em>, the album that connected me with her gospel music.
 
 I really like Mateus's work. As someone who listens, studies, and tries to play guitar, I follow what he does and take an interest in the music along the way. This time, a conversation led me to a record.
 
@@ -42,7 +42,7 @@ The interview was my route to the record. That does not mean Mateus played on *H
 
 ## Never Alone and Psalm 42: hearing the harmony
 
-**<a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Kirk%20Franklin%20Never%20Alone" data-streaming-track data-artist="Tori Kelly Kirk Franklin" data-title="Never Alone">“Never Alone”</a> and <a class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Psalm%2042" data-streaming-track data-artist="Tori Kelly" data-title="Psalm 42">“Psalm 42”</a> became my focal points**, especially for harmonic progressions and songwriting. Beyond getting to know Tori's voice, I became interested in how chords connect and how each song moves between sections.
+**<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Kirk%20Franklin%20Never%20Alone" data-streaming-track data-artist="Tori Kelly Kirk Franklin" data-title="Never Alone">“Never Alone”</a> and <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Tori%20Kelly%20Psalm%2042" data-streaming-track data-artist="Tori Kelly" data-title="Psalm 42">“Psalm 42”</a> became my focal points**, especially for harmonic progressions and songwriting. Beyond getting to know Tori's voice, I became interested in how chords connect and how each song moves between sections.
 
 The charts I have set aside help follow that path. In “Never Alone,” the sheet distinguishes verse, pre-chorus, chorus, and bridge, and indicates a key change at the end. In “Psalm 42,” it follows verses, bridge, and returning choruses. I use those divisions to return to the recording and hear what changes between parts.
 

@@ -169,7 +169,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=5734323" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=e5267a8ac826bd888b69af6eb4528a234d6ecdc6" defer></script>
 
 
 <script type="application/ld+json">
@@ -452,7 +452,7 @@
 
 <p>This difference is restricted to ingestion. Once processed, video and podcast are items from the same catalog.</p>
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/video-data-product-pipeline.svg" alt="Library pipeline diagram: YouTube goes through yt-dlp, podcasts go through ffmpeg and local Whisper, the two sources converge into a structured transcript and go to analysis with Qwen 3.5." loading="lazy" />
   <figcaption>Videos and podcasts have different ingests, but converge on the same transcript, the same local AI pipeline, and the same research artifacts.</figcaption>
 </figure>
@@ -498,7 +498,7 @@
 
 <p>The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. For application, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.</p>
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/video-data-product-ia-local.svg" alt="Local architecture diagram: FastAPI and the worker send text and audio to LiteLLM in homelab, which routes requests to Qwen 3.5 and Whisper before returning the results for storage and query." loading="lazy" />
   <figcaption>O LiteLLM decouples the application from models: Qwen 3.5 takes care of the semantic artifacts and Whisper of the transcription, both within homelab.</figcaption>
 </figure>
@@ -1388,6 +1388,7 @@
   <a href="/contact/" hreflang="pt-BR">Contact</a> ·
   <a href="/privacy/" hreflang="pt-BR">Privacy</a> ·
   <a href="/imagens/" hreflang="pt-BR">Image index</a>
+  
 </p>
 
 <span class="canonical-link">
@@ -1413,6 +1414,8 @@
     
   </div>
 
+  
+  
   
   
 </body>

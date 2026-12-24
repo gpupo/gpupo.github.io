@@ -53,7 +53,10 @@ No **Função no ouvido**, meu segundo jogo, ouço uma progressão até que a m�
 
 Depois que respondo, o jogo mostra o grau do acorde e explica a função dele naquela sequência. Um teclado de duas oitavas na tela mostra as notas e sugere um dedilhado para tocar o acorde com uma mão só.
 
-Pelo mesmo chat no WhatsApp, pedi à Mira um [link público para jogar Função no ouvido](https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ). Queria abrir o jogo no iPad sem fazer login e poder mandar o link para quem quisesse experimentar.
+Pelo mesmo chat no WhatsApp, pedi à Mira um link público para jogar Função no ouvido. Queria abrir o jogo no iPad sem fazer login e poder mandar o link para quem quisesse experimentar.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
 
 Quando escrevi sobre [aprender a música pelo ouvido e explicá-la pela teoria](/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/), fiquei com vontade de inverter a ordem de alguns estudos. Ouvir primeiro e só depois conferir a cifra.
 

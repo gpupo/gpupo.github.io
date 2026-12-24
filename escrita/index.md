@@ -17,6 +17,26 @@ Ensaios sobre leitura, processo criativo e o trabalho de escrever.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-24T00:00:00-03:00">
+        
+        24/12/2026
+        
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/escrita/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/">O ato criativo não começa quando nos sentamos para criar</a> </h2>
+        
+        
+        <p>A partir de Rick Rubin, Tolkien e da minha experiência com a música, uma reflexão sobre espiritualidade, escuta, contemplação e criatividade como forma de viver.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-12-09T00:00:00-03:00">
         
         09/12/2026

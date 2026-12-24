@@ -64,8 +64,7 @@ concentrou menos na imagem do pianista e mais no compositor de canções: na
 relação entre piano, melodia, narrativa, banda e produção de estúdio.
 
 Foi o mais longo dos quatro e o que deixou a maior lista de músicas para ouvir
-depois. Entre elas estão *Piano Man*, *Vienna*, *New York State of Mind* e *And
-So It Goes*.
+depois. Entre elas estão <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20Piano%20Man" data-streaming-track data-artist="Billy Joel" data-title="Piano Man">Piano Man</a></em>, <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20Vienna" data-streaming-track data-artist="Billy Joel" data-title="Vienna">Vienna</a></em>, <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em> e <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20And%20So%20It%20Goes" data-streaming-track data-artist="Billy Joel" data-title="And So It Goes">And So It Goes</a></em>.
 
 ## Uma semana mais quieta
 

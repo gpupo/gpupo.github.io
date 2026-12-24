@@ -54,7 +54,7 @@ A conclusão de Wood é curta:
 
 Em português: **não era tarefa fácil, acredite em mim**.
 
-A passagem está em *Ronnie: The Autobiography*, no capítulo “Gunslingers”, p.
+A passagem está em <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Ronnie%3A+The+Autobiography+Ronnie+Wood" data-book-link data-title="Ronnie: The Autobiography" data-author="Ronnie Wood" data-query="Ronnie: The Autobiography Ronnie Wood">Ronnie: The Autobiography</a></em>, no capítulo “Gunslingers”, p.
 258 da edição inglesa. Wood [já havia passado pelo Jeff Beck Group e pelo Faces
 e entrado nos Rolling Stones em
 1975](https://ronniewood.com/about/). Mesmo assim, olhava para aquele instrumento

@@ -13,7 +13,7 @@ Source updated: 2026-10-21
 
 ---
 
-Guimarães Rosa's metaphorical *sertão* and Billy Joel's *New York State of Mind* are of the same nature.
+Guimarães Rosa's metaphorical *sertão* and Billy Joel's <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em> are of the same nature.
 
 In both cases, **the place is not necessarily the place**.
 

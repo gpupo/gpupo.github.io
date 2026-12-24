@@ -50,7 +50,7 @@ This delimitation was essential. Without it, AI tended to return an extensive co
 
 The project dashboard helps you see what an isolated edition does not show: the gradual change in editorial focus throughout the year.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/bora-radar-evolucao-2025.svg" alt="Infographic with the evolution of the 26 editions of Bora Radar in four acts: signals, agents, ecosystem and fundamentals." loading="lazy">
   <figcaption>The timeline goes from the capabilities of the models to the reliability of the systems around them.</figcaption>
 </figure>
@@ -71,7 +71,7 @@ fontes da semana
 
 The flow below summarizes the division of labor. AI did the research, synthesis and format adaptation; human curation decided what deserved to be included in the edition and how the subject should be explained.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/bora-radar-pipeline-editorial.svg" alt="Diagram of Bora Radar&#x27;s editorial pipeline, with five stages: sources, Gemini, curation, NotebookLM and multimedia outputs." loading="lazy">
   <figcaption>A canonical source allowed you to derive text, podcast and video without rebuilding the content each time.</figcaption>
 </figure>

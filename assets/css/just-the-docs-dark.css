@@ -8023,6 +8023,60 @@ blockquote.warning-title > p:last-child {
   color: #152b3a;
 }
 
+.ui-catalog .post-toc {
+  display: grid;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+.ui-catalog .post-toc a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+}
+@media (min-width: 48rem) {
+  .ui-catalog .post-toc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.ui-catalog h2[id],
+.ui-catalog h3[id] {
+  scroll-margin-top: 1.5rem;
+}
+.ui-catalog .post-toc code,
+.ui-catalog h3[id] code {
+  color: #315b7d;
+  background: #edf4f6;
+  white-space: nowrap;
+}
+.ui-catalog .ui-example {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #d7e4e8;
+}
+.ui-catalog .ui-preview {
+  margin: 1.25rem 0;
+  overflow-wrap: anywhere;
+}
+.ui-catalog .ui-article {
+  font-size: 0.9rem;
+  color: #425b6b;
+}
+.ui-catalog .highlighter-rouge > .highlight {
+  border-color: #d7e4e8;
+  padding: 1rem;
+  padding-right: 3rem;
+}
+.ui-catalog .highlighter-rouge pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ui-catalog .highlighter-rouge > button {
+  opacity: 1;
+  width: 1.1rem;
+  height: 1.1rem;
+  padding: 0.8rem;
+}
+
 .btn.game-link {
   align-items: center;
   background: #152b3a;

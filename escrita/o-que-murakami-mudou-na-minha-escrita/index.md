@@ -13,8 +13,8 @@ Tags: Haruki Murakami, Escrita, Literatura, Processo criativo, Leitura
 Revisando as notas que escrevi nos últimos meses, vejo que Haruki Murakami foi
 importante para a maneira como passei a pensar minha própria escrita.
 
-Eu o li por dois caminhos diferentes. Em *Novelist as a Vocation*, encontrei um
-escritor falando sobre o próprio ofício. Em *Kafka à Beira-Mar*, encontrei o
+Eu o li por dois caminhos diferentes. Em <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Novelist+as+a+Vocation+Haruki+Murakami" data-book-link data-title="Novelist as a Vocation" data-author="Haruki Murakami" data-query="Novelist as a Vocation Haruki Murakami">Novelist as a Vocation</a></em>, encontrei um
+escritor falando sobre o próprio ofício. Em <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Kafka+%C3%A0+Beira-Mar+Haruki+Murakami" data-book-link data-title="Kafka à Beira-Mar" data-author="Haruki Murakami" data-query="Kafka à Beira-Mar Haruki Murakami">Kafka à Beira-Mar</a></em>, encontrei o
 romancista em ação. Quando reuni as anotações dessas duas leituras, percebi que
 elas já tinham escapado dos livros e entrado nos meus rascunhos.
 

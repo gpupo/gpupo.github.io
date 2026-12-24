@@ -23,7 +23,7 @@ Tags: Palestras, Liderança, Filosofia
 junho de 2023. A gravação discute responsabilidade profissional, aprendizado,
 resiliência, autocontrole e trabalho em equipe.
 
-O título remete a uma seção de *The Pragmatic Programmer*, de David Thomas e
+O título remete a uma seção de <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=The+Pragmatic+Programmer+David+Thomas%2C+Andrew+Hunt" data-book-link data-title="The Pragmatic Programmer" data-author="David Thomas, Andrew Hunt" data-query="The Pragmatic Programmer David Thomas, Andrew Hunt">The Pragmatic Programmer</a></em>, de David Thomas e
 Andrew Hunt. A [página da editora](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/)
 inclui “The Cat Ate My Source Code” no sumário e situa responsabilidade pessoal
 entre os temas do livro.

@@ -24,9 +24,9 @@ That account comes from *Watch the Sound with Mark Ronson*'s final episode. I wr
 
 ## Happy accidents
 
-The episode opens with an old Maestro Fuzz-Tone advertisement. When the pedal arrived, musicians already sought its promised harsh sound. In 1958's instrumental <a class="streaming-track" href="https://open.spotify.com/search/Link%20Wray%20Rumble" data-streaming-track data-artist="Link Wray" data-title="Rumble">“Rumble,”</a> Link Wray made guitar threatening enough that some American radio stations avoided it. In Wray's account, he punctured speaker cones for the tone. Ronson tries the approach. [Library of Congress, “Rumble” history](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RUMBLE-FINAL.pdf).
+The episode opens with an old Maestro Fuzz-Tone advertisement. When the pedal arrived, musicians already sought its promised harsh sound. In 1958's instrumental <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Link%20Wray%20Rumble" data-streaming-track data-artist="Link Wray" data-title="Rumble">“Rumble,”</a> Link Wray made guitar threatening enough that some American radio stations avoided it. In Wray's account, he punctured speaker cones for the tone. Ronson tries the approach. [Library of Congress, “Rumble” history](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RUMBLE-FINAL.pdf).
 
-In Marty Robbins's <a class="streaming-track" href="https://open.spotify.com/search/Marty%20Robbins%20Don%E2%80%99t%20Worry" data-streaming-track data-artist="Marty Robbins" data-title="Don’t Worry">“Don’t Worry,”</a> fuzz appeared uninvited. Studio equipment failure altered Grady Martin's part. The 1961 release preserved it. Pedals such as the Maestro made a texture previously dependent on recording accidents available deliberately. [Country Music Hall of Fame and Museum, Grady Martin](https://www.countrymusichalloffame.org/hall-of-fame/grady-martin).
+In Marty Robbins's <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Marty%20Robbins%20Don%E2%80%99t%20Worry" data-streaming-track data-artist="Marty Robbins" data-title="Don’t Worry">“Don’t Worry,”</a> fuzz appeared uninvited. Studio equipment failure altered Grady Martin's part. The 1961 release preserved it. Pedals such as the Maestro made a texture previously dependent on recording accidents available deliberately. [Country Music Hall of Fame and Museum, Grady Martin](https://www.countrymusichalloffame.org/hall-of-fame/grady-martin).
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Gibson_maestro_fuzz_tone_1_752.jpg">
@@ -43,7 +43,7 @@ Homme says he likes equipment because redemption is always possible. I recognize
 
 ## Vernon Reid and what feedback carries
 
-Living Colour's Vernon Reid says <a class="streaming-track" href="https://open.spotify.com/search/Living%20Colour%20Cult%20of%20Personality" data-streaming-track data-artist="Living Colour" data-title="Cult of Personality">“Cult of Personality”</a>'s riff arose from trying to reproduce a Corey Glover melodic idea on guitar. He also acknowledges earlier Black musicians who opened room for their own rock languages, including Sister Rosetta Tharpe, whose path I am learning about.
+Living Colour's Vernon Reid says <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Living%20Colour%20Cult%20of%20Personality" data-streaming-track data-artist="Living Colour" data-title="Cult of Personality">“Cult of Personality”</a>'s riff arose from trying to reproduce a Corey Glover melodic idea on guitar. He also acknowledges earlier Black musicians who opened room for their own rock languages, including Sister Rosetta Tharpe, whose path I am learning about.
 
 Discussing Hendrix's American anthem, Reid hears historical and emotional dimensions in feedback. That is his interpretation. For me it broadens my tone-study question. Identifying an amp or pedal explains part of sound production; hearing the performance and knowing its context helps understand what the sound does there.
 
@@ -66,7 +66,7 @@ Hanna says she participated because Ronson wanted her musical decisions, rarely 
   <figcaption><a href="https://en.wikipedia.org/wiki/Kathleen_Hanna">Kathleen Hanna with Bikini Kill in 1991</a>. Photo by jonathancharles via <a href="https://commons.wikimedia.org/wiki/File:Kathleen_Hanna_live_in_Bikini_Kill_in_1991.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Optimized copy.</figcaption>
 </figure>
 
-The Beastie Boys describe three gifted karaoke microphones helping them find another vocal recording approach during *Check Your Head*. Distortion entered <a class="streaming-track" href="https://open.spotify.com/search/Beastie%20Boys%20So%20What%E2%80%99Cha%20Want" data-streaming-track data-artist="Beastie Boys" data-title="So What’Cha Want">“So What’Cha Want.”</a> Treating a microphone as a toy seemed to give freedom to experiment.
+The Beastie Boys describe three gifted karaoke microphones helping them find another vocal recording approach during *Check Your Head*. Distortion entered <a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Beastie%20Boys%20So%20What%E2%80%99Cha%20Want" data-streaming-track data-artist="Beastie Boys" data-title="So What’Cha Want">“So What’Cha Want.”</a> Treating a microphone as a toy seemed to give freedom to experiment.
 
 ## What I want to try on guitar
 

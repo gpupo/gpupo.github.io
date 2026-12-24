@@ -46,7 +46,7 @@ Later, I encountered Tenório Jr. again in a composition by Japan's 45trio and r
 
 I also watched the two-part Billy Joel documentary. My note focused less on his image as a pianist than on the songwriter: the relationship between piano, melody, narrative, band, and studio production.
 
-It was the longest of the four and left the longest list of songs for later listening. Among them are *Piano Man*, *Vienna*, *New York State of Mind*, and *And So It Goes*.
+It was the longest of the four and left the longest list of songs for later listening. Among them are <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20Piano%20Man" data-streaming-track data-artist="Billy Joel" data-title="Piano Man">Piano Man</a></em>, <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20Vienna" data-streaming-track data-artist="Billy Joel" data-title="Vienna">Vienna</a></em>, <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em>, and <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20And%20So%20It%20Goes" data-streaming-track data-artist="Billy Joel" data-title="And So It Goes">And So It Goes</a></em>.
 
 ## A quieter week
 

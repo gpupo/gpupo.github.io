@@ -67,7 +67,7 @@ He continued feeding the system until early 1997.
 
 When he died in 1998, the set had approximately **90 thousand cards**, most of them handwritten and undated. [Niklas Luhmann-Archiv](https://niklas-luhmann-archiv.de/nachlass/zettelkasten) explains that there were two largely separate collections: the first with around 22 to 23 thousand cards and the second with approximately 67 thousand. The slight difference in the first collection's count appears on the archive's inventory pages themselves; the numbers are estimates.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/zettelkasten-niklas-luhmann.webp" alt="A gloved hand holds a handwritten file in front of a drawer of Niklas Luhmann&#x27;s Zettelkasten." width="1134" height="794" loading="lazy" decoding="async">
   <figcaption>A card from Niklas Luhmann's Zettelkasten. Source: Universität Bielefeld, via <a href="https://publish-01.obsidian.md/access/5687499afc18ad55c69523cc33f5f0a7/Imagens/T_ZT_02.png">image provided</a>.</figcaption>
 </figure>
@@ -117,7 +117,7 @@ My interpretation is that this is the most interesting feature of the method: th
 
 ## From paper to software
 
-The contemporary circulation of the method gained a visible milestone in 2017, when **Sönke Ahrens** published [*How to Take Smart Notes*](https://www.soenkeahrens.de/de/start) for students, researchers and writers.
+The contemporary circulation of the method gained a visible milestone in 2017, when [**Sönke Ahrens**](https://www.soenkeahrens.de/de/start) published <em><a data-component="UI-001" class="streaming-track" href="https://www.soenkeahrens.de/de/start" data-book-link data-title="How to Take Smart Notes" data-author="Sönke Ahrens" data-query="How to Take Smart Notes Sönke Ahrens">How to Take Smart Notes</a></em> for students, researchers and writers.
 
 Ahrens himself claims that the book reached a larger audience than he had anticipated. In his [current method presentation](https://www.soenkeahrens.de/en/takesmartnotes), he discusses digital implementations and cites tools such as Obsidian, Logseq, Zettlr, and Roam Research.
 

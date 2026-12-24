@@ -43,7 +43,7 @@ And I think this is a good starting point to discuss the subject:
 
 We are trying to interpret a transformation as it happens.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/trabalho-nivel-abstracao-agentes.png" alt="Professional transforms scattered documents, code and tools into an organized system around an AI agent" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>A hypothesis to observe the change: part of the work leaves the execution of each step and goes to the system design.</figcaption>
 </figure>

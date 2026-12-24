@@ -24,7 +24,7 @@ sentido dentro da história, mas continuei pensando nela depois.
 E, inevitavelmente, pensei em software. Mais especificamente, nesse novo jeito
 de desenvolver com agentes de IA.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/software-agentico-cuidado.jpg" alt="Página de O Diário do Meu Pai com personagens acompanhando grandes tonéis de saquê." width="1024" height="1365" loading="lazy" decoding="async">
   <figcaption>A página que iniciou a associação entre o cuidado na produção do saquê e no desenvolvimento de software.</figcaption>
 </figure>

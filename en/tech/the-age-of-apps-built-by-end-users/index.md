@@ -62,7 +62,10 @@ I want to see what happens when students have to choose examples, explain to the
 
 The [mini app catalog](/short/apps/) lists all three games.
 
-[Função no ouvido](https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ) asks you to hear whether a chord feels at rest, moves the music along or calls for resolution.
+Função no ouvido asks you to hear whether a chord feels at rest, moves the music along or calls for resolution.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+
 
 <figure class="editorial-photo">
   <a href="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/funcao-no-ouvido.webp">
@@ -80,7 +83,10 @@ The [mini app catalog](/short/apps/) lists all three games.
   <figcaption>Screenshot of Harmozitor Tabajara Plus in Muse.</figcaption>
 </figure>
 
-[Auxiliary Verb — Resolve the Auxiliary](https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74) introduces Aux, the S thief, to help you practice English auxiliaries.
+Auxiliary Verb — Resolve the Auxiliary introduces Aux, the S thief, to help you practice English auxiliaries.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play Auxiliary Verb — Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+
 
 <figure class="editorial-photo">
   <a href="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">

@@ -55,7 +55,10 @@ In **Função no ouvido**, my second game, I listen to a progression until the m
 
 Once I answer, the game shows the scale degree the chord is built on and explains its function in that progression. A two-octave keyboard on the screen shows the notes and suggests a fingering for playing the chord with one hand.
 
-In the same WhatsApp chat, I asked Mira for [a public link to play Função no ouvido](https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ). I wanted to open the game on my iPad without signing in and share it with anyone who wanted to try it.
+In the same WhatsApp chat, I asked Mira for a public link to play Função no ouvido. I wanted to open the game on my iPad without signing in and share it with anyone who wanted to try it.
+
+<a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+
 
 When I wrote about [learning music by ear and explaining it through theory](/en/music/learning-music-by-ear-and-explaining-it-through-theory/), I felt like reversing the order of some of my practice. Listen first, then check the chord symbol.
 

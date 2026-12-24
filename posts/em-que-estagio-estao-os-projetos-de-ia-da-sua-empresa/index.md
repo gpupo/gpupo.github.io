@@ -21,7 +21,7 @@ Naquele micro-universo, encontrei quase todos os estágios. Havia quem ainda
 estivesse tentando entender onde a IA faria sentido, quem conduzisse
 experimentos e quem já tivesse iniciativas incorporadas à operação.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/ia-estagios-projetos-empresa.png" alt="Ilustração de um almoço entre executivos com diferentes respostas sobre o estágio dos projetos de IA, acompanhada de uma escala que vai de explorando a nativo de IA" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Uma mesma empresa pode estar em vários estágios de uso de IA ao mesmo tempo.</figcaption>
 </figure>

@@ -10,7 +10,7 @@ Tags: Música, Jazz, Soul, Rock, Hip-hop instrumental, Arranjo, Baixo elétrico
 
 ---
 
-Em “I’ll Be Around”, estou prestando atenção em como a guitarra de Larry Carlton canta. Já em “Techno”, do John Scofield, quero acompanhar o que o baixo e a bateria fazem enquanto a guitarra sola.
+Em “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20I%E2%80%99ll%20Be%20Around" data-streaming-track data-artist="Larry Carlton" data-title="I’ll Be Around">I’ll Be Around</a>”, estou prestando atenção em como a guitarra de Larry Carlton canta. Já em “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Techno" data-streaming-track data-artist="John Scofield" data-title="Techno">Techno</a>”, do John Scofield, quero acompanhar o que o baixo e a bateria fazem enquanto a guitarra sola.
 
 São dois discos que me interessam pelos mesmos motivos, tanto para estudar guitarra quanto para estudar baixo elétrico. E aí entra um terceiro, feito só com *samples*. O que me dá vontade de ouvir de novo, nesse caso, é o arranjo. Em que momento entra um som novo? Por quanto tempo dá para repetir o mesmo motivo?
 
@@ -25,7 +25,7 @@ Entre o primeiro disco do Velvet Underground e o mais recente do Ed Motta, a sel
 
 Carlton pôs a guitarra à frente dos arranjos de um repertório que associo ao soul da Filadélfia e à dupla Kenny Gamble e Leon Huff. [Sobre o repertório na JazzTimes](https://www.jazztimes.com/reviews/albums/larry-carlton-plays-the-sounds-of-philadelphia-a-tribute-to-kenny-gamble-and-leon-huff/).
 
-Em “I’ll Be Around” e “You Make Me Feel Brand New”, o que mais me interessa é a expressividade que a guitarra pode dar a uma melodia escrita para a voz. Quero ouvir onde Carlton usa o vibrato, quando toca em oitavas e como varia a intensidade das notas dentro de uma mesma frase.
+Em “I’ll Be Around” e “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20You%20Make%20Me%20Feel%20Brand%20New" data-streaming-track data-artist="Larry Carlton" data-title="You Make Me Feel Brand New">You Make Me Feel Brand New</a>”, o que mais me interessa é a expressividade que a guitarra pode dar a uma melodia escrita para a voz. Quero ouvir onde Carlton usa o vibrato, quando toca em oitavas e como varia a intensidade das notas dentro de uma mesma frase.
 
 [Ouvir *Plays the Sound of Philadelphia* no Apple Music](https://music.apple.com/us/album/plays-the-sound-of-philadelphia/881558262)
 
@@ -33,7 +33,7 @@ Em “I’ll Be Around” e “You Make Me Feel Brand New”, o que mais me inte
 
 Darryl Jones no baixo, Omar Hakim na bateria e Don Grolnick nos teclados. A formação do quarteto de Scofield por si só já desperta minha curiosidade. [Ficha do quarteto e repertório na Warner Music Japan](https://wmg.jp/discography/12115).
 
-Em “Techno” e “Protocol”, quero acompanhar a linha de baixo para ouvir como Jones se encaixa na bateria de Hakim e o espaço que sobra para os teclados e a guitarra.
+Em “Techno” e “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Protocol" data-streaming-track data-artist="John Scofield" data-title="Protocol">Protocol</a>”, quero acompanhar a linha de baixo para ouvir como Jones se encaixa na bateria de Hakim e o espaço que sobra para os teclados e a guitarra.
 
 ## The Sound Defects — *The Iron Horse* (2008)
 
@@ -67,7 +67,7 @@ Ed Motta voltou a cantar em português. Na [entrevista à Billboard Brasil](http
 
 Um detalhe da gravação me chamou a atenção. Ed gravou no apartamento dele e, mesmo usando recursos eletrônicos, queria dar a sensação de um trio de piano, baixo e bateria. [Ed Motta sobre a gravação de *Toc-Toc*, no site da MPS](https://www.mps-music.com/releases/toc-toc/).
 
-Quero ouvir “O Desejo Está Nu” de novo com esse trio em mente. Como o baixo de sintetizador e a bateria programada constroem o groove? Quanto espaço os teclados deixam para a voz?
+Quero ouvir “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Ed%20Motta%20O%20Desejo%20Est%C3%A1%20Nu" data-streaming-track data-artist="Ed Motta" data-title="O Desejo Está Nu">O Desejo Está Nu</a>” de novo com esse trio em mente. Como o baixo de sintetizador e a bateria programada constroem o groove? Quanto espaço os teclados deixam para a voz?
 
 Em “I’ll Be Around”, quero ouvir como a guitarra ocupa o lugar de quem canta. Em “O Desejo Está Nu”, quero descobrir como cabe tanta harmonia numa canção pop.
 

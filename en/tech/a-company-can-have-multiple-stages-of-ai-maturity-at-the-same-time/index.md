@@ -23,7 +23,7 @@ During the presentations, each person tried to answer a question:
 
 In that micro-universe, I found almost all the stages. There were those who were still trying to understand where AI would make sense, those who were conducting experiments and those who already had initiatives incorporated into the operation.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/ia-estagios-projetos-empresa.png" alt="Illustration of a lunch between executives with different answers about the stage of AI projects, accompanied by a scale that goes from exploring to native AI" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>The same company can be in several stages of using AI at the same time.</figcaption>
 </figure>

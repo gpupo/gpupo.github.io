@@ -14,7 +14,7 @@ Tags: Music, Jazz, Soul, Rock, Instrumental hip-hop, Arranging, Electric bass
 
 ---
 
-On “I’ll Be Around,” I’m listening to how Larry Carlton makes his guitar sing. On John Scofield’s “Techno,” I want to follow what the bass and drums do during the guitar solo.
+On “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20I%E2%80%99ll%20Be%20Around" data-streaming-track data-artist="Larry Carlton" data-title="I’ll Be Around">I’ll Be Around</a>,” I’m listening to how Larry Carlton makes his guitar sing. On John Scofield’s “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Techno" data-streaming-track data-artist="John Scofield" data-title="Techno">Techno</a>,” I want to follow what the bass and drums do during the guitar solo.
 
 Both records interest me for much the same reasons, whether I’m studying guitar or electric bass. Then there’s a third record made entirely from samples. What brings me back to that one is the arrangement. When does a new sound come in? How long can you repeat the same motif?
 
@@ -29,7 +29,7 @@ From the Velvet Underground’s debut to Ed Motta’s latest album, this week’
 
 Carlton puts the guitar out front on songs I associate with Philadelphia soul and the songwriting team of Kenny Gamble and Leon Huff. [JazzTimes on the song selection](https://www.jazztimes.com/reviews/albums/larry-carlton-plays-the-sounds-of-philadelphia-a-tribute-to-kenny-gamble-and-leon-huff/).
 
-On “I’ll Be Around” and “You Make Me Feel Brand New,” what interests me most is how expressive a guitar can be with a melody written for the voice. I want to hear where Carlton uses vibrato, when he plays in octaves and how he varies the dynamics within a single phrase.
+On “I’ll Be Around” and “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Larry%20Carlton%20You%20Make%20Me%20Feel%20Brand%20New" data-streaming-track data-artist="Larry Carlton" data-title="You Make Me Feel Brand New">You Make Me Feel Brand New</a>,” what interests me most is how expressive a guitar can be with a melody written for the voice. I want to hear where Carlton uses vibrato, when he plays in octaves and how he varies the dynamics within a single phrase.
 
 [Listen to *Plays the Sound of Philadelphia* on Apple Music](https://music.apple.com/us/album/plays-the-sound-of-philadelphia/881558262)
 
@@ -37,7 +37,7 @@ On “I’ll Be Around” and “You Make Me Feel Brand New,” what interests m
 
 Darryl Jones on bass, Omar Hakim on drums and Don Grolnick on keyboards. The lineup of Scofield’s quartet alone makes me curious. [Personnel and track list at Warner Music Japan](https://wmg.jp/discography/12115).
 
-On “Techno” and “Protocol,” I want to follow the bass line to hear how Jones locks in with Hakim’s drums and how much room that leaves for the keyboards and guitar.
+On “Techno” and “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Scofield%20Protocol" data-streaming-track data-artist="John Scofield" data-title="Protocol">Protocol</a>,” I want to follow the bass line to hear how Jones locks in with Hakim’s drums and how much room that leaves for the keyboards and guitar.
 
 ## The Sound Defects — *The Iron Horse* (2008)
 
@@ -71,7 +71,7 @@ Ed Motta is singing in Portuguese again. In [an interview with Billboard Brasil]
 
 One detail about the recording caught my attention. Ed recorded at home in his apartment. Even though he used electronic instruments, he wanted the feel of a piano, bass and drums trio. [Ed Motta on recording *Toc-Toc*, on the MPS website](https://www.mps-music.com/releases/toc-toc/).
 
-I want to hear “O Desejo Está Nu” again with that trio in mind. How do the synth bass and programmed drums build the groove? How much room do the keyboards leave for the voice?
+I want to hear “<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Ed%20Motta%20O%20Desejo%20Est%C3%A1%20Nu" data-streaming-track data-artist="Ed Motta" data-title="O Desejo Está Nu">O Desejo Está Nu</a>” again with that trio in mind. How do the synth bass and programmed drums build the groove? How much room do the keyboards leave for the voice?
 
 On “I’ll Be Around,” I want to hear how the guitar takes the singer’s place. On “O Desejo Está Nu,” I want to figure out how so much harmony fits into a pop song.
 

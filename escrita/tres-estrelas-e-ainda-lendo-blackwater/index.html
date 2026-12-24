@@ -161,7 +161,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=5734323" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=e5267a8ac826bd888b69af6eb4528a234d6ecdc6" defer></script>
 
 
 <script type="application/ld+json">
@@ -1163,7 +1163,7 @@
   
 
   <div class="post-body editorial-writing-body" itemprop="text">
-    <p>No dia 25 de setembro, terminei <em>A chuva</em>, o sexto volume de <em>Blackwater</em>, e
+    <p>No dia 25 de setembro, terminei <em>A chuva</em>, o sexto volume de <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com.br/books?q=Blackwater+Michael+McDowell" data-book-link="" data-title="Blackwater" data-author="Michael McDowell" data-query="Blackwater Michael McDowell">Blackwater</a></em>, e
 finalmente consegui dar uma nota para a série inteira: quatro estrelas.</p>
 
 <p>O que ficou da leitura não foi uma grande reviravolta no final. Foi a maneira
@@ -1418,6 +1418,7 @@ muito boa que precisou dos seis para mostrar direito o que estava fazendo.</p>
   <a href="/privacy/">Privacidade</a> ·
   <a href="/imagens/">MOC de imagens</a> ·
   <a href="/en/writing/subtle-mysteries-and-the-strange-comfort-of-blackwater/" lang="en" hreflang="en">English</a>
+  
 </p>
 
 <span class="canonical-link">
@@ -2204,6 +2205,59 @@ muito boa que precisou dos seis para mostrar direito o que estava fazendo.</p>
   </div>
 
   
+  
+    
+
+<dialog class="streaming-dialog" id="book-dialog" aria-labelledby="book-dialog-title" aria-describedby="book-dialog-author">
+  <div class="streaming-dialog-header">
+    <div>
+      <h2 id="book-dialog-title"></h2>
+      <p id="book-dialog-author"></p>
+    </div>
+    <form method="dialog"><button type="submit" aria-label="Fechar">×</button></form>
+  </div>
+  <p class="streaming-dialog-label" id="book-dialog-label">Buscar livro em</p>
+  <ul aria-labelledby="book-dialog-label">
+    
+    <li>
+      <a data-service="amazon" data-search="https://www.amazon.com.br/s?k=" target="_blank" rel="noopener noreferrer">
+        <span>Amazon Brasil</span>
+        <span><span class="sr-only"> (abre em nova aba)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="wikipedia" data-search="https://pt.wikipedia.org/wiki/Especial:Pesquisar?search=" target="_blank" rel="noopener noreferrer">
+        <span>Wikipédia</span>
+        <span><span class="sr-only"> (abre em nova aba)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="google" data-search="https://books.google.com.br/books?q=" target="_blank" rel="noopener noreferrer">
+        <span>Google Livros</span>
+        <span><span class="sr-only"> (abre em nova aba)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+    <li>
+      <a data-service="openlibrary" data-search="https://openlibrary.org/search?q=" target="_blank" rel="noopener noreferrer">
+        <span>Open Library</span>
+        <span><span class="sr-only"> (abre em nova aba)</span></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    
+  </ul>
+</dialog>
+
+  
+  
+  
+    <script src="/assets/js/editorial-dialogs.js" defer></script>
   
 </body>
 </html>

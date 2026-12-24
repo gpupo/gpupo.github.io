@@ -49,7 +49,7 @@ And, above all, he is emotionally interested in seeing it work.
 
 This is almost the opposite of a good test.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-engenharia-inspecao.jpg" alt="Model of a concrete building being examined with a magnifying glass, caliper and level." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Clicking the happy path shows a part of the system; quality looks for limits, intermediate states and failures that the interface does not reveal.</figcaption>
 </figure>

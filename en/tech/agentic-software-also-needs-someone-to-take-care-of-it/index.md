@@ -26,7 +26,7 @@ On the previous page, sake had already been compared to a living being. The phra
 
 And inevitably, I thought about software. More specifically, in this new way of developing with AI agents.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/software-agentico-cuidado.jpg" alt="Page from My Father&#x27;s Diary with characters accompanying large barrels of sake." width="1024" height="1365" loading="lazy" decoding="async">
   <figcaption>A page that started the association between care in sake production and software development.</figcaption>
 </figure>

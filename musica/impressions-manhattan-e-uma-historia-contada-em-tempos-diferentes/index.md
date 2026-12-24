@@ -22,7 +22,7 @@ depois as oitavas, por fim os acordes.
 
 <iframe src="https://www.youtube-nocookie.com/embed/7O0RPdI2vR8" title="Wes Montgomery — Impressions ao vivo no Jazz Prisma, em 1965" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/Wes%20Montgomery%20Impressions%20Jazz%20Prisma%201965" data-streaming-track data-artist="Wes Montgomery" data-title="Impressions Jazz Prisma 1965">Wes Montgomery — Impressions</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Wes%20Montgomery%20Impressions%20Jazz%20Prisma%201965" data-streaming-track data-artist="Wes Montgomery" data-title="Impressions Jazz Prisma 1965">Wes Montgomery — Impressions</a>
 
 A música se transformava diante de mim sem deixar de ser a mesma.
 
@@ -77,7 +77,7 @@ também incluía [*Impressions*](https://oe1.orf.at/programm/20260919/844785/Joh
 
 <iframe src="https://www.youtube-nocookie.com/embed/NACtkYkOHOA" title="John Coltrane — Impressions" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">John Coltrane — Impressions</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/John%20Coltrane%20Impressions" data-streaming-track data-artist="John Coltrane" data-title="Impressions">John Coltrane — Impressions</a>
 
 Em 1965, Wes levou a composição para a guitarra. A discografia de sua turnê
 europeia registra a apresentação de 4 de abril no programa *Jazz Prisma*, em
@@ -92,7 +92,7 @@ investigar a influência de Wes. Passei então a ouvi-la sem parar.
 
 <iframe src="https://www.youtube-nocookie.com/embed/reHoA0xxo_o" title="Eric Johnson — Manhattan" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<a class="streaming-track" href="https://open.spotify.com/search/Eric%20Johnson%20Manhattan" data-streaming-track data-artist="Eric Johnson" data-title="Manhattan">Eric Johnson — Manhattan</a>
+<a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Eric%20Johnson%20Manhattan" data-streaming-track data-artist="Eric Johnson" data-title="Manhattan">Eric Johnson — Manhattan</a>
 
 ## O que passei a ouvir em *Manhattan*
 

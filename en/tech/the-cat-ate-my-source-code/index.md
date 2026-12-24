@@ -26,7 +26,7 @@ Tags: Lectures, Leadership, Philosophy
 
 “The Cat Ate My Source Code” was presented at the DevStack Summit on June 22, 2023. The recording discusses professional responsibility, learning, resilience, self-control, and teamwork.
 
-The title refers to a section of *The Pragmatic Programmer*, by David Thomas and Andrew Hunt. [Publisher page](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) includes “The Cat Ate My Source Code” in the table of contents and places personal responsibility among the book’s themes.
+The title refers to a section of <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=The+Pragmatic+Programmer+David+Thomas%2C+Andrew+Hunt" data-book-link data-title="The Pragmatic Programmer" data-author="David Thomas, Andrew Hunt" data-query="The Pragmatic Programmer David Thomas, Andrew Hunt">The Pragmatic Programmer</a></em>, by David Thomas and Andrew Hunt. [Publisher page](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) includes “The Cat Ate My Source Code” in the table of contents and places personal responsibility among the book’s themes.
 
 ## The central idea
 

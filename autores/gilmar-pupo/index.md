@@ -28,6 +28,7 @@ Executivo de tecnologia, consultor e arquiteto de software. Escreve sobre engenh
 
 - 2026-12-24 · Música · [Não quero que a IA escreva minha música](https://www.gpupo.com/musica/nao-quero-que-a-ia-escreva-minha-musica/)
 - 2026-12-24 · Música · [Acordes complexos são feitos de acordes simples](https://www.gpupo.com/musica/acordes-complexos-sao-feitos-de-acordes-simples/)
+- 2026-12-24 · Escrita · [O ato criativo não começa quando nos sentamos para criar](https://www.gpupo.com/escrita/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/)
 - 2026-12-23 · Tecnologia · [Dos textos aos games e apps em uma semana de vibecoding com o Muse](https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse/)
 - 2026-12-23 · Tecnologia · [O que acontece quando colocamos agentes de IA na rotina contábil?](https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil/)
 - 2026-12-22 · Música · [O que estou ouvindo na semana 52 de 2026: seis discos entre o groove e a experimentação](https://www.gpupo.com/musica/o-que-estou-ouvindo-2026-semana-52/)

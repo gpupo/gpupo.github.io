@@ -23,7 +23,7 @@ Enquanto administrava minha população, percebi que parte do meu trabalho atual
 com agentes de IA produz uma sensação parecida. Essa sensação me ajudou a nomear um problema que tenho observado: quando a capacidade paralela aumenta, a
 coordenação começa a consumir a vantagem que ela criou.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/age-of-empires-ii-vila-coordenacao.jpg" alt="Cidade de Age of Empires II cercada por água, com uma fortaleza, edifícios de cúpulas turquesa, cavalaria, aldeões e onagros distribuídos pelas ruas." width="1920" height="1080" loading="lazy" decoding="async">
   <figcaption>Mais unidades ampliam a capacidade da cidade e também o trabalho necessário para manter economia, defesa e movimentação na mesma direção.</figcaption>
 </figure>
@@ -166,7 +166,7 @@ Se essas respostas não estão claras, adicionar outro agente apenas aumenta o
 trabalho em andamento. Às vezes a decisão adequada não é abrir uma nova
 execução. É encerrar uma que deixou de fazer sentido.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/age-of-empires-ii-batalha-coordenacao.jpg" alt="Exércitos azuis e verdes combatem ao redor de uma cidade murada de Age of Empires II, com cavalaria, infantaria e máquinas de cerco próximas a uma ponte." width="1920" height="1080" loading="lazy" decoding="async">
   <figcaption>Durante a batalha, atividade é evidente. Ordens, grupos e prioridades determinam se ela vira progresso.</figcaption>
 </figure>

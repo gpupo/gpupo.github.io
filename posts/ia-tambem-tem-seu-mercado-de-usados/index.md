@@ -22,7 +22,7 @@ Aquele processador pertence a outra geração de hardware, outra expectativa de 
 
 Quando olho minha timeline sobre inteligência artificial, às vezes tenho exatamente a mesma sensação.
 
-<figure>
+<figure class="editorial-photo">
   <img src="/assets/images/ia-mercado-de-usados.png" alt="Computador antigo com etiqueta Core i7 de quarta geração, processador Intel e caderno com arquitetura de IA ao lado de uma timeline de 2018 a 2026" width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Uma técnica pode continuar válida, mesmo quando a camada da solução em que ela vive muda.</figcaption>
 </figure>
