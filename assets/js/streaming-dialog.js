@@ -2,7 +2,9 @@
   const dialog = document.getElementById("streaming-dialog");
   if (typeof dialog?.showModal !== "function") return;
 
-  const trackTitle = document.getElementById("streaming-dialog-title");
+  const itemTitle = document.getElementById("streaming-dialog-title");
+  const searchLabel = document.getElementById("streaming-dialog-label");
+  const defaultLabel = searchLabel.textContent;
   const artistName = document.getElementById("streaming-dialog-artist");
   const serviceList = dialog.querySelector("ul");
   const services = Array.from(serviceList.querySelectorAll("[data-service]"));
@@ -25,13 +27,16 @@
     if (!link || event.defaultPrevented || event.button !== 0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
-    const { artist, title } = link.dataset;
-    const query = encodeURIComponent(artist ? `${artist} ${title}` : title);
-    trackTitle.textContent = title;
+    const { artist, title, kind, query: customQuery, spotifyUrl } = link.dataset;
+    const query = encodeURIComponent(customQuery || (artist ? `${artist} ${title}` : title));
+    itemTitle.textContent = title;
+    searchLabel.textContent = searchLabel.dataset[kind] || defaultLabel;
     artistName.textContent = artist;
     artistName.hidden = !artist;
     services.forEach((service) => {
-      service.href = service.dataset.search + query;
+      service.href = service.dataset.service === "spotify" && spotifyUrl
+        ? spotifyUrl
+        : service.dataset.search + query;
     });
 
     const preferred = services.find((service) => service.dataset.service === preferredService);

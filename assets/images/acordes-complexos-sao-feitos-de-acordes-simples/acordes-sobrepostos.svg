@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300">
+<rect x="0" y="0" width="1600" height="1300" rx="0" fill="#F1F4F1"/>
+<rect x="30" y="25" width="1540" height="1250" rx="24" fill="#FAFBF8"/>
+<text x="65" y="88" fill="#193D36" font-family="DejaVu Sans, sans-serif" font-size="49" font-weight="700" text-anchor="start">Acordes sobrepostos</text>
+<text x="65" y="133" fill="#50645D" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start">Campo harmônico de Dó maior · empilhamento de terças</text>
+<line x1="380.0" y1="191" x2="380.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="380.0" y1="607" x2="380.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="564.0" y1="191" x2="564.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="564.0" y1="607" x2="564.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="748.0" y1="191" x2="748.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="748.0" y1="607" x2="748.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="932.0" y1="191" x2="932.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="932.0" y1="607" x2="932.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1116.0" y1="191" x2="1116.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1116.0" y1="607" x2="1116.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1300.0" y1="191" x2="1300.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1300.0" y1="607" x2="1300.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1484.0" y1="191" x2="1484.0" y2="345" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<line x1="1484.0" y1="607" x2="1484.0" y2="1178" stroke="#D4DEDA" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+<text x="67" y="184" fill="#486F84" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">ACORDES ESTENDIDOS</text>
+<text x="67" y="226" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Cmaj13</text>
+<line x1="380.0" y1="218" x2="1484.0" y2="218" stroke="#3B7895" stroke-width="6" stroke-linecap="round"/>
+<circle cx="380.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="564.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1484.0" cy="218" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="268" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Cmaj11</text>
+<line x1="380.0" y1="260" x2="1300.0" y2="260" stroke="#3B7895" stroke-width="6" stroke-linecap="round"/>
+<circle cx="380.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="564.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="260" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="310" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Cmaj9</text>
+<line x1="380.0" y1="302" x2="1116.0" y2="302" stroke="#3B7895" stroke-width="6" stroke-linecap="round"/>
+<circle cx="380.0" cy="302" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="564.0" cy="302" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="302" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="302" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="302" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="352" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Cmaj7</text>
+<line x1="380.0" y1="344" x2="932.0" y2="344" stroke="#3B7895" stroke-width="6" stroke-linecap="round"/>
+<circle cx="380.0" cy="344" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="564.0" cy="344" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="344" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="344" r="10" fill="#3B7895" stroke="#FAFBF8" stroke-width="2"/>
+<rect x="331" y="371" width="1202" height="226" rx="8" fill="#25342F"/>
+<rect x="334" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="380.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">C</text>
+<text x="380.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">1</text>
+<rect x="426" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="472.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">D</text>
+<rect x="518" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="564.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">E</text>
+<text x="564.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">3</text>
+<rect x="610" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="656.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">F</text>
+<rect x="702" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="748.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">G</text>
+<text x="748.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">5</text>
+<rect x="794" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="840.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">A</text>
+<rect x="886" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="932.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">B</text>
+<text x="932.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">7M</text>
+<rect x="978" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="1024.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">C</text>
+<rect x="1070" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="1116.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">D</text>
+<text x="1116.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">9</text>
+<rect x="1162" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="1208.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">E</text>
+<rect x="1254" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="1300.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">F</text>
+<text x="1300.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">11</text>
+<rect x="1346" y="374" width="92" height="220" rx="4" fill="#FFFFFF" stroke="#53625D" stroke-width="1.8"/>
+<text x="1392.0" y="557" fill="#91A09A" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle">G</text>
+<rect x="1438" y="374" width="92" height="220" rx="4" fill="#D9ECE5" stroke="#53625D" stroke-width="1.8"/>
+<text x="1484.0" y="557" fill="#164D41" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="middle">A</text>
+<text x="1484.0" y="581" fill="#47746A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">13</text>
+<rect x="399" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="404" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="491" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="496" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="675" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="680" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="767" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="772" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="859" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="864" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="1043" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="1048" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="1135" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="1140" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="1319" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="1324" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<rect x="1411" y="374" width="54" height="133" rx="5" fill="#25342F" stroke="#14221E" stroke-width="1"/>
+<rect x="1416" y="377" width="44" height="122" rx="4" fill="#354640"/>
+<text x="67" y="633" fill="#397B68" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">TRÍADES</text>
+<text x="67" y="669" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">C</text>
+<line x1="380.0" y1="661" x2="748.0" y2="661" stroke="#397E6A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="380.0" cy="661" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="564.0" cy="661" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="661" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="712" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Em</text>
+<line x1="564.0" y1="704" x2="932.0" y2="704" stroke="#397E6A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="564.0" cy="704" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="704" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="704" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="755" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">G</text>
+<line x1="748.0" y1="747" x2="1116.0" y2="747" stroke="#397E6A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="748.0" cy="747" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="747" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="747" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="798" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Bdim</text>
+<line x1="932.0" y1="790" x2="1300.0" y2="790" stroke="#397E6A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="932.0" cy="790" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="790" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="790" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="841" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Dm</text>
+<line x1="1116.0" y1="833" x2="1484.0" y2="833" stroke="#397E6A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1116.0" cy="833" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="833" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1484.0" cy="833" r="10" fill="#397E6A" stroke="#FAFBF8" stroke-width="2"/>
+<line x1="67" y1="862" x2="1530" y2="862" stroke="#D6DFDB" stroke-width="1.5" stroke-linecap="round"/>
+<text x="67" y="890" fill="#A0652E" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">TÉTRADES E EXTENSÕES</text>
+<text x="67" y="928" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Em7</text>
+<line x1="564.0" y1="920" x2="1116.0" y2="920" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="564.0" cy="920" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="920" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="920" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="920" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="971" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">G7</text>
+<line x1="748.0" y1="963" x2="1300.0" y2="963" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="748.0" cy="963" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="963" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="963" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="963" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="1014" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Dm6/B¹</text>
+<line x1="932.0" y1="1006" x2="1484.0" y2="1006" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="932.0" cy="1006" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="1006" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="1006" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1484.0" cy="1006" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="1057" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Em7♭9</text>
+<line x1="564.0" y1="1049" x2="1300.0" y2="1049" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="564.0" cy="1049" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="1049" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="1049" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="1049" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="1049" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="1100" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">Em11♭9</text>
+<line x1="564.0" y1="1092" x2="1484.0" y2="1092" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="564.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="748.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1484.0" cy="1092" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<text x="67" y="1143" fill="#243633" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="600" text-anchor="start">G9</text>
+<line x1="748.0" y1="1135" x2="1484.0" y2="1135" stroke="#B1783F" stroke-width="6" stroke-linecap="round"/>
+<circle cx="748.0" cy="1135" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="932.0" cy="1135" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1116.0" cy="1135" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1300.0" cy="1135" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<circle cx="1484.0" cy="1135" r="10" fill="#B1783F" stroke="#FAFBF8" stroke-width="2"/>
+<line x1="67" y1="1178" x2="1530" y2="1178" stroke="#D6DFDB" stroke-width="1.5" stroke-linecap="round"/>
+<text x="67" y="1214" fill="#50645D" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start">Cada ponto representa uma nota do acorde; as linhas conectam terças sucessivas.</text>
+<text x="67" y="1251" fill="#50645D" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start">¹ Dm6/B = Bm7♭5 (mesmas notas, com B no baixo).</text>
+</svg>

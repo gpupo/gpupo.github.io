@@ -81,3 +81,5 @@ O [catálogo de microaplicativos](/short/apps/) reúne os três jogos.
   </a>
   <figcaption>Captura da tela do Auxiliary Verb — Resolve the Auxiliary no Muse.</figcaption>
 </figure>
+
+Depois dos exercícios de inglês e de percepção musical, fiz uma aventura sobre o processo de compor. Conto de onde ela veio em [*Não quero que a IA escreva minha música*](/musica/nao-quero-que-a-ia-escreva-minha-musica/).

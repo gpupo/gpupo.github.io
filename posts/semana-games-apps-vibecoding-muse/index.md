@@ -25,7 +25,10 @@ Estou aprendendo harmonia funcional e percebi que precisava sustentar a prática
 
 - **Chord Practice** — como o acorde se monta, qual é a equivalência entre tríade e baixo distinto e onde ele mora no braço da guitarra, com três shapes por acorde. Este roda aqui em casa, no meu homelab.
 - **[Ouvido de Intervalos e Acordes](https://muse.ai/s/ouvido-de-intervalos-e-acordes-xqxt6xw6yymxexlxm/AZ9DNy4qh0BgmKlEeDMduuil9AXC4RVm_IDZNZcSCvM)** — o que eu estou ouvindo, sem olhar.
-- **[Função no ouvido](https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ)** — esse acorde repousa, caminha ou pede resolução? Nasceu de um áudio do meu professor que encaminhei pelo WhatsApp.
+- **Função no ouvido** — esse acorde repousa, caminha ou pede resolução? Nasceu de um áudio do meu professor que encaminhei pelo WhatsApp.
+
+  <a class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
 - **[Harmozitor Tabajara Plus](https://muse.ai/s/harmozitor-tabajara-plus-xfp6xvxspxnxbxk9xz/kwoLAnYHszXvH0R45UHioAjzp7KJvrN2miuRePpVUAk)** — dado o acorde atual, para onde a harmonia pode ir? Ele sugere cinco caminhos nomeados, com prévia em áudio.
 
 São instrumentos de estudo do tamanho da minha dúvida, feitos para me ajudar a voltar à prática no dia seguinte.
@@ -34,15 +37,30 @@ São instrumentos de estudo do tamanho da minha dúvida, feitos para me ajudar a
 
 A virada da semana foi perceber que o mesmo método servia para os conteúdos que já estavam publicados. Um artigo explica uma ideia. Um game pode colocar o leitor diante de uma decisão.
 
-**[A Mesa do Agente](https://muse.ai/s/a-mesa-do-agente-wxr6xxqarxeaxfxm/G9NMzW8zJkZaU2L5sy15j_lUwHSLBWGK6GpnhGSOvFY)** nasceu do artigo sobre [janela de contexto como superfície da mesa de trabalho](/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/). No texto, a metáfora é clara. No jogo, em oito rodadas, você sente o que acontece quando a mesa enche: o que entra, o que sai e o que o agente deixa de enxergar.
+**A Mesa do Agente** nasceu do artigo sobre [janela de contexto como superfície da mesa de trabalho](/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/). No texto, a metáfora é clara. No jogo, em oito rodadas, você sente o que acontece quando a mesa enche: o que entra, o que sai e o que o agente deixa de enxergar.
 
-**[Empresa Legível para Agentes](https://muse.ai/s/empresa-legivel-para-agentes-xdk6xx9xjeixfoxb/c42I5IMoFsYwScmzymzwzLBUCuz5K2yRfyW3s9jxSr8)** veio do meu working paper sobre a economia agêntica, hoje parte do especial [A empresa agêntica em 2027](https://www.bpstrat.com.br/docs/empresa-agentica-2027/), da BP STRAT. Dez rodadas de decisão diante do Lêo, o agente de um cliente tentando comprar da sua empresa. Para vencer, é preciso equilibrar legibilidade, confiança, fôlego e vantagem competitiva. Abrir tudo também custa.
+<a class="btn game-link" href="https://muse.ai/s/a-mesa-do-agente-wxr6xxqarxeaxfxm/G9NMzW8zJkZaU2L5sy15j_lUwHSLBWGK6GpnhGSOvFY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar A Mesa do Agente</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 
-**[Uma Nota Muda Tudo](https://muse.ai/s/dorico-e-mixolidio-game-xth6xyxvcu2gxvxh/1nriGGkFzWfte1Iw5dLF5v-BefPhQNmle_y9PpF5LGY)** juntou dois posts de música gospel: [o modo mixolídio](/musica/a-setima-menor-tambem-vai-a-igreja-o-modo-mixolidio-e-a-musica-gospel/) e [o modo dórico](/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/). Dez rodadas de ouvido para descobrir onde é a casa. Ré dórico e Sol mixolídio têm as mesmas notas, organizadas em torno de centros tonais diferentes. Lendo, eu concordava. Jogando, precisei ouvir.
 
-**[Quem trouxe o pianista?](https://muse.ai/s/quem-trouxe-o-pianista-xbl6xyx0erkxrxkz/Ztkd11pEp7zGwwZ4eyYqooF-MYw_X1dWxtsmrhqa0MY)** partiu do post [O pianista morto apareceu a mim no Japão](/musica/o-pianista-morto-apareceu-a-mim-no-japao/). O desaparecimento de Tenório Jr. é real. O jogo apresenta um mistério fictício, meio Agatha Christie, numa sessão fechada em Tóquio. São oito rodadas escolhendo entre frases musicais sintetizadas, cinco pistas audíveis e uma acusação final. Minha exigência foi que a mecânica fosse musical. As pistas são descobertas pelo ouvido.
+**Empresa Legível para Agentes** veio do meu working paper sobre a economia agêntica, hoje parte do especial [A empresa agêntica em 2027](https://www.bpstrat.com.br/docs/empresa-agentica-2027/), da BP STRAT. Dez rodadas de decisão diante do Lêo, o agente de um cliente tentando comprar da sua empresa. Para vencer, é preciso equilibrar legibilidade, confiança, fôlego e vantagem competitiva. Abrir tudo também custa.
 
-E ainda houve o **[Resolve the Auxiliary](https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74)**, que surgiu na aula de inglês. Mostrei os apps de música ao professor Marcel e decidimos criar um exercício juntos. Setenta e nove frases para escolher o verbo auxiliar certo, com dicas em português.
+<a class="btn game-link" href="https://muse.ai/s/empresa-legivel-para-agentes-xdk6xx9xjeixfoxb/c42I5IMoFsYwScmzymzwzLBUCuz5K2yRfyW3s9jxSr8" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Empresa Legível para Agentes</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
+
+**Uma Nota Muda Tudo** juntou dois posts de música gospel: [o modo mixolídio](/musica/a-setima-menor-tambem-vai-a-igreja-o-modo-mixolidio-e-a-musica-gospel/) e [o modo dórico](/musica/o-menor-que-nao-e-tao-triste-o-modo-dorico-e-a-musica-gospel/). Dez rodadas de ouvido para descobrir onde é a casa. Ré dórico e Sol mixolídio têm as mesmas notas, organizadas em torno de centros tonais diferentes. Lendo, eu concordava. Jogando, precisei ouvir.
+
+<a class="btn game-link" href="https://muse.ai/s/dorico-e-mixolidio-game-xth6xyxvcu2gxvxh/1nriGGkFzWfte1Iw5dLF5v-BefPhQNmle_y9PpF5LGY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Uma Nota Muda Tudo</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
+
+**Quem trouxe o pianista?** partiu do post [O pianista morto apareceu a mim no Japão](/musica/o-pianista-morto-apareceu-a-mim-no-japao/). O desaparecimento de Tenório Jr. é real. O jogo apresenta um mistério fictício, meio Agatha Christie, numa sessão fechada em Tóquio. São oito rodadas escolhendo entre frases musicais sintetizadas, cinco pistas audíveis e uma acusação final. Minha exigência foi que a mecânica fosse musical. As pistas são descobertas pelo ouvido.
+
+<a class="btn game-link" href="https://muse.ai/s/quem-trouxe-o-pianista-xbl6xyx0erkxrxkz/Ztkd11pEp7zGwwZ4eyYqooF-MYw_X1dWxtsmrhqa0MY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Quem trouxe o pianista?</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
+
+E ainda houve o **Resolve the Auxiliary**, que surgiu na aula de inglês. Mostrei os apps de música ao professor Marcel e decidimos criar um exercício juntos. Setenta e nove frases para escolher o verbo auxiliar certo, com dicas em português.
+
+<a class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jogar Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+
 
 Por fim, um experimento que aponta para outro futuro: o **[Catálogo Digital](https://muse.ai/s/catalogo-digital-xjxe6xw0mxlxn1qn/kMHRlcOOASUMdQ8N0XaR0lLSX1BWd0EiDRmhPjIABKU)**, protótipo de uma luteria fictícia que aplica a técnica do post [Pergunte aos meus textos](/posts/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/): um link que carrega um prompt apontando para regras, produtos e modelo de pedido em Markdown, e termina num pedido pronto para o agente do cliente enviar. O catálogo explora como o conteúdo do site pode servir de base para uma compra conduzida por agentes.
 
@@ -64,6 +82,6 @@ Durante anos, publicar foi o fim do processo: escrevi, revisei, subi, divulguei.
 
 Descobri que alguns conteúdos têm uma decisão escondida dentro, e essa decisão fica explícita quando alguém precisa tomá-la com um placar na tela.
 
-Hoje mesmo começou o próximo: um roteiro meu, com melodias em MIDI que compus, virando um game de campanha sobre um sabiá e uma canção que ainda não existe. Se a semana passada foi a de transformar o que eu já tinha escrito, talvez a próxima seja a de escrever já pensando no que pode ser jogado.
+Hoje mesmo começou o próximo: um roteiro meu, com melodias em MIDI que compus, virando um game de campanha sobre um sabiá e uma canção que ainda não existe. Em [*Não quero que a IA escreva minha música*](/musica/nao-quero-que-a-ia-escreva-minha-musica/), conto como a busca por repertório e ideias para compor virou a aventura do Sabiá. Se a semana passada foi a de transformar o que eu já tinha escrito, talvez a próxima seja a de escrever já pensando no que pode ser jogado.
 
 Foi divertido.

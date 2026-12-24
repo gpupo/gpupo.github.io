@@ -33,6 +33,8 @@ Na guitarra, muitas vezes penso primeiro no desenho que os dedos fazem no braço
 
 Quando leio [uma cifra com barra](https://musictheory.pugetsound.edu/mt21c/InvertedTriads.html#SlashChords) como **C/A**, posso tocar dó, mi e sol com a mão direita e um lá mais grave com a esquerda. Da tecla mais grave à mais aguda, tenho lá, dó, mi e sol. São as mesmas notas de **Am7**.
 
+Em [*Acordes complexos são feitos de acordes simples*](/musica/acordes-complexos-sao-feitos-de-acordes-simples/), experimento a mesma separação entre as mãos com Dó no baixo e Mi menor na direita, formando Cmaj7.
+
 Consigo fazer essa conta olhando para as minhas mãos. Para saber se aquele acorde me dá a sensação de que a música chegou a um ponto de repouso, preciso ouvir de onde ela veio.
 
 ## Uma pergunta por aplicativo
@@ -56,3 +58,5 @@ Pelo mesmo chat no WhatsApp, pedi à Mira um [link público para jogar Função 
 Quando escrevi sobre [aprender a música pelo ouvido e explicá-la pela teoria](/musica/aprender-a-musica-pelo-ouvido-e-explica-la-pela-teoria/), fiquei com vontade de inverter a ordem de alguns estudos. Ouvir primeiro e só depois conferir a cifra.
 
 É o que quero praticar no modo só de ouvido. Sem a pista das teclas na tela, quando a música para, fico com aquela pergunta do começo. Ainda estou esperando o próximo acorde?
+
+Em [*Não quero que a IA escreva minha música*](/musica/nao-quero-que-a-ia-escreva-minha-musica/), a prática da escuta reaparece na escola de música da Vila dos Pequenos Sons, um dos ambientes do jogo do Sabiá.

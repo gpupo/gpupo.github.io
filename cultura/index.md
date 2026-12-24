@@ -22,7 +22,25 @@ escuto, estudo, uso e escrevo.
 
 <div class="culture-archive"><section class="culture-archive-group" aria-labelledby="culture-archive-2026-12">
       <h2 id="culture-archive-2026-12">Dezembro de 2026</h2>
-      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-22" data-editorial="musica">
+      <ol class="culture-archive-entries list-style-none"><li class="culture-archive-entry" data-date="2026-12-24" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-24T00:00:00-03:00">24 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/nao-quero-que-a-ia-escreva-minha-musica/">Não quero que a IA escreva minha música</a></h3>
+              
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-24" data-editorial="musica">
+          <article>
+            <time datetime="2026-12-24T00:00:00-03:00">24 dez</time>
+            <div class="culture-archive-entry-content">
+              <a class="culture-archive-editorial" href="/musica/" aria-label="Ver índice de Música">[Música]</a>
+              <h3 class="no_anchor"><a href="/musica/acordes-complexos-sao-feitos-de-acordes-simples/">Acordes complexos são feitos de acordes simples</a></h3>
+              
+            </div>
+          </article>
+        </li><li class="culture-archive-entry" data-date="2026-12-22" data-editorial="musica">
           <article>
             <time datetime="2026-12-22T00:00:00-03:00">22 dez</time>
             <div class="culture-archive-entry-content">

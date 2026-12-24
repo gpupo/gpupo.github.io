@@ -23,6 +23,8 @@ Quando contei isso ao meu amigo Eduardo Hayashi, ele chamou minha atenção para
 
 Para isolar o que acontece, imagine uma sequência em dó maior. As tríades mudam, enquanto o baixista mantém dó no mesmo registro. O exemplo serve para estudar a ideia que usei no arranjo.
 
+Em [*Acordes complexos são feitos de acordes simples*](/musica/acordes-complexos-sao-feitos-de-acordes-simples/), levo esse Dó fixo ao teclado para ver como a tríade de Mi menor forma um Cmaj7 acima dele.
+
 | Tríade acima do baixo | Notas da tríade | Baixo | Papel do dó |
 |---|---|---|---|
 | C | C – E – G | C | Fundamental da tríade de dó |

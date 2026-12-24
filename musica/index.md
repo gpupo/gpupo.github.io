@@ -15,6 +15,40 @@ blues, jazz e algumas descobertas pelo caminho.
 <li>
     <article class="music-index-item music-index-item--with-cover">
       
+      <h2 class="music-index-title no_anchor"><a href="/musica/nao-quero-que-a-ia-escreva-minha-musica/">Não quero que a IA escreva minha música</a> </h2>
+      
+      
+      
+      <p class="music-index-summary">Uma experiência pessoal sobre composição, repertório e aprendizagem que acabou se tornando um jogo educativo: O Sabiá e a Canção que Ainda Não Existe.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/nao-quero-que-a-ia-escreva-minha-musica/o-sabia-e-a-cancao-que-ainda-nao-existe.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-24T00:00:00-03:00">24/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
+      
+      <h2 class="music-index-title no_anchor"><a href="/musica/acordes-complexos-sao-feitos-de-acordes-simples/">Acordes complexos são feitos de acordes simples</a> </h2>
+      
+      
+      
+      <p class="music-index-summary">Nas aulas de harmonia com André Machado, comecei a reconhecer tríades dentro de acordes estendidos. Um diagrama em Dó maior mostra como levar essa ideia ao teclado.</p>
+      
+      
+      <img class="music-index-cover" src="/assets/images/acordes-complexos-sao-feitos-de-acordes-simples/acordes-sobrepostos.webp" alt="" width="88" height="88" loading="lazy" decoding="async">
+      
+      
+      <time class="music-index-date" datetime="2026-12-24T00:00:00-03:00">24/12/2026</time>
+      
+    </article>
+  </li>
+<li>
+    <article class="music-index-item music-index-item--with-cover">
+      
       <h2 class="music-index-title no_anchor"><a href="/musica/o-que-estou-ouvindo-2026-semana-52/">O que estou ouvindo na semana 52 de 2026: seis discos entre o groove e a experimentação</a> </h2>
       
       

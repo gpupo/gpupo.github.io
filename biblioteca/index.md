@@ -19,6 +19,24 @@ a contribuição editorial e indica o caminho para o conteúdo original.
   <li>
     <article class="editorial-list-item editorial-list-item--archive">
       
+      <time datetime="2026-12-18T00:00:00-03:00">
+        18 DEZ 2026
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/biblioteca/ed-motta-mojo-talks-baixistas-e-guia-de-escuta/">Ed Motta no MOJO Talks: um guia de escuta de 41 baixistas</a> </h2>
+        
+        
+        <p>Uma leitura da conversa com Renato Medina sobre como Ed Motta compõe linhas de baixo, escolhe timbres e reconhece a marca de outros baixistas nas gravações.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item editorial-list-item--archive">
+      
       <time datetime="2026-09-11T00:00:00-03:00">
         11 SET 2026
       </time>

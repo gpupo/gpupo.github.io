@@ -7965,6 +7965,50 @@ blockquote.warning-title > p:last-child {
   color: #152b3a;
 }
 
+.btn.game-link {
+  align-items: center;
+  background: #152b3a;
+  border: 2px solid #152b3a;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #6fa7aa;
+  color: #fbfcfd;
+  display: inline-flex;
+  font-family: "SFMono-Regular", Menlo, Consolas, monospace;
+  font-weight: 700;
+  gap: 0.7rem;
+  line-height: 1.4;
+  max-width: calc(100% - 4px);
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  text-decoration: none;
+  vertical-align: middle;
+  white-space: normal;
+}
+.btn.game-link::before {
+  background: #6fa7aa;
+  clip-path: polygon(0 0, 34% 0, 34% 16%, 67% 16%, 67% 34%, 100% 34%, 100% 66%, 67% 66%, 67% 84%, 34% 84%, 34% 100%, 0 100%);
+  content: "";
+  flex: 0 0 0.75rem;
+  height: 0.75rem;
+}
+.btn.game-link:hover {
+  background: #315b7d;
+  color: #fbfcfd;
+}
+.btn.game-link:focus-visible {
+  outline: 2px solid #315b7d;
+  outline-offset: 6px;
+}
+.btn.game-link:active {
+  box-shadow: 1px 1px 0 #6fa7aa;
+  transform: translate(3px, 3px);
+}
+
+.game-link-title {
+  overflow-wrap: anywhere;
+}
+
 .site-title {
   font-weight: 700;
   letter-spacing: -0.02em;
