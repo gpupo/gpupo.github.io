@@ -7,6 +7,8 @@ document.querySelectorAll("#book-dialog, #streaming-dialog").forEach((dialog) =>
   const searchLabel = dialog.querySelector(".streaming-dialog-label");
   const defaultLabel = searchLabel.textContent;
   const artistName = dialog.querySelector(".streaming-dialog-header p");
+  const copy = dialog.querySelector("[data-copy-reference]");
+  const status = dialog.querySelector(".reference-status");
   const serviceList = dialog.querySelector("ul");
   const services = Array.from(serviceList.querySelectorAll("[data-service]"));
   const preferenceKey = book ? "gpupo.book-service" : "gpupo.streaming-service";
@@ -19,6 +21,24 @@ document.querySelectorAll("#book-dialog, #streaming-dialog").forEach((dialog) =>
     // The selector also works when browser storage is unavailable.
   }
 
+  copy.addEventListener("click", async () => {
+    const source = opener;
+    const text = [itemTitle.textContent, artistName.textContent].filter(Boolean).join(" — ");
+    try {
+      await navigator.clipboard.writeText(text);
+      if (opener === source) status.textContent = copy.dataset.copied;
+    } catch {
+      if (opener !== source) return;
+      const field = document.createElement("input");
+      field.readOnly = true;
+      field.value = text;
+      field.setAttribute("aria-label", copy.getAttribute("aria-label"));
+      status.replaceChildren(copy.dataset.manual, field);
+      field.focus();
+      field.select();
+    }
+  });
+
   document.querySelectorAll(trigger).forEach((link) => {
     link.setAttribute("aria-haspopup", "dialog");
   });
@@ -30,6 +50,7 @@ document.querySelectorAll("#book-dialog, #streaming-dialog").forEach((dialog) =>
 
     const { artist = link.dataset.author, title, kind, query: customQuery } = link.dataset;
     const query = encodeURIComponent(customQuery || (artist ? `${artist} ${title}` : title));
+    status.replaceChildren();
     itemTitle.textContent = title;
     searchLabel.textContent = searchLabel.dataset[kind] || defaultLabel;
     artistName.textContent = artist;

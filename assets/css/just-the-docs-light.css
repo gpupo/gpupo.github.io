@@ -7726,7 +7726,14 @@ blockquote.warning-title > p:last-child {
   justify-content: space-between;
   overflow-wrap: anywhere;
 }
+.streaming-dialog-header form {
+  display: flex;
+  flex-shrink: 0;
+  margin: 0;
+}
 .streaming-dialog-header button {
+  display: grid;
+  place-items: center;
   background: transparent;
   border: 0;
   border-radius: 4px;
@@ -7740,6 +7747,20 @@ blockquote.warning-title > p:last-child {
 .streaming-dialog-header button:hover {
   background: #edf4f6;
   color: #152b3a;
+}
+
+.streaming-dialog .reference-status {
+  color: #315b7d;
+  font-size: 0.85rem;
+}
+.streaming-dialog .reference-status:not(:empty) {
+  margin-top: 0.5rem;
+}
+.streaming-dialog .reference-status input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  font-size: 1rem;
 }
 
 .ui-catalog .post-toc {

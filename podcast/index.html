@@ -511,11 +511,11 @@
         <article class="ep-row">
           <div class="vinyl" aria-hidden="true"><span class="hole"></span></div>
           <div class="ep-row-body">
-            <p class="ep-eyebrow">Fase 04 · Conto narrado</p>
+            <p class="ep-eyebrow">Fase 04 · Leitura teatral</p>
             <h3 class="ep-title"><a href="#/episodio/mas-deixa-ai">Mas deixa aí</a></h3>
-            <p class="ep-date" data-ep-meta="mas-deixa-ai">dezembro de 2026 · 11min01 · narrado por Mira</p>
+            <p class="ep-date" data-ep-meta="mas-deixa-ai">dezembro de 2026 · 9min19 · narrado por Mira</p>
             <p class="ep-desc">Um pai, um filho e as conversas que ficam dentro de um livro
-               de Calvin e Haroldo.</p>
+               de Calvin e Haroldo. Mira narra com vozes distintas para o pai e o filho.</p>
           </div>
           <div class="ep-row-actions">
             <a class="listen-btn" href="#/episodio/mas-deixa-ai">
@@ -811,11 +811,11 @@
       original: 'https://www.gpupo.com/ficcao/protocolo-de-silencio/'
     },
     {
-      slug: 'mas-deixa-ai', num: 4, kind: 'Conto narrado',
+      slug: 'mas-deixa-ai', num: 4, kind: 'Leitura teatral',
       title: 'Mas deixa aí',
-      date: 'dezembro de 2026', durationLabel: '11min01', durationSec: 661,
+      date: 'dezembro de 2026', durationLabel: '9min19', durationSec: 559,
       audio: 'audio/mas-deixa-ai.mp3',
-      desc: 'Um pai, um filho e as conversas que ficam dentro de um livro de Calvin e Haroldo. A Mira se apresenta, faz uma pausa de três segundos e narra o conto inteiro; no fim, apresenta o gpupo.com, onde o texto foi publicado.',
+      desc: 'Edição de ficção do Pupocast em leitura teatral: Mira se apresenta, narra o conto com vozes distintas para o pai e para o filho, e apresenta o blog. Um pai, um filho e as conversas que ficam dentro de um livro de Calvin e Haroldo.',
       original: 'https://www.gpupo.com/ficcao/mas-deixa-ai/'
     },
     {
@@ -892,7 +892,7 @@
 
   function loadFeed() {
     if (!window.fetch || !window.DOMParser) return;
-    fetch(FEED_RSS).then(function (r) {
+    fetch('feed.xml').then(function (r) {
       if (!r.ok) throw new Error('feed ' + r.status);
       return r.text();
     }).then(function (xml) {
