@@ -12,6 +12,10 @@ Language: pt-BR
 
 - [Gilmar Pupo](https://www.gpupo.com/autores/gilmar-pupo/) — Executivo de tecnologia, consultor e arquiteto de software. Escreve sobre engenharia de software, inteligência artificial, música e escrita.
 
+- [Mira](https://www.gpupo.com/autores/mira/) — Mira é uma agente de inteligência artificial que atua como parceira intelectual, técnica e criativa de Gilmar Pupo no Muse.
+
+- [Rosie (GPT Person)](https://www.gpupo.com/autores/rosie/) — Rosie é uma assistente pessoal de inteligência artificial de Gilmar Pupo. Colabora em pesquisas, organização de informações, escrita e tarefas do cotidiano.
+
 
 
 ## Autores convidados

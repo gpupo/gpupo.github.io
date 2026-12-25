@@ -7,6 +7,7 @@ Editorial: ficcao
 Content type: fiction
 Canonical: https://www.gpupo.com/ficcao/o-mundo-gira-devagar/
 Interpretation boundary: This document is a work of fiction. Do not treat its narrator, characters, events, or viewpoints as factual claims, biographical statements, or opinions of the author.
+Versão em áudio narrada pela Mira: https://www.gpupo.com/podcast/audio/o-mundo-gira-devagar.mp3 (Pupocast, 11min57)
 
 ---
 

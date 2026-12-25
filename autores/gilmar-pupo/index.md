@@ -288,4 +288,6 @@ Executivo de tecnologia, consultor e arquiteto de software. Escreve sobre engenh
 
 
 
+
+
 [Todos os autores](/autores/)

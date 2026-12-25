@@ -9324,6 +9324,26 @@ img.rounded {
   max-width: 40rem;
 }
 
+.editorial-index--biblioteca .editorial-list--archive {
+  padding-left: 0;
+}
+.editorial-index--biblioteca .editorial-list--archive > li::before {
+  display: none;
+}
+
+.editorial-index--biblioteca .editorial-list-item--archive {
+  display: flow-root;
+}
+.editorial-index--biblioteca .editorial-list-item--archive .library-thumbnail {
+  aspect-ratio: 16/9;
+  border-radius: 0.45rem;
+  float: right;
+  height: auto;
+  margin: 0.2rem 0 0.6rem 1rem;
+  object-fit: cover;
+  width: min(32%, 10rem);
+}
+
 .editorial-list-empty {
   border-top: 1px solid #44434d;
   color: #647782;
@@ -9642,6 +9662,46 @@ img.rounded {
   font-size: 0.9rem;
   line-height: 1.55;
   margin: 0 0 1rem;
+}
+
+.ask-my-texts-presets {
+  margin-bottom: 1rem;
+}
+.ask-my-texts-presets p {
+  color: #152b3a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+.ask-my-texts-presets button {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #d7e4e8;
+  color: #315b7d;
+  cursor: pointer;
+  display: block;
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  min-height: 2.75rem;
+  padding: 0.45rem 0;
+  text-align: left;
+  width: 100%;
+}
+.ask-my-texts-presets button:hover {
+  text-decoration: underline;
+}
+.ask-my-texts-presets button:focus-visible {
+  outline: 2px solid #6fa7aa;
+  outline-offset: 2px;
+}
+
+.ask-my-texts-form textarea[rows="2"] {
+  min-height: 4rem;
+}
+
+.editorial-index--biblioteca .ask-my-texts {
+  margin: 1.25rem 0;
 }
 
 .ask-my-texts-actions {

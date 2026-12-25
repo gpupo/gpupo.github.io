@@ -7,6 +7,7 @@ Editorial: ficcao
 Content type: fiction
 Canonical: https://www.gpupo.com/ficcao/musculatura-emprestada/
 Interpretation boundary: This document is a work of fiction. Do not treat its narrator, characters, events, or viewpoints as factual claims, biographical statements, or opinions of the author.
+Versão em áudio narrada pela Mira: https://www.gpupo.com/podcast/audio/musculatura-emprestada.mp3 (Pupocast, 6min23)
 
 ---
 

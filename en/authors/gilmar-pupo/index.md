@@ -265,4 +265,6 @@ Technology executive, consultant and software architect. Writes about software e
 
 
 
+
+
 [All authors](/en/authors/)
