@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/jekyll-para-agentes-markdown-no
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Jekyll, Agentes de IA, Markdown, Páginas de GitHub, Cloudflare, Arquitectura web
+Tags: Jekyll, Agentes de IA, Markdown, GitHub Pages, Cloudflare, Arquitectura web
 
 ---
 

@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/biblioteca-pessoal-videos-pod
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-24
-Tags: Buscar, YouTube, Podcasts, Transcripción, Local AI, Obsidian, FastAPI
+Tags: Investigación, YouTube, Podcasts, Transcripción, IA local, Obsidian, FastAPI
 
 ---
 
@@ -35,7 +35,7 @@ Quería responder a tres preguntas sin volver a ver todo:
 
 La biblioteca debe ayudar con esta clasificación y preservar el contexto de lo que merece permanecer disponible.
 
-## El conducto de ingestión
+## Cómo incorporo vídeos y podcasts a la biblioteca
 
 El proyecto recibe una URL o identificador y realiza un procesamiento asíncrono:
 
@@ -55,8 +55,8 @@ Los podcasts requieren otra ruta. Cuando no hay transcripción publicada, el sis
 Una vez procesados, el vídeo y el podcast son artículos del mismo catálogo.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/video-data-product-pipeline.svg" alt="Diagrama de la tubería de la biblioteca: YouTube pasa por yt-dlp, los podcasts pasan por ffmpeg y Whisper local, las dos fuentes convergen en una transcripción estructurada y van a análisis con Qwen 3.5." loading="lazy">
-  <figcaption>Los vídeos y podcasts tienen diferentes ingestas, pero convergen en la misma transcripción, el mismo canal de IA local y los mismos artefactos de investigación.</figcaption>
+  <img src="/assets/images/video-data-product-pipeline.svg" alt="Los vídeos de YouTube pasan por yt-dlp y los podcasts por ffmpeg y Whisper. Las dos rutas producen una transcripción que Qwen 3.5 analiza en local." width="1200" height="760" loading="lazy">
+  <figcaption>A partir de la transcripción uso el mismo pipeline para generar el resumen, la idea principal, la ficha bibliográfica, los hallazgos y el mapa conceptual.</figcaption>
 </figure>
 
 ## La transcripción es el primer artefacto, no el último
@@ -80,15 +80,15 @@ No trato el análisis generado por el modelo como la fuente final. Cuando una de
 
 La generación de estos artefactos ocurre con la IA local. La aplicación no llama directamente a una API de modelo público: envía solicitudes a través de HTTP a LiteLLM que mantengo en homelab, utilizando una interfaz compatible con la API OpenAI. En la configuración registrada en agosto de 2026, los cinco pasos de análisis se realizan con el modelo `qwen/qwen3.5-9b`.
 
-El modelo no está acoplado al backend FastAPI. LiteLLM funciona como una puerta de enlace entre la aplicación y la infraestructura de inferencia, por lo que puedo cambiar el modelo o ajustar el enrutamiento sin reescribir la tubería. Cada tarea también tiene su propio indicador, versionado junto con el código: resumir, extraer la idea principal, producir la hoja bibliográfica, encontrar ideas y crear el mapa conceptual.
+LiteLLM actúa como intermediario entre el backend de FastAPI y la infraestructura de inferencia. Puedo cambiar el modelo o ajustar el enrutamiento sin reescribir el pipeline. Mantengo junto al código un prompt por tarea para resumir, extraer la idea principal, generar la ficha bibliográfica, identificar hallazgos y crear el mapa conceptual.
 
 Este diseño mantiene las transcripciones y análisis dentro de mi infraestructura y hace posible reprocesar la colección sin convertir cada experimento en el consumo de una API comercial. El coste no desaparece; cambia a capacidad de inferencia, energía, tiempo de cola y operación de homelab. A cambio, obtengo control sobre los modelos, las indicaciones y hacia dónde van los datos.
 
 El mismo principio se aplica a los podcasts sin una transcripción publicada. Whisper se ofrece como otro servicio detrás de la puerta de enlace local. Para la aplicación, el análisis de texto y ASR utilizan contratos conocidos; para mí, siguen siendo componentes que puedo observar, actualizar y reemplazar de forma independiente.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/video-data-product-ia-local.svg" alt="Diagrama de arquitectura local: FastAPI y el trabajador envían texto y audio a LiteLLM en Homelab, que enruta las solicitudes a Qwen 3.5 y Whisper antes de devolver los resultados para el almacenamiento y la consulta." loading="lazy">
-  <figcaption>O LiteLLM desacopla la aplicación de los modelos: Qwen 3.5 se encarga de los artefactos semánticos y Whisper de la transcripción, ambos dentro de homelab.</figcaption>
+  <img src="/assets/images/video-data-product-ia-local.svg" alt="FastAPI y el worker envían texto y audio a LiteLLM. En el homelab, LiteLLM dirige el texto a Qwen 3.5 y el audio a Whisper. Los resultados vuelven a la aplicación." width="1200" height="720" loading="lazy">
+  <figcaption>LiteLLM me permite cambiar los modelos sin modificar la aplicación. Dentro del homelab, Whisper transcribe el audio y Qwen 3.5 analiza el texto.</figcaption>
 </figure>
 
 ## La interfaz se convirtió en una herramienta de detección

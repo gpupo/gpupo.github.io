@@ -108,7 +108,7 @@ Una API interna, una aplicación móvil y un sistema regulado tienen diferentes 
 
 ### Transformar la métrica en un objetivo individual
 
-Cargar el número de confirmaciones, solicitudes de extracción o implementaciones fomenta la división artificial del trabajo y otras formas de manipulación. Las métricas del sistema deben guiar las conversaciones sobre el sistema, no servir como una calificación en el rendimiento de una persona.
+Si evalúo a una persona por el número de commits, pull requests o despliegues, le doy un incentivo para dividir el trabajo de forma artificial o manipular las cifras de otras maneras. Usaría esas métricas para hablar de cómo funciona el sistema.
 
 ### Medir solo la velocidad
 

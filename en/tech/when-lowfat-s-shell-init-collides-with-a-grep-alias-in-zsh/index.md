@@ -85,4 +85,4 @@ alias docker='lowfat docker'
 
 The current project documentation still presents `shell-init` with `eval` as one of the options, alongside hooks, plugins and direct use. My result does not show that this integration fails on any installation. It only shows what happened when the generated script found an alias `grep` that already existed in my Zsh.
 
-Today the file contains a function, seven aliases and the binary check. I open the shell, the commands go through Lowfat and the parsing error does not reappear. It's the state it was left in after that test.
+Today the file contains one function, seven aliases and a check that the binary is available. When I open the shell, the commands run through Lowfat and the parse error no longer appears. That’s how I left the setup after the test.

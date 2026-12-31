@@ -15,25 +15,25 @@ Tags: AI Agents, LLM, Software engineering, Reliability, Orchestration
 
 ---
 
-In the first two texts, I organized architecture around three concepts:
+In the first two articles, I described the architecture in terms of three roles.
 
-**Agent decides.**
+**The Agent decides.**
 
-**Crew collaborates.**
+**The Crew collaborates.**
 
-**Flow controls.**
+**The Flow controls execution.**
 
-There's a layer missing that shouldn't be implicit:
+That leaves one responsibility implicit.
 
-**software guarantees.**
+**The software enforces the rules.**
 
-This conclusion came from a case analysis of a financial agent. The tool returned records, but the model received dozens of lines and did the sum in free text. The same question, repeated six times for the same account, generated six different values; none were correct.
+I came to that conclusion while reviewing a financial agent. A tool returned dozens of rows and the model tried to add up the amounts in free text. The same question about the same account produced six different totals in six runs. All six were wrong.
 
-The problem was not just one of response style. The definition of “not expired”, the treatment of the current date and the paging limit also needed to be included in the tool contract. These points belonged to the data and execution layer, not the number of Agents within Crew.
+What counts as “not overdue”? Does today count? What happens when the tool reaches the page limit? The data and execution layers need explicit rules for all three. Adding more Agents to the Crew wouldn’t settle any of them.
 
 ## When the data is right and the conclusion is wrong
 
-Imagine a Tool that queries financial records. It doesn't fail, it doesn't lose lines and it returns the data it requested.
+Imagine a Tool that retrieves exactly the financial records requested, without dropping a row.
 
 Then the Agent receives:
 
@@ -43,7 +43,7 @@ Then the Agent receives:
 30
 ```
 
-and needs to respond to the user. If the model calculates in text, one run might produce `60`, another `50`, and a third `70`.
+Now the Agent has to answer the user. If the model adds up the numbers in free text, one run might produce `60`, another `50` and a third `70`.
 
 The example is purposely small. The point is not the difficulty of the sum. This is the expected property:
 
@@ -77,7 +77,7 @@ The second LLM may criticize the explanation, but it remains without an independ
 
 This does not mean removing the LLM from the process. The question:
 
-> How much do I have outstanding and not yet due?
+> What’s the total outstanding amount that isn’t overdue?
 
 can be turned into a structured intention:
 
@@ -92,7 +92,7 @@ can be turned into a structured intention:
 
 Interpret variations such as “what still remains to be paid?” or “what is my exposure until the end of the month?” it is a semantic part of the problem. The model can propose the filter, period, field and operation.
 
-But this result is still a proposal. Before executing, the software needs to validate the schema, limit allowed fields and operations and apply the business rule for dates. The LLM should not decide alone whether “today” enters the set of unexpired items.
+But this result is still a proposal. Before executing, the software needs to validate the schema, limit allowed fields and operations and apply the business rule for dates. The LLM should not decide alone whether “today” enters the set of items that aren’t overdue.
 
 After that, the runtime executes:
 
@@ -102,7 +102,7 @@ SUM(original_amount)
 
 and returns a structured result for LLM to explain.
 
-## Tool does not need to be a function for each sentence
+## How one Tool can answer many questions
 
 A composable interface can maintain flexibility without delegating arithmetic to the model:
 
@@ -125,18 +125,18 @@ The Agent decides the parameters that match the intent. The Tool validates and e
 
 This division allows you to answer many questions without creating a special function for each user phrase.
 
-## The Tool contract needs to load the rules
+## Which rules belong in the Tool contract?
 
-The case that motivated this series showed why a Tool is not just access to the bank. It also needs to explain the data contract.
+The case that prompted this series made me look beyond database access. The Tool also needs to tell its caller exactly what the returned data represents.
 
 I would at least check:
 
-- what is the definition of “open”, “expired” and “not expired”;
-- which zone and which server date represent `today`;
+- how the Tool defines “open,” “overdue” and “not overdue”;
+- which time zone and server date determine `today`;
 - whether or not the current day is included in each filter;
 - which monetary field can be aggregated;
-- if the response was truncated due to page limit;
-- how the consumer discovers that records still exist;
+- whether a page limit cut the result short;
+- how the caller knows there are more rows to fetch;
 - which deterministic summary accompanies the returned rows.
 
 If the Tool limit is silently exceeded, the calculation may be correct for the rows received and wrong for the set the user asked for. The model shouldn't have to deduce this by looking at a partial list.
@@ -163,13 +163,13 @@ LLM explica
 
 Sandboxing does not automatically transform generated code into trusted code. It needs resource limits, restricted data access, allowed operations, maximum time and execution recording. The choice depends on the impact of the operation and the environment in which it runs.
 
-## Guardrail shouldn't just be a sentence
+## Enforcing a guardrail in code
 
 Consider the instruction:
 
 > if there is disagreement, do not continue.
 
-She may be in the prompt. It may also exist in Flow and in the code:
+I can put that instruction in the prompt. I can also enforce it in the Flow with code.
 
 ```text
 if result != deterministic_result:
@@ -180,7 +180,7 @@ They are different mechanisms. The first is guidance that the model can interpre
 
 The greater the impact of an operation, the more I prefer the important rule to be enforceable: value limit, authorization, idempotency, consistency, retry, stopping, and escalation.
 
-## The place of the human
+## When to involve a human reviewer
 
 Automation does not have to mean that every exception will be resolved by the model.
 

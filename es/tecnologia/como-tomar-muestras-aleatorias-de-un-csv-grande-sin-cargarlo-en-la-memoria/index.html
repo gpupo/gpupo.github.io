@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#lo-que-el-algoritmo-guarda-en-la-memoria">Lo que el algoritmo guarda en la memoria</a></li><li><a href="#guión-completo">Guión completo</a></li><li><a href="#cómo-ejecutar">Cómo ejecutar</a></li><li><a href="#por-qué-abrir-con-newline">Por qué abrir con newline=&quot;&quot;</a></li><li><a href="#qué-significa-aleatorio-en-este-ejemplo">¿Qué significa “aleatorio” en este ejemplo?</a></li><li><a href="#validaciones-mínimas">Validaciones mínimas</a></li></ul>
+    <ul><li><a href="#lo-que-el-algoritmo-guarda-en-la-memoria">Lo que el algoritmo guarda en la memoria</a></li><li><a href="#script-completo">Script completo</a></li><li><a href="#cómo-ejecutar">Cómo ejecutar</a></li><li><a href="#por-qué-abrir-con-newline">Por qué abrir con newline=&quot;&quot;</a></li><li><a href="#qué-significa-aleatorio-en-este-ejemplo">¿Qué significa “aleatorio” en este ejemplo?</a></li><li><a href="#validaciones-mínimas">Validaciones mínimas</a></li></ul>
   </nav>
   
   
@@ -426,19 +426,19 @@
 <p>Para una muestra de tamaño <code class="language-plaintext highlighter-rouge">k</code>, el algoritmo:</p>
 
 <ol>
-  <li>Coloca los primeros registros <code class="language-plaintext highlighter-rouge">k</code> en un depósito;</li>
-  <li>Para cada registro siguiente, dibuje una posición entre el comienzo y la posición actual;</li>
-  <li>sustituye un artículo del depósito cuando la posición dibujada está dentro de los lugares <code class="language-plaintext highlighter-rouge">k</code>;</li>
-  <li>hasta el final del archivo.</li>
+  <li>Guarda los primeros <code class="language-plaintext highlighter-rouge">k</code> registros en un reservorio.</li>
+  <li>Para cada registro posterior, elige al azar una posición entre la primera y la actual, ambas incluidas.</li>
+  <li>Si la posición elegida está entre las primeras <code class="language-plaintext highlighter-rouge">k</code>, sustituye el registro de esa posición del reservorio por el registro actual.</li>
+  <li>Repite los pasos 2 y 3 hasta llegar al final del archivo.</li>
 </ol>
 
 <p>El tiempo aumenta con el número total de registros porque todos necesitan ser leídos. La memoria utilizada para los datos crece con <code class="language-plaintext highlighter-rouge">k</code>, no el total de CSV. Los registros individuales muy grandes aún pueden consumir memoria relevante.</p>
 
 <p>Jeffrey Vitter describió y analizó algoritmos de muestreo de reservorios para poblaciones cuyo tamaño no se conoce de antemano. El documento incluye algoritmos más eficientes que la forma simple utilizada aquí; Este ejemplo prioriza la legibilidad y los pasos a través de cada registro. (<a href="https://doi.org/10.1145/3147.3165">artículo original “Muestreo aleatorio con un reservorio”</a>)</p>
-<h2 id="guión-completo">
+<h2 id="script-completo">
   
   
-    <a href="#guión-completo" class="anchor-heading" aria-labelledby="guión-completo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Guión completo
+    <a href="#script-completo" class="anchor-heading" aria-labelledby="script-completo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Script completo
   
   
 </h2>
@@ -448,10 +448,10 @@
 
 <ul>
   <li>trata la primera línea como cabecera por defecto;</li>
-  <li>mantiene un máximo de <code class="language-plaintext highlighter-rouge">k</code> registros en el depósito;</li>
+  <li>mantiene como máximo <code class="language-plaintext highlighter-rouge">k</code> registros en el reservorio;</li>
   <li>conserva el orden original de los registros seleccionados;</li>
-  <li>le permite introducir delimitador y codificación;</li>
-  <li>aceptar una semilla para repetir el sorteo en el mismo entorno;</li>
+  <li>permite especificar el delimitador y la codificación;</li>
+  <li>acepta una semilla para repetir el muestreo en el mismo entorno;</li>
   <li>no sobrescribe un archivo de salida existente.</li>
 </ul>
 
@@ -727,7 +727,7 @@
 </pre></td><td class="rouge-code"><pre>python3 sample_csv.py source.csv sample.csv 1000
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Para un archivo separado por punto y coma y un dibujo reproducible:</p>
+<p>Para obtener una muestra reproducible de un archivo delimitado por puntos y comas:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -761,11 +761,11 @@
 </h2>
     
 
-<p>Cada posición de registro tiene la misma probabilidad de participar en una muestra de tamaño <code class="language-plaintext highlighter-rouge">k</code>, siempre que el generador se comporte como se espera. Esto son registros de muestreo, no entidades individuales.</p>
+<p>Si el generador funciona como se espera, cada registro tiene la misma probabilidad de formar parte de la muestra de tamaño <code class="language-plaintext highlighter-rouge">k</code>. La unidad de muestreo es el registro.</p>
 
-<p>Si el CSV contiene diez líneas de la misma persona, las diez participan separadamente en el sorteo. Si los datos están ordenados por tiempo, la uniformidad por registro no garantiza una representación suficiente de períodos raros, regiones o clases minoritarias. En estos casos, puede ser necesario estratificar la población o grupo por entidad antes del muestreo.</p>
+<p>Si el CSV contiene diez registros de una misma persona, cada uno participa por separado en el sorteo. Una muestra uniforme por registro puede representar mal ciertos períodos, regiones o clases minoritarias. Según la pregunta, puede ser necesario estratificar la población o agrupar los registros por entidad antes del muestreo.</p>
 
-<p>También hay sesgos antes del algoritmo: el archivo ya puede excluir eventos, contener duplicados o representar solo una parte del proceso. El muestreo del depósito no corrige el origen de los datos.</p>
+<p>El archivo de origen ya puede contener duplicados, excluir eventos o cubrir solo una parte del proceso. El muestreo de reservorio conserva esos posibles sesgos.</p>
 <h2 id="validaciones-mínimas">
   
   
@@ -779,12 +779,12 @@
 
 <ol>
   <li>el archivo de salida tiene el encabezado esperado;</li>
-  <li>contiene exactamente registros de datos <code class="language-plaintext highlighter-rouge">k</code>;</li>
+  <li>contiene exactamente <code class="language-plaintext highlighter-rouge">k</code> registros de datos;</li>
   <li>los campos con delimitadores, comillas y saltos de línea siguen siendo válidos;</li>
-  <li><code class="language-plaintext highlighter-rouge">k</code> mayor que la población termina con error;</li>
-  <li>se rechaza el mismo origen y destino;</li>
+  <li>el programa devuelve un error si <code class="language-plaintext highlighter-rouge">k</code> supera el número de registros disponibles;</li>
+  <li>el programa rechaza el uso del mismo archivo como entrada y salida;</li>
   <li>dos series con la misma semilla y versión producen la misma selección;</li>
-  <li>la unidad dibujada — registro, persona, solicitud o evento — corresponde a la pregunta de análisis.</li>
+  <li>la unidad de muestreo (registro, persona, solicitud o evento) corresponde a la pregunta del análisis.</li>
 </ol>
 
 <p>La ganancia de esta versión es limitada y verificable: el archivo se recorre una vez y solo la muestra permanece en la memoria. Esto le permite trabajar con entradas más grandes, pero no convierte una muestra aleatoria simple en evidencia representativa para cualquier decisión.</p>

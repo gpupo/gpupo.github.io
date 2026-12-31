@@ -28,6 +28,7 @@ Executivo de tecnologia, consultor e arquiteto de software. Escreve sobre engenh
 
 - 2026-12-31 · Tecnologia · [Por que criei uma skill para revisar as traduções do meu blog](https://www.gpupo.com/posts/por-que-criei-uma-skill-para-revisar-as-traducoes-do-blog/)
 - 2026-12-31 · Tecnologia · [Pedi ao Muse um mangá em volume único. Comprei seis quadrinhos.](https://www.gpupo.com/posts/como-passei-a-pesquisar-com-o-muse/)
+- 2026-12-31 · Escrita · [Uma agenda para folhear as notas do Obsidian](https://www.gpupo.com/escrita/a-sexta-feira-nao-sabe-o-que-aconteceu-na-terca/)
 - 2026-12-29 · Música · [Quando um pedal de guitarra conta a história de uma época](https://www.gpupo.com/musica/quando-um-pedal-de-guitarra-conta-a-historia-de-uma-epoca/)
 - 2026-12-29 · Música · [O que eu ouvia 10 anos atrás](https://www.gpupo.com/musica/o-que-eu-ouvia-10-anos-atras/)
 - 2026-12-29 · Música · [Precisei de uma aula de inglês para descobrir dois discos brasileiros](https://www.gpupo.com/musica/aula-de-ingles-dois-discos-brasileiros/)

@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#the-pipeline">The pipeline</a></li><li><a href="#determinism-before-ai">Determinism before AI</a></li><li><a href="#the-human-remains-in-the-flow">The human remains in the flow</a></li></ul>
+    <ul><li><a href="#the-pipeline">The pipeline</a></li><li><a href="#determinism-before-ai">Determinism before AI</a></li><li><a href="#what-id-leave-for-human-review">What I’d leave for human review</a></li></ul>
   </nav>
   
   
@@ -410,7 +410,7 @@
   <figcaption>Document filing cabinets. Attributed to Verloren Hoop~commonswiki / <a href="https://commons.wikimedia.org/wiki/File:Metal_File_Cabinet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>I set up a small flow to automate this routine. It extracts the content, identifies the type of document, suggests a name with relevant information, forwards the file and generates a Markdown version for search and history.</p>
+<p>I set up a small workflow to handle that routine. It extracts the contents, identifies the document type, suggests a descriptive filename and moves the file to its destination. It also creates a searchable Markdown copy for the audit trail.</p>
 <h2 id="the-pipeline">
   
   
@@ -423,13 +423,13 @@
 <p>The flow can be described as:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>entrada → enriquecimento → classificação → nomeação → destino → histórico
+</pre></td><td class="rouge-code"><pre>inbox → enrichment → classification → naming → destination → history
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Each step has a different responsibility:</p>
 
 <ul>
-  <li>OCR transforms image into text;</li>
+  <li>OCR turns images into text;</li>
   <li>converters extract content from PDFs;</li>
   <li>rules deal with known formats and password-protected files;</li>
   <li>a local model interprets the content and proposes metadata;</li>
@@ -437,7 +437,7 @@
   <li>Markdown preserves a searchable copy for auditing.</li>
 </ul>
 
-<p>Large PDFs can be processed with page limits to reduce cost and likelihood of failure. Bills, vouchers, invoices, policies and statements follow the same principle, but may have different classification rules.</p>
+<p>For large PDFs, a page limit can reduce costs and the risk of processing failures. Brazilian payment slips (boletos), receipts, invoices, insurance policies and statements follow the same steps, though the classification rules may differ.</p>
 <h2 id="determinism-before-ai">
   
   
@@ -447,23 +447,23 @@
 </h2>
     
 
-<p>I wouldn’t hand over the entire decision to the model. Extent, size, checksum, known patterns and processing status are information that can be verified by code.</p>
+<p>I can check the file extension, size, checksum, known patterns and processing status in code. I wouldn’t leave the whole decision to a model.</p>
 
-<p>It would use AI where there is interpretation: identifying that a document is an invoice, extracting a date or suggesting an understandable name. Even so, the system should save the source text, the model proposal and the final decision.</p>
+<p>I’d use AI for tasks that call for interpretation, like recognizing an invoice, extracting a date or suggesting a meaningful filename. I’d still keep the source text, the model’s suggestion and the final decision.</p>
 
-<p>Documents can contain financial, personal data and contract information. Therefore, using an on-premises model reduces exposure but does not eliminate the need for access control, retention, and cleanup of temporary files.</p>
-<h2 id="the-human-remains-in-the-flow">
+<p>These documents can contain financial records, personal details and contract terms. Running the model locally reduces exposure. I still need access controls, a retention policy and a way to clean up temporary files.</p>
+<h2 id="what-id-leave-for-human-review">
   
   
-    <a href="#the-human-remains-in-the-flow" class="anchor-heading" aria-labelledby="the-human-remains-in-the-flow"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The human remains in the flow
+    <a href="#what-id-leave-for-human-review" class="anchor-heading" aria-labelledby="what-id-leave-for-human-review"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I’d leave for human review
   
   
 </h2>
     
 
-<p>A suggested name should not be applied silently when trust is low. I would leave the ambiguous cases in a review queue, with the original, extract, and suggestion available in the same place.</p>
+<p>If confidence in a suggested name is low, I wouldn’t silently rename the file. I’d put it in a review queue with the original document, the extracted text and the suggested name side by side.</p>
 
-<p>Automation success is not about moving every file without intervention. It’s about reducing the number of repetitive decisions and keeping track of what happened with each document.</p>
+<p>I’d judge the automation by two questions. Do I make fewer repetitive decisions? Can I still trace what happened to each document?</p>
 
   </div>
 

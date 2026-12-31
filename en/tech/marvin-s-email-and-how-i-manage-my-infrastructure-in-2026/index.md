@@ -106,9 +106,9 @@ The same goes for data mode. The final state uses `events_only`, without maintai
 
 I'd rather record this consequence as accepted impact than hide a compatibility mode indefinitely. The debt is visible, has a reason and can enter the next work cycle.
 
-## Upgrade does not start with image pull
+## What I check before pulling an image
 
-For a service with data, changing versions is just part of the job. Before applying the job, the playbook validates that the Langfuse home is on a dedicated thin logical volume.
+Before applying the Nomad job, the playbook checks that the Langfuse home directory sits on a dedicated thin-provisioned logical volume. For a service that stores data, changing the version is only part of the upgrade.
 
 The reason is straightforward: ClickHouse, temporary data and container images can grow quickly. Letting this pool grow over the host system volume turns an application update into a risk for the entire machine.
 
@@ -127,13 +127,13 @@ backup independente
   → recuperação após falha ou decisão ruim
 ```
 
-The playbook fails if the dedicated volume is not mounted. This type of locking is valuable because it turns an architectural convention into an executable precondition.
+If the dedicated volume isn’t mounted, the playbook stops. That check turns an architectural convention into a prerequisite the playbook can enforce.
 
 ## Useful backup is restored backup
 
 Before a relevant migration, a PostgreSQL dump was created with restricted permissions. This is the beginning, not the end of protection.
 
-Playbook also restores the file to a temporary bank and verifies the result. Only then does the backup become evidence of possible recovery.
+The playbook also restores the dump to a temporary database and checks the result. That gives me evidence that I can recover the data.
 
 I try to follow a simple rule: a backup that has never been restored is a hypothetical.
 
@@ -151,7 +151,7 @@ This care increases deployment time, but greatly reduces uncertainty. In a data 
 
 After preparing storage and configuration, Ansible renders the Nomad job and applies it. The job groups four tasks: web, worker, ClickHouse and Redis.
 
-Each has its own health check. The web application only becomes healthy when it responds to the ready endpoint; The worker, analytics database, and Redis are also independently verified.
+Each task has its own health check. The web app has to respond to its readiness endpoint. The worker, analytics database and Redis are checked independently.
 
 This design is important because “allocation is running” can hide a dependency that is not yet ready. The final state of the email shows four running tasks and zero restarts, but this information is accompanied by other evidence: migrations completed, data preserved and writing to the object storage confirmed.
 
@@ -163,9 +163,9 @@ With [`noeviction`](https://redis.io/docs/latest/develop/reference/eviction/), R
 
 A migration can end with a zero exit code and still leave behind data that should have been available.
 
-Therefore, validation did not stop at the deployment state. She checked the history after the upgrade: 1,380 events in the v4 model, with 660 traces and 718 observations preserved.
+I also checked the historical data after the upgrade. The v4 data model held 1,380 events, with 660 traces and 718 observations preserved.
 
-These counts alone do not prove that each event was converted perfectly. They are a sanity check that reduces the risk of accepting a migration that is empty, truncated, or pointing to the wrong bank.
+Those counts can’t prove that every event was converted correctly. They do help catch an empty or incomplete migration, or one that points to the wrong database.
 
 In a change of this kind, I would look for three levels of evidence:
 

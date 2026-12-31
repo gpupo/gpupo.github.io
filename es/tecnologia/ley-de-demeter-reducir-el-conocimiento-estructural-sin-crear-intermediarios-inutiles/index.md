@@ -166,7 +166,7 @@ Si no hay comportamiento para encapsular, un objeto de datos explícito puede se
 
 ## Las API y las estructuras de datos fluidas requieren otro juicio
 
-Los constructores, consultas y tuberías a menudo están diseñados para encadenar:
+Los builders, las consultas y los pipelines suelen diseñarse para encadenar operaciones.
 
 ```javascript
 query.where("active", true).orderBy("created_at").limit(20);

@@ -119,7 +119,7 @@ Antes de extraer un servicio, compruebe que el problema se puede resolver con:
 - cola asíncrona en un punto específico;
 - leer réplica o caché;
 - separación de una tarea intensiva;
-- mejora de la tubería de despliegue;
+- mejorar el pipeline de despliegue;
 - aislamiento de recursos sin separación completa de dominios.
 
 ### 4. Definir cómo medir

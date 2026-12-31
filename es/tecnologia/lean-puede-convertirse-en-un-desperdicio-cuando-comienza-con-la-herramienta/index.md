@@ -125,15 +125,15 @@ Sin un plazo de revisión y criterios de detención, un piloto puede convertirse
 
 ## Señales de que la iniciativa está produciendo más gestión que mejora
 
-Revisaría la adopción cuando:
+Revisaría cómo estamos aplicando Lean si observo alguna de estas señales.
 
-- la formación se lleva a cabo antes de que exista un problema elegido;
-- el cumplimiento de la herramienta vale más que el resultado;
-- los indicadores locales mejoran mientras que el clima empeora
-- las personas ocultan anormalidades porque la interrupción del flujo es castigada.
-- “eliminar residuos” se convierte en sinónimo de capacidad de corte sin rediseñar el trabajo;
-- los rituales continúan incluso sin apoyar una decisión
-- el equipo no puede explicar qué hipótesis están probando.
+- se organiza la formación antes de elegir el problema que se quiere resolver;
+- se valora más el uso de la herramienta que el resultado;
+- mejoran los indicadores locales, pero aumenta el tiempo total desde la petición hasta la entrega;
+- la gente oculta anomalías porque se penaliza a quien interrumpe el proceso;
+- «eliminar desperdicios» pasa a significar recortar capacidad sin rediseñar el trabajo;
+- se mantienen rutinas que ya no ayudan a tomar ninguna decisión;
+- el equipo no sabe explicar qué hipótesis está poniendo a prueba.
 
 Lean requiere disciplina y puede requerir inversión en medición, capacitación, calidad y seguridad. Por lo tanto, no es automáticamente barato o simple. La pregunta útil no es si la empresa es lo suficientemente madura para "desplegar Lean", sino si hay un problema importante, un flujo que se puede observar y la autoridad para cambiar el sistema de manera segura.
 

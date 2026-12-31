@@ -17,6 +17,26 @@ Ensaios sobre leitura, processo criativo e o trabalho de escrever.
   <li>
     <article class="editorial-list-item">
       
+      <time datetime="2026-12-31T00:00:00-03:00">
+        
+        31/12/2026
+        
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/escrita/a-sexta-feira-nao-sabe-o-que-aconteceu-na-terca/">Uma agenda para folhear as notas do Obsidian</a> </h2>
+        
+        
+        <p>Como fiz uma agenda no navegador para folhear as notas do Obsidian no formato do meu caderno, com duas páginas por semana.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item">
+      
       <time datetime="2026-12-29T00:00:00-03:00">
         
         29/12/2026

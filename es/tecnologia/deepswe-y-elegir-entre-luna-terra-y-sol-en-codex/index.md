@@ -101,14 +101,14 @@ Un perfil estándar no necesita superar todos los puntos de referencia, sino que
 
 ### Sol: capacidad máxima para tareas críticas
 
-Sol lidera esta comparación con el 73%, pero cuesta $8.39 por tarea. Yo deliberadamente lo activaría en situaciones como:
+Sol encabeza la comparación con un 73 %, pero cuesta 8,39 USD por tarea. Lo reservaría para casos como estos.
 
-- los insectos son difíciles de reproducir;
+- errores difíciles de reproducir;
 - cambios arquitectónicos;
 - refactorizaciones importantes;
 - migraciones;
 - cambios en los componentes críticos;
-- tareas con altos costes de falla;
+- tareas en las que un fallo saldría caro;
 - problemas que no progresaron con perfiles más pequeños.
 
 Una pequeña diferencia en la tasa de finalización puede justificar el coste cuando una implementación incorrecta requiere horas de revisión, interrumpe una operación o introduce un problema difícil de detectar.

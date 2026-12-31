@@ -60,7 +60,7 @@ I would start by defining the audience, duration, objective and sources that the
 
 The 25 minutes is a constraint for this example, not a measured time for the existing deck. The intention is to provide criteria for review: an introductory presentation asks for different choices than technical training.
 
-Access to the repository also allows you to consult the material that supports the speech. If a slide explains an architectural decision, the agent can read the related document before rewriting the explanation. This provides context; the affirmation conference remains necessary.
+With repository access, the agent can consult the material behind a talk. If a slide explains an architectural decision, the agent can read the relevant document before rewriting the explanation. That gives it context. I still need to check the claim.
 
 For a small change, I prefer an equally small request:
 

@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/processador-documentos-gemini-w
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-11-24
-Tags: Inteligencia artificial, Automatización, Gestión de documentos, Espacio de trabajo de Google, Guión de aplicación
+Tags: Inteligencia artificial, Automatización, Gestión de documentos, Espacio de trabajo de Google, Apps Script
 
 ---
 
@@ -22,7 +22,7 @@ Si la empresa ya almacena sus documentos en Google Workspace, tiene sentido eval
   <figcaption>Ilustración conceptual generada por IA del flujo propuesto en Workspace: entrada, cola, validación y publicación; no representa una implementación completada.</figcaption>
 </figure>
 
-En [artículo anterior](/es/tecnologia/de-la-bandeja-de-entrada-a-la-carpeta-correcta-un-procesador-de-documentos-con-ia/), presenté una prueba de concepto en Python que extrae contenido, clasifica documentos, propone nombres y publica archivos a destinos controlados. El entorno que motivó el proyecto tiene siete unidades compartidas, diferentes estándares de organización y una colección acumulada.
+En [el artículo anterior](/es/tecnologia/de-la-bandeja-de-entrada-a-la-carpeta-correcta-un-procesador-de-documentos-con-ia/), presenté una prueba de concepto en Python que extrae contenido, clasifica documentos, propone nombres y publica archivos a destinos controlados. El entorno que motivó el proyecto tiene siete unidades compartidas, diferentes estándares de organización y una colección acumulada.
 
 En este texto, propongo otra ruta: usar Workspace Studio y Gemini para preparar extracciones y clasificaciones, Sheets para organizar la revisión y Apps Script para validar y ejecutar acciones autorizadas. La idea es aprovechar los servicios existentes, sin comenzar con el mantenimiento de un servidor dedicado o base de datos.
 
@@ -36,26 +36,26 @@ Para empezar con el experimento más pequeño, [POC al final del texto](#poc-wor
 
 | Componente | Papel en el diseño propuesto |
 |---|---|
-| Google Drive | Guardar entradas publicadas, originales y archivos |
-| Espacio de trabajo Studio | Conectar eventos con pasos piloto |
-| Géminis, en el extracto y pregunte a Géminis | Extraer campos y proponer clasificación |
-| Hojas de cálculo de Google | Mantenga la configuración y la cola de revisión separadas |
+| Google Drive | Guardar los archivos de entrada, los originales y las copias publicadas |
+| Workspace Studio | Conectar los eventos con los pasos del piloto |
+| Gemini, en los pasos Extract y Ask Gemini | Extraer los campos y proponer una clasificación |
+| Google Sheets | Mantener separadas la configuración y la cola de revisión |
 | Google Docs | Registrar la política del documento |
-| Aplicaciones Script y Drive API | Validar, publicar y conciliar operaciones |
-| Chat de Google | Notificar a la persona responsable sobre asuntos pendientes |
+| Apps Script y Drive API | Validar, publicar y conciliar las operaciones |
+| Google Chat | Avisar a la persona responsable de las tareas pendientes |
 | Gmail | Ofrecer una entrada complementaria de archivos adjuntos |
 
 Mantendría el mismo límite que la implementación local: el componente que interpreta el documento propone una decisión; la aplicación comprueba las condiciones antes de ejecutarlo. Un destino sugerido por el modelo no se transforma directamente en un movimiento.
 
 ## 2. Compruebe el entorno de ejecución y la identidad
 
-Yo comenzaría con [Espacio de trabajo Studio](https://studio.workspace.google.com/), Con una cuenta corporativa. [Requisitos de acceso][studio-acesso] depende de la edición, las aplicaciones habilitadas y la configuración administrativa. Antes del piloto, verificaría la disponibilidad de los pasos de IA, el permiso para usar Apps Script y la capacidad de habilitar el servicio avanzado de Drive. Si tomaba un paso personalizado más tarde, también verificaría los requisitos de instalación y autorización del complemento.
+Empezaría en [Workspace Studio](https://studio.workspace.google.com/) con una cuenta corporativa. Los [requisitos de acceso][studio-acesso] dependen de la edición, las aplicaciones habilitadas y la configuración del administrador. Antes del piloto comprobaría si puedo usar los pasos de IA y Apps Script y habilitar el servicio avanzado de Drive. Si después incorporo un paso personalizado, revisaría también los requisitos de instalación y autorización del complemento.
 
 La automatización necesita tener una persona operativa y una política de continuidad. Esto no se puede resolver simplemente almacenando el script en una carpeta de equipo: [Los disparadores instalables de Apps Script se ejecutan bajo la cuenta de la persona que los creó][gatilhos]. Cambiar a una persona responsable requiere revisar los disparadores, las autorizaciones y el acceso a los documentos.
 
 Yo registraría quién administra la taxonomía, quién revisa los documentos y bajo qué identidad se publica. El editor solo debería tener acceso a las áreas que necesita para servir.
 
-## 3. Crear una cesta aislada
+## 3. Preparar una carpeta de entrada para las pruebas
 
 Yo usaría una carpeta de prueba, con archivos ficticios o adecuadamente preparados para el piloto:
 
@@ -73,7 +73,7 @@ Estas carpetas representan una organización propuesta, no un requisito de plata
 
 Restringiría la entrada a PDF, JPG, JPEG y PNG, los mismos formatos que el recorte inicial en Python. Esto define lo que se probará, sin asumir que Gemini en Studio puede leer cualquier archivo de estas extensiones. Los PDF protegidos, los escaneos de baja resolución y los archivos grandes deben incluirse en las pruebas de lectura.
 
-Comenzaría con una cesta y probaría objetivos. Las siete unidades entrarían más tarde, con verificación específica de [soporte de unidad compartida][drives-compartilhados] y [funciones requeridas por la operación][drive-papeis]. Mover un elemento de una unidad compartida requiere el papel `organizer` en una carpeta antecesora; No asumiría que Content Manager es suficiente para cualquier movimiento entre unidades.
+Empezaría con una carpeta de entrada y destinos de prueba. Antes de conectar las siete unidades, comprobaría la [compatibilidad con unidades compartidas][drives-compartilhados] y los [roles necesarios para cada operación][drive-papeis]. Para sacar un elemento de una unidad compartida hace falta el rol `organizer` en una carpeta antecesora. No daría por hecho que el rol de gestor de contenido basta para cualquier traslado entre unidades.
 
 ## 4. Convierte la taxonomía en configuración
 
@@ -135,13 +135,13 @@ Entrada no cesto → filtro preliminar de extensão
                     aviso ao responsável
 ```
 
-En el [catálogo de disparadores y pasos][studio-catalogo], yo elegiría **Cuando se agrega un elemento a una carpeta** por `00 - Entrada/`. El evento también puede representar una subcarpeta. Un filtro de extensión en **Compruebe si** reduciría las entradas inapropiadas, pero no comprobaría el tipo: una carpeta puede tener un nombre que termine en `.pdf`. La validación por código verificaría `mimeType`, tamaño de archivo e identidad.
+En el [catálogo de activadores y pasos][studio-catalogo] elegiría **When an item is added to a folder** para `00 - Entrada/`. El evento puede corresponder a una subcarpeta. Un filtro por extensión en **Check if** descarta algunas entradas, pero una carpeta también puede acabar en `.pdf`. El código tendría que verificar el `mimeType`, el tamaño y la identidad del archivo.
 
-Antes de llamar a la IA, usaría **Añadir una línea** para registrar el nombre, el enlace de origen, el instante de entrada y `RECEIVED` entonces, ¿qué? **Actualizar filas** registraría la propuesta y el estado `PENDING_REVIEW`. El [acciones de hoja de cálculo][studio-planilhas] permite seleccionar filas por condiciones; en la primera prueba, mantendría una entrada activa por archivo y la actualizaría por el enlace de origen y el estado esperado. El nombre del archivo no serviría como clave. En la etapa codificada, cada intento ganaría un `Processing ID` por sí mismo.
+Antes de llamar a la IA, usaría **Add a row** para registrar el nombre, el enlace de origen, la hora de entrada y el estado `RECEIVED`. Después, **Update rows** guardaría la propuesta y el estado `PENDING_REVIEW`. Las [acciones de Sheets][studio-planilhas] permiten seleccionar filas según varias condiciones. En la primera prueba mantendría una sola fila activa por archivo y la buscaría por el enlace de origen y el estado esperado. Evitaría usar el nombre como clave. En la fase con código asignaría a cada intento un `Processing ID` propio.
 
-Si un paso de IA deja de ejecutarse, el hilo inicial permanece disponible para el diagnóstico. El [panel de actividad de Studio][studio-falhas] es una fuente para investigar errores; una línea detenida sola no prueba un fallo de extracción. La reconciliación abordaría esta diferencia.
+Si la ejecución se interrumpe en el paso de IA, queda la fila inicial para investigar qué ocurrió. Consultaría el [panel de actividad de Studio][studio-falhas] antes de atribuir el fallo a la extracción. La conciliación serviría para aclarar esas diferencias.
 
-yo habría probado **Extracto** con la variable de origen disponible, configurando campos como tipo, entidad, fecha y valor. Pasaría la respuesta a **Preguntar a Gemini**, eligiendo **Fuentes específicas** para limitar el contexto al documento, la política y las reglas proporcionadas. Recibir un enlace no prueba la lectura del PDF o la imagen. Si la prueba no demuestra el acceso al contenido, agregaría la extracción programática antes de continuar con este formato. Tampoco presumiría descubrimiento recursivo de la colección.
+Probaría **Extract** con la variable de origen disponible y campos como tipo, entidad, fecha e importe. Pasaría el resultado a **Ask Gemini** y elegiría **Specific sources** para limitar el contexto al documento, la política y las reglas facilitadas. Recibir el enlace no demuestra que Gemini haya leído el PDF o la imagen. Si la prueba no confirma el acceso al contenido, añadiría una extracción por código antes de seguir con ese formato. Tampoco daría por hecho que Studio recorre las subcarpetas.
 
 Un primer aviso, propuesto para el piloto, sería:
 
@@ -181,7 +181,7 @@ La propuesta debe corresponder a un contrato como este, con datos ficticios:
 }
 ```
 
-Pedir JSON en el prompt no garantiza el cumplimiento de un esquema: [Preguntar a Gemini documentos de texto o lista de salida][studio-ia]. Extraer ayuda a separar campos, pero no prueba que los valores sean correctos. La validación del contrato sería responsabilidad del código.
+Pedir JSON en el prompt no garantiza que la respuesta cumpla un esquema. [Ask Gemini admite respuestas en forma de texto o de lista][studio-ia]. Extract ayuda a separar los campos, pero aún hay que comprobar los valores. Dejaría la validación del contrato en manos del código.
 
 Crearía otra hoja de cálculo para las operaciones, separada de la configuración. Por lo tanto, revisar las propuestas no requiere editar el acceso a las reglas y los objetivos. La cola tendría al menos:
 
@@ -226,7 +226,7 @@ Audit.gs
 
 Esta es una organización sugerida de archivos de script, no una aplicación lista para pegar en el editor.
 
-El editor tendría que validar el contrato, el tipo de documento, la fecha, el nombre, el destino, la aprobación y la versión de origen.
+Antes de publicar, el sistema tendría que validar el contrato de datos, el tipo de documento, la fecha, el nombre, el destino, la aprobación y la versión del archivo original. Este sería un primer esquema.
 
 ```javascript
 // Pseudocódigo: as funções auxiliares precisam ser implementadas.
@@ -250,7 +250,7 @@ function processApprovedDocument(jobId) {
 }
 ```
 
-La plantilla no definiría un ID de carpeta arbitrario. La aplicación resolvería el código lógico en la configuración protegida y verificaría que el editor está autorizado para usarlo.
+El modelo no podría elegir un identificador de carpeta arbitrario. La aplicación buscaría el código de destino en la configuración protegida y comprobaría que la cuenta encargada de publicar tiene permiso para usarlo.
 
 Tampoco confiaría en una celda editable con `APPROVED` o el nombre ingresado en la columna del cesionario. Un menú o barra lateral puede ofrecer el botón de aprobación, pero la rutina necesita verificar la identidad y autorización del revisor, registrar el instante y un resumen de los valores aprobados: fuente, versión, propuesta, nombre final, destino y reglas.
 
@@ -302,26 +302,26 @@ RECEIVED → PENDING_REVIEW → APPROVED → PUBLISHING → PUBLISHED → ARCHIV
 
 `DUPLICATE`, `REJECTED`, `EXTRACTION_FAILED`, `VALIDATION_FAILED` y `RECONCILIATION_REQUIRED` registrarían salidas alternativas, que son estados propuestos para la aplicación, no estados nativos de Studio.
 
-La aprobación estaría asociada a la versión del documento, la suma de comprobación cuando esté disponible, el contenido de la propuesta, el nombre y destino aprobados y la versión de las reglas. Si algo cambia, el editor exigiría una nueva conferencia.
+Vincularía la aprobación a la versión del documento, la suma de comprobación cuando esté disponible, el contenido de la propuesta, el nombre y el destino aprobados y la versión de las reglas. Si cambia cualquiera de esos datos, el sistema exigiría una nueva revisión antes de publicar.
 
-Para las líneas en `RECEIVED` más allá de la fecha límite operacional definida en el piloto, la rutina consultaría los diagnósticos disponibles. Un fallo de lectura confirmado justificaría `EXTRACTION_FAILED`; sin evidencia de causalidad, usaría `RECONCILIATION_REQUIRED`. Antes del reprocesamiento, verificaría si el flujo anterior todavía está en ejecución. Una respuesta retrasada no debería sobrescribir un nuevo intento o una decisión ya aprobada.
+Si una fila siguiera en `RECEIVED` pasado el plazo previsto en el piloto, consultaría los diagnósticos. Un fallo de lectura confirmado justificaría `EXTRACTION_FAILED`. Si desconozco la causa, usaría `RECONCILIATION_REQUIRED`. Antes de reintentar la operación comprobaría si el flujo anterior sigue en marcha. Una respuesta tardía nunca debe sobrescribir un intento posterior ni una decisión ya aprobada.
 
-Para la concurrencia, [ `LockService`][locks] le permite proteger fragmentos de ejecución dentro de su alcance. Un bloqueo de script no bloquea ediciones humanas a Drive o coordina automáticamente otro proyecto. Me reservaría el trabajo bajo el control del editor y mantendría la idempotente y la reconciliación más allá del bloqueo.
+Usaría [`LockService`][locks] para proteger la reserva del trabajo que va a publicarse. El bloqueo del script no impide que alguien edite el archivo en Drive ni coordina automáticamente otros proyectos. Seguiría necesitando mecanismos de idempotencia y conciliación.
 
-La publicación tendría una clave de operación persistente **antes** copia. Los metadatos de identificación seguirían en la solicitud que crea la salida, como se detalla a continuación. Después de un tiempo de espera, la rutina buscaría la salida por clave y verificaría el origen y el destino antes de reanudar. Una respuesta interrumpida, o una búsqueda inicial sin resultados, no demuestra que la copia falló. Si no hay manera de resolver el problema, mantendré `RECONCILIATION_REQUIRED`, sin repetir automáticamente la copia.
+Guardaría una clave de operación **antes de copiar el archivo**. Incluiría los metadatos de identificación en la propia solicitud que crea la copia. Si se agota el tiempo de espera, buscaría la copia por su clave y comprobaría el origen y el destino antes de continuar. Perder la respuesta o no encontrar nada en la primera búsqueda no demuestra que la copia haya fallado. Si persistiera la duda, mantendría el estado `RECONCILIATION_REQUIRED` sin repetir la copia automáticamente.
 
 ## 12. Publicar, comprobar y solo entonces archivar
 
-Para el primer dibujo, usaría una copia del documento para preservar la entrada hasta la conferencia:
+En la primera versión conservaría el original en la carpeta de entrada hasta verificar la copia.
 
-1. Revalide la aprobación, la versión de origen, el permiso de copia y el destino.
-2. Busque una salida vinculada a la clave de operación y resuelva cualquier intento anterior con un resultado incierto.
-3. Si es una operación nueva, cree la copia con `name`, `parents` y `properties` en la misma llamada que `Drive.Files.copy`, con soporte para unidades compartidas. Las propiedades contendrían `processing_id`, `source_file_id` y `operation_key`.
-4. Compruebe el ID, el nombre, la carpeta, la suma de comprobación cuando esté disponible, el enlace al origen y el acceso efectivo.
-5. Registre el ID y el estado `PUBLISHED` publicados en la cola.
-6. Revalide la fuente y archivela en `04 - Originais preservados/`, de acuerdo con la política de retención. Solo entonces registre `ARCHIVED`.
+1. Vuelve a comprobar la aprobación, la versión del original, el permiso de copia y el destino.
+2. Busca una copia asociada a la clave de operación y aclara el resultado de cualquier intento anterior que haya quedado en duda.
+3. Si la operación es nueva, crea la copia con `name`, `parents` y `properties` en una sola llamada a `Drive.Files.copy`, con soporte para unidades compartidas. Incluye `processing_id`, `source_file_id` y `operation_key` en las propiedades.
+4. Comprueba el identificador, el nombre, la carpeta, la suma de comprobación si está disponible, el vínculo con el original y el acceso efectivo.
+5. Registra en la cola el identificador de la copia publicada y el estado `PUBLISHED`.
+6. Vuelve a validar el original y archívalo en `04 - Originais preservados/` de acuerdo con la política de conservación. Solo entonces registra el estado `ARCHIVED`.
 
-El método [ `files.copy`][files-copy] acepta metadatos al crearlo. Guardar la clave solo más tarde, en una actualización separada, dejaría una ventana donde existe la copia sin identificación para recuperarla.
+El método [`files.copy`][files-copy] acepta metadatos al crear la copia. Si guardara la clave en una segunda llamada, durante un tiempo existiría una copia sin el identificador que necesito para recuperarla.
 
 Yo usaría [ `properties`][properties] cuando la reconciliación y auditoría necesitan consultar estos identificadores a través de diferentes aplicaciones. `appProperties` restringe la visibilidad a la aplicación que los registró. La propiedad pública, en este contexto, significa visible para otras aplicaciones con acceso al archivo, no publica el documento en Internet. Solo almacenaría identificadores operativos allí. La reconciliación necesita verificar estos valores con el registro controlado; una propiedad no convierte Drive y Sheets en una sola transacción.
 
@@ -333,7 +333,7 @@ Me gustaría mantener Markdown cuando la portabilidad de texto sería útil. Un 
 
 ## 13. Añadir insumos y extracción especializada
 
-Gmail sería una entrada complementaria. Colección de documentos de estudio de archivos adjuntos para Drive; Probaría un flujo de colector separado, dirigido a la misma cesta, y vería si realmente desencadena la clasificación. [Fuente: Catálogo de estudio.][studio-catalogo]
+También probaría Gmail como vía de entrada. El [catálogo de Studio][studio-catalogo] explica cómo guardar adjuntos en Drive. Usaría un flujo independiente para enviarlos a la misma carpeta y comprobaría si al llegar se inicia la clasificación.
 
 En `Reconciliation.gs`, un análisis periódico compararía archivos estables de la entrada a la cola. Los archivos no registrados obtendrían una entrada `RECEIVED` y un intento de clasificación controlada; las líneas discontinuas seguirían el diagnóstico en la sección 11. Hasta que demuestre cómo reiniciar la clasificación, este reinicio sería manual. El análisis tendría que compartir la regla de singularidad con el flujo para no crear dos trabajos para la misma entrada.
 
@@ -361,7 +361,7 @@ Prepararía casos que desafiaran tanto la clasificación como la ejecución:
 
 Mide los errores de destino, las correcciones humanas, el tiempo por documento y la proporción de artículos que se examinan, y la confianza declarada por el modelo no sustituye a estas medidas.
 
-[Studio limita][studio-limites] puede interrumpir flujos. En la consulta del 20 de noviembre de 2026, la documentación reportada hasta 25 flujos creados por usuario y 100 pasos por flujo, además de un límite de ejecuciones con renovación cada 24 horas. [Apps Script también tiene cuotas y un límite de seis minutos por ejecución][quotas]. Dimensionaría los lotes para ajustar estos límites y medir el retraso de reconciliación. Si la cola crece sin que la rutina pueda mantenerse, la señal de la infraestructura podrá seguir el ritmo.
+Los [límites de Studio][studio-limites] pueden interrumpir un flujo. Cuando consulté la documentación el 20 de noviembre de 2026, indicaba hasta 25 flujos creados por usuario y 100 pasos por flujo, además de un límite de ejecuciones que se renovaba cada 24 horas. [Apps Script también tenía cuotas y un límite de seis minutos por ejecución][quotas]. Ajustaría el tamaño de los lotes a esos límites y mediría el retraso de la conciliación. Si la cola crece porque el proceso no da abasto, revisaría la infraestructura.
 
 La implementación se dividiría en etapas:
 
@@ -373,44 +373,44 @@ La implementación se dividiría en etapas:
 
 <a id="poc-workspace"></a>
 
-## 15. POC: un mundo de hola con carpeta, Géminis y cola
+## 15. Prueba de concepto con una carpeta, Gemini y una cola de revisión
 
-El ciclo más pequeño que juntaría utiliza una carpeta de entrada, un flujo en Workspace Studio y una hoja de cálculo. Un breve Apps Script completa el experimento: lee las líneas aprobadas, copia el archivo y le da un nombre a la copia. Aquí, usaría directamente **Preguntar a Gemini**, sin el paso Extraer, para probar primero si la referencia del archivo permite una lectura útil.
+Para la primera prueba usaría una carpeta de entrada, un flujo en Workspace Studio y una hoja de cálculo. Un pequeño script de Apps Script lee las filas aprobadas, copia cada archivo y da nombre a la copia. Empezaría directamente con **Ask Gemini**, sin pasar por **Extract**, para comprobar si el enlace al archivo basta para obtener una lectura útil.
 
-Yo reservaría alrededor **15 minutos para el montaje**, con Studio y Apps Script ya habilitados en la cuenta. Es una estimación, no un tiempo medido: autorizaciones, ajustes de interfaz y espera de ejecución pueden prolongar la prueba. Yo usaría documentos ficticios, dos carpetas en **Mi unidad**, Las unidades compartidas y la aprobación del equipo son para el controlador descrito en las secciones anteriores.
+Reservaría unos **15 minutos para preparar la prueba** si Studio y Apps Script ya están habilitados. Es una estimación. Los permisos, los ajustes de la interfaz y las esperas pueden alargarla. Usaría documentos ficticios, dos carpetas en **Mi unidad**, una sola persona y ejecución manual. Dejaría las unidades compartidas y la aprobación en equipo para el piloto de las secciones anteriores.
 
 ### 15.1. Preparar las carpetas y la hoja de cálculo
 
-Crear `HW_Entrada` y `HW_Publicados`. En la segunda carpeta, copie el ID que aparece en la URL después de `/folders/`Se utilizará en el script.
+Crea las carpetas `HW_Entrada` y `HW_Publicados`. Abre la segunda y copia el identificador que aparece en la URL después de `/folders/`. Lo necesitarás en el script.
 
-Cree la hoja de cálculo `HW_Fila_Documentos`, cambie el nombre de la primera pestaña a `Fila` y complete la línea 1 con estos encabezados, exactamente en este orden:
+Crea la hoja de cálculo `HW_Fila_Documentos`. Cambia el nombre de la primera pestaña a `Fila` y escribe estos encabezados en la fila 1, en este orden.
 
-| Columna | Encabezado | Quien llena |
+| Columna | Encabezado | Quién lo rellena |
 |---|---|---|
-| A | `Timestamp` | Studio, si hay un tiempo variable disponible; de lo contrario, |
-| B | `File_Name` | Estudio |
-| C | `File_Link` | Estudio |
-| D | `Gemini_Proposal` | Estudio, después de la respuesta |
-| E | `Suggested_Name` | Usted, durante la revisión |
-| F | `Status` | Estudio: `RECEIVED` y `PENDING_REVIEW`; usted: `APPROVED`; script: publicación |
-| G | `Published_ID` | Script de aplicaciones |
+| A | `Timestamp` | Studio, si ofrece una variable con la hora. En caso contrario, tú |
+| B | `File_Name` | Studio |
+| C | `File_Link` | Studio |
+| D | `Gemini_Proposal` | Studio, al recibir la respuesta |
+| E | `Suggested_Name` | Tú, durante la revisión |
+| F | `Status` | Studio escribe `RECEIVED` y `PENDING_REVIEW`. Tú escribes `APPROVED` y el script registra la publicación |
+| G | `Published_ID` | Apps Script |
 
-Deje las cabeceras sin celdas combinadas y las siguientes líneas vacías. El script usa las posiciones de estas siete columnas.
+Deja vacías las filas siguientes y evita combinar las celdas de la cabecera. El script identifica las siete columnas por su posición.
 
 ### 15.2. Crear el flujo y registrar la entrada
 
-En [Workspace Studio](https://studio.workspace.google.com/), cree un flujo llamado `HW - Classificador Documental`. Los nombres a continuación aparecen en inglés o portugués, según el idioma de la interfaz.
+En [Workspace Studio](https://studio.workspace.google.com/), crea un flujo llamado `HW - Classificador Documental`. Uso los nombres en inglés para que puedas reconocer las acciones y variables si tienes la interfaz en ese idioma.
 
-1. Elegir **Cuando se agrega un elemento a una carpeta** y señalar a `HW_Entrada`.
-2. Añadir **Compruebe si** continuar cuando `Name of item` termina en `.pdf`, `.jpg`, `.jpeg` **o** `.png`. Use extensiones minúsculas en archivos de ensayo. Este filtro es preliminar: una carpeta con una extensión en el nombre todavía puede pasar.
-3. Antes de la IA, añadir **Hojas → Añadir una fila**, seleccionando `HW_Fila_Documentos` y el `Fila` ficha.
-4. Mapa `File_Name` a `Name of item` y `File_Link` a `Link to item`. En `Status`, escribe el texto fijo `RECEIVED`. Deje D, E y G vacías. En A, utilice el tiempo de ejecución si la interfaz ofrece esta variable; de lo contrario, rellene manualmente al comprobar la entrada.
+1. Selecciona **When an item is added to a folder** y elige `HW_Entrada`.
+2. Añade **Check if** para continuar si `Name of item` termina en `.pdf`, `.jpg`, `.jpeg` **o** `.png`. Usa extensiones en minúsculas para la prueba. Recuerda que una carpeta cuyo nombre acabe en una de esas extensiones también puede pasar el filtro.
+3. Antes de llamar a la IA, añade **Sheets → Add a row** y selecciona la pestaña `Fila` de `HW_Fila_Documentos`.
+4. Asigna `Name of item` a `File_Name` y `Link to item` a `File_Link`. En `Status`, escribe el valor fijo `RECEIVED`. Deja D, E y G vacías. En A, usa la hora de ejecución si está disponible. En caso contrario, rellénala a mano al revisar la entrada.
 
-Esta orden mantiene un registro si la llamada de Gemini interrumpe la ejecución. Las acciones y variables deben ser elegidas en la interfaz, de acuerdo con el [Catálogo de estudio][studio-catalogo] y la [Guía de hoja de cálculo][studio-planilhas]. En esta prueba, envíe cada archivo solo una vez y mantenga solo una línea activa por enlace.
+Así queda constancia de la entrada aunque la llamada a Gemini interrumpa la ejecución. Elige las acciones y variables en la interfaz siguiendo el [catálogo de Studio][studio-catalogo] y la [guía de Sheets][studio-planilhas]. En esta prueba, envía cada archivo una sola vez y mantén una única fila activa por enlace.
 
 ### 15.3. Pide una propuesta a Gemini
 
-Añadir **Preguntar a Géminis** y use este mensaje:
+Añade **Gemini → Ask Gemini** y usa este prompt.
 
 ```text
 Analise o conteúdo do arquivo indicado abaixo e responda em uma única linha:
@@ -429,19 +429,19 @@ Regras:
 Arquivo:
 ```
 
-Justo después `Arquivo:`, inserte el **Enlace al artículo** usando el selector de variables. Under **Fuentes**, elige **Fuentes específicas** y restrinja el contexto al archivo referenciado, sin necesidad de realizar búsquedas en la web o en el amplio espacio de trabajo. [Directrices de IA][studio-ia] explicar el uso de referencias y variables; leer ese PDF o imagen aún debe ser demostrado por la prueba.
+Después de `Arquivo:`, inserta **Link to item** con el selector de variables. En **Sources**, elige **Specific sources** y limita el contexto al archivo indicado. Deja fuera las búsquedas en la web y en el resto de Workspace. La [guía de IA][studio-ia] explica cómo usar las referencias y las variables. La prueba debe confirmar si Gemini pudo leer ese PDF o imagen.
 
-### 15.4. Actualice la línea con la respuesta
+### 15.4. Actualiza la fila con la respuesta
 
-Después de Géminis, añadir **Hojas → Actualizar filas** en el mismo `Fila` configurar las condiciones para encontrar la línea cuyo `File_Link` es igual a la variable **Enlace al artículo** y cuyo `Status` es `RECEIVED`; ambas condiciones deben cumplirse.
+Después de Gemini, añade **Sheets → Update rows** en la misma pestaña `Fila`. Busca la fila que cumpla las dos condiciones a la vez. El campo `File_Link` debe coincidir con **Link to item** y `Status` debe ser `RECEIVED`.
 
-Escribir el **Preguntar a Gemini** respuesta a `Gemini_Proposal` y el texto fijo `PENDING_REVIEW` a `Status`. Conservar las otras columnas. Utilice el enlace como clave, nunca el nombre del archivo. Si hay más de una línea coincidente, resuelva la duplicación antes de continuar.
+Guarda la respuesta de **Ask Gemini** en `Gemini_Proposal` y escribe `PENDING_REVIEW` en `Status`. Conserva las demás columnas. Usa el enlace como clave y evita buscar por nombre de archivo. Si coinciden varias filas, resuelve la duplicación antes de continuar.
 
-Activar el flujo en **Activar**. No hay ninguna acción de copiar o mover en este flujo.
+Activa el flujo con **Turn on**. En esta fase el flujo no copia ni mueve archivos.
 
 ### 15.5. Prueba la primera mitad
 
-Enviar un nuevo PDF ficticio a `HW_Entrada` y track **Actividad** El tiempo hasta que una propuesta aparece depende del servicio; no trataría una espera de 30 segundos como una señal de fracaso.
+Sube un PDF ficticio nuevo a `HW_Entrada` y consulta **Activity** en Studio. El tiempo de respuesta depende del servicio. Una espera de 30 segundos por sí sola no me indicaría un fallo.
 
 Cuando termine, la hoja de cálculo debe mostrar `PENDING_REVIEW` y una propuesta como esta, también ficticia:
 
@@ -449,11 +449,11 @@ Cuando termine, la hoja de cálculo debe mostrar `PENDING_REVIEW` y una propuest
 boleto | 2026-11-30 | energia-sa | 2026-11-30-boleto-energia-sa
 ```
 
-Compare cada campo con el documento. Una línea llena muestra la secuencia de pasos; solo la comparación le permite evaluar la lectura. Si aparece `ERRO_LEITURA`, conserve el elemento para el diagnóstico. Esta respuesta registra la limitación encontrada en ese intento, sin demostrar que todos los archivos en el formato son ilegibles. Si la ejecución se detiene antes de la respuesta, la línea estará en `RECEIVED`: vea el error en Actividad, como se describe en [guía de diagnóstico][studio-falhas].
+Compara cada campo con el documento. Una fila completa confirma que los pasos se encadenaron. Para evaluar la lectura hay que contrastar el contenido. Si aparece `ERRO_LEITURA`, conserva el elemento para investigar ese intento antes de sacar conclusiones sobre el formato. Si el flujo se detiene antes de recibir la respuesta, el estado seguirá en `RECEIVED`. Consulta el error en **Activity**, como indica la [guía de diagnóstico][studio-falhas].
 
-### 15.6. Cierre el bucle con el script de aplicaciones
+### 15.6. Completa el proceso con Apps Script
 
-En la hoja de cálculo, abra **Extensiones → Script de aplicaciones**. Pega el código de abajo y reemplaza `ID_DA_PASTA_HW_PUBLICADOS`. Este ejemplo utiliza el servicio básico [`DriveApp`][driveapp], Para trabajar con unidades compartidas, vuelva al servicio avanzado propuesto en la sección 9.
+En la hoja de cálculo, abre **Extensiones → Apps Script**. Pega el código y sustituye `ID_DA_PASTA_HW_PUBLICADOS`. El ejemplo usa el servicio básico [`DriveApp`][driveapp]. Para trabajar con unidades compartidas, vuelve al servicio avanzado de la sección 9.
 
 ```javascript
 const DEST_FOLDER_ID = 'ID_DA_PASTA_HW_PUBLICADOS';
@@ -493,23 +493,23 @@ function publicarAprovados() {
 }
 ```
 
-Los [`makeCopy`][drive-arquivo] El método crea una copia con el nombre y el destino especificados. El nombre base debe rellenarse: el ejemplo no se publica en silencio con el nombre original. Acepta letras minúsculas sin acentos, números y guiones y agrega la extensión obtenida del archivo en Drive.
+El método [`makeCopy`][drive-arquivo] crea una copia con el nombre y el destino indicados. El nombre base es obligatorio. Si falta, el script no publica el archivo con el nombre original. Admite letras minúsculas sin acentos, números y guiones, y añade la extensión del archivo de Drive.
 
 Para ejecutar la prueba:
 
-1. Consulta el documento y la propuesta. Rellenar `Suggested_Name` con el nombre aprobado, **sin extensión**, Como en el `2026-11-30-boleto-energia-sa`. Si falta información, mantenga el artículo bajo revisión.
-2. Cambio `Status` a `APPROVED`. Durante la ejecución, no edite la línea ni el archivo de origen.
-3. En el editor de Apps Script, seleccione `publicarAprovados` y haga clic **Ejecutar**. Autorizar el acceso solicitado en la primera ejecución. Cambiar la celda sola no activa este script.
-4. Compruebe la copia en `HW_Publicados`, el nombre completo, el contenido, `Published_ID` y el estado `PUBLISHED`. La entrada original permanece en `HW_Entrada`.
-5. Ejecutar de nuevo sin cambiar la línea publicada. Debe ser ignorado. Repita el ciclo con dos o tres archivos diferentes y también mantener una línea en `PENDING_REVIEW` para comprobar que no se copia.
+1. Compara la propuesta con el documento. Introduce el nombre aprobado en `Suggested_Name`, **sin extensión**, por ejemplo `2026-11-30-boleto-energia-sa`. Si falta información, deja el archivo en revisión.
+2. Cambia `Status` a `APPROVED`. Durante la ejecución, deja intactos la fila y el archivo de origen.
+3. En el editor de Apps Script, selecciona `publicarAprovados` y pulsa **Ejecutar**. Concede los permisos solicitados en la primera ejecución. El cambio de la celda por sí solo no inicia el script.
+4. Comprueba la copia en `HW_Publicados`, el nombre completo, el contenido, el `Published_ID` y el estado `PUBLISHED`. El original sigue en `HW_Entrada`.
+5. Vuelve a ejecutar el script sin editar la fila publicada. Debe omitirla. Repite el proceso con dos o tres archivos distintos y deja también una fila en `PENDING_REVIEW` para comprobar que el script no copia ese archivo.
 
-Los [bloqueo de script][locks] evita la superposición entre ejecuciones de este script. El estado `PUBLISHING`, escrito antes de copiar con [`flush`][script-flush], impide que un intento interrumpido se reanude automáticamente como si nunca hubiera comenzado. **Si una línea está en `PUBLISHING`, compruebe el destino y el historial de ejecución antes de volver a intentarlo.** El ejemplo no busca copias por clave de operación; la recuperación completa sigue siendo la de la sección 12.
+El [bloqueo del script][locks] evita que se solapen dos ejecuciones. Antes de copiar, el script guarda el estado `PUBLISHING` con [`flush`][script-flush]. Así, si el proceso se interrumpe, no vuelve a empezar automáticamente. **Si una fila queda en `PUBLISHING`, revisa el destino y el historial de ejecución antes de volver a intentarlo.** El ejemplo no busca copias por clave de operación. Para la recuperación completa, consulta la sección 12.
 
-Este POC prueba el paso de variables, la calidad de algunas propuestas y la copia condicionada al estado de la línea en ejecución manual. La celda `APPROVED` es una convención para esta prueba de una sola persona: no autentica un aprobador, no vincula la decisión a la versión del archivo y no anula los controles arquitectónicos. Completar Hello World le da una base para decidir la próxima prueba; todavía hay casos de falla de la sección 14 antes de ampliar el uso.
+Esta prueba permite comprobar el paso de variables, la calidad de algunas propuestas y si la ejecución manual copia solo los archivos aprobados. Aquí `APPROVED` es una convención para una sola persona. No autentica a quien aprueba, no vincula la decisión a una versión del archivo ni sustituye los controles de la arquitectura. Antes de ampliar el uso, todavía hay que probar los fallos de la sección 14.
 
 La versión Python sigue siendo una alternativa para aquellos que necesitan controlar modelos, extracción e integración fuera de Workspace. La ruta de Google puede reducir su propia infraestructura, pero sigue requiriendo operación, código y personas responsables.
 
-Yo elegiría entre los dos después de una pequeña prueba: ¿el documento se leyó correctamente, la corrección de pruebas fue más simple y la publicación se pudo recuperar sin pérdida o duplicación? Si estas respuestas no son ya demostrables, conectar las siete unidades solo magnifica el problema.
+Elegiría entre las dos opciones después de una prueba pequeña. ¿Se leyó bien el documento? ¿Fue más fácil revisarlo? ¿Pude recuperar una publicación interrumpida sin perder ni duplicar el archivo? Si aún no puedo demostrarlo, conectar las siete unidades solo agrandará el problema.
 
 [studio-extensoes]: https://developers.google.com/workspace/add-ons/studio "Google Extend Extender Google Workspace Studio"
 [studio-acesso]: https://support.google.com/workspace-studio/answer/16782648?hl=pt-BR "Google — Acceso a los espacios de trabajo"

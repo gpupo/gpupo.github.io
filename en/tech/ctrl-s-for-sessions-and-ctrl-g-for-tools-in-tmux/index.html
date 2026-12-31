@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,7 +395,7 @@
   
 </h2>
     
-    <ul><li><a href="#vocabulary-changes-by-one-key">Vocabulary changes by one key</a></li><li><a href="#a-key-can-retain-its-original-meaning">A key can retain its original meaning</a></li><li><a href="#tools-gain-reusable-windows">Tools gain reusable windows</a></li><li><a href="#the-cost-is-to-add-state">The cost is to add state</a></li></ul>
+    <ul><li><a href="#the-first-key-changes-what-the-next-key-does">The first key changes what the next key does</a></li><li><a href="#a-key-can-retain-its-original-meaning">A key can retain its original meaning</a></li><li><a href="#tools-gain-reusable-windows">Tools gain reusable windows</a></li><li><a href="#i-have-to-keep-track-of-the-active-mode">I have to keep track of the active mode</a></li></ul>
   </nav>
   
   
@@ -419,10 +419,10 @@ Ctrl+g → ferramentas
   </a>
   <figcaption>A tmux session in the Rio terminal, with Vim open. Reference capture; The shortcuts and configuration in this article are not represented. Author: Avelino0. <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Optimized copy.</figcaption>
 </figure>
-<h2 id="vocabulary-changes-by-one-key">
+<h2 id="the-first-key-changes-what-the-next-key-does">
   
   
-    <a href="#vocabulary-changes-by-one-key" class="anchor-heading" aria-labelledby="vocabulary-changes-by-one-key"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Vocabulary changes by one key
+    <a href="#the-first-key-changes-what-the-next-key-does" class="anchor-heading" aria-labelledby="the-first-key-changes-what-the-next-key-does"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The first key changes what the next key does
   
   
 </h2>
@@ -430,7 +430,7 @@ Ctrl+g → ferramentas
 
 <p>The <a href="https://github.com/tmux/tmux/wiki/Getting-Started">official tmux documentation</a> explains that each binding belongs to a named table. The table <code class="language-plaintext highlighter-rouge">root</code> receives keys without a prefix; <code class="language-plaintext highlighter-rouge">prefix</code> receives the keys after the default prefix; other tables can be created for specific modes.</p>
 
-<p>My sessions mode input is:</p>
+<p>Here’s how I enter session mode:</p>
 
 <pre><code class="language-tmux">bind -n C-s \
   display-message "SESSIONS" \; \
@@ -464,7 +464,7 @@ bind -T tools-key-table   C-g send-keys C-g
 
 <p>It’s an explicit escape. Still, it changes the habit: to deliver <code class="language-plaintext highlighter-rouge">Ctrl+s</code> to the program, I need to type <code class="language-plaintext highlighter-rouge">Ctrl+s Ctrl+s</code> when tmux intercepts the first occurrence.</p>
 
-<p>There is another historical edge. On some endpoints, <code class="language-plaintext highlighter-rouge">Ctrl+s</code> participates in XON/XOFF flow control and may pause the output before tmux receives it. The configuration does not document a defense for all environments. The shortcut is only portable when terminal, shell and tmux deliver the string as expected.</p>
+<p>On some terminals, XON/XOFF flow control can intercept <code class="language-plaintext highlighter-rouge">Ctrl+s</code> and pause output before tmux receives the keystroke. My configuration documents no universal workaround. The shortcut depends on the terminal, shell and tmux handling the sequence as expected.</p>
 <h2 id="tools-gain-reusable-windows">
   
   
@@ -474,20 +474,20 @@ bind -T tools-key-table   C-g send-keys C-g
 </h2>
     
 
-<p><code class="language-plaintext highlighter-rouge">Ctrl+g</code> mode calls a script with the current panel’s window name, command, and directory:</p>
+<p>In <code class="language-plaintext highlighter-rouge">Ctrl+g</code> mode, the script takes a window name, a command and the current pane’s working directory:</p>
 
 <pre><code class="language-tmux">tool-window.sh LazyGit lazygit "#{pane_current_path}"
 tool-window.sh Nvim    nvim    "#{pane_current_path}"
 tool-window.sh Yazi    yazi    "#{pane_current_path}"
 </code></pre>
 
-<p>The script looks for a window with that name in the session. If found, select; if not, create it in the received directory. So repeating <code class="language-plaintext highlighter-rouge">Ctrl+g g</code> tends to fall back to the already open LazyGit rather than creating another instance.</p>
+<p>The script searches the session for a window with that name. If it finds one, it selects it. Otherwise, it creates one in the specified directory. Pressing <code class="language-plaintext highlighter-rouge">Ctrl+g g</code> again usually takes me back to the running instance of LazyGit.</p>
 
-<p>This identity by name has a consequence. A session only holds one window called <code class="language-plaintext highlighter-rouge">LazyGit</code> under this contract, even though I want tools in two different directories. Grouping favors reuse, not multiplicity.</p>
-<h2 id="the-cost-is-to-add-state">
+<p>Because the script identifies windows by name, it reuses a single <code class="language-plaintext highlighter-rouge">LazyGit</code> window per session, even when I want to work in two different directories.</p>
+<h2 id="i-have-to-keep-track-of-the-active-mode">
   
   
-    <a href="#the-cost-is-to-add-state" class="anchor-heading" aria-labelledby="the-cost-is-to-add-state"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The cost is to add state
+    <a href="#i-have-to-keep-track-of-the-active-mode" class="anchor-heading" aria-labelledby="i-have-to-keep-track-of-the-active-mode"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> I have to keep track of the active mode
   
   
 </h2>
@@ -495,7 +495,7 @@ tool-window.sh Yazi    yazi    "#{pane_current_path}"
 
 <p>Two tables reduce the number of combinations I need to memorize, but the next key depends on the previous one. <code class="language-plaintext highlighter-rouge">f</code> can be text in the shell, sessionizer after <code class="language-plaintext highlighter-rouge">Ctrl+s</code>, or Yazi after <code class="language-plaintext highlighter-rouge">Ctrl+g</code>.</p>
 
-<p>The configuration shows “SESSIONS” or “TOOLS” in the message line for two seconds when entering each table. There is also a help file accessible from the tools mode itself. These clues are important because grouping does not remove complexity; he organizes it into temporary states.</p>
+<p>When I enter a key table, tmux displays “SESSIONS” or “TOOLS” on the message line for two seconds. I can also open a help file from tools mode. These cues help me remember which mode is active and what each key does.</p>
 
 <p>The configuration expresses two stable categories and avoids occupying a global combination for each action. The design makes sense as long as the categories remain small and distinct.</p>
 

@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -396,7 +396,7 @@
   
 </h2>
     
-    <ul><li><a href="#cambios-de-vocabulario-por-una-tecla">Cambios de vocabulario por una tecla</a></li><li><a href="#una-clave-puede-conservar-su-significado-original">Una clave puede conservar su significado original</a></li><li><a href="#herramientas-obtienen-ventanas-reutilizables">Herramientas obtienen ventanas reutilizables</a></li><li><a href="#el-coste-es-agregar-el-estado">El coste es agregar el estado</a></li></ul>
+    <ul><li><a href="#la-primera-tecla-cambia-la-función-de-la-siguiente">La primera tecla cambia la función de la siguiente</a></li><li><a href="#una-tecla-puede-conservar-su-función-original">Una tecla puede conservar su función original</a></li><li><a href="#cómo-reutilizo-las-ventanas-de-las-herramientas">Cómo reutilizo las ventanas de las herramientas</a></li><li><a href="#ahora-tengo-que-recordar-el-modo-activo">Ahora tengo que recordar el modo activo</a></li></ul>
   </nav>
   
   
@@ -412,7 +412,7 @@ Ctrl+g → ferramentas
 
 <p>Después de <code class="language-plaintext highlighter-rouge">Ctrl+s</code>, <code class="language-plaintext highlighter-rouge">f</code> busca una sesión, <code class="language-plaintext highlighter-rouge">l</code> muestra el árbol, <code class="language-plaintext highlighter-rouge">k</code> termina la sesión actual y algunas letras aplican diseños. Después de <code class="language-plaintext highlighter-rouge">Ctrl+g</code>, <code class="language-plaintext highlighter-rouge">g</code> abre LazyGit, <code class="language-plaintext highlighter-rouge">n</code> abre Neovim, <code class="language-plaintext highlighter-rouge">f</code> abre Yazi y <code class="language-plaintext highlighter-rouge">?</code> muestra ayuda.</p>
 
-<p>No son accesos directos globales independientes como <code class="language-plaintext highlighter-rouge">Ctrl+Shift+Alt+alguma-coisa</code>. Son tablas clave temporales de tmux.</p>
+<p>En tmux uso tablas de teclas temporales para evitar combinaciones globales como <code class="language-plaintext highlighter-rouge">Ctrl+Shift+Alt+alguma-coisa</code>.</p>
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">
@@ -420,18 +420,18 @@ Ctrl+g → ferramentas
   </a>
   <figcaption>Una sesión tmux en la terminal de Río, con Vim abierto. Captura de referencia; Los accesos directos y la configuración de este artículo no están representados. Autor: Avelino0. <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Copia optimizada.</figcaption>
 </figure>
-<h2 id="cambios-de-vocabulario-por-una-tecla">
+<h2 id="la-primera-tecla-cambia-la-función-de-la-siguiente">
   
   
-    <a href="#cambios-de-vocabulario-por-una-tecla" class="anchor-heading" aria-labelledby="cambios-de-vocabulario-por-una-tecla"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cambios de vocabulario por una tecla
+    <a href="#la-primera-tecla-cambia-la-función-de-la-siguiente" class="anchor-heading" aria-labelledby="la-primera-tecla-cambia-la-función-de-la-siguiente"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La primera tecla cambia la función de la siguiente
   
   
 </h2>
     
 
-<p>La <a href="https://github.com/tmux/tmux/wiki/Getting-Started">documentación tmux oficial</a> explica que cada enlace pertenece a una tabla con nombre. La tabla <code class="language-plaintext highlighter-rouge">root</code> recibe claves sin prefijo; <code class="language-plaintext highlighter-rouge">prefix</code> recibe las claves después del prefijo predeterminado; se pueden crear otras tablas para modos específicos.</p>
+<p>La <a href="https://github.com/tmux/tmux/wiki/Getting-Started">documentación oficial de tmux</a> explica que cada atajo pertenece a una tabla con nombre. La tabla <code class="language-plaintext highlighter-rouge">root</code> recibe las teclas sin prefijo y <code class="language-plaintext highlighter-rouge">prefix</code> recibe las que se pulsan después del prefijo predeterminado. También se pueden crear tablas para modos específicos.</p>
 
-<p>Mi entrada de modo de sesiones es:</p>
+<p>Así activo el modo de sesiones:</p>
 
 <pre><code class="language-tmux">bind -n C-s \
   display-message "SESSIONS" \; \
@@ -447,11 +447,11 @@ bind -T session-key-table l choose-tree -Zs
 bind -T session-key-table k run-shell "$HOME/.config/tmux/bin/kill-session"
 </code></pre>
 
-<p>El modo de herramienta repite la estructura con <code class="language-plaintext highlighter-rouge">tools-key-table</code>. La primera tecla elige el dominio; la segunda elige la acción.</p>
-<h2 id="una-clave-puede-conservar-su-significado-original">
+<p>El modo de herramientas sigue el mismo esquema con <code class="language-plaintext highlighter-rouge">tools-key-table</code>. La primera tecla selecciona la categoría y la segunda elige la acción.</p>
+<h2 id="una-tecla-puede-conservar-su-función-original">
   
   
-    <a href="#una-clave-puede-conservar-su-significado-original" class="anchor-heading" aria-labelledby="una-clave-puede-conservar-su-significado-original"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una clave puede conservar su significado original
+    <a href="#una-tecla-puede-conservar-su-función-original" class="anchor-heading" aria-labelledby="una-tecla-puede-conservar-su-función-original"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una tecla puede conservar su función original
   
   
 </h2>
@@ -463,40 +463,40 @@ bind -T session-key-table k run-shell "$HOME/.config/tmux/bin/kill-session"
 bind -T tools-key-table   C-g send-keys C-g
 </code></pre>
 
-<p>Es un escape explícito. Aún así, cambia el hábito: para entregar <code class="language-plaintext highlighter-rouge">Ctrl+s</code> al programa, necesito escribir <code class="language-plaintext highlighter-rouge">Ctrl+s Ctrl+s</code> cuando tmux intercepta la primera ocurrencia.</p>
+<p>Cuando tmux intercepta la primera pulsación, tengo que pulsar <code class="language-plaintext highlighter-rouge">Ctrl+s Ctrl+s</code> para enviar <code class="language-plaintext highlighter-rouge">Ctrl+s</code> al programa. Esta secuencia de escape requiere cambiar un hábito.</p>
 
-<p>Hay otra ventaja histórica. En algunos puntos finales, <code class="language-plaintext highlighter-rouge">Ctrl+s</code> participa en el control de flujo XON/XOFF y puede pausar la salida antes de que tmux la reciba. La configuración no documenta una defensa para todos los entornos. El acceso directo solo es portátil cuando terminal, shell y tmux entregan la cadena como se esperaba.</p>
-<h2 id="herramientas-obtienen-ventanas-reutilizables">
+<p>En algunos terminales, el control de flujo XON/XOFF puede interceptar <code class="language-plaintext highlighter-rouge">Ctrl+s</code> y pausar la salida antes de que tmux reciba la combinación. Mi configuración no documenta una solución universal. El atajo solo funciona si el terminal, el shell y tmux procesan la secuencia como se espera.</p>
+<h2 id="cómo-reutilizo-las-ventanas-de-las-herramientas">
   
   
-    <a href="#herramientas-obtienen-ventanas-reutilizables" class="anchor-heading" aria-labelledby="herramientas-obtienen-ventanas-reutilizables"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Herramientas obtienen ventanas reutilizables
+    <a href="#cómo-reutilizo-las-ventanas-de-las-herramientas" class="anchor-heading" aria-labelledby="cómo-reutilizo-las-ventanas-de-las-herramientas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cómo reutilizo las ventanas de las herramientas
   
   
 </h2>
     
 
-<p>El modo <code class="language-plaintext highlighter-rouge">Ctrl+g</code> llama a un script con el nombre de la ventana del panel actual, comando y directorio:</p>
+<p>En el modo <code class="language-plaintext highlighter-rouge">Ctrl+g</code>, el script recibe el nombre de la ventana, el comando y el directorio del panel actual:</p>
 
 <pre><code class="language-tmux">tool-window.sh LazyGit lazygit "#{pane_current_path}"
 tool-window.sh Nvim    nvim    "#{pane_current_path}"
 tool-window.sh Yazi    yazi    "#{pane_current_path}"
 </code></pre>
 
-<p>El script busca una ventana con ese nombre en la sesión. Si se encuentra, seleccione; si no, cree en el directorio recibido. Por lo tanto, repetir <code class="language-plaintext highlighter-rouge">Ctrl+g g</code> tiende a caer de nuevo a la LazyGit ya abierta en lugar de crear otra instancia.</p>
+<p>El script busca en la sesión una ventana con ese nombre. Si la encuentra, la selecciona. Si no, crea una en el directorio indicado. Por eso, al repetir <code class="language-plaintext highlighter-rouge">Ctrl+g g</code> suelo volver a la instancia de LazyGit que ya estaba abierta.</p>
 
-<p>Esta identidad por nombre tiene una consecuencia. Una sesión solo tiene una ventana llamada <code class="language-plaintext highlighter-rouge">LazyGit</code> bajo este contrato, aunque quiero herramientas en dos directorios diferentes. Agrupar favorece la reutilización, no la multiplicidad.</p>
-<h2 id="el-coste-es-agregar-el-estado">
+<p>Al identificar las ventanas por su nombre, el script reutiliza la misma ventana <code class="language-plaintext highlighter-rouge">LazyGit</code> en cada sesión, incluso cuando quiero trabajar en dos directorios distintos.</p>
+<h2 id="ahora-tengo-que-recordar-el-modo-activo">
   
   
-    <a href="#el-coste-es-agregar-el-estado" class="anchor-heading" aria-labelledby="el-coste-es-agregar-el-estado"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El coste es agregar el estado
+    <a href="#ahora-tengo-que-recordar-el-modo-activo" class="anchor-heading" aria-labelledby="ahora-tengo-que-recordar-el-modo-activo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Ahora tengo que recordar el modo activo
   
   
 </h2>
     
 
-<p>Dos tablas reducen el número de combinaciones que necesito memorizar, pero la siguiente clave depende de la anterior. <code class="language-plaintext highlighter-rouge">f</code> puede ser texto en la shell, sessionizer después de <code class="language-plaintext highlighter-rouge">Ctrl+s</code>, o Yazi después de <code class="language-plaintext highlighter-rouge">Ctrl+g</code>.</p>
+<p>Con dos tablas memorizo menos combinaciones, pero la función de cada tecla depende de la anterior. <code class="language-plaintext highlighter-rouge">f</code> escribe una letra en el shell, activa sessionizer después de <code class="language-plaintext highlighter-rouge">Ctrl+s</code> y abre Yazi después de <code class="language-plaintext highlighter-rouge">Ctrl+g</code>.</p>
 
-<p>La configuración muestra “SESIONES” o “HERRAMIENTAS” en la línea de mensajes durante dos segundos al entrar en cada tabla. También hay un archivo de ayuda accesible desde el modo de herramientas en sí. Estas pistas son importantes porque la agrupación no elimina la complejidad; él lo organiza en estados temporales.</p>
+<p>Al entrar en cada tabla, tmux muestra “SESSIONS” o “TOOLS” durante dos segundos en la línea de mensajes. También puedo consultar un archivo de ayuda desde el modo de herramientas. Estas pistas me ayudan a recordar qué modo está activo y qué hace cada tecla.</p>
 
 <p>La configuración expresa dos categorías estables y evita ocupar una combinación global para cada acción. El diseño tiene sentido siempre y cuando las categorías sigan siendo pequeñas y distintas.</p>
 

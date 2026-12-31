@@ -84,7 +84,7 @@ La cobertura sube.
 
 Confianza en el sistema, no necesariamente.
 
-Número de confirmaciones, entrega de puntos de historia, solicitudes de extracción, tickets cerrados, líneas de código, tiempo medio de resolución: todos estos pueden ser indicadores útiles.
+El número de commits, los puntos de historia entregados, las pull requests, los tickets cerrados, las líneas de código y el tiempo medio de resolución pueden ser indicadores útiles.
 
 Y todos ellos pueden convertirse en malas métricas cuando dejan de serlo **instrumentos de observación** y se convierten **objetivos aislados**.
 

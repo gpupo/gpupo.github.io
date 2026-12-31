@@ -61,8 +61,8 @@
 <meta property="og:title" content="After deployment: enough DevOps to keep an app running" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="Successful deployment does not guarantee operation. The minimum includes rollback, tested restore, monitoring, alerting, separate credentials, and reproducible infrastructure." />
-<meta property="og:description" content="Successful deployment does not guarantee operation. The minimum includes rollback, tested restore, monitoring, alerting, separate credentials, and reproducible infrastructure." />
+<meta name="description" content="Can I roll back a release, restore my database and spot a failure before a user does? These are the checks I’d start with for a small app." />
+<meta property="og:description" content="Can I roll back a release, restore my database and spot a failure before a user does? These are the checks I’d start with for a small app." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -77,7 +77,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-27T16:15:39-03:00","datePublished":"2026-08-27T16:15:39-03:00","description":"Successful deployment does not guarantee operation. The minimum includes rollback, tested restore, monitoring, alerting, separate credentials, and reproducible infrastructure.","headline":"After deployment: enough DevOps to keep an app running","image":{"alt":"Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks","url":"https://www.gpupo.com/assets/images/vibe-coding-confiabilidade-camadas.jpg","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/"},"url":"https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-27T16:15:39-03:00","datePublished":"2026-08-27T16:15:39-03:00","description":"Can I roll back a release, restore my database and spot a failure before a user does? These are the checks I’d start with for a small app.","headline":"After deployment: enough DevOps to keep an app running","image":{"alt":"Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks","url":"https://www.gpupo.com/assets/images/vibe-coding-confiabilidade-camadas.jpg","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/"},"url":"https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -137,7 +137,7 @@
   "url": "https://www.gpupo.com/en/tech/after-deployment-enough-devops-to-keep-an-app-running/",
   "name": "After deployment: enough DevOps to keep an app running",
   "headline": "After deployment: enough DevOps to keep an app running",
-  "description": "Successful deployment does not guarantee operation. The minimum includes rollback, tested restore, monitoring, alerting, separate credentials, and reproducible infrastructure.",
+  "description": "Can I roll back a release, restore my database and spot a failure before a user does? These are the checks I’d start with for a small app.",
   "inLanguage": "en",
   "datePublished": "2026-08-27T16:15:39-03:00",
   
@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -379,7 +379,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">Successful deployment does not guarantee operation. The minimum includes rollback, tested restore, monitoring, alerting, separate credentials, and reproducible infrastructure.</p>
+    <p class="post-deck" itemprop="description">Can I roll back a release, restore my database and spot a failure before a user does? These are the checks I’d start with for a small app.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/depois-do-deploy-devops-minimo-app-vibe-coded/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -395,7 +395,7 @@
   
 </h2>
     
-    <ul><li><a href="#goes-up-does-not-mean-is-operable">“Goes up” does not mean “is operable”</a></li><li><a href="#have-minimally-separated-environments">Have minimally separated environments</a></li><li><a href="#do-not-deploy-by-copying-file-by-hand">Do not deploy by copying file by hand</a></li><li><a href="#know-how-to-go-back">Know how to go back</a></li><li><a href="#database-deserves-special-care">Database deserves special care</a></li><li><a href="#dont-put-everything-on-the-internet">Don’t put everything on the internet</a></li><li><a href="#credentials-need-borders">Credentials need borders</a></li><li><a href="#updating-is-also-part-of-operating">Updating is also part of operating</a></li><li><a href="#put-some-type-of-monitoring">Put some type of monitoring</a></li><li><a href="#logs-must-exist-before-the-problem">Logs must exist before the problem</a></li><li><a href="#think-about-alerts-not-just-dashboards">Think about alerts, not just dashboards</a></li><li><a href="#get-an-idea-of-capacity">Get an idea of capacity</a></li><li><a href="#reproducible-infrastructure-helps-a-lot">Reproducible infrastructure helps a lot</a></li><li><a href="#document-the-five-things-you-only-know-off-the-top-of-your-head">Document the five things you only know off the top of your head</a></li><li><a href="#and-then-something-called-responsibility-appears">And then something called responsibility appears</a></li><li><a href="#there-is-a-time-to-call-someone-who-knows-how-to-do-this">There is a time to call someone who knows how to do this</a></li><li><a href="#devops-is-not-installing-docker">DevOps is not installing Docker</a></li><li><a href="#the-goal-is-not-to-look-professional">The goal is not to look professional</a></li></ul>
+    <ul><li><a href="#what-happens-after-the-app-goes-live">What happens after the app goes live?</a></li><li><a href="#keep-environments-separate">Keep environments separate</a></li><li><a href="#why-i-avoid-copying-files-by-hand-to-deploy">Why I avoid copying files by hand to deploy</a></li><li><a href="#how-to-roll-back-a-release">How to roll back a release</a></li><li><a href="#the-database-deserves-extra-care">The database deserves extra care</a></li><li><a href="#dont-put-everything-on-the-internet">Don’t put everything on the internet</a></li><li><a href="#which-credentials-does-each-service-need">Which credentials does each service need?</a></li><li><a href="#updating-is-also-part-of-operating">Updating is also part of operating</a></li><li><a href="#what-id-monitor-first">What I’d monitor first</a></li><li><a href="#logs-must-exist-before-the-problem">Logs must exist before the problem</a></li><li><a href="#think-about-alerts-not-just-dashboards">Think about alerts, not just dashboards</a></li><li><a href="#get-an-idea-of-capacity">Get an idea of capacity</a></li><li><a href="#reproducible-infrastructure-helps-a-lot">Reproducible infrastructure helps a lot</a></li><li><a href="#write-down-what-only-you-know">Write down what only you know</a></li><li><a href="#and-then-something-called-responsibility-appears">And then something called responsibility appears</a></li><li><a href="#when-to-bring-in-an-experienced-operator">When to bring in an experienced operator</a></li><li><a href="#devops-is-not-installing-docker">DevOps is not installing Docker</a></li><li><a href="#the-goal-is-not-to-look-professional">The goal is not to look professional</a></li></ul>
   </nav>
   
   
@@ -409,20 +409,20 @@
 
 <p>The app is working locally.</p>
 
-<p>Someone connects a bank.</p>
+<p>Someone connects the app to a database.</p>
 
-<p>Post it on GitHub.</p>
+<p>They push the code to GitHub,</p>
 
-<p>Choose a hosting service.</p>
+<p>choose a hosting service</p>
 
-<p>Click deploy.</p>
+<p>and click Deploy.</p>
 
 <p>The URL opens.</p>
 
 <p>And that’s it:</p>
 
 <blockquote>
-  <p>is in production.</p>
+  <p>It’s in production.</p>
 </blockquote>
 
 <p>Technically, maybe it is.</p>
@@ -445,12 +445,12 @@
 
 <figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks." width="1536" height="1024" loading="lazy" decoding="async" />
-  <figcaption>Deploy is a step in the cycle; operating requires path back, protection, observability, recovery and maintenance.</figcaption>
+  <figcaption>Deployment is one step. I also need a way to roll back, protect the system, monitor it, recover from failures and keep it running.</figcaption>
 </figure>
-<h2 id="goes-up-does-not-mean-is-operable">
+<h2 id="what-happens-after-the-app-goes-live">
   
   
-    <a href="#goes-up-does-not-mean-is-operable" class="anchor-heading" aria-labelledby="goes-up-does-not-mean-is-operable"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> “Goes up” does not mean “is operable”
+    <a href="#what-happens-after-the-app-goes-live" class="anchor-heading" aria-labelledby="what-happens-after-the-app-goes-live"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What happens after the app goes live?
   
   
 </h2>
@@ -465,11 +465,11 @@
 5
 6
 7
-</pre></td><td class="rouge-code"><pre>meu computador
+</pre></td><td class="rouge-code"><pre>my computer
      ↓
 GitHub
      ↓
-plataforma de hospedagem
+hosting platform
      ↓
 internet
 </pre></td></tr></tbody></table></div></code></pre></div></div>
@@ -483,23 +483,23 @@ internet
 <ul>
   <li>if the process crashes, does it come back?</li>
   <li>if the new deploy breaks, can I go back to the previous version?</li>
-  <li>if the bank disappears, can I restore it?</li>
+  <li>if I lose the database, can I restore it?</li>
   <li>if someone steals a credential, how far can they get?</li>
   <li>if the application is slow, how do I find out why?</li>
-  <li>if the disk fills up?</li>
-  <li>if an external API stops?</li>
-  <li>if a critical dependency presents vulnerability?</li>
-  <li>if I need to change servers?</li>
-  <li>if I am traveling when the system stops?</li>
+  <li>what if the disk fills up?</li>
+  <li>what if an external API goes offline?</li>
+  <li>what if someone finds a vulnerability in a critical dependency?</li>
+  <li>what if I need to move to another server?</li>
+  <li>what if the system goes down while I’m traveling?</li>
 </ul>
 
 <p>These questions are no longer about developing a feature.</p>
 
 <p>They are about <strong>operating a system</strong>.</p>
-<h2 id="have-minimally-separated-environments">
+<h2 id="keep-environments-separate">
   
   
-    <a href="#have-minimally-separated-environments" class="anchor-heading" aria-labelledby="have-minimally-separated-environments"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Have minimally separated environments
+    <a href="#keep-environments-separate" class="anchor-heading" aria-labelledby="keep-environments-separate"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Keep environments separate
   
   
 </h2>
@@ -526,11 +526,11 @@ internet
 3
 4
 5
-</pre></td><td class="rouge-code"><pre>desenvolvimento
+</pre></td><td class="rouge-code"><pre>development
       ↓
-teste / homologação
+testing / acceptance
       ↓
-produção
+production
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>This doesn’t always have to mean three expensive infrastructures.</p>
@@ -542,10 +542,10 @@ produção
 <p>That’s where the real data is.</p>
 
 <p>This is where mistakes have consequences.</p>
-<h2 id="do-not-deploy-by-copying-file-by-hand">
+<h2 id="why-i-avoid-copying-files-by-hand-to-deploy">
   
   
-    <a href="#do-not-deploy-by-copying-file-by-hand" class="anchor-heading" aria-labelledby="do-not-deploy-by-copying-file-by-hand"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Do not deploy by copying file by hand
+    <a href="#why-i-avoid-copying-files-by-hand-to-deploy" class="anchor-heading" aria-labelledby="why-i-avoid-copying-files-by-hand-to-deploy"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Why I avoid copying files by hand to deploy
   
   
 </h2>
@@ -588,7 +588,7 @@ produção
 7
 </pre></td><td class="rouge-code"><pre>Git
  ↓
-testes
+tests
  ↓
 build
  ↓
@@ -602,10 +602,10 @@ deploy
 <p>This seems like a detail until the first emergency.</p>
 
 <p>The <a href="https://sre.google/sre-book/release-engineering/">release engineering chapter of the Google SRE book</a> describes reproducible builds, identifiable artifacts, testing, and an audit trail as parts of the release process. The scale there is much larger, but the property that interests the small project is the same: being able to connect what is in production to the code and the process that produced it.</p>
-<h2 id="know-how-to-go-back">
+<h2 id="how-to-roll-back-a-release">
   
   
-    <a href="#know-how-to-go-back" class="anchor-heading" aria-labelledby="know-how-to-go-back"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Know how to go back
+    <a href="#how-to-roll-back-a-release" class="anchor-heading" aria-labelledby="how-to-roll-back-a-release"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How to roll back a release
   
   
 </h2>
@@ -630,10 +630,10 @@ deploy
 <p><strong>the way back needs to exist and needs to be known.</strong></p>
 
 <p>Rollback discovered during the incident is often a much more emotional process than it should be.</p>
-<h2 id="database-deserves-special-care">
+<h2 id="the-database-deserves-extra-care">
   
   
-    <a href="#database-deserves-special-care" class="anchor-heading" aria-labelledby="database-deserves-special-care"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Database deserves special care
+    <a href="#the-database-deserves-extra-care" class="anchor-heading" aria-labelledby="the-database-deserves-extra-care"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The database deserves extra care
   
   
 </h2>
@@ -645,7 +645,7 @@ deploy
 
 <p>You can rebuild containers.</p>
 
-<p>You can upload another server.</p>
+<p>You can provision another server.</p>
 
 <p>Data is another story.</p>
 
@@ -656,23 +656,23 @@ deploy
 <ul>
   <li>is there a backup?</li>
   <li>how often?</li>
-  <li>where is he?</li>
+  <li>where is the backup stored?</li>
   <li>is it separate from the main environment?</li>
   <li>is it encrypted?</li>
   <li>how much data can I lose?</li>
   <li>how long would it take to recover?</li>
-  <li>Has anyone tested the restoration?</li>
+  <li>has anyone tested a restore?</li>
 </ul>
 
 <p>This last point deserves repeating:</p>
 
-<p><strong>backup without test restore is just a promise.</strong></p>
+<p><strong>Until you’ve tested a restore, a backup is just a promise.</strong></p>
 
-<p>A simple practice is to occasionally set up a new database using the backup.</p>
+<p>Every so often, I’d restore the backup into a fresh database.</p>
 
-<p>If it doesn’t go up, you’ll find out on a calm day.</p>
+<p>If the restore fails, I’d rather find out on a quiet day</p>
 
-<p>Not during the disaster.</p>
+<p>than in the middle of an outage.</p>
 <h2 id="dont-put-everything-on-the-internet">
   
   
@@ -707,9 +707,9 @@ deploy
 Proxy / Load Balancer
    |
    v
-Aplicação
+Application
    |
-   +---- Banco
+   +---- Database
    |
    +---- Cache
    |
@@ -718,13 +718,13 @@ Aplicação
 
 <p>Perhaps only the first layer needs to accept external connections.</p>
 
-<p>The bank probably won’t.</p>
+<p>The database probably doesn’t.</p>
 
-<p>Redis probably not.</p>
+<p>Neither does Redis.</p>
 
-<p>An administrative interface perhaps not.</p>
+<p>I’d also check whether the admin interface</p>
 
-<p>An internal dashboard perhaps not.</p>
+<p>or an internal dashboard needs to be public.</p>
 
 <p>A useful principle here is:</p>
 
@@ -735,26 +735,26 @@ Aplicação
 <p>It seems trite.</p>
 
 <p>But a lot of security comes precisely from banal configurations done correctly.</p>
-<h2 id="credentials-need-borders">
+<h2 id="which-credentials-does-each-service-need">
   
   
-    <a href="#credentials-need-borders" class="anchor-heading" aria-labelledby="credentials-need-borders"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Credentials need borders
+    <a href="#which-credentials-does-each-service-need" class="anchor-heading" aria-labelledby="which-credentials-does-each-service-need"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Which credentials does each service need?
   
   
 </h2>
     
 
-<p>In the beginning, it is common for there to be a single magic key.</p>
+<p>A small project often starts with one magic key.</p>
 
-<p>She does everything.</p>
+<p>It can do everything.</p>
 
-<p>The application uses.</p>
+<p>The app uses it.</p>
 
 <p>The developer uses it.</p>
 
-<p>CI uses.</p>
+<p>So does the CI pipeline.</p>
 
-<p>Maybe it’s even in <code class="language-plaintext highlighter-rouge">.env</code> on some machines.</p>
+<p>There may even be copies in <code class="language-plaintext highlighter-rouge">.env</code> files on several machines.</p>
 
 <p>This greatly increases the impact of a leak.</p>
 
@@ -773,17 +773,17 @@ Aplicação
 9
 10
 11
-</pre></td><td class="rouge-code"><pre>aplicação produção
+</pre></td><td class="rouge-code"><pre>production app
       ↓
-credencial própria
+dedicated credential
 
 CI/CD
       ↓
-credencial própria
+dedicated credential
 
-desenvolvimento
+development
       ↓
-credencial própria
+dedicated credential
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>And grant only the necessary permissions.</p>
@@ -828,11 +828,11 @@ credencial própria
 
 <p>Software placed on the internet and forgotten does not remain the same.</p>
 
-<p>He ages while the environment around him changes.</p>
-<h2 id="put-some-type-of-monitoring">
+<p>It ages as the environment around it changes.</p>
+<h2 id="what-id-monitor-first">
   
   
-    <a href="#put-some-type-of-monitoring" class="anchor-heading" aria-labelledby="put-some-type-of-monitoring"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Put some type of monitoring
+    <a href="#what-id-monitor-first" class="anchor-heading" aria-labelledby="what-id-monitor-first"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I’d monitor first
   
   
 </h2>
@@ -855,7 +855,7 @@ credencial própria
 </blockquote>
 
 <blockquote>
-  <p>Is the bank healthy?</p>
+  <p>Is the database healthy?</p>
 </blockquote>
 
 <blockquote>
@@ -950,9 +950,9 @@ credencial própria
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
 3
-</pre></td><td class="rouge-code"><pre>aplicação indisponível
+</pre></td><td class="rouge-code"><pre>application unavailable
         ↓
-      alerta
+      alert
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>or:</p>
@@ -962,11 +962,11 @@ credencial própria
 3
 4
 5
-</pre></td><td class="rouge-code"><pre>taxa de erros
+</pre></td><td class="rouge-code"><pre>error rate
       ↑
-    limite
+    threshold
       ↓
-    alerta
+    alert
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>or:</p>
@@ -974,9 +974,9 @@ credencial própria
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
 3
-</pre></td><td class="rouge-code"><pre>backup falhou
+</pre></td><td class="rouge-code"><pre>backup failed
       ↓
-    alerta
+    alert
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>A good alert is one that is likely to require some action.</p>
@@ -1009,7 +1009,7 @@ credencial própria
   <li>how many requests does the application support?</li>
   <li>is there an upload limit?</li>
   <li>is there rate limiting?</li>
-  <li>how much can the bank grow?</li>
+  <li>how large could the database grow?</li>
   <li>what happens when a queue builds up?</li>
   <li>is there any API whose cost increases per call?</li>
 </ul>
@@ -1069,10 +1069,10 @@ credencial própria
 </blockquote>
 
 <p>The more of the answer is versioned in Git, the better.</p>
-<h2 id="document-the-five-things-you-only-know-off-the-top-of-your-head">
+<h2 id="write-down-what-only-you-know">
   
   
-    <a href="#document-the-five-things-you-only-know-off-the-top-of-your-head" class="anchor-heading" aria-labelledby="document-the-five-things-you-only-know-off-the-top-of-your-head"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Document the five things you only know off the top of your head
+    <a href="#write-down-what-only-you-know" class="anchor-heading" aria-labelledby="write-down-what-only-you-know"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Write down what only you know
   
   
 </h2>
@@ -1097,15 +1097,15 @@ credencial própria
 7
 8
 9
-</pre></td><td class="rouge-code"><pre>Como fazer deploy
+</pre></td><td class="rouge-code"><pre>How to deploy
 
-Como fazer rollback
+How to roll back
 
-Como acessar os logs
+How to access the logs
 
-Como restaurar backup
+How to restore a backup
 
-Como trocar uma credencial comprometida
+How to rotate a compromised credential
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>It’s not much.</p>
@@ -1123,15 +1123,15 @@ Como trocar uma credencial comprometida
 7
 8
 9
-</pre></td><td class="rouge-code"><pre>Principais serviços externos
+</pre></td><td class="rouge-code"><pre>Key external services
 
-Onde ficam os backups
+Where backups are stored
 
-Quem recebe alertas
+Who receives alerts
 
-Como renovar certificados
+How to renew certificates
 
-Como interromper o sistema em emergência
+How to shut down the system in an emergency
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Little by little you stop operating based solely on memory.</p>
@@ -1186,19 +1186,19 @@ Como interromper o sistema em emergência
 
 <p>An agent can produce twenty YAML files in seconds.</p>
 
-<p>Just because they look professional doesn’t mean the architecture is good.</p>
+<p>Professional-looking files tell me very little about the architecture.</p>
 
-<p>Even if the insulation is correct.</p>
+<p>Are the services properly isolated?</p>
 
-<p>Even if the backups are protected.</p>
+<p>Are the backups protected?</p>
 
-<p>Not even if the environment can recover from a failure.</p>
+<p>Can the environment recover from a failure?</p>
 
-<p>Not even if the cost will behave as expected.</p>
-<h2 id="there-is-a-time-to-call-someone-who-knows-how-to-do-this">
+<p>Will it cost what I expect?</p>
+<h2 id="when-to-bring-in-an-experienced-operator">
   
   
-    <a href="#there-is-a-time-to-call-someone-who-knows-how-to-do-this" class="anchor-heading" aria-labelledby="there-is-a-time-to-call-someone-who-knows-how-to-do-this"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> There is a time to call someone who knows how to do this
+    <a href="#when-to-bring-in-an-experienced-operator" class="anchor-heading" aria-labelledby="when-to-bring-in-an-experienced-operator"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When to bring in an experienced operator
   
   
 </h2>
@@ -1289,13 +1289,13 @@ Como interromper o sistema em emergência
 5
 6
 7
-</pre></td><td class="rouge-code"><pre>consigo reproduzir?
-consigo observar?
-consigo recuperar?
-consigo atualizar?
-consigo voltar atrás?
-consigo limitar acesso?
-consigo entender uma falha?
+</pre></td><td class="rouge-code"><pre>Can I reproduce it?
+Can I observe it?
+Can I recover it?
+Can I update it?
+Can I roll back?
+Can I restrict access?
+Can I explain a failure?
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>If the response is improving, your operation is maturing.</p>

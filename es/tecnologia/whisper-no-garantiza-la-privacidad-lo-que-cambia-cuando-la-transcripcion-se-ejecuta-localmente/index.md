@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/whisper-modelsh-a-tecnologia-
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-07
-Tags: AI, Privacidad, Seguridad, Susurrar
+Tags: AI, Privacidad, Seguridad, Whisper
 
 ---
 
@@ -121,11 +121,11 @@ Estas respuestas cambian entre productos, planes y períodos. Consultaría la do
 
 ## La decisión comienza con el flujo de datos
 
-El susurro puede formar parte de una arquitectura con mayor control sobre el audio cuando se ejecuta dentro de una infraestructura gestionada por el propio equipo. Esto no transforma el modelo en un mecanismo de privacidad.
+Si el equipo ejecuta Whisper en su propia infraestructura, puede controlar mejor por dónde pasa el audio. La privacidad sigue dependiendo de cómo haya diseñado el resto del sistema.
 
-Antes de elegir entre ejecución local y API, dibujaría la ruta completa del archivo: origen, procesamiento, temporal, transcripción, copias de seguridad, integraciones y eliminación. Este análisis muestra qué riesgos de ejecución local realmente se reducen y cuáles permanecen presentes.
+Antes de elegir entre una instalación local y una API, dibujaría el recorrido del audio desde su origen hasta el borrado. Incluiría el procesamiento, los archivos temporales, la transcripción, las copias de seguridad y las integraciones. Así puedo identificar qué riesgos se reducen al ejecutar Whisper en local y cuáles permanecen.
 
 La pregunta útil no es “¿garantiza Whisper la privacidad?” La respuesta es no. La pregunta es qué sistemas necesitan recibir el audio para que la transcripción cumpla su propósito y qué controles protegen cada paso.
 
 [1]: https://arxiv.org/abs/2212.04356 Reconocimiento de voz robusta a través de supervisión débil a gran escala
-[2]: https://github.com/openai/whisper "OpenAI Susurrar no GitHub"
+[2]: https://github.com/openai/whisper "OpenAI Whisper en GitHub"

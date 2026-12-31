@@ -11,20 +11,20 @@ Portuguese original: https://www.gpupo.com/posts/remapeando-caps-lock-para-f8-no
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Ubuntu, Linux, Wayland, claved, Productividad
+Tags: Ubuntu, Linux, Wayland, keyd, Productividad
 
 ---
 
-Caps Lock ya no desempeñaba un papel relevante en mi flujo de trabajo y seguía siendo activado accidentalmente de vez en cuando. **F8** La solución era simple: hacer que cualquier presión física de Caps Lock fuera interpretada por el sistema como F8.
+Apenas usaba Bloq Mayús y de vez en cuando la pulsaba sin querer. En cambio, uso **F8** a menudo. Decidí que el sistema interpretara cada pulsación de Bloq Mayús como si hubiera pulsado F8.
 
 <figure class="editorial-photo">
   <img src="/assets/images/remapeando-caps-lock-para-f8-no-ubuntu/caps-lock.webp" alt="Un dedo presiona una tecla en el lado izquierdo de un teclado." width="862" height="1150" loading="lazy" decoding="async">
   <figcaption>La tecla de bloqueo de mayúsculas en un teclado mecánico. Arlo Barnes / <a href="https://commons.wikimedia.org/wiki/File:Depressing_caps_lock.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Este post registra la configuración que apliqué y validé en un **Dell Inspiron 15 3535**, Con **Ubuntu 26.04**, **GNOME**, **Wayland** y el [`keyd`](https://github.com/rvaiya/keyd) `2.5.0-5` paquete.
+Probé esta configuración en un **Dell Inspiron 15 3535** con **Ubuntu 26.04**, **GNOME**, **Wayland** y la versión `2.5.0-5` del paquete [`keyd`](https://github.com/rvaiya/keyd).
 
-## ¿Por qué usar Keyd?
+## Por qué elegí keyd
 
 El remapping debe funcionar en todo el sistema, no solo en una aplicación o dentro de la sesión gráfica. `keyd` opera en el nivel de dispositivo de entrada, antes de GNOME, Wayland y aplicaciones. Por lo tanto, la misma regla se aplica en terminales, navegadores, aplicaciones gráficas y otras sesiones.
 

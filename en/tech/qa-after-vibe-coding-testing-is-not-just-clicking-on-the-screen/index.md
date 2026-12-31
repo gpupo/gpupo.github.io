@@ -23,29 +23,29 @@ An important piece is missing.
 
 Or, more specifically, QA.
 
-It is common to see someone finish a feature, open the application, click on some buttons and conclude:
+You finish a feature, open the app, click a few buttons and think,
 
-> tested. It's working.
+> I tested it. It works.
 
 I do this too.
 
-The problem is confusing this type of verification with a quality process.
+The trouble starts when I mistake that quick check for a QA process.
 
-Clicking on the path you just built and confirming that it works is helpful.
+It helps to walk through the feature I just built.
 
-But it's probably the most favorable test possible.
+I’m also giving it the best possible chance to pass.
 
-You know the system.
+I know the system.
 
-You know what you expect to find.
+I know what I expect to see.
 
-Know the correct order of actions.
+I do everything in the right order.
 
-Enter reasonable data.
+I enter sensible data.
 
-Don't deliberately try to mess up.
+I’m hardly going out of my way to break it.
 
-And, above all, he is emotionally interested in seeing it work.
+And most of all, I want it to work.
 
 This is almost the opposite of a good test.
 
@@ -61,52 +61,52 @@ There is a curious difference between using software and testing it.
 Whoever developed it thinks:
 
 ```text
-preencha nome
-preencha e-mail
-clique em salvar
+enter your name
+enter your email address
+click Save
 ```
 
 The user thinks:
 
 ```text
-e se eu deixar isso vazio?
+what if I leave this blank?
 ```
 
 Or:
 
 ```text
-posso colar 30 mil caracteres aqui?
+can I paste 30,000 characters here?
 ```
 
 Or:
 
 ```text
-cliquei duas vezes.
+I clicked twice.
 ```
 
-Or simply close the flap in the middle of the operation.
+Or they close the browser tab halfway through.
 
 And some people have an almost supernatural talent for doing exactly what you would never imagine anyone else doing.
 
-Professional QA learns precisely to explore this space.
+A QA specialist learns to look for those possibilities.
 
-Don't just check:
+One question is,
 
-> does it work?
+> Does it work?
 
-But ask:
+The next is,
 
-> how many ways could this not work?
+> How many ways can it fail?
 
-## The happy path deceives
+## What the happy path misses
 
 Imagine a simple registration screen.
 
 You type:
 
 ```text
-Nome: João Silva
-E-mail: joao@example.com
+Name: João Silva
+Email: joao@example.com
 ```
 
 Click save.
@@ -120,15 +120,15 @@ Excellent.
 Now try:
 
 ```text
-Nome:
-E-mail:
+Name:
+Email:
 ```
 
 After:
 
 ```text
-Nome: João
-E-mail: joao
+Name: João
+Email: joao
 ```
 
 Then an email already registered.
@@ -161,7 +161,7 @@ But some ideas quickly change the way we look at software.
 
 Does the feature do what it is supposed to do?
 
-If I register a customer, does he appear on the list?
+If I add a customer, does the new record appear in the list?
 
 If I edit, is the change saved?
 
@@ -191,7 +191,7 @@ Access without permission.
 
 Real software spends an enormous amount of time dealing with situations that were not in the ideal script.
 
-### Limit Test
+### Boundary testing
 
 Every system has limits.
 
@@ -208,14 +208,14 @@ If the field accepts 100 characters, test:
 If the upload accepts 10 MB:
 
 ```text
-9,9 MB
+9.9 MB
 10 MB
-10,1 MB
+10.1 MB
 ```
 
 If a rule allows a maximum of ten items, test nine, ten, and eleven.
 
-Problems love to live on borders.
+Bugs have a way of turning up right at the boundary.
 
 For web security testing, the [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/) organizes areas such as authentication, authorization, sessions, input validation, error handling, business logic, and APIs. The list is useful for expanding questions; the product context continues to decide which risks matter.
 
@@ -226,24 +226,24 @@ Another common mistake is testing isolated components and assuming that the enti
 Imagine:
 
 ```text
-cadastro
+sign-up
    ↓
-pagamento
+payment
    ↓
-confirmação
+confirmation
    ↓
-e-mail
+email
    ↓
-ativação
+activation
 ```
 
 Each part can function individually.
 
 Still, the flow can break.
 
-Payment may be approved and activation fails.
+A payment can go through even if activation fails.
 
-Activation may work and the email may not be sent.
+The account might be active even though the confirmation email never arrives.
 
 The user can refresh the page during payment.
 
@@ -251,13 +251,13 @@ The webhook can arrive twice.
 
 An external integration may respond slowly.
 
-That's why some of the most valuable tests are end-to-end tests.
+That’s why I value **end-to-end tests**.
 
-The famous **end-to-end**.
+A customer needs the whole sequence to work.
 
-Not because everything needs to become automated E2E.
+I wouldn’t automate every possible route through the application.
 
-But because someone needs to check that the real journey is still working.
+I would make sure someone checks the journey that matters to the customer.
 
 ## Try repeating things
 
@@ -279,11 +279,11 @@ So it's worth asking:
 
 Imagine a charge.
 
-An order creation.
+Placing an order.
 
-An email send.
+Sending an email.
 
-A transfer.
+Transferring money.
 
 Creating two records because someone clicked twice might just be inconvenient.
 
@@ -295,7 +295,7 @@ The test reveals a behavior.
 
 But perhaps the solution needs to be in the system design.
 
-## Test interrupts
+## What happens if the process stops halfway through?
 
 Applications are often developed as if each operation started and ended perfectly.
 
@@ -304,11 +304,11 @@ In practice, things stop in the middle.
 Try to imagine:
 
 ```text
-começou
+operation starts
    ↓
-alguma coisa aconteceu
+something happens
    ↓
-falhou
+operation fails
 ```
 
 Was the system consistent?
@@ -329,7 +329,7 @@ These situations are especially important when there is integration with:
 - queues;
 - artificial intelligence.
 
-## Don't just test interface
+## Look beyond the interface
 
 A beautiful application can hide terrible behavior.
 
@@ -338,7 +338,7 @@ Click on the interface, of course.
 But it's also worth looking at:
 
 - API;
-- bank;
+- database;
 - logs;
 - jobs;
 - integrations;
@@ -349,11 +349,11 @@ Sometimes the screen says:
 
 > operation completed.
 
-While the server wrote three errors to the log and left half of the data inconsistent.
+Meanwhile, the server has logged three errors and left half the data in an inconsistent state.
 
-The visual experience is part of the quality.
+What I see on the screen tells me how the interface behaved.
 
-It's not all quality.
+I still need to check what the system actually saved.
 
 ## Automated tests are very useful
 
@@ -388,13 +388,13 @@ An automated test can prevent this from going unnoticed.
 So an interesting fix should generally end with:
 
 ```text
-bug encontrado
+bug found
       ↓
-teste que reproduz o bug
+test reproduces the bug
       ↓
-correção
+fix applied
       ↓
-teste continua existindo
+test stays in the suite
 ```
 
 The bug becomes executable knowledge.
@@ -434,23 +434,23 @@ Maybe just five streams are absolutely critical.
 For example:
 
 ```text
-usuário cria conta
+user creates an account
 ```
 
 ```text
-cliente compra
+customer makes a purchase
 ```
 
 ```text
-pagamento é reconhecido
+system acknowledges payment
 ```
 
 ```text
-produto é entregue
+product is delivered
 ```
 
 ```text
-cliente consegue acessar novamente depois
+customer can get back in later
 ```
 
 These paths deserve different attention than that intended for a little-used configuration.
@@ -476,17 +476,17 @@ write some examples of expected behavior.
 Something like:
 
 ```text
-Dado que tenho uma conta ativa
-Quando altero meu nome
-Então o novo nome deve aparecer no perfil
+Given I have an active account
+When I change my name
+Then my new name should appear in my profile
 ```
 
 And also:
 
 ```text
-Dado que não estou autenticado
-Quando tento alterar um perfil
-Então a operação deve ser rejeitada
+Given I am not signed in
+When I try to edit a profile
+Then the system should reject the change
 ```
 
 You just made part of the expectation explicit.
@@ -495,13 +495,13 @@ You can call this the acceptance criteria.
 
 You can use BDD.
 
-You can put it on the ticket.
+You can put the criteria in the ticket.
 
-You can simply write to the PRD.
+Or write them directly in the PRD.
 
 The name matters less than the principle:
 
-**define what “done” means before figuring it out after deploy.**
+**Decide what “done” means before you deploy.**
 
 ## Use production carefully
 
@@ -556,26 +556,26 @@ This sounds like bureaucracy until you try to fix a problem you can't reproduce.
 A good bug description can be extremely simple:
 
 ```text
-Contexto
-Passos
-Resultado esperado
-Resultado encontrado
-Evidência
+Context
+Steps
+Expected result
+Actual result
+Evidence
 ```
 
 For example:
 
 ```text
-1. Entre como usuário comum.
-2. Abra Pedidos.
-3. Edite o pedido 123.
-4. Clique duas vezes em Salvar.
+1. Sign in as a regular user.
+2. Open Orders.
+3. Edit order 123.
+4. Double-click Save.
 
-Esperado:
-um pedido atualizado.
+Expected:
+One order is updated.
 
-Encontrado:
-dois registros de cobrança foram criados.
+Actual:
+Two billing records are created.
 ```
 
 Now we have something that can be investigated.
@@ -645,19 +645,19 @@ For a small piece of software, I would start with something simple.
 Before releasing a change:
 
 ```text
-requisitos entendidos?
+Requirements understood?
         ↓
-casos principais testados?
+Main scenarios tested?
         ↓
-casos de erro testados?
+Error cases tested?
         ↓
-permissões verificadas?
+Permissions checked?
         ↓
-testes automatizados passam?
+Automated tests passing?
         ↓
-fluxo crítico funciona?
+Critical workflow working?
         ↓
-rollback possível?
+Can we roll back?
         ↓
 deploy
 ```
@@ -669,7 +669,7 @@ smoke test
     ↓
 logs
     ↓
-métricas
+metrics
     ↓
 feedback
 ```
@@ -692,31 +692,31 @@ All of this is guidance for getting started.
 
 It is not professional training in QA.
 
-There is a huge difference between knowing that threshold tests exist and being an experienced quality person.
+Knowing how to test a boundary is a long way from having years of experience in QA.
 
-A good QA professional develops a different way of looking at the product.
+A good QA specialist looks at the product differently.
 
-He questions assumptions.
+They question assumptions.
 
-Find unlikely combinations.
+They try unlikely combinations.
 
-Understands risk.
+They weigh the risks.
 
-Investigate behavior.
+They investigate unexpected behavior.
 
-Explore states.
+They explore the states the system can get into.
 
-Think about the user.
+What could a user lose?
 
-Think about the business.
+What would that cost the business?
 
-Think about regression.
+Could an old bug come back?
 
-Think about what no one wrote in the specification.
+What did the specification leave out?
 
-And perhaps especially:
+And perhaps most importantly,
 
-**asks questions that whoever built the system didn't think to ask.**
+**they ask questions the people who built the system never thought to ask.**
 
 ## The more serious the product, the more important this independence
 
@@ -838,31 +838,31 @@ This greatly changes our ability to produce software.
 We can ask agents:
 
 ```text
-implemente
+implement the feature
 ```
 
 then:
 
 ```text
-gere testes
+generate tests
 ```
 
 then:
 
 ```text
-critique os testes
+review the tests critically
 ```
 
 then:
 
 ```text
-tente quebrar o sistema
+try to break the system
 ```
 
 then:
 
 ```text
-automatize os cenários encontrados
+automate the scenarios you found
 ```
 
 This is excellent.

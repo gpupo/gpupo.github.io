@@ -15,7 +15,7 @@ Tags: Agentes de IA, Muse, Memoria, Personalización
 
 ---
 
-En mi primer día con Muse, me delegué en un inventario de aplicaciones, investigando un teclado y preparando publicaciones para Instagram. Al configurar el agente, también quería registrar lo que esperaba cuando la tarea aún está mal definida. Si llego con una pregunta o una premisa para investigar, quiero que examine lo que ya tenemos, muestre lo que puede verificar y diga dónde hay razones para estar en desacuerdo. [Mi primer día usando Muse][primeiro-dia]
+El primer día le pedí a Muse que revisara un inventario de aplicaciones, investigara un teclado y preparara publicaciones para Instagram. Al configurar el agente también quise dejar por escrito qué espero cuando todavía estoy definiendo la tarea. Si llego con una pregunta o una premisa que quiero investigar, espero que examine lo que ya tenemos, me muestre qué puede comprobar y me diga dónde encuentra motivos para discrepar. [Mi primer día usando Muse][primeiro-dia]
 
 <figure class="editorial-photo">
   <img src="/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" alt="Una estrecha ventana de chat muestra un mensaje de bienvenida de FRIDA." width="653" height="1150" loading="lazy" decoding="async">

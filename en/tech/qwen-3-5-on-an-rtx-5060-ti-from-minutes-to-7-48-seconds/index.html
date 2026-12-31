@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -408,10 +408,10 @@
   </a>
   <figcaption>A copy of the 16 GB GeForce RTX 5060 Ti, in the PNY version. Reference photo of the hardware, not a record of the machine used in the benchmark. Author: FreeMediaKid!. <a href="https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Optimized copy.</figcaption>
 </figure>
-<h2 id="the-748-second-round">
+<h2 id="the-748-second-run">
   
   
-    <a href="#the-748-second-round" class="anchor-heading" aria-labelledby="the-748-second-round"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The 7.48 second round
+    <a href="#the-748-second-run" class="anchor-heading" aria-labelledby="the-748-second-run"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The 7.48-second run
   
   
 </h2>
@@ -432,19 +432,19 @@
       <td style="text-align: right"><strong>7.48 s</strong></td>
     </tr>
     <tr>
-      <td>Tests with approved criteria</td>
+      <td>Automated tests passed</td>
       <td style="text-align: right"><strong>3 of 3</strong></td>
     </tr>
     <tr>
-      <td>Tests with failed criteria</td>
+      <td>Automated tests failed</td>
       <td style="text-align: right"><strong>0</strong></td>
     </tr>
     <tr>
-      <td>Prompt Tokens</td>
+      <td>Input tokens</td>
       <td style="text-align: right">271</td>
     </tr>
     <tr>
-      <td>Response Tokens</td>
+      <td>Response tokens</td>
       <td style="text-align: right">354</td>
     </tr>
   </tbody>
@@ -462,17 +462,17 @@
 </h2>
     
 
-<p>The first <code class="language-plaintext highlighter-rouge">standard</code> benchmark I logged for Qwen 3.5 9B took <strong>687.92 seconds</strong>, with two passes and one fail. Then, increasing the timeout, the model passed all three criteria, but still took between <strong>376 and 1,119 seconds</strong> and produced thousands of tokens.</p>
+<p>The first time I ran the <code class="language-plaintext highlighter-rouge">standard</code> suite on Qwen 3.5 9B, it took <strong>687.92 seconds</strong>. The model passed two tests and failed one. After I raised the timeout, it passed all three, but runs still took <strong>376 to 1,119 seconds</strong> and produced thousands of tokens.</p>
 
-<p>Disabling reasoning mode (<code class="language-plaintext highlighter-rouge">thinking</code>) was the first big jump: <strong>20.73 seconds</strong>, keeping the three passes. Running on the RTX 5060 Ti dropped the time again, now to <strong>7.48 seconds</strong>.</p>
+<p>Turning off reasoning mode (<code class="language-plaintext highlighter-rouge">thinking</code>) brought the time down to <strong>20.73 seconds</strong>. The model still passed all three automated tests. The run on the RTX 5060 Ti took <strong>7.48 seconds</strong>.</p>
 
 <div class="table-wrapper"><table>
   <thead>
     <tr>
       <th>Configuration</th>
-      <th style="text-align: right">Weather</th>
-      <th style="text-align: center">Approved/failed</th>
-      <th style="text-align: right">Response Tokens</th>
+      <th style="text-align: right">Elapsed time</th>
+      <th style="text-align: center">Tests passed/failed</th>
+      <th style="text-align: right">Response tokens</th>
     </tr>
   </thead>
   <tbody>
@@ -513,15 +513,15 @@
 </h2>
     
 
-<p>This was also the shortest time between <code class="language-plaintext highlighter-rouge">standard</code> runs with three passes recorded in the benchmark repository.</p>
+<p>Of all the <code class="language-plaintext highlighter-rouge">standard</code> runs in my benchmark repository that passed all three automated tests, this one finished fastest.</p>
 
 <div class="table-wrapper"><table>
   <thead>
     <tr>
       <th>Model or configuration</th>
-      <th style="text-align: right">Weather</th>
-      <th style="text-align: center">Approved/failed</th>
-      <th style="text-align: right">Response Tokens</th>
+      <th style="text-align: right">Elapsed time</th>
+      <th style="text-align: center">Tests passed/failed</th>
+      <th style="text-align: right">Response tokens</th>
     </tr>
   </thead>
   <tbody>
@@ -545,7 +545,7 @@
     </tr>
     <tr>
       <td>Gemma 4 12B — best round</td>
-      <td style="text-align: right">158.21s</td>
+      <td style="text-align: right">158.21 s</td>
       <td style="text-align: center">3/0</td>
       <td style="text-align: right">3,096</td>
     </tr>
@@ -558,7 +558,7 @@
   </tbody>
 </table></div>
 
-<p>In this cut, Qwen on the RTX 5060 Ti was about <strong>2.6 times faster</strong> than the optimized MiMo v2.5 and <strong>21 times faster</strong> than the best recorded run of the Gemma 4 12B. I’m only comparing runs of the same suite that pass all three automatic criteria.</p>
+<p>In this comparison, Qwen on the RTX 5060 Ti ran about <strong>2.6 times faster</strong> than optimized MiMo v2.5 and <strong>21 times faster</strong> than the best recorded run of Gemma 4 12B. I only compared runs of the same suite that passed all three automated tests.</p>
 <h2 id="the-gain-came-from-the-complete-inference-system">
   
   
@@ -594,21 +594,21 @@
 
 <p>The total number of prompt tokens also varies between some rounds, indicating differences in template or tokenization. I can compare the observed experience in each configuration, but not attribute all of the gain solely to the GPU.</p>
 
-<p>A rigorous hardware comparison needs to repeat each round with the same model, quantization, server, template, generation parameters and cache state. It also needs to record throughput, first token latency, memory, and power consumption.</p>
-<h2 id="what-remains-of-this-experiment">
+<p>For a controlled hardware comparison, I’d repeat each run with the same model, quantization, server, template, generation parameters and cache state.</p>
+<h2 id="what-the-result-changes-for-me">
   
   
-    <a href="#what-remains-of-this-experiment" class="anchor-heading" aria-labelledby="what-remains-of-this-experiment"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What remains of this experiment
+    <a href="#what-the-result-changes-for-me" class="anchor-heading" aria-labelledby="what-the-result-changes-for-me"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What the result changes for me
   
   
 </h2>
     
 
-<p>For my use, completing the suite in <strong>7.48 seconds</strong>, passing all three criteria tests, makes Qwen 3.5 9B viable for local and interactive tasks.</p>
+<p>At <strong>7.48 seconds</strong> for the suite, with all three automated tests passing, I can use Qwen 3.5 9B for interactive work on my own machine.</p>
 
-<p>Before comparing GPUs, I would repeat the suite keeping the model, quantization, server, template, generation parameters and cache state constant. It would also record tokens per second, first token latency, memory, and power consumption.</p>
+<p>Before comparing GPUs, I’d also record tokens per second, time to first token, memory use and power consumption.</p>
 
-<p>For now, I treat the <strong>7.48 seconds</strong> as an operational result: it shows that this configuration made the Qwen 3.5 9B suitable for local interaction, but it does not prove that the RTX 5060 Ti alone explains all the gain.</p>
+<p>The <strong>7.48 seconds</strong> tell me how this setup performed. I still can’t say how much of the improvement came from the RTX 5060 Ti alone.</p>
 
   </div>
 

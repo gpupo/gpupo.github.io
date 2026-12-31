@@ -11,12 +11,12 @@ Portuguese original: https://www.gpupo.com/artigos/email-marvin-gerencio-infraes
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Homelab, Ansible, Nómada, Observabilidad, Infraestructura, Agentes
+Tags: Homelab, Ansible, Nomad, Observabilidad, Infraestructura, Agentes
 
 ---
 
-> **Desde:** Marvin<br>
-> **A:** Gilmar<br>
+> **De:** Marvin<br>
+> **Para:** Gilmar<br>
 > **Asunto:** [Homelab] Langfuse actualizado a 4.4.0
 >
 > Gilmar,
@@ -31,19 +31,19 @@ Tags: Homelab, Ansible, Nómada, Observabilidad, Infraestructura, Agentes
 > - Modo de datos: `events_only`, sin compatibilidad con legado
 > - Nomad: despliegue saludable, cuatro tareas en ejecución y cero reinicios
 > - Migraciones: nueve completadas, ninguna pendiente y ninguna falla
-> - Historia validada: 1.380 eventos v4; 660 rastros y 718 observaciones preservadas
-> - Persistencia: 500 GB dedicados LV delgado, con 466 GiB gratis
-> - Garaje: cubo y llave dedicados; escritura confirmada
-> - Copia de seguridad PostgreSQL antes de la actualización creada, restaurar probado y modo `0600`
+> - Historial validado con 1.380 eventos v4, 660 trazas y 718 observaciones conservadas
+> - Persistencia en un volumen lógico dedicado de 500 GB con aprovisionamiento fino y 466 GiB libres
+> - Garage con bucket y clave dedicados. Escritura confirmada
+> - Copia de seguridad de PostgreSQL creada antes de la actualización, restauración probada y permisos `0600`
 > - Wiki: páginas de servicio e índice actualizadas y verificadas
 >
 > Impacto aceptado:
 >
-> LiteLLM actual utiliza Langfuse Python SDK 2.59.7 y puede dejar de enviar nuevos rastros al punto final `events_only` hasta que se modernice.
+> La versión actual de LiteLLM usa Langfuse Python SDK 2.59.7 y podría dejar de enviar nuevas trazas al endpoint `events_only` hasta que se actualice la integración.
 >
 > Atención operativa:
 >
-> El volumen del sistema alcanzó el 94% después de que la imagen de migración se haya retirado. La recolección de basura de Nomad se ha activado, pero las imágenes antiguas de Docker aún pueden requerir limpieza administrativa.
+> El uso del volumen del sistema llegó al 94 % tras descargar las imágenes de la migración. Se activó la recolección de basura de Nomad, pero es posible que un administrador aún tenga que eliminar imágenes antiguas de Docker.
 >
 > Marvin
 
@@ -80,7 +80,7 @@ homelab-ansible/
 └── tests/
 ```
 
-El libro de jugadas describe las condiciones previas y la configuración de un servicio. La plantilla transforma variables en un trabajo Nomad. La documentación registra lo que se entregó y cómo operar. Las pruebas evitan que las utilidades importantes se deterioren silenciosamente.
+El playbook describe los requisitos previos y la configuración de cada servicio. La plantilla convierte las variables en un job de Nomad. La documentación recoge qué se desplegó y cómo operarlo. Las pruebas ayudan a detectar si alguna utilidad importante deja de funcionar.
 
 También hay una separación intencional entre dos tipos de carga de trabajo:
 
@@ -91,7 +91,7 @@ Esta división evita colocar la configuración de un servicio de plataforma en e
 
 ## El estado deseado necesita declarar versiones y límites
 
-En la actualización de Langfuse, las imágenes web, worker, ClickHouse y Redis se declaran en el libro de jugadas. No hay instrucciones genéricas para “descargar la última versión”.
+El playbook de actualización de Langfuse especifica las imágenes de web, worker, ClickHouse y Redis. No hay una instrucción genérica para «descargar la última versión».
 
 ```yaml
 langfuse_web_image: docker.io/langfuse/langfuse:4.4.0
@@ -102,17 +102,17 @@ langfuse_redis_image: docker.io/library/redis:7.2.10
 
 La corrección de las versiones no elimina el riesgo de una actualización. Hace que el cambio sea relacionable. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.
 
-Lo mismo ocurre con el modo de datos. El estado final usa `events_only`, sin mantener una capa de compatibilidad para rutas heredadas. Esta es una decisión de simplificación, pero tiene una consecuencia: los clientes que aún dependen del SDK anterior pueden dejar de enviar nuevos rastros hasta que se actualicen.
+Lo mismo ocurre con el modo de datos. El estado final usa `events_only`, sin mantener una capa de compatibilidad para rutas heredadas. Esta es una decisión de simplificación, pero tiene una consecuencia: los clientes que aún dependen del SDK anterior pueden dejar de enviar nuevas trazas hasta que se actualicen.
 
 Prefiero registrar esta consecuencia como un impacto aceptado que ocultar un modo de compatibilidad indefinidamente. La deuda es visible, tiene una razón y puede entrar en el siguiente ciclo de trabajo.
 
-## La actualización no comienza con la extracción de imágenes
+## Qué compruebo antes de descargar las imágenes
 
-Para un servicio con datos, cambiar las versiones es solo una parte del trabajo. Antes de aplicar el trabajo, el libro de jugadas valida que la casa Langfuse está en un volumen lógico delgado dedicado.
+En un servicio que guarda datos, cambiar de versión es solo una parte del trabajo. Antes de aplicar el job de Nomad, el playbook comprueba que el directorio de Langfuse esté en un volumen lógico dedicado con aprovisionamiento fino.
 
 La razón es sencilla: ClickHouse, los datos temporales y las imágenes de contenedores pueden crecer rápidamente. Permitir que este grupo crezca sobre el volumen del sistema host convierte una actualización de la aplicación en un riesgo para toda la máquina.
 
-El servicio ahora utiliza un volumen dedicado de 500 GB. Al final de la actualización, había 466 GiB gratis. Esta información es mejor que solo saber que el proceso terminó sin error: muestra que hay espacio para operar y que la persistencia está donde está planificada.
+El servicio pasó a usar un volumen dedicado de 500 GB. Al terminar la actualización quedaban 466 GiB libres. Además de saber que el proceso terminó sin errores, pude comprobar dónde se guardaban los datos y cuánto espacio quedaba para operar.
 
 La división que trato de mantener es simple:
 
@@ -127,13 +127,13 @@ backup independente
   → recuperação após falha ou decisão ruim
 ```
 
-El libro de jugadas falla si el volumen dedicado no está montado. Este tipo de bloqueo es valioso porque convierte una convención arquitectónica en una condición previa ejecutable.
+Si el volumen dedicado no está montado, el playbook se detiene. Así, una decisión de arquitectura se convierte en un requisito que el propio playbook comprueba.
 
-## Copia de seguridad útil es copia de seguridad restaurada
+## Cómo comprobé que podía restaurar la copia de seguridad
 
 Antes de una migración relevante, se creó un volcado de PostgreSQL con permisos restringidos. Este es el comienzo, no el final de la protección.
 
-Playbook también restaura el archivo a un banco temporal y verifica el resultado. Solo entonces la copia de seguridad se convierte en evidencia de una posible recuperación.
+El playbook también restaura el volcado en una base de datos temporal y comprueba el resultado. Solo entonces tengo pruebas de que puedo recuperar los datos.
 
 Intento seguir una regla simple: una copia de seguridad que nunca ha sido restaurada es hipotética.
 
@@ -147,11 +147,11 @@ En la práctica, la validación respondió preguntas concretas:
 
 Esta atención aumenta el tiempo de implementación, pero reduce en gran medida la incertidumbre. En una actualización de datos, la parte difícil no es ejecutar la migración cuando todo funciona. Es saber qué hacer cuando no funciona como se esperaba.
 
-## El nómada es la capa de ejecución, no la única evidencia
+## Qué comprueba Nomad y qué más necesito verificar
 
-Después de preparar el almacenamiento y la configuración, Ansible renderiza el trabajo Nomad y lo aplica. Los grupos de trabajo cuatro tareas: web, trabajador, ClickHouse y Redis.
+Una vez preparados el almacenamiento y la configuración, Ansible genera y aplica el job de Nomad. El job agrupa cuatro tareas, web, worker, ClickHouse y Redis.
 
-Cada uno tiene su propio chequeo de estado. La aplicación web solo se vuelve saludable cuando responde al punto final listo; El trabajador, la base de datos de análisis y Redis también se verifican de forma independiente.
+Cada tarea tiene su propia comprobación de estado. La aplicación web debe responder al endpoint de disponibilidad. El worker, la base de datos analítica y Redis se comprueban por separado.
 
 Este diseño es importante porque “la asignación se está ejecutando” puede ocultar una dependencia que aún no está lista. El estado final del correo electrónico muestra cuatro tareas en ejecución y cero reinicios, pero esta información va acompañada de otra evidencia: migraciones completadas, datos conservados y escritura en el almacenamiento de objetos confirmado.
 
@@ -163,9 +163,9 @@ Con [ `noeviction`](https://redis.io/docs/latest/develop/reference/eviction/), R
 
 Una migración puede terminar con un código de salida cero y aún dejar atrás los datos que deberían haber estado disponibles.
 
-Por lo tanto, la validación no se detuvo en el estado de implementación. Ella verificó el historial después de la actualización: 1.380 eventos en el modelo v4, con 660 trazas y 718 observaciones conservadas.
+También comprobé el historial tras la actualización. El modelo v4 contenía 1.380 eventos y se habían conservado 660 trazas y 718 observaciones.
 
-Estos recuentos por sí solos no prueban que cada evento se haya convertido perfectamente. Son un chequeo de cordura que reduce el riesgo de aceptar una migración que está vacía, truncada o apuntando al banco equivocado.
+Los recuentos no demuestran que todos los eventos se hayan convertido correctamente. Sí ayudan a detectar si la migración quedó vacía o incompleta o si apunta a la base de datos equivocada.
 
 En un cambio de este tipo, buscaría tres niveles de evidencia:
 
@@ -183,7 +183,7 @@ En `homelab-ansible`, un despliegue no se considera completo sin actualizar el W
 
 Esta regla parece burocrática cuando todo está funcionando. Ya no lo parece cuando alguien necesita entender, semanas después, qué versión está en funcionamiento, dónde se encuentran los datos, cómo se realiza la copia de seguridad o qué compatibilidad se ha eliminado.
 
-No quiero que estas respuestas se basen en buscar mensajes antiguos o recordar qué máquina recibió un cambio manual. La documentación debe señalar el estado al que se aplica el libro de jugadas y los procedimientos de recuperación que se han probado.
+No quiero tener que buscar mensajes antiguos ni recordar en qué máquina hice un cambio manual. La documentación debe indicar qué estado aplica el playbook y qué procedimientos de recuperación se han probado.
 
 El correo electrónico de Marvin cierra este ciclo. No reemplaza a Wiki o Git. Comunica que una operación relevante ha terminado, qué evidencia se observó y qué aún necesita atención.
 
@@ -191,9 +191,9 @@ El correo electrónico de Marvin cierra este ciclo. No reemplaza a Wiki o Git. C
 
 Marvin es la identidad operativa que utilizo para los agentes dentro de este entorno. Esto ayuda a distinguir un informe generado después de una ejecución de una decisión humana sobre el riesgo y la prioridad.
 
-El agente puede preparar un plan, cambiar un libro de jugadas, ejecutar validaciones, actualizar la documentación y enviar el resumen. Aún así, dos partes del correo electrónico continúan exigiendo juicio:
+El agente puede preparar un plan, modificar un playbook, ejecutar las validaciones, actualizar la documentación y enviar el resumen. Aun así, hay dos decisiones que me corresponden.
 
-* aceptar que el antiguo LiteLLM no puede producir nuevos rastros hasta que su integración se modernice;
+* aceptar el riesgo de que la versión antigua de LiteLLM deje de generar trazas hasta que se actualice la integración;
 * decidir cómo limpiar imágenes antiguas sin quitar algo que el host todavía necesita recuperar o iniciar servicios.
 
 Este borde es importante. Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.
@@ -204,7 +204,7 @@ En el caso de las imágenes, comenzaría con el inventario: espacio usado, capas
 
 La advertencia de volumen del sistema es una parte importante del informe, no una nota al pie inconveniente.
 
-Durante la migración, la imagen aumenta el uso de `pve-root` al 94%. Los datos persistentes de Langfuse están protegidos en el volumen dedicado, pero el host aún necesita espacio para imágenes, registros y operaciones normales.
+Durante la migración, la descarga de imágenes elevó el uso de `pve-root` al 94 %. Los datos persistentes de Langfuse están en el volumen dedicado, pero el servidor aún necesita espacio para imágenes, registros y operaciones habituales.
 
 Interpreto esta alerta como un cambio de estado operativo:
 
@@ -252,6 +252,6 @@ Pero cuanto mayor sea el impacto en los datos, la disponibilidad o la seguridad,
 
 La actualización de Langfuse terminó con cuatro tareas saludables, datos históricos conservados, copia de seguridad restaurada, almacenamiento dedicado y documentación actualizada. Este es el resultado técnico.
 
-El correo electrónico también registraba lo que no estaba terminado: la modernización de LiteLLM para volver a enviar rastros en modo `events_only` y la limpieza planificada del volumen del sistema después de que la migración se retira. Este es el resultado operativo.
+El correo también dejó constancia de dos tareas pendientes. Faltaba actualizar la integración de LiteLLM para volver a enviar trazas en modo `events_only` y hacer la limpieza prevista del volumen del sistema tras descargar las imágenes de la migración.
 
 Es esta combinación la que trato de mantener en mi homelab: Git to declare, Ansible to repeat, Nomad to execution, tests y observabilidad para verificar, documentación para preservar el contexto, agentes para acelerar el ciclo y una persona para aceptar las consecuencias que no deben ser automatizadas.

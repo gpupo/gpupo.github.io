@@ -128,17 +128,17 @@ Las garantías dependen de la fuente, operación, destino y configuración de re
 
 El Streaming estructurado le permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.
 
-[La documentación de Streaming Estructurado][3] también distingue las fuentes que permiten la recuperación de desplazamiento de las destinadas solo a pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia de fallos de extremo a extremo.
+[La documentación de Structured Streaming][3] distingue las fuentes que permiten recuperar los offsets de las que solo sirven para hacer pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia a fallos de extremo a extremo.
 
-Antes de llamar a un oleoducto “en tiempo real”, definiría un objetivo observable:
+Antes de decir que un pipeline funciona «en tiempo real», definiría un objetivo que se pudiera medir.
 
 ```text
-evento disponível na fonte
-        → evento processado
-        → resultado confirmado no destino
+evento disponible en el origen
+        → evento procesado
+        → resultado confirmado en el destino
 ```
 
-La necesidad de segundos, minutos u horas lleva a diferentes opciones. La distribución del procesamiento aumenta la capacidad potencial, pero no solo define la latencia.
+Según el margen sea de segundos, minutos u horas, elegiría soluciones distintas. Distribuir el procesamiento puede aumentar la capacidad, pero no determina por sí solo la latencia.
 
 ## ¿Cuándo empezaría sin el Cluster?
 

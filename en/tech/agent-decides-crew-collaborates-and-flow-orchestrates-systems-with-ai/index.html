@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,44 +395,44 @@
   
 </h2>
     
-    <ul><li><a href="#agent-is-autonomy">Agent is autonomy</a></li><li><a href="#crew-is-collaboration">Crew is collaboration</a></li><li><a href="#flow-is-the-process">Flow is the process</a></li><li><a href="#when-everything-becomes-a-crew">When everything becomes a Crew</a></li><li><a href="#a-vocabulary-for-deciding-implementation">A vocabulary for deciding implementation</a></li><li><a href="#fewer-agents-can-concentrate-autonomy">Fewer Agents can concentrate autonomy</a></li></ul>
+    <ul><li><a href="#what-an-agent-decides">What an Agent decides</a></li><li><a href="#when-a-crew-makes-sense">When a Crew makes sense</a></li><li><a href="#what-flow-controls">What Flow controls</a></li><li><a href="#when-everything-becomes-a-crew">When everything becomes a Crew</a></li><li><a href="#how-i-choose-an-implementation">How I choose an implementation</a></li><li><a href="#fewer-agents-can-concentrate-autonomy">Fewer Agents can concentrate autonomy</a></li></ul>
   </nav>
   
   
 
   <div class="post-body post-body--editorial-code" itemprop="articleBody">
-    <p>An analysis from a financial agent left me with two different problems.</p>
+    <p>I ran into two different problems while reviewing a financial agent.</p>
 
-<p>Responses were slower than they should be to simple questions. And in one documented case, the same question, for the same account, produced six different numbers in six attempts—none of them correct.</p>
+<p>Simple questions took too long to answer. In one documented case, asking the same question about the same account six times produced six different numbers. All six were wrong.</p>
 
-<p>In the analyzed configuration, a single hierarchical <code class="language-plaintext highlighter-rouge">Crew</code> brought together 12 members and received a generic task. It was easy to attribute all problems to orchestration. But the two symptoms pointed to different layers: routing could be expensive and inaccurate; arithmetic needed a model-independent source.</p>
+<p>A single hierarchical <code class="language-plaintext highlighter-rouge">Crew</code> of 12 members received one generic task. It was tempting to blame orchestration for both problems. Routing might have been expensive and imprecise, but checking the arithmetic required a source independent of the model.</p>
 
-<p>I do not treat this case as a benchmark. It is the observation of a specific configuration and a proposal that was still under discussion. What he changed was my way of naming responsibilities.</p>
+<p>I wouldn’t use this case as a benchmark. I was looking at one configuration and a proposal still under discussion. What changed was how I described each component’s responsibilities.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/agent-crew-flow-orchestration.png" alt="Sketch-style diagram showing agents and tools distributed around a flow with execution and validation steps" width="1536" height="1024" loading="lazy" decoding="async" />
   <figcaption>A visual reading of the composition: agents interpret and decide, the flow coordinates steps and the software executes and verifies concrete operations.</figcaption>
 </figure>
-<h2 id="agent-is-autonomy">
+<h2 id="what-an-agent-decides">
   
   
-    <a href="#agent-is-autonomy" class="anchor-heading" aria-labelledby="agent-is-autonomy"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Agent is autonomy
+    <a href="#what-an-agent-decides" class="anchor-heading" aria-labelledby="what-an-agent-decides"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What an Agent decides
   
   
 </h2>
     
 
-<p>My working definition is simple: a <code class="language-plaintext highlighter-rouge">Agent</code> is given a goal, interprets the available context, can use tools, and chooses how to move forward.</p>
+<p>In my working definition, an <code class="language-plaintext highlighter-rouge">Agent</code> gets a goal, interprets the available context and chooses how to proceed. It can use tools along the way.</p>
 
 <p>The value is in freedom over the path. An agent can investigate a situation, choose a source, compare alternatives, or decide which expert to consult.</p>
 
 <p>This does not mean that every interpretive task needs an independent agent. A single Agent can perform multiple investigation steps when they belong to the same objective and do not require coordination between roles.</p>
 
 <p>The limit appears when the task already has a known sequence and an exact output rule. To calculate a sum or verify an equality, autonomy does not add useful judgment. It can only introduce variation.</p>
-<h2 id="crew-is-collaboration">
+<h2 id="when-a-crew-makes-sense">
   
   
-    <a href="#crew-is-collaboration" class="anchor-heading" aria-labelledby="crew-is-collaboration"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Crew is collaboration
+    <a href="#when-a-crew-makes-sense" class="anchor-heading" aria-labelledby="when-a-crew-makes-sense"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When a Crew makes sense
   
   
 </h2>
@@ -449,13 +449,13 @@
   <li>someone needs to dynamically choose which experts to involve.</li>
 </ul>
 
-<p>In the analysis that motivated this series, the dynamic delegation relationship appeared mainly in the Solutions nucleus, which could choose between four executors. Other experts had their own domain, produced an analysis or simply translated a result. Putting them in the same <code class="language-plaintext highlighter-rouge">Crew</code> did not transform these activities into collaboration.</p>
+<p>In the system I reviewed, the solutions group accounted for most of the dynamic delegation. It could choose among four executors. Other specialists handled their own domains, produced an analysis or simply translated a result. Putting them in the same <code class="language-plaintext highlighter-rouge">Crew</code> didn’t make them collaborators.</p>
 
 <p>A Crew starts to make sense when cooperation is part of the work, not when we want the diagram to look more sophisticated.</p>
-<h2 id="flow-is-the-process">
+<h2 id="what-flow-controls">
   
   
-    <a href="#flow-is-the-process" class="anchor-heading" aria-labelledby="flow-is-the-process"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Flow is the process
+    <a href="#what-flow-controls" class="anchor-heading" aria-labelledby="what-flow-controls"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What Flow controls
   
   
 </h2>
@@ -510,21 +510,21 @@
 └── Agent redator
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>But he mixes responsibilities of different natures:</p>
+<p>The diagram mixes several kinds of work.</p>
 
 <ul>
   <li>classification and interpretation can justify a call to model;</li>
   <li>calculation must follow an executable rule;</li>
   <li>factual validation needs to compare values or invariants;</li>
-  <li>writing can use an LLM after the facts are closed;</li>
+  <li>an LLM can draft the response once the facts have been checked;</li>
   <li>routing, retry and stopping belong to the process.</li>
 </ul>
 
-<p>Naming each box <code class="language-plaintext highlighter-rouge">Agent</code> does not resolve this mix-up. It only makes tasks probabilistic that could perhaps be tested with a well-defined input and output.</p>
-<h2 id="a-vocabulary-for-deciding-implementation">
+<p>Calling every box an <code class="language-plaintext highlighter-rouge">Agent</code> risks introducing variability into tasks I could test with well-defined inputs and outputs.</p>
+<h2 id="how-i-choose-an-implementation">
   
   
-    <a href="#a-vocabulary-for-deciding-implementation" class="anchor-heading" aria-labelledby="a-vocabulary-for-deciding-implementation"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A vocabulary for deciding implementation
+    <a href="#how-i-choose-an-implementation" class="anchor-heading" aria-labelledby="how-i-choose-an-implementation"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I choose an implementation
   
   
 </h2>
@@ -536,8 +536,8 @@
   <thead>
     <tr>
       <th>Responsibility</th>
-      <th>Abstraction I would evaluate first</th>
-      <th>Main criteria</th>
+      <th>What I’d try first</th>
+      <th>Key question</th>
     </tr>
   </thead>
   <tbody>
@@ -562,9 +562,9 @@
       <td>Does the routing rule need to be observable?</td>
     </tr>
     <tr>
-      <td>Delegate between experts</td>
+      <td>Delegate work among specialists</td>
       <td>Crew</td>
-      <td>Does the work really change depending on contributions?</td>
+      <td>Does one specialist’s result change what the next one does?</td>
     </tr>
     <tr>
       <td>Explain the result</td>
@@ -584,7 +584,7 @@
 </h2>
     
 
-<p>Removing calculation, retry, permissions, and stopping rules from an Agent does not necessarily reduce AI usage. My interpretation is the opposite: autonomy is concentrated where it helps deal with ambiguity, inquiry, and judgment.</p>
+<p>Moving calculations, retries, permissions and stopping rules out of an agent doesn’t necessarily mean using less AI. I can concentrate autonomy where it helps with ambiguity, investigation and judgment.</p>
 
 <p>The Agent can operate within structures that guarantee limits, state and repeatability. It does not need to replace code that already knows how to perform these functions.</p>
 

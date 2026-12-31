@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/multiplos-agentes-especializado
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-13
 Source updated: 2026-10-21
-Tags: AI, Agents, Development, Codification
+Tags: AI, Agents, Development, Coding
 
 ---
 

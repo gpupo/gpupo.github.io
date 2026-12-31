@@ -36,13 +36,13 @@ El contenido permanece en el sitio web. IA se sienta en el borde.
 
 Luego pensé en el siguiente paso.
 
-¿Y si, en lugar de pasar **un artículo**, podría pasar **todo el sitio como referencia**?
+¿Y si en vez de pasarle **un artículo** a ChatGPT pudiera darle **todo el sitio como referencia**?
 
-## No significa poner todo el sitio en la prompt
+## Cuánto contenido del sitio incluyo en el prompt
 
 La primera interpretación sería algo así:
 
-> Lee todo el gpupo.com y luego responde mi pregunta.
+> Lee todo lo que hay en gpupo.com y responde a mi pregunta.
 
 No es eso.
 
@@ -51,20 +51,20 @@ Además de ser innecesario, un sitio web completo puede ser demasiado grande par
 La idea es diferente:
 
 > Considera este sitio como el corpus principal. Averigua qué textos son
-> relevante para la pregunta, lea estos textos y responda en base a ellos.
+> relevantes para la pregunta, léelos y responde a partir de ellos.
 
 Es una diferencia importante.
 
-El mensaje no entrega todo el conocimiento.
+El prompt le indica al modelo por dónde empezar.
 
-Se entrega **un punto de entrada y una estrategia de descubrimiento**.
+También le explica **cómo encontrar los artículos pertinentes**.
 
 En mi caso, el sitio ya tiene algunas cosas que ayudan:
 
 - `llms.txt`;
 - mapa del sitio;
 - páginas directamente accesibles;
-- Versiones de Markdown generadas junto con HTML.
+- versiones en Markdown generadas junto con el HTML.
 
 Así que el flujo puede ser aproximadamente:
 
@@ -138,12 +138,12 @@ Algo así como:
 
 Y quizás ofrezca:
 
-> Puedo usar el sitio como referencia para los principios y el complemento del autor
-> parte histórica con fuentes externas.
+> Puedo tomar como referencia el sitio para explicar los principios del autor
+> y completar la parte histórica con fuentes externas.
 
 Esto es mucho mejor que dar una respuesta plausible e indirectamente ponerla en mi boca.
 
-La prueba mostró que el indicador no solo debía decir **donde mirar**, sino establecer un pequeño contrato epistemológico:
+La prueba me enseñó que, además de indicar **dónde buscar**, tenía que pedirle al modelo que distinguiera lo que había escrito yo de lo que procedía de otras fuentes.
 
 ```text
 descubra
@@ -172,16 +172,16 @@ Tal vez nunca he publicado un artículo llamado:
 Pero hay varios textos donde aparecen decisiones reales:
 
 - Git;
-- Forja;
+- Forgejo;
 - Ansible;
-- Nómada;
-- Cónsul;
+- Nomad;
+- Consul;
 - Traefik;
 - Proxmox;
 - Python;
 - `uv`;
-- Litellm;
-- herramientas de observación.
+- LiteLLM;
+- herramientas de observabilidad.
 
 Un agente puede atravesar estos textos y notar patrones.
 
@@ -214,7 +214,7 @@ Se convierte en un **corpus consultable**.
 
 ## Luego apareció otra idea: una forma
 
-Si ya tengo este mensaje relativamente estable, el visitante ni siquiera necesita verlo.
+Una vez estabilizado el prompt, el visitante ni siquiera tiene que verlo.
 
 La interfaz podría ser simplemente:
 
@@ -339,15 +339,15 @@ ChatGPT aberto
 colar
 ```
 
-Todavía queda el paso de pegar.
+El lector todavía tiene que pegar el prompt en ChatGPT.
 
-Pero no hay:
+En el sitio puedo prescindir de todo esto.
 
 - backend;
-- Clave API;
-- banco;
-- período de sesiones;
-- costo de inferencia para el sitio web;
+- clave de API;
+- base de datos;
+- sesión;
+- coste de inferencia para el sitio;
 - infraestructura de chat.
 
 Es solo una página estática que inicia una conversación en otro lugar.
@@ -397,7 +397,7 @@ Mi blog sigue siendo HTML, Markdown y enlaces.
 
 No hay una copia especial de conocimiento dentro de una base de datos vectorial.
 
-No hay tubería de incrustación.
+Tampoco tengo un pipeline para generar embeddings.
 
 No hay sincronización entre el contenido publicado y una base RAG.
 

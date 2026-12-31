@@ -51,7 +51,7 @@ I don't mean to say that there is an absolute inability to consult broad corpora
 
 An agent can have authorized access to an extensive database without receiving the entire database on every request.
 
-He can know the available sources and consult only what the task requires:
+The agent can know which sources are available and consult just the ones the task requires.
 
 ```text
 solicitação comercial

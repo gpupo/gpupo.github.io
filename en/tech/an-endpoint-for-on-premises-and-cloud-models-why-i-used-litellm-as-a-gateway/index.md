@@ -72,7 +72,7 @@ Cliente
   → implementação escolhida para aquele alias
 ```
 
-The client does not need to know whether `chat-rapido` is served by a local instance or an external provider. He needs to know that there are capacity limits and that the alias has a clear purpose.
+The client doesn’t need to know whether a local instance or an external provider serves `chat-rapido`. It does need to know the alias’s purpose and capacity limits.
 
 That last part is important. I would avoid exposing aliases that just repeat the vendor name, like `modelo-x-provedor-y`. This only moves the coupling out of place.
 

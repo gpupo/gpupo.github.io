@@ -17,9 +17,9 @@ Tags: AI Agents, Muse, Automation, Instagram, Applications
 
 Today was my first day using Muse for an entire workday, with tasks I already had in the queue: checking an inventory of apps, researching a keyboard, and preparing posts for Instagram. It was work I would have done by hand or left for later.
 
-Muse is Meta's personal artificial intelligence agent. Receives orders via conversation and can use its own browser and connected apps to perform multi-step tasks. [Official Muse page](https://ai.meta.com/muse/).
+Muse is Meta’s personal AI agent. I can describe a task in a conversation, and Muse can use its own browser and connected apps to work through the steps. [Official Muse page](https://ai.meta.com/muse/).
 
-What interested me was finding out how much of the execution I could delegate and which decisions would continue to depend on me.
+I wanted to see how much work I could hand over and which decisions I’d still have to make.
 
 <figure class="editorial-photo">
   <img src="/assets/images/meu-primeiro-dia-usando-o-muse.webp" alt="Person in front of a notebook and robot hold a to-do list, with a musical keyboard, cell phone and social media symbols in the background, in blue lines on a dark blue background." width="1600" height="900" loading="eager" decoding="async">
@@ -30,7 +30,7 @@ What interested me was finding out how much of the execution I could delegate an
 
 I had an inventory from my Apple account with 1,588 apps purchased between 2010 and 2026. I wanted to know which ones still appeared in the store and which declared compatibility with the version of iOS I used as a reference.
 
-Muse started with a partial screening, I asked for full verification, and it presented a classification of 1,588 based on queries to the Brazilian App Store, using iOS 27.2.1 reported in the session as a reference. The totals returned by the agent were:
+Muse checked a sample first. I asked it to go through all 1,588 apps in the Brazilian App Store, using the iOS version from our session, 27.2.1, as the reference. Here’s how Muse classified them.
 
 - **680 classified as compatible (42.8%)**
 - **548 removed or not found (34.5%)**
@@ -38,19 +38,19 @@ Muse started with a partial screening, I asked for full verification, and it pre
 - **6 non-iOS (0.4%)**
 - **0 requiring newer iOS**
 
-The biggest requirement found in the query was iOS 27.0, in GarageBand. To confirm that an old app still works for me, I need to check that I can download it through my account, install it, and use the features I need. [GarageBand on the Brazilian App Store][garageband].
+[GarageBand][garageband] had the highest minimum requirement Muse found in the Brazilian App Store, iOS 27.0. To find out whether an old app still works for me, I have to download it with my account, install it and try the features I need.
 
-According to Muse's explanation, many of the 354 "to be confirmed" cases involved differences in the developer's name. They continue to need revision. Likewise, "removed or not found" does not, in itself, allow you to distinguish between store withdrawal, region difference or an unmatched search.
+Muse attributed many of the 354 unresolved cases to differences in developer names. I still have to check those. And “removed or not found” leaves three possibilities open. The app may have been pulled from the store, it may be available in another region, or the search may simply have missed it.
 
-Triage left me with a list of cases to manually investigate. Among the applications I want to recover are the Moog synthesizers that I acquired in 2020 and 2021. I registered these acquisitions and the tests I intend to do in [Six families of electronic instruments](/en/gear/six-families-of-electronic-instruments/#rediscovering-the-synthesizers-i-already-own).
+That gave me a list to check by hand. I’d particularly like to get back the Moog synthesizers I bought in 2020 and 2021. I wrote about those purchases and the tests I plan to run in [Six families of electronic instruments](/en/gear/six-families-of-electronic-instruments/#rediscovering-the-synthesizers-i-already-own).
 
 ## Synthesizers, firmware and a knob
 
 In the middle of the day, the topic changed completely. I was researching the M-Vave SMK-37 and the fm1-dock firmware, and I wanted to know two things in a Facebook group: if anyone had already used the fm1-dock, and if there was an image of someone changing the keyboard knob.
 
-Muse brought a report from a user who had wheel calibration problems after installing fm1-dock on the SMK-37 Elite and another whose Chrome crashed while trying to record. When searching for the knob, the closest result was a post asking where to buy the part. The query did not locate a photo of the exchange in that group.
+Muse found two reports. One user had trouble calibrating the wheel after installing fm1-dock on the SMK-37 Elite. Another said Chrome crashed while flashing the firmware. The closest Muse got to a photo of the knob swap in that group was a post asking where to buy the part.
 
-Outside the group, I brought a post with ten orange knobs and suggestions on MicroKorg compatible parts, including the 20 mm MF-A01 reference and fitting adaptations. These are indications of a user report. I still need to check the axis and dimensions of my keyboard before purchasing or adapting any parts.
+Outside the group, Muse found a post showing ten orange knobs. The author suggested parts that fit the MicroKorg, including the 20 mm MF-A01, and described how to adapt them. That’s one user’s experience. I still need to check the shaft and take measurements on my own keyboard before buying or modifying anything.
 
 Knowing where the search was done helps me decide whether it's worth looking for the photo elsewhere or checking the fit directly on the keyboard.
 
@@ -59,34 +59,34 @@ Knowing where the search was done helps me decide whether it's worth looking for
   <figcaption>AI-generated editorial illustration for this article.</figcaption>
 </figure>
 
-## Instagram has become the afternoon job
+## I spent the afternoon on Instagram
 
-I publish first on gpupo.com and use Instagram as secondary distribution. I asked Muse to look at my profile, @gpupog. In that session's consultation, he recorded 478 posts, 339 followers and 1,076 followed accounts. The 12 most recent posts had 21 likes. A reel appeared with 1,533 views; the others analyzed, between 19 and 81.
+I publish on gpupo.com first, then use Instagram to help people find the articles. I asked Muse to check my profile, @gpupog. At the time, I had 478 posts and 339 followers and was following 1,076 accounts. My 12 most recent posts had 21 likes between them. One reel had 1,533 views. The others Muse checked had between 19 and 81.
 
-In the comparison he presented, there were six articles on the site without a corresponding version identified on Instagram. The most recent publication located on the profile was from November 18th.
+Muse found six articles on the blog that it couldn’t match to an Instagram post. The latest post it found on my profile was dated November 18.
 
-The proposal I chose to try was to use Instagram to spark interest in the article, without trying to reproduce it in its entirety. A carousel of five slides — hook, problem, central idea with example, practical consequence and call to text —, accompanied by a short caption and story with a direct link.
+I wanted to give people a reason to read the article without squeezing the whole thing into Instagram. I settled on five slides. I’d open with a hook, introduce the problem, explain the main idea with an example, show a practical consequence and invite people to read the article. I’d add a short caption and a story with a direct link.
 
-## Publish for real — and discover the limits
+## What happened when we published
 
 Then came the part I most wanted to test: publishing. Muse prepared the scripts for three posts and generated the images of the carousels in the same blue pen drawing style as the website's illustrations.
 
-The first article I uploaded to Instagram, [When the attacker also has an AI agent](/en/tech/when-the-attacker-also-has-an-ai-agent/), went live as a single image. Then I asked for the complete carousel: he generated the other four slides, published the five-slide carousel and deleted the single post so as not to duplicate it. The article link was to the bio and to a story with a link sticker.
+The first article I uploaded to Instagram, [When the attacker also has an AI agent](/en/tech/when-the-attacker-also-has-an-ai-agent/), went live as a single image. When I asked for the full carousel, Muse generated the other four slides, published all five together and deleted the original post to avoid a duplicate. We linked to the article in my bio and added a link sticker to a story.
 
-And here the real limits appeared, which are worth recording:
+That’s when I ran into three limits.
 
-1. **The article link needed another path.** In the publication we made, the address in the caption or drawn on the image did not offer a clickable path to the article. We use the bio and story link sticker.
-2. **The connection did not resolve all of the bio maintenance.** With several articles in the queue, I decided to return to using the site's home page as a destination. The specific link to article #1 remained pending: in that connection, the agent was unable to remove it and indicated manual removal in the application.
-3. **Story scheduling was left out.** Muse reported that this feature required a higher plan in the publishing service used. Posts #2 and #3 in the feed were scheduled for December 10th and 11th, at 10am, but the corresponding stories were to be published at that time. This limit pertains to the configuration used, not necessarily to all ways of scheduling a story.
+1. **The URL wasn’t clickable.** Readers couldn’t open the article by tapping the address in the caption or the image. We used the link in my bio and the story sticker.
+2. **I still had to edit my bio.** With several articles lined up, I decided to switch back to linking to the home page. Muse couldn’t remove the link to article #1 through that connection and told me to do it manually in the app.
+3. **The stories went unscheduled.** According to Muse, scheduling stories required a higher plan on the service we used. Feed posts #2 and #3 were scheduled for 10 a.m. on December 10 and 11, respectively. I’d have to publish the stories myself when the time came. Other setups may allow scheduling both.
 
 To plan the next publication, I need to know in advance what the connection allows me to do and which steps require my participation.
 
-## What's left of the first day
+## Where I ended the day
 
-At the end of the day, the balance was concrete: an inventory of 1,588 apps classified, with 354 cases yet to be confirmed, a documented hardware survey, three ready-made Instagram scripts, a post published as a carousel, a story live, and two scheduled posts.
+By the end of the day, I had a breakdown of all 1,588 apps, with 354 still to check, notes on the keyboard and three Instagram scripts. One carousel and one story were live. Two more posts were scheduled.
 
-None of this was "Muse did it all themselves." At each stage there was a decision of mine: check all the apps or just the recent ones, publish the cover or wait for the carousel, delete the single post, keep the bio on the home page, approve each image before scheduling. The agent did the heavy lifting and gave me back the decisions in the right size — one at a time, with the context for me to decide.
+Should I check every app or just the recent ones? Publish the cover or wait for the carousel? I also had to decide whether to delete the original post, keep the home page link in my bio and approve each image before scheduling. Muse did the heavy lifting and brought me one decision at a time, with enough context to make the call.
 
-Decisions changed places in the flow. Instead of assembling each image, I needed to check if it served the article and decide when to publish.
+What changed was when I stepped in. Instead of putting each image together, I checked whether it fit the article and decided when to publish.
 
 [garageband]: https://apps.apple.com/br/app/garageband/id408709785

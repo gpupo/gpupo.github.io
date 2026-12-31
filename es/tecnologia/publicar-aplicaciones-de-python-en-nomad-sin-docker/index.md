@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/publicando-apps-python-no-nom
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Python, Nómada, DevOps, Despliegue, Homelab
+Tags: Python, Nomad, DevOps, Despliegue, Homelab
 
 ---
 
@@ -22,7 +22,7 @@ Docker resuelve muchos problemas, pero en un entorno pequeño, también puede in
   <figcaption>Servidores de la Fundación Wikimedia, mostrados como ejemplo de infraestructura física. Victor Grigas / <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Tenía pocas aplicaciones internas de Python para publicar en un homelab con Nomad, Cónsul y Traefik. Necesitaban una API, una URL, TLS, *controles sanitarios* y un camino predecible para volver a estar en línea después de un `git push`. No necesitaban portabilidad entre proveedores o docenas de réplicas.
+Tenía que desplegar unas cuantas aplicaciones internas de Python en mi homelab con Nomad, Consul y Traefik. Necesitaban una API, una URL, TLS, comprobaciones de estado y una forma previsible de volver a estar disponibles después de un `git push`. Podía prescindir de la portabilidad entre proveedores y de decenas de réplicas.
 
 Para este contexto, mi decisión fue ejecutar Python directamente a través del controlador `raw_exec` de Nomad. El entorno de la aplicación está aislado en `.venv`, creado por `uv`, y el proceso de publicación sigue este flujo:
 
@@ -41,19 +41,19 @@ git push
 
 En este entorno, la ruta completa suele tardar entre 15 y 20 segundos. Este número describe una pequeña aplicación, una red local y una sola réplica. No es una promesa de latencia para ninguna canalización.
 
-## El problema no estaba ejecutando Python
+## Lo difícil viene después de arrancar Python
 
-Cargar una FastAPI con `uvicorn` es sencillo. El trabajo comienza cuando el servicio necesita permanecer operativo después de la primera demostración.
+Arrancar una aplicación FastAPI con `uvicorn` es sencillo. El trabajo empieza cuando hay que mantenerla en funcionamiento después de la primera demostración.
 
 Necesitaba responder a preguntas básicas:
 
-- ¿Dónde están los datos que sobreviven a una implementación?
-- ¿Qué usuario puede cambiar un trabajo en Nomad?
+- ¿Dónde se guardan los datos que deben sobrevivir a cada despliegue?
+- ¿Qué usuario puede modificar un job de Nomad?
 - ¿Cómo descubre el proxy el puerto de la nueva instancia?
 - ¿Cómo deja de recibir tráfico una asignación cuando falla la aplicación?
 - ¿Cómo asegurar que el proceso en ejecución recibió el nuevo código?
 
-Una imagen de contenedor es una respuesta común a parte de estas preguntas. En este caso, crearía otro ciclo operativo: compilar, versión, enviar a un registro y descargar la imagen al nodo elegido por el planificador. Esto es adecuado cuando hay muchos servicios, múltiples entornos o una gran necesidad de portabilidad. Para una pequeña colección de aplicaciones internas, preferí mantener el artefacto desplegable como un repositorio Git y una solución reproducible. *entorno virtual*.
+Una imagen de contenedor resuelve parte del problema, pero tendría que construirla, asignarle una versión, subirla a un registro y descargarla en el nodo que elija el planificador. Con muchos servicios, varios entornos o requisitos de portabilidad, ese trabajo puede compensar. Para mis pocas aplicaciones internas preferí desplegar el código desde un repositorio Git y recrear el entorno virtual.
 
 ## Tres fronteras hacen que el despliegue sea más fácil de operar
 
@@ -69,13 +69,13 @@ Mi organización separa el código, los datos y la identidad operativa.
 
 Esta distinción evita un error común en implementaciones simples: tratar todo el directorio de aplicaciones como si tuviera el mismo ciclo de vida. El código debe ser reemplazable. Los datos deben sobrevivir al reemplazo.
 
-El segundo límite es la identidad. La canalización utiliza un usuario dedicado a la implementación, no una cuenta personal o `root`. En mi caso, este usuario puede consultar el clúster y realizar solo las operaciones necesarias para planificar, aplicar y reiniciar trabajos.
+El segundo límite es la identidad. El pipeline usa una cuenta exclusiva para el despliegue, distinta de mi cuenta personal y de `root`. Puede consultar el clúster y ejecutar solo las operaciones necesarias para planificar, aplicar y reiniciar los jobs.
 
-No es una frontera de seguridad completa. En una infraestructura más sensible, reemplazaría los permisos amplios `sudo` con ACL Nomad, políticas de espacio de nombres y un administrador secreto. Aún así, limitar la cuenta de canalización ya reduce en gran medida el riesgo de convertir una clave de CI en acceso administrativo sin restricciones al host.
+En un entorno más sensible sustituiría los permisos amplios de `sudo` por ACL de Nomad, políticas por espacio de nombres y un gestor de secretos. Limitar la cuenta del pipeline ya reduce el riesgo de que una clave de CI dé acceso administrativo sin restricciones al servidor.
 
 ## Lo que Nomad necesita saber
 
-El trabajo describe el proceso, el puerto, los recursos y cómo comprobar si la aplicación está en buen estado. Un fragmento suficiente para una API pequeña es este:
+En el job de Nomad describo el proceso, el puerto, los recursos y la comprobación de estado de la aplicación. Para una API pequeña basta con algo así.
 
 ```hcl
 job "minha-aplicacao" {
@@ -122,17 +122,17 @@ job "minha-aplicacao" {
 }
 ```
 
-El Cónsul recibe el registro de servicio y el resultado de la operación. *chequeo de salud*. Traefik utiliza esta información para encontrar una asignación saludable y enrutar la solicitud. La aplicación no necesita conocer el puerto externo, ni el proxy necesita configurarse manualmente con cada implementación.
+Nomad elige el puerto. Consul recibe el registro del servicio y el resultado de la comprobación de estado. Traefik usa esa información para dirigir la petición a una instancia que funciona. La aplicación puede ignorar el puerto externo y me ahorro reconfigurar el proxy a mano en cada despliegue.
 
 El punto final `/health` merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.
 
-## `nomad job run` no nota un cambio de código
+## Por qué `nomad job run` puede dejar el código anterior en ejecución
 
 Esta fue la lección más importante del flujo.
 
-El programador compara la especificación del trabajo. No realiza un seguimiento del contenido del directorio Git utilizado por el proceso. Si la HCL sigue siendo la misma y solo el código Python ha cambiado, ejecutando `nomad job run` puede mantener la asignación existente. `uvicorn` continúa ejecutando la versión que ya estaba en memoria.
+El planificador compara la especificación del job. No sigue los cambios en el directorio Git que usa el proceso. Si solo cambia el código Python y el HCL sigue igual, `nomad job run` puede conservar la asignación existente. En ese caso, `uvicorn` sigue ejecutando la versión que tenía en memoria.
 
-Por lo tanto, después de actualizar el repositorio y sincronizar las dependencias, la canalización reinicia explícitamente el trabajo:
+Por eso el pipeline reinicia explícitamente el job después de actualizar el repositorio y sincronizar las dependencias.
 
 ```bash
 set -euo pipefail
@@ -147,11 +147,11 @@ sudo nomad job restart -on-error=fail minha-aplicacao
 
 `plan` hace visible un cambio de especificación antes de aplicarlo. `restart` reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro `-on-error=fail` también evita que una ejecución sin TTY deje de esperar una confirmación de que el corredor no puede responder.
 
-Hay un costo: un reinicio puede causar una breve falta de disponibilidad cuando hay una sola réplica. Para las aplicaciones que no pueden aceptar este rango, usaría más de una asignación, una estrategia de actualización compatible con la carga de trabajo y una forma de compartir o externalizar el estado.
+Con una sola réplica, el reinicio puede interrumpir el servicio unos instantes. Si la aplicación no admite esa pausa, usaría varias asignaciones, una estrategia de actualización adecuada a la carga y una forma de compartir el estado o guardarlo fuera del proceso.
 
-## El gasoducto debe tener poco contexto
+## Qué necesita saber el pipeline de despliegue
 
-El flujo de trabajo de Forgejo tiene una pequeña responsabilidad: autenticarse con el host, actualizar la comprobación y llamar al script versionado dentro de la aplicación.
+El flujo de Forgejo solo tiene que autenticarse en el servidor, actualizar la copia de trabajo de Git y llamar al script que versiono junto con la aplicación.
 
 ```yaml
 on:
@@ -180,9 +180,9 @@ Cuando la lógica operativa crece, un script versionado es más fácil de probar
 Yo usaría este modelo cuando la aplicación tenga estas características:
 
 - pocas réplicas y bajo volumen inicial;
-- anfitriones que el equipo gestiona directamente;
+- servidores que el equipo administra directamente;
 - simple aplicación Python, lanzada por un proceso conocido;
-- datos de pago separados y cubiertos por la copia de seguridad;
+- datos guardados fuera de la copia de trabajo de Git e incluidos en las copias de seguridad;
 - dependencias reproducibles por `uv.lock`;
 - necesita publicar rápidamente sin mantener su propio registro.
 
@@ -196,11 +196,11 @@ El flujo ya ofrece aplicaciones, pero aún no es una plataforma terminada.
 
 Yo pondría estas evoluciones antes de aumentar demasiado el número de servicios:
 
-1. automatizar el retroceso a una versión anterior del trabajo y el pago;
+1. automatizar la vuelta a una versión anterior tanto del job como de la copia de trabajo de Git;
 2. reemplazar los secretos en las variables de entorno con una integración con Vault o mecanismo equivalente;
 3. habilitar ACL y eliminar permisos genéricos de `sudo`;
-4. versión Git, versión de trabajo y *chequeo de salud* en cada despliegue;
-5. Definir una estrategia para compartir datos antes de agregar réplicas.
+4. registrar la versión de Git, la del job y el resultado de la comprobación de estado en cada despliegue;
+5. definir una estrategia para compartir datos antes de agregar réplicas.
 
 Estos puntos no invalidan la elección inicial. Indican dónde la simplicidad comienza a pasar factura. La ventaja de comenzar pequeño es poder ver este momento claramente, en lugar de cargar una plataforma más compleja antes de que la necesite.
 

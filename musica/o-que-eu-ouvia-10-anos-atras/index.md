@@ -27,6 +27,12 @@ Pelo jeito, o DJ era o alfabeto.
 
 Achei essa sequência quando raspei [meu histórico no Last.fm](https://www.last.fm/user/neoprofit/library?from=2016-10-01&to=2016-12-31), depois de escrever sobre [o que ouvi em 2026](/musica/o-que-ouvi-em-2026/). Se eu fosse montar uma playlist hoje, dificilmente me ocorreria pôr a Chrissie entre duas guitarradas do Tom Morello. E olha que a emenda ficou boa.
 
+<div class="music-playlist-player">
+  <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLMfDJUbwoaiA&amp;playsinline=1" title="O que eu ouvia 10 anos atrás — playlist no YouTube Music" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <p class="text-small"><a href="https://music.youtube.com/playlist?list=PLMfDJUbwoaiA">Ouvir a playlist no YouTube Music</a></p>
+</div>
+
+
 ## A guitarra que queria ser um toca-discos
 
 Antes de a Chrissie abrir a boca em “Brass in Pocket”, a guitarra de James Honeyman-Scott já deu o recado. Foi ouvindo o parceiro tocar aquele riff no estúdio que ela pegou um gravador de fita e apertou o botão.

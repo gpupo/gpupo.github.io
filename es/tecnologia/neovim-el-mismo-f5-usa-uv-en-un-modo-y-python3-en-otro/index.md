@@ -11,18 +11,18 @@ Portuguese original: https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Neovim, Python, UV, Flotador, Automatización
+Tags: Neovim, Python, uv, Floaterm, Automatización
 
 ---
 
-En mi Neovim, `F5` guarda el archivo Python y abre una terminal flotante para ejecutarlo. Es un pequeño acceso directo para editar, ejecutar, leer la salida y volver al ciclo de código.
+En mi Neovim, `F5` guarda el archivo de Python y abre una terminal flotante para ejecutarlo. Así puedo editar, ejecutar el script, leer la salida y volver al código sin salir del editor.
 
 <figure class="editorial-photo">
   <img src="/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp" alt="Un teclado negro con cable con una fila de teclas de función a lo largo de la parte superior." width="1280" height="848" loading="lazy" decoding="async">
   <figcaption>Un teclado Lenovo con un teclado numérico. Raysonho @ Programador de cuadrícula abierta / Motor de cuadrícula / <a href="https://commons.wikimedia.org/wiki/File:LenovoKeyboard.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Sin embargo, la asignación actual no realiza lo mismo en todos los modos:
+Al revisar la configuración me di cuenta de que las dos asignaciones de la tecla hacen cosas distintas.
 
 ```lua
 vim.api.nvim_set_keymap(
@@ -40,32 +40,32 @@ vim.api.nvim_set_keymap(
 )
 ```
 
-En el modo normal, ejecuta `uv run %`. En el modo de inserción, salga al modo normal, guarde y ejecute `python3 %`.
+En modo normal, `F5` ejecuta `uv run %`. Si pulso la tecla mientras escribo, Neovim sale del modo de inserción, guarda el archivo y ejecuta `python3 %`.
 
-Podría limpiar la historia y mostrar el primer caso. La diferencia es precisamente la parte más útil de este disco.
+Podría haber mostrado solo la primera asignación. Me habría dejado fuera lo más interesante de esta nota.
 
 ## Lo que resuelve el atajo
 
-Vim expande el símbolo `%` en el archivo actual. [Floaterm](https://github.com/voldikss/vim-floaterm) documenta `FloatermNew` como el comando que abre una instancia de terminal y acepta un comando externo. La opción `--autoclose=0` mantiene la ventana abierta después de que finalice el proceso, preservando la salida y los errores.
+Vim sustituye `%` por el nombre del archivo actual. Según la documentación de [Floaterm](https://github.com/voldikss/vim-floaterm), `FloatermNew` abre una terminal y acepta un comando externo. Con `--autoclose=0`, la ventana sigue abierta cuando termina el proceso y puedo leer tanto la salida como los errores.
 
-El acceso directo solo se crea en el evento `FileType` para Python. Para otros tipos de archivo, `F5` no es compatible con este módulo.
+Este módulo solo define el atajo al recibir el evento `FileType` para Python. En los demás tipos de archivo deja `F5` sin tocar.
 
-En el camino con uv, [documentación oficial](https://docs.astral.sh/uv/guides/scripts/) explica que `uv se ejecuta
-arquivo.py` runs a script in a Python environment and can resolve dependencies declared in the file itself. Within a project, `uv run` utiliza el entorno del proyecto y comprueba que esté actualizado antes de ejecutarse.
+La [documentación de uv](https://docs.astral.sh/uv/guides/scripts/) explica que `uv run arquivo.py` ejecuta el script en un entorno de Python y puede resolver las dependencias declaradas en el propio archivo.
+Dentro de un proyecto, `uv run` usa el entorno del proyecto y comprueba que esté al día antes de ejecutar el script.
 
-Esto hace que el acceso directo sea más interesante que llamar a un intérprete global: el contexto del proyecto o los metadatos del script participan en la ejecución.
+Al invocar directamente el intérprete global pierdo esa selección del entorno a partir del proyecto o de los metadatos del script.
 
-## La diferencia entre modos no es cosmética
+## Por qué el mismo script puede fallar en modo de inserción
 
-Si el script depende de paquetes disponibles solo en el entorno uv-managed, al pulsar la misma tecla puede funcionar en modo normal y fallar en modo de inserción con `ModuleNotFoundError`. También puede elegir diferentes versiones de Python o dependencias.
+Si un paquete solo está instalado en el entorno que gestiona uv, el script puede funcionar en modo normal y fallar con `ModuleNotFoundError` en modo de inserción. También pueden cambiar la versión de Python o las versiones de las dependencias.
 
-El editor no muestra esta diferencia antes de la ejecución. La clave y la acción visible son las mismas: guardar y ejecutar. El contrato oculto cambia dependiendo del estado modal de Neovim.
+Antes de pulsar la tecla no hay ninguna pista en pantalla. En ambos casos veo que el archivo se guarda y se ejecuta. Lo que cambia es el intérprete que lo ejecuta.
 
-No encontré una justificación en la fuente para mantener `python3` como un recurso alternativo. Tal vez fue una etapa anterior de la configuración. Tal vez fue intencional para guiones sin proyecto. Sin un registro, se inventaría cualquier explicación causal.
+No encontré en el código una explicación de por qué conservé `python3`. Quizá sea un resto de una configuración anterior. Quizá quisiera usarlo para scripts sin proyecto. No tengo un registro que me permita elegir entre esas dos explicaciones.
 
-## Probablemente la solución sea menos que un nuevo plugin
+## Una función para los dos modos
 
-Si la intención actual es respetar siempre uv, ambas asignaciones pueden llamar al mismo comando. Una pequeña función evita que los cambios futuros se desvíen nuevamente:
+Si quiero que ambos modos usen uv, puedo hacer que las dos asignaciones llamen a la misma función. Así evito que vuelvan a divergir al cambiar el comando.
 
 ```lua
 local function run_python_file()
@@ -80,12 +80,12 @@ vim.keymap.set('i', '<F5>', function()
 end, { silent = true })
 ```
 
-Este extracto es una propuesta, no la configuración aplicada durante este informe. Antes de adoptarlo, comprobaría cómo se comporta `stopinsert()` en la versión Neovim utilizada y si el directorio de trabajo Floaterm coincide con el proyecto esperado.
+Este código es una propuesta. Antes de adoptarla, comprobaría cómo se comporta `stopinsert()` en mi versión de Neovim y si el directorio de trabajo de Floaterm coincide con el proyecto que quiero ejecutar.
 
-También hay casos en los que `uv run %` no debería descubrir el proyecto padre. La documentación ofrece `--no-project` para scripts que deben ejecutarse fuera de ese entorno. El acceso directo actual elige autodescubrir, lo que es conveniente para mi flujo pero no universal.
+A veces prefiero que `uv run %` ignore el proyecto del directorio superior. Para esos scripts existe `--no-project`. A mí me resulta cómoda la detección automática que usa ahora el atajo.
 
-Este F5 no sustituye a tests, lint, CI o un comando documentado en el proyecto. Reduce la fricción de una ejecución local y deja el error visible en un terminal que no se cierra.
+Sigo necesitando las pruebas, el linter, la integración continua y un comando documentado en el proyecto. Lo que me ahorra `F5` son pasos para ejecutar el archivo en local y leer el error antes de que se cierre la terminal.
 
-También es un buen ejemplo de cómo las pequeñas automatizaciones acumulan contratos. “Ejecutar el archivo” implica guardar, elegir un intérprete, descubrir el entorno, instalar o sincronizar dependencias, definir el directorio y preservar la salida. Dos líneas casi idénticas lograron estar en desacuerdo en uno de estos contratos.
+Hasta un atajo tan pequeño toma varias decisiones. Guarda el archivo, elige un intérprete, localiza el entorno, instala o sincroniza las dependencias, fija el directorio de trabajo y conserva la salida. Dos líneas casi idénticas acabaron tomando decisiones distintas.
 
-El siguiente ajuste no es añadir otra capa al editor. Es decidir si la diferencia entre `uv` y `python3` todavía tiene un propósito. Si no, la mejor documentación sería hacer que ambos modos realicen exactamente la misma función.
+Me queda decidir si aún necesito esa diferencia entre `uv` y `python3`. Si no encuentro un motivo para mantenerla, haré que ambos modos llamen a la misma función.

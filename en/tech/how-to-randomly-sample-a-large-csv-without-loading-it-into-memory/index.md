@@ -30,10 +30,10 @@ When we do not know the number of records in advance, we can select a uniform sa
 
 For a sample of size `k`, the algorithm:
 
-1. Places the first `k` records in a reservoir;
-2. for each following record, draw a position between the beginning and the current position;
-3. replaces an item from the reservoir when the drawn position is within the `k` places;
-4. continues until the end of the file.
+1. Store the first `k` records in a reservoir.
+2. For each subsequent record, pick a position uniformly at random from the first position through the current one, inclusive.
+3. If the chosen position is among the first `k`, replace the record at that position in the reservoir with the current record.
+4. Repeat steps 2 and 3 until the end of the file.
 
 Time increases with the total number of records because they all need to be read. The memory used for data grows with `k`, not the CSV total. Very large individual records can still consume relevant memory.
 
@@ -190,7 +190,7 @@ To select 1,000 records from a CSV with header:
 python3 sample_csv.py source.csv sample.csv 1000
 ```
 
-For a semicolon separated file and a reproducible draw:
+To take a reproducible sample from a semicolon-delimited file:
 
 ```bash
 python3 sample_csv.py source.csv sample.csv 1000 \
@@ -210,21 +210,21 @@ The program does not attempt to automatically detect the dialect. Detection is a
 
 ## What does “random” mean in this example
 
-Each record position has the same probability of participating in a sample of size `k`, as long as the generator behaves as expected. This is sampling records, not single entities.
+Assuming the generator works as expected, each record has the same chance of appearing in a sample of size `k`. The sampling unit is a record.
 
-If the CSV contains ten lines from the same person, the ten participate separately in the draw. If the data is ordered by time, uniformity by record does not guarantee sufficient representation of rare periods, regions or minority classes. In these cases, it may be necessary to stratify the population or group by entity before sampling.
+If the CSV contains ten records for one person, each enters the draw separately. A uniform sample of records may underrepresent certain time periods, regions or minority classes. Depending on the question, you may need to stratify the population or group records by entity before sampling.
 
-There is also bias prior to the algorithm: the file may already exclude events, contain duplicates or represent only a part of the process. Reservoir sampling does not correct the origin of the data.
+The source file may already exclude events, contain duplicates or cover only part of the process. Reservoir sampling cannot correct those biases.
 
 ## Minimum validations
 
 Before using the sample in an analysis, I would check:
 
 1. the output file has the expected header;
-2. contains exactly `k` data records;
+2. the output contains exactly `k` data records;
 3. fields with delimiters, quotation marks and line breaks remain valid;
-4. `k` greater than population ends with error;
-5. same origin and destination are rejected;
+4. the program reports an error if `k` exceeds the number of available records;
+5. the program rejects attempts to use the same file for input and output;
 6. two runs with the same seed and version produce the same selection;
 7. the unit drawn — record, person, request or event — corresponds to the analysis question.
 

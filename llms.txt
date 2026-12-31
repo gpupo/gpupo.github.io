@@ -8,6 +8,9 @@ O conteúdo é de Gilmar Pupo e de autores convidados identificados individualme
 
 ## Content
 
+- [Links e projetos](https://www.gpupo.com/links/index.md)
+- [Jogos e aplicativos](https://www.gpupo.com/apps/index.md)
+
 Posts, notas, ensaios de Escrita, textos de Música e Equipamento Musical, obras de Ficção e páginas editoriais selecionadas possuem uma representação Markdown estática derivada da mesma fonte usada no build Jekyll. Para documentos com URL terminada em `/`, acrescente `index.md` quando a página anunciar essa alternativa.
 
 Exemplo:

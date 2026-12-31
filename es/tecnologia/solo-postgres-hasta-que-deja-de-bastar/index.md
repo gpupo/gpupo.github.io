@@ -44,7 +44,7 @@ Dos textos. Parece mentira lo que puede uno complicarse la vida para guardar dos
 
 Podía crear otra base de datos para los resúmenes, meterlos en el HTML de la propia noticia o montar un sistema de almacenamiento para todo lo que produjera la automatización.
 
-Miniflux ya guardaba las noticias en PostgreSQL.
+Miniflux ya guardaba las noticias en la tabla `entries` de PostgreSQL.
 
 ¿Y si guardaba los resúmenes en la misma base de datos?
 

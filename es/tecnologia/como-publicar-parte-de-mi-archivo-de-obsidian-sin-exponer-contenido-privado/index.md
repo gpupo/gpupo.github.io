@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/publicar-parte-do-vault-obsidia
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Obsidian, Markdown, Git, bash, Automatización
+Tags: Obsidian, Markdown, Git, Bash, Automatización
 
 ---
 

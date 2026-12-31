@@ -25,7 +25,7 @@ Still, I don't want the continuity of a project to depend solely on this state. 
 
 You may have spent hours working with an agent yesterday. You may have explained rules, corrected decisions, shown examples and finally arrived at an excellent result.
 
-Today, when starting another session, you shouldn't depend on the hope that he will “remember”.
+When I start a new session today, I can’t count on the agent remembering what happened.
 
 What really matters needs to be in the project.
 
@@ -75,7 +75,7 @@ When we produce a good example, we can keep it among the reference artifacts. Wh
 
 Not all content needs to go into Git. Secrets should not be recorded, and generated outputs only need to be preserved when they serve as future input, evidence or audit object. The criterion is not to keep everything; it is to make rediscoverable what the next work depends on.
 
-The agent does not need to remember what happened. He needs to be able to **rediscover what matters**.
+The agent needs a way to **rediscover what matters**, even if it remembers nothing about the previous session.
 
 ## Handoff is a shift change
 
@@ -139,7 +139,7 @@ Instead of asking:
 
 Maybe it's better to ask:
 
-> **What does he need to find when he wakes up tomorrow?**
+> **What will the agent need to find when it wakes up tomorrow?**
 
 The second question leads to a simpler architecture. It directs rules to instructions, procedures to skills, decisions to documents, and current state for a verifiable handoff.
 

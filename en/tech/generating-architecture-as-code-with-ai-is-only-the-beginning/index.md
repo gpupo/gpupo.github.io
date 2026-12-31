@@ -68,7 +68,7 @@ Suppose the architecture is stored in Git.
 
 From there, we can start automatically checking things like:
 
-> Can this service directly access this bank?
+> Can this service access this database directly?
 
 > Can this component depend on that domain?
 

@@ -170,7 +170,7 @@ The nine cases can also be combined into the same flow. These are some projects 
 
 ### Markdown and Obsidian
 
-Imagine an agent responsible for organizing information in an Obsidian note vault, as in the example of [harness as note assistant](/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/). Before writing, he needs to select notes, load applicable instructions, and check file change permissions.
+Imagine an agent responsible for organizing information in an Obsidian note vault, as in the example of [harness as note assistant](/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/). Before writing, the agent needs to select notes, load applicable instructions, and check file change permissions.
 
 A classifier could identify the nature of the request, while a relevance engine would select notes. Instruction loading and writing permissions would follow explicit rules, without depending on classification to be respected.
 
@@ -264,10 +264,10 @@ In [table published by Cloudflare](https://blog.cloudflare.com/clef-decision-mod
 
 | model | median latency |
 |---|---:|
-| Jev | 524.1ms |
-| Clef | 209.3ms |
+| Jev | 524.1 ms |
+| Clef | 209.3 ms |
 | Clef-flash | **38.8 ms** |
-| Laya | 5.8ms |
+| Laya | 5.8 ms |
 
 Cloudflare says it has performed 43 evaluations and notes that Laya gained in speed, but lost quality in the tests presented. I would use these numbers to formulate a hypothesis, not to approve a purchase. They were published by a competitor and depend on hardware, network, load, data and quality definition.
 
@@ -326,7 +326,7 @@ I would validate the relationship between this field and observed errors before 
 
 ## I would implement it in five steps
 
-### 1. Choosing a narrow decision
+### 1. Choose a narrowly defined decision
 
 It would start with a single fork with volume, observable results and low impact. “Which queue receives this call?” is a better experiment than “can the agent manage the operation alone?”
 
@@ -350,7 +350,7 @@ The model would receive real inputs and record decisions without controlling the
 
 Shadow mode does not eliminate data risk. Before activating it, it is still necessary to verify retention, residence, access, personal data and the supplier's terms of use.
 
-### 4. Automate Safe Lane Only
+### 4. Automate only low-risk cases
 
 After testing, a small portion of authorized, reversible, low-impact decisions would be released within validated confidence limits. The rest would continue in the existing flow.
 
@@ -369,6 +369,6 @@ It would also accompany distribution changes. A decision calibrated in the month
 - [TypeSafe AI — Confidence](https://docs.typesafe.ai/confidence)
 - [TypeSafe AI — Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
 - [Cloudflare — Introducing Clef](https://blog.cloudflare.com/clef-decision-models/)
-- [Cloudflare Developers — Clef no Workers AI](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/)
+- [Cloudflare Developers — Clef on Workers AI](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/)
 - [OpenAI — Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/)
 - [scikit-learn — Probability calibration](https://scikit-learn.org/stable/modules/calibration.html)

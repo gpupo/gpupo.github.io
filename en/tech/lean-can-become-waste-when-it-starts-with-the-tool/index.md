@@ -125,12 +125,12 @@ Without a review deadline and stopping criteria, a pilot can become a permanent 
 
 ## Signs that the initiative is producing more management than improvement
 
-I would review adoption when:
+I’d take another look at how we’re using Lean if I saw any of these signs.
 
-- training takes place before a chosen problem exists;
-- compliance with the tool is worth more than the result;
-- local indicators improve while the total weather worsens;
-- people hide abnormalities because interrupting the flow is punished;
+- training starts before the team has picked a problem to solve;
+- following the prescribed method counts for more than the outcome;
+- local metrics improve while the total time from request to delivery increases;
+- people hide problems because they’re penalized for stopping the work;
 - “eliminate waste” becomes synonymous with cutting capacity without redesigning the work;
 - rituals continue even without supporting a decision;
 - the team cannot explain which hypothesis they are testing.

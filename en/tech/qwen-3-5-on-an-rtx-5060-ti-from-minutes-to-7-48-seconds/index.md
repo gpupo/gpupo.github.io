@@ -36,17 +36,17 @@ Three tasks have automatic criteria. The other two are recorded for qualitative 
   <figcaption>A copy of the 16 GB GeForce RTX 5060 Ti, in the PNY version. Reference photo of the hardware, not a record of the machine used in the benchmark. Author: FreeMediaKid!. <a href="https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Optimized copy.</figcaption>
 </figure>
 
-## The 7.48 second round
+## The 7.48-second run
 
 The model processed 271 input tokens and produced 354 response tokens.
 
 | Metric | Result |
 |---|---:|
 | Total time | **7.48 s** |
-| Tests with approved criteria | **3 of 3** |
-| Tests with failed criteria | **0** |
-| Prompt Tokens | 271 |
-| Response Tokens | 354 |
+| Automated tests passed | **3 of 3** |
+| Automated tests failed | **0** |
+| Input tokens | 271 |
+| Response tokens | 354 |
 
 The answers remained objective. The model responded `SIM` in the strict instruction compliance test, correctly solved the logic problem, and produced a working implementation of the Fibonacci sequence.
 
@@ -54,11 +54,11 @@ In the two tests without automatic validation, the answers about Alan Turing and
 
 ## From several minutes to a few seconds
 
-The first `standard` benchmark I logged for Qwen 3.5 9B took **687.92 seconds**, with two passes and one fail. Then, increasing the timeout, the model passed all three criteria, but still took between **376 and 1,119 seconds** and produced thousands of tokens.
+The first time I ran the `standard` suite on Qwen 3.5 9B, it took **687.92 seconds**. The model passed two tests and failed one. After I raised the timeout, it passed all three, but runs still took **376 to 1,119 seconds** and produced thousands of tokens.
 
-Disabling reasoning mode (`thinking`) was the first big jump: **20.73 seconds**, keeping the three passes. Running on the RTX 5060 Ti dropped the time again, now to **7.48 seconds**.
+Turning off reasoning mode (`thinking`) brought the time down to **20.73 seconds**. The model still passed all three automated tests. The run on the RTX 5060 Ti took **7.48 seconds**.
 
-| Configuration | Weather | Approved/failed | Response Tokens |
+| Configuration | Elapsed time | Tests passed/failed | Response tokens |
 |---|---:|:---:|---:|
 | Qwen 3.5 9B — first round | 687.92 s | 2/1 | 2,325 |
 | Qwen 3.5 9B — best previous round with timeout | 376.08 s | 3/0 | 12,293 |
@@ -69,17 +69,17 @@ Compared to the previous best run of Qwen 9B with timeout, the new run was appro
 
 ## Comparing with other models
 
-This was also the shortest time between `standard` runs with three passes recorded in the benchmark repository.
+Of all the `standard` runs in my benchmark repository that passed all three automated tests, this one finished fastest.
 
-| Model or configuration | Weather | Approved/failed | Response Tokens |
+| Model or configuration | Elapsed time | Tests passed/failed | Response tokens |
 |---|---:|:---:|---:|
 | **Qwen 3.5 9B — RTX 5060 Ti** | **7.48 s** | **3/0** | **354** |
 | MiMo v2.5 optimized | 19.62 s | 3/0 | 734 |
 | Qwen 3.5 9B without `thinking` | 20.73 s | 3/0 | 442 |
-| Gemma 4 12B — best round | 158.21s | 3/0 | 3,096 |
+| Gemma 4 12B — best round | 158.21 s | 3/0 | 3,096 |
 | Qwen 3.5 4B — best round | 190.65 s | 3/0 | 10,005 |
 
-In this cut, Qwen on the RTX 5060 Ti was about **2.6 times faster** than the optimized MiMo v2.5 and **21 times faster** than the best recorded run of the Gemma 4 12B. I'm only comparing runs of the same suite that pass all three automatic criteria.
+In this comparison, Qwen on the RTX 5060 Ti ran about **2.6 times faster** than optimized MiMo v2.5 and **21 times faster** than the best recorded run of Gemma 4 12B. I only compared runs of the same suite that passed all three automated tests.
 
 ## The gain came from the complete inference system
 
@@ -101,12 +101,12 @@ This is not a controlled GPU benchmark. The rounds took place on different dates
 
 The total number of prompt tokens also varies between some rounds, indicating differences in template or tokenization. I can compare the observed experience in each configuration, but not attribute all of the gain solely to the GPU.
 
-A rigorous hardware comparison needs to repeat each round with the same model, quantization, server, template, generation parameters and cache state. It also needs to record throughput, first token latency, memory, and power consumption.
+For a controlled hardware comparison, I’d repeat each run with the same model, quantization, server, template, generation parameters and cache state.
 
-## What remains of this experiment
+## What the result changes for me
 
-For my use, completing the suite in **7.48 seconds**, passing all three criteria tests, makes Qwen 3.5 9B viable for local and interactive tasks.
+At **7.48 seconds** for the suite, with all three automated tests passing, I can use Qwen 3.5 9B for interactive work on my own machine.
 
-Before comparing GPUs, I would repeat the suite keeping the model, quantization, server, template, generation parameters and cache state constant. It would also record tokens per second, first token latency, memory, and power consumption.
+Before comparing GPUs, I’d also record tokens per second, time to first token, memory use and power consumption.
 
-For now, I treat the **7.48 seconds** as an operational result: it shows that this configuration made the Qwen 3.5 9B suitable for local interaction, but it does not prove that the RTX 5060 Ti alone explains all the gain.
+The **7.48 seconds** tell me how this setup performed. I still can’t say how much of the improvement came from the RTX 5060 Ti alone.

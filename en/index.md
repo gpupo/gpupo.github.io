@@ -13,10 +13,7 @@ I'm a technology consultant and software architect based in Curitiba, Brazil. Th
 ## Start here
 
 - 2026-12-10 · Technology · [2026 was the year of the agentic website](https://www.gpupo.com/en/tech/2026-was-the-year-of-the-agentic-website/) — How I prepared gpupo.com for agents to find, read and cite my texts, with canonical HTML, Markdown in the Jekyll build and conversations that start in the editorial file.
-- 2026-12-09 · Technology · [Making software just got easier. Maintaining software remains difficult.](https://www.gpupo.com/en/tech/making-software-just-got-easier-maintaining-software-remains-difficult/) — When an application created with AI starts to support company processes, the challenge changes: ensuring continuity, security and conditions for other people to assume its maintenance.
 - 2026-12-05 · Music · [The interface is part of the instrument](https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/) — How musical instrument interfaces influence behavior, sound exploration, and creativity, starting from Robert Moog’s and Don Buchla’s different approaches.
-- 2026-12-11 · Musical Gear · [Two small synthesizers, eighteen instruments: my fm1-dock laboratory](https://www.gpupo.com/en/gear/two-fm1s-eighteen-instruments-fm1-dock/) — I assembled two instrument selections on my M-VAVE FM-1 units. A map of sound families, eighteen illustrated modules, and the care I took during migration.
-- 2026-12-10 · Musical Gear · [156 firmwares for the SMK-37 and a listening guide](https://www.gpupo.com/en/gear/156-firmwares-smk37-listening-guide/) — From tonewheel organ to drum machine: a selection of M-VAVE SMK-37 firmware organized around the six electronic instrument families I am studying.
 - 2026-12-09 · Writing · [Artificial intelligence, art, and the value of the journey](https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/) — A conversation with Eduardo Hayashi made me reconsider the place of artificial intelligence in my lyric drafts and in what I still want to learn at the piano.
 
 

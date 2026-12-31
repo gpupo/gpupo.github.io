@@ -61,8 +61,8 @@
 <meta property="og:title" content="LLMs and calculations: the model interprets, the software adds" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="How to let the model interpret intent and delegate sum, count, dates, and invariants to verifiable software." />
-<meta property="og:description" content="How to let the model interpret intent and delegate sum, count, dates, and invariants to verifiable software." />
+<meta name="description" content="A financial agent gave six different totals for the same account. I’d let the model interpret the question and have software apply the date rules, count records and calculate the sum." />
+<meta property="og:description" content="A financial agent gave six different totals for the same account. I’d let the model interpret the question and have software apply the date rules, count records and calculate the sum." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -77,7 +77,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-20T00:00:00-03:00","datePublished":"2026-08-20T00:00:00-03:00","description":"How to let the model interpret intent and delegate sum, count, dates, and invariants to verifiable software.","headline":"LLMs and calculations: the model interprets, the software adds","image":{"alt":"Sketch-style diagram showing agents and tools distributed around a flow with execution and validation steps","url":"https://www.gpupo.com/assets/images/agent-crew-flow-orchestration.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/"},"url":"https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-20T00:00:00-03:00","datePublished":"2026-08-20T00:00:00-03:00","description":"A financial agent gave six different totals for the same account. I’d let the model interpret the question and have software apply the date rules, count records and calculate the sum.","headline":"LLMs and calculations: the model interprets, the software adds","image":{"alt":"Sketch-style diagram showing agents and tools distributed around a flow with execution and validation steps","url":"https://www.gpupo.com/assets/images/agent-crew-flow-orchestration.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/"},"url":"https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -137,7 +137,7 @@
   "url": "https://www.gpupo.com/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/",
   "name": "LLMs and calculations: the model interprets, the software adds",
   "headline": "LLMs and calculations: the model interprets, the software adds",
-  "description": "How to let the model interpret intent and delegate sum, count, dates, and invariants to verifiable software.",
+  "description": "A financial agent gave six different totals for the same account. I’d let the model interpret the question and have software apply the date rules, count records and calculate the sum.",
   "inLanguage": "en",
   "datePublished": "2026-08-20T00:00:00-03:00",
   
@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -379,7 +379,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">How to let the model interpret intent and delegate sum, count, dates, and invariants to verifiable software.</p>
+    <p class="post-deck" itemprop="description">A financial agent gave six different totals for the same account. I’d let the model interpret the question and have software apply the date rules, count records and calculate the sum.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -395,27 +395,27 @@
   
 </h2>
     
-    <ul><li><a href="#when-the-data-is-right-and-the-conclusion-is-wrong">When the data is right and the conclusion is wrong</a></li><li><a href="#retry-is-not-verification">Retry is not verification</a></li><li><a href="#the-model-can-decide-what-needs-to-be-calculated">The model can decide what needs to be calculated</a></li><li><a href="#tool-does-not-need-to-be-a-function-for-each-sentence">Tool does not need to be a function for each sentence</a></li><li><a href="#the-tool-contract-needs-to-load-the-rules">The Tool contract needs to load the rules</a></li><li><a href="#when-the-question-goes-beyond-aggregation">When the question goes beyond aggregation</a></li><li><a href="#guardrail-shouldnt-just-be-a-sentence">Guardrail shouldn’t just be a sentence</a></li><li><a href="#the-place-of-the-human">The place of the human</a></li><li><a href="#the-complete-drawing">The complete drawing</a></li></ul>
+    <ul><li><a href="#when-the-data-is-right-and-the-conclusion-is-wrong">When the data is right and the conclusion is wrong</a></li><li><a href="#retry-is-not-verification">Retry is not verification</a></li><li><a href="#the-model-can-decide-what-needs-to-be-calculated">The model can decide what needs to be calculated</a></li><li><a href="#how-one-tool-can-answer-many-questions">How one Tool can answer many questions</a></li><li><a href="#which-rules-belong-in-the-tool-contract">Which rules belong in the Tool contract?</a></li><li><a href="#when-the-question-goes-beyond-aggregation">When the question goes beyond aggregation</a></li><li><a href="#enforcing-a-guardrail-in-code">Enforcing a guardrail in code</a></li><li><a href="#when-to-involve-a-human-reviewer">When to involve a human reviewer</a></li><li><a href="#the-complete-drawing">The complete drawing</a></li></ul>
   </nav>
   
   
 
   <div class="post-body post-body--editorial-code" itemprop="articleBody">
-    <p>In the first two texts, I organized architecture around three concepts:</p>
+    <p>In the first two articles, I described the architecture in terms of three roles.</p>
 
-<p><strong>Agent decides.</strong></p>
+<p><strong>The Agent decides.</strong></p>
 
-<p><strong>Crew collaborates.</strong></p>
+<p><strong>The Crew collaborates.</strong></p>
 
-<p><strong>Flow controls.</strong></p>
+<p><strong>The Flow controls execution.</strong></p>
 
-<p>There’s a layer missing that shouldn’t be implicit:</p>
+<p>That leaves one responsibility implicit.</p>
 
-<p><strong>software guarantees.</strong></p>
+<p><strong>The software enforces the rules.</strong></p>
 
-<p>This conclusion came from a case analysis of a financial agent. The tool returned records, but the model received dozens of lines and did the sum in free text. The same question, repeated six times for the same account, generated six different values; none were correct.</p>
+<p>I came to that conclusion while reviewing a financial agent. A tool returned dozens of rows and the model tried to add up the amounts in free text. The same question about the same account produced six different totals in six runs. All six were wrong.</p>
 
-<p>The problem was not just one of response style. The definition of “not expired”, the treatment of the current date and the paging limit also needed to be included in the tool contract. These points belonged to the data and execution layer, not the number of Agents within Crew.</p>
+<p>What counts as “not overdue”? Does today count? What happens when the tool reaches the page limit? The data and execution layers need explicit rules for all three. Adding more Agents to the Crew wouldn’t settle any of them.</p>
 <h2 id="when-the-data-is-right-and-the-conclusion-is-wrong">
   
   
@@ -425,7 +425,7 @@
 </h2>
     
 
-<p>Imagine a Tool that queries financial records. It doesn’t fail, it doesn’t lose lines and it returns the data it requested.</p>
+<p>Imagine a Tool that retrieves exactly the financial records requested, without dropping a row.</p>
 
 <p>Then the Agent receives:</p>
 
@@ -437,7 +437,7 @@
 30
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>and needs to respond to the user. If the model calculates in text, one run might produce <code class="language-plaintext highlighter-rouge">60</code>, another <code class="language-plaintext highlighter-rouge">50</code>, and a third <code class="language-plaintext highlighter-rouge">70</code>.</p>
+<p>Now the Agent has to answer the user. If the model adds up the numbers in free text, one run might produce <code class="language-plaintext highlighter-rouge">60</code>, another <code class="language-plaintext highlighter-rouge">50</code> and a third <code class="language-plaintext highlighter-rouge">70</code>.</p>
 
 <p>The example is purposely small. The point is not the difficulty of the sum. This is the expected property:</p>
 
@@ -490,7 +490,7 @@ LLM confere
 <p>This does not mean removing the LLM from the process. The question:</p>
 
 <blockquote>
-  <p>How much do I have outstanding and not yet due?</p>
+  <p>What’s the total outstanding amount that isn’t overdue?</p>
 </blockquote>
 
 <p>can be turned into a structured intention:</p>
@@ -511,7 +511,7 @@ LLM confere
 
 <p>Interpret variations such as “what still remains to be paid?” or “what is my exposure until the end of the month?” it is a semantic part of the problem. The model can propose the filter, period, field and operation.</p>
 
-<p>But this result is still a proposal. Before executing, the software needs to validate the schema, limit allowed fields and operations and apply the business rule for dates. The LLM should not decide alone whether “today” enters the set of unexpired items.</p>
+<p>But this result is still a proposal. Before executing, the software needs to validate the schema, limit allowed fields and operations and apply the business rule for dates. The LLM should not decide alone whether “today” enters the set of items that aren’t overdue.</p>
 
 <p>After that, the runtime executes:</p>
 
@@ -520,10 +520,10 @@ LLM confere
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>and returns a structured result for LLM to explain.</p>
-<h2 id="tool-does-not-need-to-be-a-function-for-each-sentence">
+<h2 id="how-one-tool-can-answer-many-questions">
   
   
-    <a href="#tool-does-not-need-to-be-a-function-for-each-sentence" class="anchor-heading" aria-labelledby="tool-does-not-need-to-be-a-function-for-each-sentence"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Tool does not need to be a function for each sentence
+    <a href="#how-one-tool-can-answer-many-questions" class="anchor-heading" aria-labelledby="how-one-tool-can-answer-many-questions"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How one Tool can answer many questions
   
   
 </h2>
@@ -560,26 +560,26 @@ LLM confere
 <p>The Agent decides the parameters that match the intent. The Tool validates and executes. The result may include count, total, groupings, date range, truncation indication, and identifiers for the sources used.</p>
 
 <p>This division allows you to answer many questions without creating a special function for each user phrase.</p>
-<h2 id="the-tool-contract-needs-to-load-the-rules">
+<h2 id="which-rules-belong-in-the-tool-contract">
   
   
-    <a href="#the-tool-contract-needs-to-load-the-rules" class="anchor-heading" aria-labelledby="the-tool-contract-needs-to-load-the-rules"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The Tool contract needs to load the rules
+    <a href="#which-rules-belong-in-the-tool-contract" class="anchor-heading" aria-labelledby="which-rules-belong-in-the-tool-contract"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Which rules belong in the Tool contract?
   
   
 </h2>
     
 
-<p>The case that motivated this series showed why a Tool is not just access to the bank. It also needs to explain the data contract.</p>
+<p>The case that prompted this series made me look beyond database access. The Tool also needs to tell its caller exactly what the returned data represents.</p>
 
 <p>I would at least check:</p>
 
 <ul>
-  <li>what is the definition of “open”, “expired” and “not expired”;</li>
-  <li>which zone and which server date represent <code class="language-plaintext highlighter-rouge">today</code>;</li>
+  <li>how the Tool defines “open,” “overdue” and “not overdue”;</li>
+  <li>which time zone and server date determine <code class="language-plaintext highlighter-rouge">today</code>;</li>
   <li>whether or not the current day is included in each filter;</li>
   <li>which monetary field can be aggregated;</li>
-  <li>if the response was truncated due to page limit;</li>
-  <li>how the consumer discovers that records still exist;</li>
+  <li>whether a page limit cut the result short;</li>
+  <li>how the caller knows there are more rows to fetch;</li>
   <li>which deterministic summary accompanies the returned rows.</li>
 </ul>
 
@@ -622,10 +622,10 @@ LLM explica
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Sandboxing does not automatically transform generated code into trusted code. It needs resource limits, restricted data access, allowed operations, maximum time and execution recording. The choice depends on the impact of the operation and the environment in which it runs.</p>
-<h2 id="guardrail-shouldnt-just-be-a-sentence">
+<h2 id="enforcing-a-guardrail-in-code">
   
   
-    <a href="#guardrail-shouldnt-just-be-a-sentence" class="anchor-heading" aria-labelledby="guardrail-shouldnt-just-be-a-sentence"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Guardrail shouldn’t just be a sentence
+    <a href="#enforcing-a-guardrail-in-code" class="anchor-heading" aria-labelledby="enforcing-a-guardrail-in-code"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Enforcing a guardrail in code
   
   
 </h2>
@@ -637,7 +637,7 @@ LLM explica
   <p>if there is disagreement, do not continue.</p>
 </blockquote>
 
-<p>She may be in the prompt. It may also exist in Flow and in the code:</p>
+<p>I can put that instruction in the prompt. I can also enforce it in the Flow with code.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -648,10 +648,10 @@ LLM explica
 <p>They are different mechanisms. The first is guidance that the model can interpret. The second is a system condition.</p>
 
 <p>The greater the impact of an operation, the more I prefer the important rule to be enforceable: value limit, authorization, idempotency, consistency, retry, stopping, and escalation.</p>
-<h2 id="the-place-of-the-human">
+<h2 id="when-to-involve-a-human-reviewer">
   
   
-    <a href="#the-place-of-the-human" class="anchor-heading" aria-labelledby="the-place-of-the-human"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The place of the human
+    <a href="#when-to-involve-a-human-reviewer" class="anchor-heading" aria-labelledby="when-to-involve-a-human-reviewer"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When to involve a human reviewer
   
   
 </h2>

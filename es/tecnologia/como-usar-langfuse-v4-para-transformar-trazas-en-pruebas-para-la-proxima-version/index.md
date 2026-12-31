@@ -1,4 +1,4 @@
-# Cómo usar Langfuse v4 para transformar trazas en pruebas para la próxima versión
+# Cómo uso Langfuse v4 para convertir trazas en pruebas para la próxima versión
 
 Published: 2026-08-17
 Author: Gilmar Pupo
@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/langfuse-2026q3-observabilidade
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Langfuse, Observabilidad, Evaluación de AI, OpenTelemetría, Ingeniería de software, Agentes de IA
+Tags: Langfuse, Observabilidad, Evaluación de IA, OpenTelemetry, Ingeniería de software, Agentes de IA
 
 ---
 
@@ -62,9 +62,9 @@ La respuesta final puede ser incorrecta incluso cuando la generación funcionó 
 
 Sin el árbol entero, todo esto tiende a aparecer como “el modelo falló”. Con el árbol, la investigación comienza en el paso que produjo el comportamiento.
 
-## La observación, el seguimiento y la sesión tienen diferentes roles
+## Qué registran una observación, una traza y una sesión
 
-[Modelo de datos Langfuse](https://langfuse.com/docs/observability/data-model) la telemetría se divide en tres conceptos:
+El [modelo de datos de Langfuse](https://langfuse.com/docs/observability/data-model) organiza la telemetría en tres niveles.
 
 ```text
 session
@@ -74,11 +74,11 @@ session
     └── observation
 ```
 
-Un **observación** es una unidad de trabajo: generación, recuperación de herramientas, recuperación, evaluación u otro paso. Las observaciones pueden anidarse.
+Una **observación** registra un paso del trabajo, como generar texto, llamar a una herramienta, recuperar información o evaluar una respuesta. Las observaciones pueden anidarse.
 
-A **trace** agrupa las observaciones de una operación lógica, como procesar un mensaje. A **período de sesiones** puede agrupar varias trazas relacionadas, por ejemplo los turnos de una conversación.
+Una **traza** agrupa las observaciones de una operación lógica, como procesar un mensaje. Una **sesión** puede reunir varias trazas relacionadas, por ejemplo, los turnos de una conversación.
 
-[Tipos de observación](https://langfuse.com/docs/observability/features/observation-types) incluyen `generation`, `agent`, `tool`, `chain`, `retriever`, `evaluator`, `embedding`, `guardrail`, `span` y `event`. Escribir no es decorativo. A `generation`, por ejemplo, incluye el modelo, el uso y el costo; a `tool` se puede filtrar por separado cuando se quiere evaluar la selección y los argumentos.
+Los [tipos de observación](https://langfuse.com/docs/observability/features/observation-types) incluyen `generation`, `agent`, `tool`, `chain`, `retriever`, `evaluator`, `embedding`, `guardrail`, `span` y `event`. El tipo determina qué puedo analizar. Una observación de tipo `generation` incluye el modelo, el consumo y el coste. Si filtro por `tool`, puedo comprobar qué herramienta eligió el agente y qué argumentos le pasó.
 
 Un árbol útil conserva el vocabulario de la aplicación:
 
@@ -219,7 +219,7 @@ Estos atributos permiten preguntas que importan a la operación:
 
 - qué versión comenzó a producir más errores;
 - qué característica concentra el coste o la latencia;
-- que los rastros pertenecen a la misma sesión;
+- qué trazas pertenecen a la misma sesión;
 - cómo se comporta un agente en el entorno;
 - cuánto consume una conversación o un inquilino.
 
@@ -231,19 +231,19 @@ La latencia debe desglosarse por la misma razón. Los números a continuación s
 
 | Paso | Latencia ilustrativa |
 | --- | ---: |
-| recuperación | 400ms |
+| recuperación | 400 ms |
 | generación 1 | 1.800 ms |
-| herramienta HTTP | 4,700 ms |
-| generación 2 | 900ms |
-| validación | 200ms |
+| herramienta HTTP | 4.700 ms |
+| generación 2 | 900 ms |
+| validación | 200 ms |
 
-“El agente tardó ocho segundos”, describe el síntoma. El árbol muestra qué frontera merece una investigación.
+«El agente tardó ocho segundos» describe el síntoma. El árbol muestra por dónde empezar a investigar.
 
 ## Observar todavía no te dice si la respuesta fue buena
 
-Una ejecución puede tener baja latencia, bajo coste y ningún error técnico, pero entregar una respuesta incorrecta. Por lo tanto, el seguimiento y la evaluación deben cumplir.
+Una respuesta puede llegar rápido, costar poco y ser incorrecta aunque no haya fallado ninguna llamada. Por eso relaciono cada traza con la evaluación de la respuesta.
 
-En Langfuse, **puntuaciones** Almacena los resultados de la evaluación. Pueden provenir de comentarios de los usuarios, revisión humana, código, LLM como juez u otra canalización y pueden vincularse a seguimiento, observación, sesión o ejecución de conjunto de datos. [scores documentation](https://langfuse.com/docs/evaluation/scores/overview) distingue valores numéricos, categóricos, booleanos y textuales.
+Langfuse guarda los resultados de las evaluaciones como **puntuaciones**. Pueden proceder de los usuarios, de una revisión humana, de código, de un LLM que actúa como juez o de otro proceso. Puedo asociarlas a una traza, una observación, una sesión o una ejecución sobre un conjunto de datos. La [documentación sobre puntuaciones](https://langfuse.com/docs/evaluation/scores/overview) distingue valores numéricos, categóricos, booleanos y de texto.
 
 En lugar de un solo “bueno” o “malo” para toda la carrera, puedo separar:
 
@@ -256,7 +256,7 @@ En lugar de un solo “bueno” o “malo” para toda la carrera, puedo separar
 
 Una mala respuesta puede venir de una buena generación apoyada por el documento equivocado. Una sola puntuación ocultaría esta diferencia.
 
-## LLM-como-juez es una señal, no una oración
+## Cuánto peso darle a la puntuación de un LLM
 
 Un juez recibe una entrada, salida, contexto y rúbrica, y devuelve una puntuación con una justificación. [LLM-as-a-Judge documentation](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge) permite aplicar evaluadores a observaciones de producción o experimentos con conjuntos de datos.
 
@@ -272,7 +272,7 @@ Esto ayuda a evaluar el volumen, pero evitaría convertir al Juez en un árbitro
 
 En otro post, mostré [cómo uso Langfuse con LLM-as-a-Judge sin tratar la puntuación como verdad](/es/tecnologia/como-uso-langfuse-con-llm-como-juez-sin-tratar-una-puntuacion-como-verdad/). Hay una ejecución observada, números reales, diferencias entre dos proyectos y las razones por las que Judge todavía no funciona como una puerta. Este texto tiene otro papel: organizar las piezas de la plataforma y el bucle que pueden formar.
 
-## Conjunto de datos, experimento y cierre rápido del bucle
+## Cómo relaciono el conjunto de datos, el experimento y el prompt
 
 Un caso interesante encontrado en producción puede dejar de ser solo un incidente y entrar en el conjunto de evaluación permanente:
 
@@ -294,11 +294,11 @@ El mismo conjunto de datos le permite comparar solicitudes de agentes, modelos, 
 
 | Métrica | Versión A | Versión B |
 | --- | ---: | ---: |
-| corrección | 0.82 | 0.89 |
-| latencia | 2.1s | 2.4s |
-| coste por caso | US$0.011 | US$0.008 |
+| corrección | 0,82 | 0,89 |
+| latencia | 2,1 s | 2,4 s |
+| coste por caso | 0,011 USD | 0,008 USD |
 
-No hay un ganador universal en esta tabla. La versión B mejora dos signos y empeora otro; la elección depende del límite de latencia, la relevancia de la ganancia de calidad y la confiabilidad del método que produjo la puntuación.
+En este ejemplo, la versión B cuesta menos por caso y obtiene una puntuación más alta, pero tarda 0,3 s más. Para elegir tendría que saber cuánta latencia admite la aplicación, si la mejora importa y hasta qué punto puedo fiarme de la evaluación.
 
 Las versiones conservan el contenido exacto; las etiquetas como `staging` y `production` apuntan a la versión utilizada por cada entorno. [La documentación de control de versiones](https://langfuse.com/docs/prompt-management/features/prompt-version-control) muestra que mover la etiqueta también permite la reversión.
 
@@ -314,7 +314,7 @@ production label
 traces e scores
 ```
 
-El trazo debe permanecer vinculado a la versión realmente utilizada. De lo contrario, el indicador permanece versionado en la plataforma, pero la respuesta en producción pierde su procedencia.
+Cada traza debe identificar la versión del prompt que se usó. De poco sirve guardar todas las versiones si después no puedo saber cuál produjo una respuesta concreta.
 
 ## El auto-alojamiento controla el destino, no el contenido capturado
 
@@ -339,7 +339,7 @@ Ya describí [una actualización real de Langfuse en mi Homelab](/es/tecnologia/
 
 Esta arquitectura también entró en mi pensamiento sobre [cuándo comenzar con PostgreSQL y cuándo aceptar otro servicio](/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/).
 
-El auto-alojamiento le ayuda a controlar dónde viven los rastros. No decide qué datos deben ingresar a ellos. Los documentos recuperados, los parámetros de la herramienta, las respuestas, los datos del usuario y los metadatos pueden contener información personal, secretos o contenido interno.
+Alojar Langfuse en mi propia infraestructura me permite decidir dónde guardar las trazas. Todavía tengo que elegir qué registrar. Los documentos recuperados, los parámetros de las herramientas, las respuestas, los datos de los usuarios y los metadatos pueden contener información personal, secretos o contenido interno.
 
 La política debe responder, antes de capturar:
 
@@ -372,18 +372,18 @@ response
 
 Entonces añadiría:
 
-1. `user_id`, `session_id`, entorno, versión y agente y versiones rápidas;
+1. `user_id`, `session_id`, entorno, versión de la aplicación y versiones del agente y del prompt;
 2. entrada y salida estrictamente necesarias para revisar el caso;
 3. latencia, uso, coste y retroalimentación del usuario;
 4. uno o dos controles deterministas vinculados al contrato;
 5. una rúbrica semántica corta, cuando hay razones para usar un juez;
-6. humanos asociados exactamente con el resultado evaluado.
+6. la revisión humana vinculada a la respuesta exacta que se evaluó.
 
 El siguiente hábito es preguntar, después de cada fracaso relevante: **¿Debería incluirse este caso en el conjunto de datos?** Si la respuesta es sí, el incidente protege ahora una comparación futura. La aplicación no aprende por sí sola; el proceso de ingeniería acumula casos reales y los utiliza para evaluar las versiones.
 
 ## El tablero no es el objetivo
 
-Es fácil de instalar observabilidad, abrir una pantalla llena de rastros y sentir que el problema ha sido resuelto. Miles de rastros sin procesar son todavía sólo miles de rastros.
+Al abrir un panel con miles de trazas es fácil pensar que el problema está resuelto. Todavía hace falta decidir qué hacer con ellas.
 
 El valor aparece cuando hay un bucle operativo:
 

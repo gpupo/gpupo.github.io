@@ -198,7 +198,7 @@ In the November alert, [CERT-EU points out this limitation in the ARTEX implemen
 
 In [Giving AI tools is not giving authorization](/en/tech/giving-ai-tools-is-not-giving-authorization/), I wrote about separating the ability to request an operation from the authorization to perform it. The same principle applies here.
 
-I don't consider it sufficient to instruct an agent to only investigate certain servers. I prefer to build an environment in which he is technically incapable of catching up with others.
+I wouldn’t rely on an instruction telling an agent which servers it may inspect. I’d restrict its environment so it can reach only those servers.
 
 To experiment with offensive security agents on your own systems or with explicit authorization, I would establish some requirements:
 

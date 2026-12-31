@@ -164,7 +164,7 @@ Lo que ayer requería un artículo entero hoy puede convertirse en una línea de
 
 Lo que requiere su propio código puede convertirse en funcionalidad del modelo.
 
-Una tubería sofisticada puede ser reemplazada por un contexto más amplio.
+Una ventana de contexto más amplia puede sustituir a un pipeline complejo.
 
 Algo que dependiera de un mensaje puede migrar a una herramienta.
 
@@ -242,7 +242,7 @@ También estoy empezando a ver una especie de **legado conceptual de la IA**.
 
 Estas son soluciones llenas de decisiones tomadas para superar las limitaciones de los modelos anteriores:
 
-gigantescos, enormes tuberías, fragmentación excesiva, demasiados agentes, RAG aplicado automáticamente, marcos apilados, capas de abstracción que nadie sabe exactamente por qué existen.
+Prompts gigantescos, pipelines enormes, fragmentación excesiva, demasiados agentes, RAG aplicado por defecto, frameworks superpuestos y capas de abstracción que ya nadie sabe para qué sirven.
 
 Todo sigue funcionando.
 

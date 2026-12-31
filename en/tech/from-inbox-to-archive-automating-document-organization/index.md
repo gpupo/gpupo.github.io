@@ -22,37 +22,37 @@ An input folder full of PDFs and images turns simple tasks into recurring work: 
   <figcaption>Document filing cabinets. Attributed to Verloren Hoop~commonswiki / <a href="https://commons.wikimedia.org/wiki/File:Metal_File_Cabinet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-I set up a small flow to automate this routine. It extracts the content, identifies the type of document, suggests a name with relevant information, forwards the file and generates a Markdown version for search and history.
+I set up a small workflow to handle that routine. It extracts the contents, identifies the document type, suggests a descriptive filename and moves the file to its destination. It also creates a searchable Markdown copy for the audit trail.
 
 ## The pipeline
 
 The flow can be described as:
 
 ```text
-entrada → enriquecimento → classificação → nomeação → destino → histórico
+inbox → enrichment → classification → naming → destination → history
 ```
 
 Each step has a different responsibility:
 
-- OCR transforms image into text;
+- OCR turns images into text;
 - converters extract content from PDFs;
 - rules deal with known formats and password-protected files;
 - a local model interprets the content and proposes metadata;
 - the system moves the original to the destination;
 - Markdown preserves a searchable copy for auditing.
 
-Large PDFs can be processed with page limits to reduce cost and likelihood of failure. Bills, vouchers, invoices, policies and statements follow the same principle, but may have different classification rules.
+For large PDFs, a page limit can reduce costs and the risk of processing failures. Brazilian payment slips (boletos), receipts, invoices, insurance policies and statements follow the same steps, though the classification rules may differ.
 
 ## Determinism before AI
 
-I wouldn't hand over the entire decision to the model. Extent, size, checksum, known patterns and processing status are information that can be verified by code.
+I can check the file extension, size, checksum, known patterns and processing status in code. I wouldn’t leave the whole decision to a model.
 
-It would use AI where there is interpretation: identifying that a document is an invoice, extracting a date or suggesting an understandable name. Even so, the system should save the source text, the model proposal and the final decision.
+I’d use AI for tasks that call for interpretation, like recognizing an invoice, extracting a date or suggesting a meaningful filename. I’d still keep the source text, the model’s suggestion and the final decision.
 
-Documents can contain financial, personal data and contract information. Therefore, using an on-premises model reduces exposure but does not eliminate the need for access control, retention, and cleanup of temporary files.
+These documents can contain financial records, personal details and contract terms. Running the model locally reduces exposure. I still need access controls, a retention policy and a way to clean up temporary files.
 
-## The human remains in the flow
+## What I’d leave for human review
 
-A suggested name should not be applied silently when trust is low. I would leave the ambiguous cases in a review queue, with the original, extract, and suggestion available in the same place.
+If confidence in a suggested name is low, I wouldn’t silently rename the file. I’d put it in a review queue with the original document, the extracted text and the suggested name side by side.
 
-Automation success is not about moving every file without intervention. It’s about reducing the number of repetitive decisions and keeping track of what happened with each document.
+I’d judge the automation by two questions. Do I make fewer repetitive decisions? Can I still trace what happened to each document?

@@ -48,9 +48,9 @@ Sería cuidadoso con acciones irreversibles, credenciales y flujos que son difí
 
 CrewAI, AutoGen y otras bibliotecas pueden ayudar cuando diferentes roles necesitan colaborar. Antes de dividir un problema en agentes, probaría que la tarea requiere la división. Cada agente agrega contexto, costo, latencia y una nueva posibilidad de falla.
 
-### Tuberías de datos
+### Pipelines de datos
 
-Airflow y orquestadores similares no nacieron para los agentes, pero siguen siendo útiles cuando la principal preocupación es la programación, reprocesamiento y monitoreo de pasos de datos. Una tubería predecible no necesita ser convertida en un agente solo porque hay un modelo en el camino.
+Cuando necesito programar tareas, repetir el procesamiento de datos y supervisar cada paso, Airflow y otros orquestadores siguen siendo útiles. Una llamada a un modelo puede formar parte de un pipeline previsible sin que tenga que convertirlo en un agente.
 
 ## 2026 Actualización
 
@@ -60,7 +60,7 @@ AutoGen ha entrado en modo de mantenimiento. Para nuevos proyectos, Microsoft ah
 
 La separación entre LangChain y LangGraph también se ha vuelto más explícita. LangChain ofrece abstracciones e integraciones de alto nivel para agentes de construcción. [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) sirve como un tiempo de ejecución de orquestación de bajo nivel para transmisiones largas y con estado. Cuando necesito control sobre persistencia, reanudación e intervención humana, es LangGraph el que evaluaría directamente.
 
-Airflow, a su vez, obtuvo su propio soporte para LLM y agentes. [Proveedor común de IA](https://airflow.apache.org/blog/common-ai-provider/), lanzado en abril de 2026 para Airflow 3+, operadores agregados para llamadas de modelos, agentes de herramientas y aprobación humana. La versión inicial todavía era `0.x`, sujeta a cambios incompatibles. Esto no hace que cada flujo de IA sea un caso para Airflow: la opción tiene más sentido cuando los pasos de agente ya pertenecen a una tubería que necesita programación, reintentos, credenciales y credenciales operativas.
+Airflow también incorporó soporte para LLM y agentes. [Common AI Provider](https://airflow.apache.org/blog/common-ai-provider/), publicado en abril de 2026 para Airflow 3 y versiones posteriores, añadió operadores para llamar a modelos, usar agentes con herramientas y solicitar aprobación humana. La primera versión era `0.x` y aún podía introducir cambios incompatibles. Me plantearía usar Airflow si esos pasos ya forman parte de un pipeline que requiere programación de tareas, reintentos, credenciales centralizadas y observabilidad operativa.
 
 ## Los criterios que utilizaría
 

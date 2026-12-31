@@ -82,7 +82,7 @@ There is also a statistical caution: quality comparisons typically consider case
 
 The most useful aspect of the study is that it does not stop at one-shot generation.
 
-In one of the experiments, when the script fails, the model receives the previous code and traceback from Blender. He can retry up to two times. This cycle increased aggregate executability from approximately 70% to 97%, a gain of more than 27 percentage points.
+In one of the experiments, when the script fails, the model receives the previous code and traceback from Blender. The model gets up to two retries. This cycle increased aggregate executability from approximately 70% to 97%, a gain of more than 27 percentage points.
 
 Most of the improvement came from localized bugs in the Blender 5.0 API. With access to traceback, models can exchange an incompatible call, correct a parameter or adjust a piece of code. It's a familiar scenario for those who work with programming agents: the tool provides objective evidence, and the model uses that evidence to repair the implementation.
 

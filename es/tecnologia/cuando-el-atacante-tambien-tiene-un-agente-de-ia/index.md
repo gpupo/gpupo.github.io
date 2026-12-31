@@ -236,7 +236,7 @@ Para empezar, me gustaría comprobar que el equipo es consciente de los servicio
 
 ¿Podríamos actualizar sus dependencias, detectar regresiones y distribuir una solución? ¿Quién recibiría los hallazgos y decidiría el tratamiento? Estas capacidades siguen siendo relevantes independientemente de la inteligencia artificial.
 
-La infraestructura como código, contenedores y tuberías automatizadas puede facilitar la incorporación de agentes en los procesos existentes. Su presencia por sí sola no garantiza que el entorno de prueba represente la producción o que una solución pueda implementarse con confianza.
+La infraestructura como código, los contenedores y los pipelines automatizados pueden facilitar la incorporación de agentes a los procesos existentes. Aun así, hay que comprobar si el entorno de pruebas representa lo que ocurre en producción y si se puede desplegar la corrección con confianza.
 
 Donde predominan las intervenciones manuales, el conocimiento informal y los entornos difíciles de reproducir, un agente puede revelar limitaciones sin ofrecer condiciones para resolverlas.
 

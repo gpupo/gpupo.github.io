@@ -24,9 +24,9 @@ An AI agent can produce something in minutes that would take me an afternoon to 
 
 I have organized a personal library of sheet music and study materials. Part of the work is technical: preserving the original files, recording the origin of each PDF, identifying repeated versions and making it clear which images will only serve as a reference for future transcription. Part of it is musical: deciding how that information should appear to whoever is playing.
 
-I already wrote about [how I use Codex to take care of my tabs](/en/music/using-codex-to-look-after-my-tablature/). As I continued this work, I realized that the relationship with the agent increasingly resembled a familiar dynamic: I was in the senior role, while he was working as a high-energy junior.
+I already wrote about [how I use Codex to take care of my tabs](/en/music/using-codex-to-look-after-my-tablature/). As I continued this work, I realized that the relationship with the agent increasingly resembled a familiar dynamic: I was in the senior role, with the agent in the role of an energetic junior.
 
-Not because the agent is a person at the beginning of their career. The comparison concerns the division of labor: he can do a lot, but he still depends on someone who explains the objective, the conventions and the approval criteria.
+What feels familiar is the division of labor. The agent can do a lot, but someone still has to explain the goal, the conventions and what counts as an acceptable result.
 
 ## I was teaching library conventions
 
@@ -45,11 +45,11 @@ So I asked:
 > Create a MuseScore file with the *Blue Monk* melody, but applied to the
 > double bass.
 
-The agent did a lot of things right. He used the score I had provided as a reference, wrote the 12 measures, placed the melody in the bass sound register, created a tablature for four strings and linked the staff and TAB in the same file.
+The agent did a lot of things right. It used the score I had provided as a reference, wrote the 12 measures, placed the melody in the bass sound register, created a tablature for four strings and linked the staff and TAB in the same file.
 
 It also recorded editorial choices and tested the results. The work's documentation includes 65 notes on each staff and 65 editable correspondences between traditional notation and tablature. After saving to MuseScore, a MusicXML comparison confirmed that concert pitches, rhythms, slurs, and string and fret positions remained the same.
 
-But the agent made a decision that I wouldn't have made. He chose a treble clef with an octave indication below because the melody was visually cleaner. There was a technical justification: the high register would require fewer supplementary lines.
+But the agent made a decision that I wouldn't have made. It chose a treble clef with an octave indication below because the melody was visually cleaner. There was a technical justification: the high register would require fewer supplementary lines.
 
 An important convention was missing from my context. In my library, a score for double bass must use a bass clef, even when registering the melody makes the reading visually less compact.
 

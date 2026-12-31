@@ -106,7 +106,7 @@ Además de reducir el contexto innecesario, este enfoque preserva la responsabil
 
 Dos ejemplos de esta separación ya aparecen en otros textos en este sitio. [ `PRD.md` preserva el tema, audiencia, alcance y criterios de aceptación](/es/tecnologia/prd-md-como-dar-contexto-de-producto-a-los-agentes-de-ia/), mientras que [ `DESIGN.md` registra la memoria visual y las decisiones de interacción](/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/).
 
-`AGENTS.md` no necesita copiar estos documentos, puede determinar cuándo se debe leer cada uno, cuál prevalece en su dominio y cómo validar si el cambio respetó sus decisiones.
+En `AGENTS.md` puedo indicar cuándo leer cada documento, cuál tiene prioridad en su ámbito y cómo comprobar que el cambio respeta las decisiones registradas. Así me ahorro duplicar el contenido.
 
 ## Podemos hacer que los principios de ingeniería sean operativos
 
@@ -233,9 +233,9 @@ Código / Infra / Docs
 Validação automatizada
 ```
 
-Ya tenemos aplicaciones que rigen el código, tuberías que rigen las entregas y políticas que rigen la infraestructura.
+El código ya define cómo se comportan las aplicaciones, los pipelines controlan las entregas y las políticas rigen la infraestructura.
 
-Ahora comenzamos a crear artefactos que guían a los agentes que modifican todo esto.
+Ahora también escribimos instrucciones para los agentes que modifican todo eso.
 
 No veo esto necesariamente como más burocracia, lo veo como una oportunidad para transformar el conocimiento tácito en instrucciones operativas.
 

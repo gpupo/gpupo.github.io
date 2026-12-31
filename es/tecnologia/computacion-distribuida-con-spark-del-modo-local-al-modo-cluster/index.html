@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -583,19 +583,19 @@ cluster manager                 ┌────────┬──────
 
 <p>El Streaming estructurado le permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.</p>
 
-<p><a href="https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html" title="Guía de programación de streaming estructurado — Apache Spark">La documentación de Streaming Estructurado</a> también distingue las fuentes que permiten la recuperación de desplazamiento de las destinadas solo a pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia de fallos de extremo a extremo.</p>
+<p><a href="https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html" title="Guía de programación de streaming estructurado — Apache Spark">La documentación de Structured Streaming</a> distingue las fuentes que permiten recuperar los offsets de las que solo sirven para hacer pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia a fallos de extremo a extremo.</p>
 
-<p>Antes de llamar a un oleoducto “en tiempo real”, definiría un objetivo observable:</p>
+<p>Antes de decir que un pipeline funciona «en tiempo real», definiría un objetivo que se pudiera medir.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
 3
-</pre></td><td class="rouge-code"><pre>evento disponível na fonte
-        → evento processado
-        → resultado confirmado no destino
+</pre></td><td class="rouge-code"><pre>evento disponible en el origen
+        → evento procesado
+        → resultado confirmado en el destino
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>La necesidad de segundos, minutos u horas lleva a diferentes opciones. La distribución del procesamiento aumenta la capacidad potencial, pero no solo define la latencia.</p>
+<p>Según el margen sea de segundos, minutos u horas, elegiría soluciones distintas. Distribuir el procesamiento puede aumentar la capacidad, pero no determina por sí solo la latencia.</p>
 <h2 id="cuándo-empezaría-sin-el-cluster">
   
   

@@ -128,7 +128,7 @@ I would treat each agent as a non-human identity, with:
 - audit of each action;
 - possibility of interruption and reversal.
 
-It’s not enough to protect the model. It is necessary to protect everything he can do.
+I need to protect the model and every action it can take.
 
 ### Interfaces began to represent intention
 

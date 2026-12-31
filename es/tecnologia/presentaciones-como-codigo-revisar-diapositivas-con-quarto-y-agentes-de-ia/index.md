@@ -60,7 +60,7 @@ Para empezar definiría la audiencia, duración, objetivo y fuentes que el agent
 
 Los 25 minutos son una limitación para este ejemplo, no un tiempo medido para el mazo existente. La intención es proporcionar criterios para la revisión: una presentación introductoria pide diferentes opciones que la capacitación técnica.
 
-El acceso al repositorio también le permite consultar el material que soporta el discurso. Si una diapositiva explica una decisión arquitectónica, el agente puede leer el documento relacionado antes de reescribir la explicación. Esto proporciona contexto; la conferencia de afirmación sigue siendo necesaria.
+El acceso al repositorio permite al agente consultar el material que sustenta la charla. Si una diapositiva explica una decisión de arquitectura, puede leer el documento correspondiente antes de reescribir la explicación. Eso le da contexto. Todavía tengo que comprobar la afirmación.
 
 Para un pequeño cambio, prefiero una petición igualmente pequeña:
 

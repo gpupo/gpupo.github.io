@@ -46,7 +46,7 @@ It leaves important questions unanswered:
 * how does the user know that the operation has finished?
 * what characterizes a correct export?
 
-An experienced person may discover these gaps by talking to the team. An agent can also ask questions, but can equally assume answers and move on. The more autonomy he has to edit, execute commands, and open pull requests, the greater the value of making these decisions explicit before implementation.
+An experienced developer might spot those gaps in a conversation with the team. An agent might ask the same questions or simply make assumptions and move on. The more freedom the agent has to edit files, run commands and open pull requests, the more it helps to spell out those decisions up front.
 
 ## The spec records intent; the other artifacts have different functions
 
@@ -218,7 +218,7 @@ A simple review might use this table:
 
 The first mistake is replacing the spec with a gigantic prompt. Too much context does not equal useful context. The agent needs to receive the relevant parts for the current task, with a clear hierarchy between standing rules, requirements and plan.
 
-The second is to write a spec that defines only the technology: “use queue X, bank Y and framework Z”. It can guide implementation, but it does not explain what problem the user solves or how to evaluate the result. Technology primarily belongs to the plane; the behavior and limits belong to the spec.
+The second mistake is writing a spec that only names technologies. “Use queue X, database Y and framework Z” may guide implementation, but it leaves two questions open. What problem does this solve for the user? How will we evaluate the result? I’d put the technology choices in the plan and describe the expected behavior and limits in the spec.
 
 The third is to ignore the spec after the first merge. If the document does not follow the actual decisions, it becomes a more dangerous source of errors than the absence of documentation.
 

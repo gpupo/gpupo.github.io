@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/whisper-cpp-api-local-transcr
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: AI, Susurrar, Discurso a texto, Homelab, Infraestructura
+Tags: AI, Whisper, Voz a texto, Homelab, Infraestructura
 
 ---
 
@@ -117,11 +117,11 @@ echo "01bf15bedffe9f39d65c1b6ff9b687ea91f59e0e  models/ggml-large-v3-turbo-q8_0.
   | sha1sum --check
 ```
 
-No elegí este archivo porque fuera “el mejor modelo”, porque, para el audio que estaba transcribiendo y la CPU disponible, ofrecía suficiente calidad sin requerir una GPU dedicada.
+Elegí este archivo porque, con la CPU disponible y el tipo de audio que transcribía, me daba suficiente calidad sin tener que dedicarle una GPU.
 
 Este equilibrio debe medirse en el entorno real. Comenzaría respondiendo estas preguntas:
 
-* ¿Cuánto tiempo llega el audio por solicitud?
+* ¿Cuánto dura el audio que llega en cada petición?
 * ¿Espera el usuario una respuesta interactiva o puede esperar en una cola?
 * ¿Cuántas transcripciones pueden ocurrir al mismo tiempo?
 * ¿Hay suficiente memoria para el modelo y la conversión temporal de archivos?

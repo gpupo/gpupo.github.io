@@ -17,19 +17,19 @@ Tags: Agentes de IA, Arquitectura de software, Orquestación, Flow, Crew
 
 En [el primer texto de esta serie](/es/tecnologia/agent-decide-crew-colabora-y-flow-orquesta-los-sistemas-con-ia/), propuse una separación:
 
-**El agente es autonomía, la tripulación es colaboración, el flujo es orquestación.**
+**Agent aporta autonomía, Crew permite colaborar y Flow orquesta el proceso.**
 
-Esta distinción es útil cuando una pregunta aparentemente simple comienza a confundir responsabilidades.
+Una pregunta aparentemente sencilla basta para ver por qué separo esas responsabilidades.
 
-Considere:
+Por ejemplo,
 
-> ¿Cuánto tengo pendiente y aún no se me debe?
+> ¿Cuál es el importe total pendiente que aún no ha vencido?
 
 Para responder, el sistema puede necesitar interpretar el significado de “no vencido”, definir el período, consultar los registros, calcular el total, validar los datos y componer la respuesta.
 
-Es posible poner todo dentro de un agente. Posibilidad, sin embargo, no decide si se trata de una buena frontera.
+Podría encargarle todo a un solo Agent. Antes de hacerlo, me preguntaría qué decisiones quiero dejar en sus manos.
 
-## El flujo controla el camino
+## Cómo dirige Flow cada consulta
 
 Empezaría por describir el proceso sin elegir una biblioteca:
 
@@ -57,9 +57,9 @@ analisar_contexto     → Agent ou Crew
 comunicar             → LLM
 ```
 
-El flujo no es “la parte determinista”. Es el lugar donde el orden, las dependencias, las excepciones y las reglas de detención son visibles. Dentro de él puede haber etapas probabilísticas y deterministas.
+En Flow puedo ver el orden de los pasos, sus dependencias, las excepciones y las reglas de parada. En el mismo proceso caben pasos probabilísticos y deterministas.
 
-## Pregunta simple: Agente solo
+## Un solo Agent para una pregunta sencilla
 
 Si la pregunta pertenece claramente a un solo dominio, llamaría directamente al experto:
 
@@ -73,17 +73,17 @@ verificação
 resposta
 ```
 
-No hay ninguna razón automática para crear una tripulación. El agente puede interpretar la solicitud y pedir a la herramienta los datos necesarios. Flow aún mantiene la verificación y decide qué hacer si falla.
+El Agent puede interpretar la pregunta y pedirle los datos a la Tool. Flow se encarga de verificar el resultado y decidir qué hacer si falla la comprobación. Hasta aquí no veo motivo para crear una Crew.
 
-Esta ruta también reduce el coste de una decisión innecesaria: un gerente no necesita elegir entre expertos que no tienen relación con la pregunta.
+También me ahorro una decisión. Si ya sé qué especialista puede responder, ¿para qué pedirle a un gestor que elija entre varios?
 
 ## Pregunta combinada: fan-out y fan-in
 
-Ahora imagine:
+Ahora cambiemos la pregunta.
 
-> ¿Cómo se relacionan mis próximos pagos con la previsión de efectivo para el período?
+> ¿Cómo afectan mis próximos pagos a la previsión de tesorería del periodo?
 
-Hay al menos dos dominios. Un equipo podría ser una opción, pero primero preguntaría si los agentes necesitan hablar o delegar entre sí.
+Aquí intervienen al menos dos áreas. Antes de crear una Crew, preguntaría si los agentes necesitan hablar entre sí o delegar trabajo unos en otros.
 
 Si cada análisis se puede hacer de forma independiente, Flow puede coordinar el trabajo:
 
@@ -101,15 +101,15 @@ Si cada análisis se puede hacer de forma independiente, Flow puede coordinar el
                        análise
 ```
 
-A este diseño lo llamaría fan-out/fan-in: el proceso distribuye las piezas, espera los resultados y los reúne. Los agentes trabajan en paralelo, pero no necesitan ser presentados como un equipo si no hay colaboración entre ellos.
+A esto lo llamaría fan-out/fan-in. Flow reparte el trabajo, espera a que terminen los análisis y reúne los resultados. Los agentes pueden trabajar en paralelo sin colaborar entre sí.
 
-`merge` también necesita un contrato. El flujo debe saber qué campos necesita devolver cada agente, cómo representar los datos faltantes y qué hacer cuando uno de los análisis falla.
+La operación `merge` también necesita un contrato. Flow debe saber qué campos devuelve cada agente, cómo representar los datos que faltan y qué hacer si falla uno de los análisis.
 
-## Recomendación de solución: Tripulación
+## Cuándo usaría una Crew para recomendar una solución
 
-La tripulación aparece cuando la investigación cambia dependiendo de las contribuciones de los expertos.
+Me plantearía usar una Crew si la aportación de cada especialista cambia el rumbo de la investigación.
 
-Considere:
+Por ejemplo,
 
 > ¿Qué alternativas tenemos para reducir la presión financiera de las próximas semanas?
 
@@ -126,13 +126,13 @@ Crew Soluções
   Agent A Agent B Agent C
 ```
 
-Aquí hay una razón concreta para la tripulación: delegación dinámica. Un experto puede elegir una combinación de artistas y utilizar el resultado de un análisis para guiar al siguiente.
+Aquí sí veo una razón para usar Crew. Un especialista puede decidir en quién delegar cada parte del trabajo y usar el resultado de un análisis para orientar el siguiente.
 
-En la propuesta que motivó esta serie, este fue el caso más claro de colaboración. El diseño, aún no probado en producción, separa el lugar donde Crew parece necesario de los caminos que pueden ser coordinados por Flow.
+Era el ejemplo más claro de colaboración en la propuesta que dio origen a esta serie. El diseño, que aún no se había llevado a producción, separaba ese caso de las consultas que Flow podía coordinar por su cuenta.
 
 ## Auditoría cualitativa y verificación fáctica
 
-El mismo cuidado se aplica a un auditor agente.
+Aplico el mismo criterio cuando encargo la revisión a un agente.
 
 Un auditor puede evaluar:
 
@@ -153,7 +153,7 @@ Para esta pregunta usaría:
 sum(records) == reported_total
 ```
 
-Mi recomendación es dejar la auditoría cualitativa en el Agente y la verificación computable en el código. Un segundo LLM puede producir una crítica útil, pero no es una fuente independiente de la suma que hizo el primer LLM.
+Dejaría la revisión cualitativa al agente y las comprobaciones que se pueden calcular al código. Un segundo LLM puede aportar una crítica útil, pero carece de una fuente independiente para verificar la suma.
 
 ## Las reglas de detención también pertenecen a Flow
 
@@ -167,7 +167,7 @@ nova contestação
 outro resultado
 ```
 
-El flujo puede convertir el caso en una regla explícita:
+En Flow puedo hacer explícita la regla de parada.
 
 ```text
 resultado divergiu?
@@ -183,14 +183,14 @@ seguir        interromper
             revisão humana
 ```
 
-Una discrepancia de hecho no debe tratarse como una invitación a dibujar un nuevo número, sino que necesita una nueva consulta, un cálculo independiente o una interrupción.
+Si las cifras no coinciden, necesito volver a consultar los datos, repetir el cálculo por una vía independiente o detener el proceso. Pedirle otra cifra al modelo no resuelve la discrepancia.
 
-## El riesgo que introduce el flujo
+## Qué riesgo introduce Flow
 
-La separación de rutas también crea un nuevo punto de fallo: el clasificador de intención. Si envía una pregunta combinada a un agente en solitario, la respuesta puede aparecer completa y dejar un dominio fuera.
+El clasificador de intenciones se convierte en otro punto de fallo. Si envía una consulta que abarca dos áreas a un solo especialista, la respuesta puede parecer completa aunque omita una de ellas.
 
-Yo probaría este límite antes de afirmar que el nuevo diseño mejoró el sistema. Un pequeño conjunto ayuda: frasear variaciones para la misma pregunta, cuentas con diferentes volúmenes y casos que requieren paginación. El criterio no solo sería una respuesta correcta; También estaría dirigiendo cada caso al camino que puede responderlo completamente.
+Antes de afirmar que el diseño mejora el sistema, probaría varias formas de plantear la misma pregunta, cuentas con distintos volúmenes de datos y casos que exigen paginación. Además de comprobar la respuesta, miraría si el clasificador eligió una ruta capaz de resolver la consulta entera.
 
-El flujo en el exterior no es una defensa contra los agentes, es una forma de reservar autonomía para las decisiones que lo requieran y mantener el proceso observable cuando las piezas comienzan a interactuar.
+Al dejar la coordinación en manos de Flow, puedo seguir el proceso cuando interactúan varios componentes y reservar la autonomía para las decisiones que la requieren.
 
-En [tercer texto](/es/tecnologia/llm-y-calculos-el-modelo-interpreta-el-software-agrega/), me ocupo de la frontera más concreta de esta arquitectura: el LLM puede decidir qué cálculo debe ocurrir, pero no debería ser la calculadora.
+En [el tercer artículo de la serie](/es/tecnologia/llm-y-calculos-el-modelo-interpreta-el-software-agrega/), me ocupo de la frontera más concreta de esta arquitectura: el LLM puede decidir qué cálculo debe ocurrir, pero no debería ser la calculadora.

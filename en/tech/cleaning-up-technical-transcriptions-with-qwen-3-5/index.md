@@ -43,7 +43,7 @@ In my case, the preservation rule needs to cover:
 
 ## Qwen should clean, not write for me
 
-The post-processing prompt acts as a strict cleanup mechanism. The first rule is simple: the model must return only the clean transcript. He must not respond, execute or comment on requests that appear in the dictated text.
+The first rule in my cleanup prompt is simple. Return only the cleaned transcript. If I dictated a request, the model must preserve it without answering it, carrying it out or commenting on it.
 
 The other rules follow the same direction:
 
@@ -66,8 +66,8 @@ I keep a short list of preferred spellings for terms that appear frequently in m
 * OpenAI
 * LiteLLM
 * LM Studio
-*MCP
-*RAG
+* MCP
+* RAG
 * SRE
 * DevOps
 * GitHub
@@ -75,15 +75,15 @@ I keep a short list of preferred spellings for terms that appear frequently in m
 * Nomad
 * Consul
 * Traefik
-*Grafana
+* Grafana
 * Loki
-* Weather
+* Tempo
 * OpenTelemetry
 * JSON
 * YAML
-*API
-*CLI
-*ADR
+* API
+* CLI
+* ADR
 * PRD
 * GGUF
 * VRAM

@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -396,98 +396,98 @@
   
 </h2>
     
-    <ul><li><a href="#el-agente-es-autonomía">El agente es autonomía</a></li><li><a href="#tripulación-es-colaboración">Tripulación es colaboración</a></li><li><a href="#el-flujo-es-el-proceso">El flujo es el proceso</a></li><li><a href="#cuando-todo-se-convierte-en-tripulación">Cuando todo se convierte en tripulación</a></li><li><a href="#un-vocabulario-para-decidir-la-implementación">Un vocabulario para decidir la implementación</a></li><li><a href="#menos-agentes-pueden-concentrar-la-autonomía">Menos agentes pueden concentrar la autonomía</a></li></ul>
+    <ul><li><a href="#qué-decisiones-dejo-en-manos-de-un-agent">Qué decisiones dejo en manos de un Agent</a></li><li><a href="#cuándo-tiene-sentido-formar-una-crew">Cuándo tiene sentido formar una Crew</a></li><li><a href="#qué-controla-flow">Qué controla Flow</a></li><li><a href="#qué-pasa-cuando-todo-acaba-en-una-crew">Qué pasa cuando todo acaba en una Crew</a></li><li><a href="#un-vocabulario-para-decidir-la-implementación">Un vocabulario para decidir la implementación</a></li><li><a href="#menos-agentes-pueden-concentrar-la-autonomía">Menos agentes pueden concentrar la autonomía</a></li></ul>
   </nav>
   
   
 
   <div class="post-body post-body--editorial-code" itemprop="articleBody">
-    <p>Un análisis de un agente financiero me dejó con dos problemas diferentes.</p>
+    <p>Al analizar un agente financiero me encontré con dos problemas distintos.</p>
 
-<p>Las respuestas fueron más lentas de lo que deberían ser a preguntas simples, y en un caso documentado, la misma pregunta, para la misma cuenta, produjo seis números diferentes en seis intentos, ninguno de ellos correcto.</p>
+<p>El agente tardaba demasiado en responder a preguntas sencillas. En un caso documentado, la misma pregunta sobre la misma cuenta dio seis cifras distintas en seis intentos. Las seis eran incorrectas.</p>
 
-<p>En la configuración analizada, una única <code class="language-plaintext highlighter-rouge">Crew</code> jerárquica reunía 12 miembros y recibía una tarea genérica. Era fácil atribuir todos los problemas a la orquestación. Pero los dos síntomas apuntaban a diferentes capas: el enrutamiento podía ser costoso e inexacto; la aritmética necesitaba una fuente independiente del modelo.</p>
+<p>Una sola <code class="language-plaintext highlighter-rouge">Crew</code> jerárquica de 12 miembros recibía una tarea genérica. Era tentador atribuir ambos problemas a la orquestación. El enrutamiento podía resultar caro e impreciso, pero para comprobar las sumas necesitaba una fuente independiente del modelo.</p>
 
-<p>No trato este caso como un punto de referencia. Es la observación de una configuración específica y una propuesta que todavía estaba en discusión. Lo que cambió fue mi forma de nombrar responsabilidades.</p>
+<p>Es un caso concreto. La propuesta aún se estaba discutiendo y sería prematuro usarla como referencia para comparar sistemas. Lo que sí cambió fue mi forma de nombrar las responsabilidades.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/agent-crew-flow-orchestration.png" alt="Diagrama de estilo de boceto que muestra agentes y herramientas distribuidos alrededor de un flujo con pasos de ejecución y validación" width="1536" height="1024" loading="lazy" decoding="async" />
   <figcaption>Una lectura visual de la composición: los agentes interpretan y deciden, el flujo coordina los pasos y el software ejecuta y verifica las operaciones concretas.</figcaption>
 </figure>
-<h2 id="el-agente-es-autonomía">
+<h2 id="qué-decisiones-dejo-en-manos-de-un-agent">
   
   
-    <a href="#el-agente-es-autonomía" class="anchor-heading" aria-labelledby="el-agente-es-autonomía"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El agente es autonomía
+    <a href="#qué-decisiones-dejo-en-manos-de-un-agent" class="anchor-heading" aria-labelledby="qué-decisiones-dejo-en-manos-de-un-agent"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué decisiones dejo en manos de un Agent
   
   
 </h2>
     
 
-<p>Mi definición de trabajo es simple: a un <code class="language-plaintext highlighter-rouge">Agent</code> se le da un objetivo, interpreta el contexto disponible, puede usar herramientas y elige cómo avanzar.</p>
+<p>Para mí, un <code class="language-plaintext highlighter-rouge">Agent</code> recibe un objetivo, interpreta el contexto disponible y elige cómo avanzar. Puede usar herramientas si las necesita.</p>
 
 <p>El valor está en la libertad sobre el camino: un agente puede investigar una situación, elegir una fuente, comparar alternativas o decidir qué experto consultar.</p>
 
 <p>Esto no significa que cada tarea interpretativa necesite un agente independiente, ya que un solo agente puede realizar múltiples pasos de investigación cuando pertenecen al mismo objetivo y no requieren coordinación entre roles.</p>
 
 <p>El límite aparece cuando la tarea ya tiene una secuencia conocida y una regla de salida exacta. Para calcular una suma o verificar una igualdad, la autonomía no agrega juicio útil. Solo puede introducir variación.</p>
-<h2 id="tripulación-es-colaboración">
+<h2 id="cuándo-tiene-sentido-formar-una-crew">
   
   
-    <a href="#tripulación-es-colaboración" class="anchor-heading" aria-labelledby="tripulación-es-colaboración"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Tripulación es colaboración
+    <a href="#cuándo-tiene-sentido-formar-una-crew" class="anchor-heading" aria-labelledby="cuándo-tiene-sentido-formar-una-crew"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cuándo tiene sentido formar una Crew
   
   
 </h2>
     
 
-<p>Un <code class="language-plaintext highlighter-rouge">Crew</code> es un equipo de agentes, pero una lista de agentes no forma automáticamente un equipo.</p>
+<p>Una <code class="language-plaintext highlighter-rouge">Crew</code> es un equipo de agentes. Para decidir si necesito uno, me fijo en cómo colaboran sus miembros.</p>
 
-<p>Yo usaría esta abstracción cuando hay colaboración real, por ejemplo:</p>
+<p>Buscaría situaciones como estas.</p>
 
 <ul>
-  <li>un agente delega parte del problema a otro</li>
+  <li>un agente delega parte del problema en otro;</li>
   <li>el resultado de un experto cambia la investigación del siguiente;</li>
-  <li>los participantes comparten contexto y dependen unos de otros</li>
+  <li>los participantes comparten contexto y dependen unos de otros;</li>
   <li>alguien tiene que elegir dinámicamente qué expertos involucrar.</li>
 </ul>
 
-<p>En el análisis que motivó esta serie, la dinámica relación de delegación apareció principalmente en el núcleo Solutions, que podía elegir entre cuatro ejecutores. Otros expertos tenían su propio dominio, producían un análisis o simplemente traducían un resultado. Ponerlos en el mismo <code class="language-plaintext highlighter-rouge">Crew</code> no transformaba estas actividades en colaboración.</p>
+<p>En el caso que dio origen a esta serie, vi ese tipo de delegación sobre todo en el núcleo de soluciones, que podía elegir entre cuatro ejecutores. Otros especialistas se ocupaban de su propio dominio, elaboraban un análisis o se limitaban a traducir un resultado. Agruparlos en una misma <code class="language-plaintext highlighter-rouge">Crew</code> no hacía que colaborasen.</p>
 
-<p>Un equipo comienza a tener sentido cuando la cooperación es parte del trabajo, no cuando queremos que el diagrama se vea más sofisticado.</p>
-<h2 id="el-flujo-es-el-proceso">
+<p>Si al quitar la Crew solo cambia el aspecto del diagrama, me cuesta justificarla.</p>
+<h2 id="qué-controla-flow">
   
   
-    <a href="#el-flujo-es-el-proceso" class="anchor-heading" aria-labelledby="el-flujo-es-el-proceso"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El flujo es el proceso
+    <a href="#qué-controla-flow" class="anchor-heading" aria-labelledby="qué-controla-flow"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué controla Flow
   
   
 </h2>
     
 
-<p>Hay una responsabilidad diferente: decidir el orden y las condiciones de ejecución.</p>
+<p>Queda por decidir en qué orden se ejecutan los pasos y bajo qué condiciones.</p>
 
 <p><code class="language-plaintext highlighter-rouge">Flow</code> puede determinar:</p>
 
 <ul>
   <li>qué camino seguirá una solicitud;</li>
-  <li>que pasos se ejecutan en paralelo;</li>
-  <li>cuando se consolidarán los resultados;</li>
-  <li>que errores permiten un nuevo intento;</li>
-  <li>cuando una validación interrumpe el proceso;</li>
-  <li>cuando se requiera la aprobación humana.</li>
+  <li>qué pasos se ejecutan en paralelo;</li>
+  <li>cuándo se reúnen los resultados;</li>
+  <li>qué errores permiten reintentar una operación;</li>
+  <li>cuándo una validación detiene el proceso;</li>
+  <li>cuándo hace falta la aprobación de una persona.</li>
 </ul>
 
-<p>Mi definición se veía así:</p>
+<p>Así distingo las tres responsabilidades.</p>
 
-<p><strong>El agente es la unidad de autonomía.</strong></p>
+<p><strong>Agent es la unidad de autonomía.</strong></p>
 
-<p><strong>La tripulación es la unidad de colaboración.</strong></p>
+<p><strong>Crew es la unidad de colaboración.</strong></p>
 
 <p><strong>Flow es la unidad de orquestación.</strong></p>
 
-<p>Flujo no significa que todo dentro de ella es determinista. Puede llamar a un LLM para interpretar una pregunta, ejecutar código para calcular un valor, consultar una API y pedir revisión humana. Lo que lo define es hacer que el proceso sea explícito y controlable.</p>
-<h2 id="cuando-todo-se-convierte-en-tripulación">
+<p>Un Flow puede llamar a un LLM para interpretar una pregunta, ejecutar código para calcular un importe, consultar una API y solicitar una revisión humana. Aunque algunos pasos sean probabilísticos, puedo ver y controlar la secuencia.</p>
+<h2 id="qué-pasa-cuando-todo-acaba-en-una-crew">
   
   
-    <a href="#cuando-todo-se-convierte-en-tripulación" class="anchor-heading" aria-labelledby="cuando-todo-se-convierte-en-tripulación"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cuando todo se convierte en tripulación
+    <a href="#qué-pasa-cuando-todo-acaba-en-una-crew" class="anchor-heading" aria-labelledby="qué-pasa-cuando-todo-acaba-en-una-crew"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué pasa cuando todo acaba en una Crew
   
   
 </h2>
@@ -511,17 +511,17 @@
 └── Agent redator
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Pero él mezcla responsabilidades de diferentes naturalezas:</p>
+<p>El problema es que el diagrama mezcla responsabilidades distintas.</p>
 
 <ul>
-  <li>clasificación e interpretación pueden justificar una llamada al modelo;</li>
-  <li>el cálculo debe seguir una regla ejecutable</li>
+  <li>la clasificación y la interpretación pueden justificar una llamada al modelo;</li>
+  <li>el cálculo debe seguir una regla ejecutable;</li>
   <li>la validación factual debe comparar valores o invariantes;</li>
-  <li>la escritura puede usar un LLM después de que los hechos estén cerrados;</li>
-  <li>el enrutamiento, reintento y parada pertenecen al proceso.</li>
+  <li>un LLM puede redactar la respuesta una vez comprobados los hechos;</li>
+  <li>el proceso controla el enrutamiento, los reintentos y las condiciones de parada.</li>
 </ul>
 
-<p>Nombrar cada caja <code class="language-plaintext highlighter-rouge">Agent</code> no resuelve esta confusión, solo hace que las tareas sean probabilísticas y que quizás puedan probarse con una entrada y salida bien definidas.</p>
+<p>Si llamo <code class="language-plaintext highlighter-rouge">Agent</code> a cada uno de esos bloques, corro el riesgo de introducir variación en tareas que podría probar con entradas y salidas bien definidas.</p>
 <h2 id="un-vocabulario-para-decidir-la-implementación">
   
   
@@ -537,8 +537,8 @@
   <thead>
     <tr>
       <th>Responsabilidad</th>
-      <th>Abstracción Yo evaluaría primero</th>
-      <th>Criterios principales</th>
+      <th>Primera opción que evaluaría</th>
+      <th>Pregunta clave</th>
     </tr>
   </thead>
   <tbody>
@@ -549,23 +549,23 @@
     </tr>
     <tr>
       <td>Consultar un sistema externo</td>
-      <td>Herramienta</td>
+      <td>Tool</td>
       <td>¿Hay un contrato de entrada y salida?</td>
     </tr>
     <tr>
-      <td>Añadir, contar o comparar</td>
+      <td>Sumar, contar o comparar</td>
       <td>Código</td>
       <td>¿La misma entrada debería producir la misma salida?</td>
     </tr>
     <tr>
-      <td>Elige el siguiente camino</td>
+      <td>Elegir el siguiente paso</td>
       <td>Flow</td>
       <td>¿La regla de enrutamiento debe ser observable?</td>
     </tr>
     <tr>
-      <td>Delegado entre expertos</td>
+      <td>Delegar entre especialistas</td>
       <td>Crew</td>
-      <td>¿El trabajo realmente cambia dependiendo de las contribuciones?</td>
+      <td>¿El resultado de un especialista cambia lo que hará el siguiente?</td>
     </tr>
     <tr>
       <td>Explicar el resultado</td>
@@ -585,11 +585,11 @@
 </h2>
     
 
-<p>Eliminar cálculos, reintentos, permisos y detener reglas de un agente no necesariamente reduce el uso de IA. Mi interpretación es lo contrario: la autonomía se concentra donde ayuda a lidiar con la ambigüedad, la investigación y el juicio.</p>
+<p>Puedo sacar del agente los cálculos, los reintentos, los permisos y las reglas de parada sin reducir necesariamente el uso de IA. Así concentro la autonomía en las tareas que exigen investigar, interpretar algo ambiguo o ejercer el juicio.</p>
 
 <p>El agente puede operar dentro de estructuras que garantizan límites, estado y repetibilidad. No necesita reemplazar el código que ya sabe cómo realizar estas funciones.</p>
 
-<p>Cuando diseño una nueva arquitectura, empiezo con una lista de responsabilidades. Solo entonces decido cuáles serán Agente, Tripulación, Flujo, Herramienta o Código.</p>
+<p>Cuando diseño una arquitectura, empiezo por enumerar las responsabilidades. Después decido cuáles corresponden a Agent, Crew, Flow, Tool o al código.</p>
 
 <p>En <a href="/es/tecnologia/flow-por-fuera-cuando-usar-un-agente-solo-fan-out-o-crew/">el siguiente texto de la serie</a>, aplico esta separación a un chatbot que consulta información financiera.</p>
 

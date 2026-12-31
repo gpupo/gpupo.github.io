@@ -22,7 +22,7 @@ An agent can write correct code and still build the wrong product.
   <figcaption>A residential floor plan as an example of a design specification. Boereck / <a href="https://commons.wikimedia.org/wiki/File:Sample_Floorplan.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Sample_Floorplan.jpg#Licensing">public domain</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-This happens when he is given a task like “add a screen to export reports” but does not know the decisions that produced that task. Who needs to export? For what use? What data can leave the system? What is out of scope? How to check if the change solved the problem?
+Suppose I ask an agent to “add a screen to export reports” without explaining how we arrived at that request. Who needs the reports? What will they use them for? Which data can leave the system? What’s out of scope? How will we know whether the change helped?
 
 Without these answers, the agent needs to fill in the gaps. You can include PDF when CSV would suffice, create unnecessary schedules or ignore active filters. Each choice can be technically defensible and, at the same time, incompatible with the product.
 
@@ -180,7 +180,7 @@ O sistema deve preservar cada diagnóstico enviado como um registro de
 auditoria imutável, associado ao incidente e ao autor.
 ```
 
-Bank, scheme and protocol can all belong to a technical specification. If one of these choices is already an approved product restriction, it can be referenced in the PRD, with the reason. The separation does not have to be rigid; needs to prevent an implementation preference from being confused with a user need.
+The choice of database, schema and protocol usually belongs in a technical specification. If the product already requires one of them, I’d reference that decision in the PRD and explain why. The distinction matters when an implementation preference starts to look like a user need.
 
 A possible division of responsibilities is:
 

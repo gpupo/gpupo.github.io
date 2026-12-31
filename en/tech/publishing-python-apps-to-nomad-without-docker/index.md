@@ -22,7 +22,7 @@ Docker solves many problems. In a small environment, it can also introduce probl
   <figcaption>Wikimedia Foundation servers, shown as an example of physical infrastructure. Victor Grigas / <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-I had few internal Python applications to publish in a homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, *health checks* and a predictable path to get back online after a `git push`. They didn't need portability between providers or dozens of replicas.
+I had a few internal Python apps to deploy in my homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, health checks and a predictable way to come back online after a `git push`. I didn’t need dozens of replicas or the ability to move between providers.
 
 For this context, my decision was to run Python directly through Nomad's `raw_exec` driver. The application environment is isolated in `.venv`, created by `uv`, and the publication process follows this flow:
 
@@ -41,9 +41,9 @@ git push
 
 In this environment, the complete path usually takes between 15 and 20 seconds. This number describes a small application, a local network, and a single replica. It is not a promise of latency for any pipeline.
 
-## The problem was not running Python
+## What happens after Python starts?
 
-Uploading a FastAPI with `uvicorn` is simple. Work begins when the service needs to remain operable after the first demonstration.
+Starting a FastAPI app with `uvicorn` is easy. Keeping it running after the first demo takes more work.
 
 I needed to answer basic questions:
 
@@ -55,7 +55,7 @@ I needed to answer basic questions:
 
 A container image is a common answer to part of these questions. In this case, it would create another operational cycle: build, version, send to a registry and download the image to the node chosen by the scheduler. This is suitable when there are many services, multiple environments, or a strong need for portability. For a small collection of internal applications, I preferred to keep the deployable artifact as a Git repository and a reproducible *virtual environment*.
 
-## Three borders make deployment easier to operate
+## Three boundaries that make deployments easier to manage
 
 My organization separates code, data, and operational identity.
 
@@ -122,15 +122,15 @@ job "minha-aplicacao" {
 }
 ```
 
-Nomad chooses the door. The Consul receives the service record and the result of the *health check*. Traefik uses this information to find a healthy allocation and route the request. The application does not need to know the external port, nor does the proxy need to be manually configured with each deployment.
+Nomad picks the port. Consul receives the service registration and the health check result. Traefik uses that information to route requests to a healthy allocation. The app doesn’t need to know the external port, and I don’t have to reconfigure the proxy by hand on every deployment.
 
 The `/health` endpoint deserves attention. It should not rely on a slow or unstable call to an external service just to prove that the process exists. I would start with a short check of the application and add critical dependencies only when the semantics of the service justify it.
 
-## `nomad job run` does not notice a code change
+## Why `nomad job run` can leave the old code running
 
 This was the most important lesson from the flow.
 
-The scheduler compares the job specification. It does not keep track of the contents of the Git directory used by the process. If the HCL remains the same and only the Python code has changed, running `nomad job run` can maintain the existing allocation. `uvicorn` continues running the version that was already in memory.
+The scheduler compares job specifications. It doesn’t track the contents of the Git checkout the process uses. If only the Python code changes and the HCL stays the same, `nomad job run` may keep the existing allocation. In that case, `uvicorn` keeps running the code it already has in memory.
 
 Therefore, after updating the repository and synchronizing dependencies, the pipeline explicitly restarts the job:
 
@@ -149,9 +149,9 @@ sudo nomad job restart -on-error=fail minha-aplicacao
 
 There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that cannot accept this range, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.
 
-## The pipeline should carry little context
+## What the deployment pipeline needs to know
 
-The Forgejo workflow has a small responsibility: authenticating with the host, updating the checkout and calling the versioned script within the application.
+The Forgejo workflow only needs to authenticate to the host, update the Git checkout and run the script I keep under version control alongside the app.
 
 ```yaml
 on:
@@ -182,7 +182,7 @@ I would use this model when the application has these characteristics:
 - few replicas and low initial volume;
 - hosts that the team manages directly;
 - simple Python application, launched by a known process;
-- separate checkout data and covered by backup;
+- data stored outside the Git checkout and covered by backups;
 - dependencies reproducible by `uv.lock`;
 - need to publish quickly without maintaining your own registry.
 
@@ -190,13 +190,13 @@ It's also a good starting point for internal tools, prototypes that already need
 
 The model is no longer comfortable when the service needs to scale horizontally with local state, meet strong isolation requirements, or run in environments that do not support native processes on the host. In these cases, a container image, registry, complete ACLs and a more structured platform compensate for the additional complexity.
 
-## What would I improve before treating this as a platform
+## What I’d improve before turning this into a platform
 
 The flow already delivers applications, but it is not yet a finished platform.
 
 I would put these evolutions before increasing the number of services too much:
 
-1. automate rollback to a previous version of the job and checkout;
+1. automate rollback of both the Nomad job and the Git checkout to their previous versions;
 2. replace secrets in environment variables with an integration with Vault or equivalent mechanism;
 3. enable ACLs and remove generic permissions from `sudo`;
 4. record Git version, job version and *health check* result in each deployment;

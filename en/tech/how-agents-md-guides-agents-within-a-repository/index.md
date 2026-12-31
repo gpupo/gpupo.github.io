@@ -106,7 +106,7 @@ In addition to reducing unnecessary context, this approach preserves accountabil
 
 Two examples of this separation already appear in other texts on this site. [`PRD.md` preserves issue, audience, scope, and acceptance criteria](/en/tech/prd-md-how-to-give-product-context-to-ai-agents/), while [`DESIGN.md` records visual memory and interaction decisions](/en/tech/design-md-how-to-give-visual-memory-to-ai-agents/).
 
-`AGENTS.md` does not need to copy these documents. He can determine when each one should be read, which one prevails in his domain and how to validate whether the change respected his decisions.
+In `AGENTS.md`, I can tell the agent when to read each document, which one takes precedence for a given decision and how to check that a change respects it. That saves me from duplicating the documents.
 
 ## We can make engineering principles operational
 

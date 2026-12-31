@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -428,7 +428,7 @@
 
 <p>I could have put the summaries in a separate database. But how would that database know when Miniflux deleted a story?</p>
 
-<p>Miniflux already had a row for each story in its PostgreSQL database. I added a table of my own.</p>
+<p>Miniflux already stored each story in the <code class="language-plaintext highlighter-rouge">entries</code> table in PostgreSQL. I added a table of my own in the same database.</p>
 
 <div class="language-sql highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -446,7 +446,7 @@
 <span class="p">);</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>I particularly like how little there is to explain here. The foreign key ties the summary to the story. With <code class="language-plaintext highlighter-rouge">ON DELETE CASCADE</code>, PostgreSQL takes care of the cleanup. The application that puts together my news digest can fetch the story and both texts in a single join.</p>
+<p>I particularly like how little there is to explain here. The foreign key ties the summary to the story. With <code class="language-plaintext highlighter-rouge">ON DELETE CASCADE</code>, PostgreSQL takes care of the cleanup. The application that puts together my news digest can fetch the story and both texts in a single <code class="language-plaintext highlighter-rouge">JOIN</code>.</p>
 
 <p>That saved me the trouble of matching up story identifiers across systems. It also left me with just one database to restore from backup.</p>
 

@@ -28,7 +28,7 @@ En lugar de mirar **lo que la empresa está haciendo con la IA**, podemos mirar 
 La arquitectura como código es un buen ejemplo.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/architecture-as-code-ia-governanca.png" alt="La arquitectura como flujo de código en el que la IA interpreta el código y las configuraciones, un arquitecto revisa el modelo y la tubería aplica políticas antes de la implementación." width="1536" height="1024" loading="lazy" decoding="async">
+  <img src="/assets/images/architecture-as-code-ia-governanca.png" alt="Flujo de Architecture as Code en el que la IA interpreta código y configuraciones, un arquitecto revisa el modelo y el pipeline aplica las políticas antes del despliegue." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>IA para interpretar, software para verificar y personas para decidir.</figcaption>
 </figure>
 
@@ -62,13 +62,13 @@ Mientras estamos dibujando un diagrama, esto es manejable.
 
 El problema se vuelve más interesante cuando este modelo deja de servir como documentación y comienza a participar en el gobierno.
 
-## Cuando el diseño entra en la tubería
+## Cuando el diseño entra en el pipeline
 
 Suponga que la arquitectura está almacenada en Git.
 
 A partir de ahí, podemos comenzar a verificar automáticamente cosas como:
 
-> ¿Puede este servicio acceder directamente a este banco?
+> ¿Puede este servicio acceder directamente a esta base de datos?
 
 > ¿Puede este componente depender de ese dominio?
 
@@ -129,13 +129,13 @@ Esta distinción parece pequeña, pero cambia la confiabilidad del sistema.
 
 Una reacción común cuando hablamos de poner la arquitectura en CI/CD es:
 
-> “¿Así que ahora el arquitecto aprobará todas las solicitudes de extracción?”
+> «¿Así que ahora el arquitecto va a aprobar todas las pull requests?»
 
 Espero que no.
 
 Si Architecture as Code crea otra cola de aprobación manual, probablemente hayamos automatizado la parte incorrecta.
 
-Una buena barandilla debe distinguir al menos tres situaciones.
+Un buen control debería distinguir al menos tres situaciones.
 
 Claramente se permiten cambios que pasan automáticamente.
 

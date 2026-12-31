@@ -60,7 +60,7 @@ AutoGen has entered maintenance mode. For new projects, Microsoft now recommends
 
 The separation between LangChain and LangGraph has also become more explicit. LangChain offers higher-level abstractions and integrations for building agents. [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) serves as a low-level orchestration runtime for long, stateful streams. When I need control over persistence, resumption, and human intervention, it's LangGraph that I would evaluate directly.
 
-Airflow, in turn, gained its own support for LLMs and agents. [Common AI Provider](https://airflow.apache.org/blog/common-ai-provider/), released in April 2026 for Airflow 3+, added operators for model calling, tooling agents, and human approval. The initial version was still `0.x`, subject to incompatible changes. This doesn't make every AI flow a case for Airflow: the option makes more sense when the agentive steps already belong to a pipeline that needs scheduling, retries, centralized credentials, and operational observability.
+Airflow also added support for LLMs and agents. [Common AI Provider](https://airflow.apache.org/blog/common-ai-provider/), released in April 2026 for Airflow 3 and later, added operators for model calls, agents that use tools and human approval. The initial `0.x` release was still subject to breaking changes. I’d consider Airflow when the agent steps already belong to a pipeline that needs scheduling, retries, centralized credentials and operational monitoring.
 
 ## The criteria I would use
 

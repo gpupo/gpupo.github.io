@@ -36,13 +36,13 @@ The content remains on the website. AI sits at the edge.
 
 Then I thought about the next step.
 
-What if, instead of passing **one article**, I could pass **the entire site as a reference**?
+What if I could point ChatGPT to **the whole site** instead of giving it **a single article**?
 
-## Does not mean putting the entire site in the prompt
+## How much of the site goes into the prompt?
 
 The first interpretation would be something like:
 
-> Read the entire gpupo.com and then answer my question.
+> Read everything on gpupo.com and then answer my question.
 
 It's not that.
 
@@ -55,9 +55,9 @@ The idea is different:
 
 It's an important difference.
 
-The prompt does not deliver all the knowledge.
+The prompt gives the model a starting point.
 
-It delivers **an entry point and discovery strategy**.
+It also tells it **how to find the relevant articles**.
 
 In my case, the site already has some things that help:
 
@@ -143,7 +143,7 @@ And maybe offer:
 
 This is much better than producing a plausible answer and indirectly putting it in my mouth.
 
-The test showed that the prompt needed to not only tell **where to look**, but establish a small epistemological contract:
+That test showed me what was missing from the prompt. Besides **where to look**, I needed to spell out how to distinguish what I’d written from what came from elsewhere.
 
 ```text
 descubra
@@ -172,7 +172,7 @@ Perhaps I have never published an article called:
 But there are several texts where real decisions appear:
 
 - Git;
-- Forge;
+- Forgejo;
 - Ansible;
 - Nomad;
 - Consul;
@@ -339,13 +339,13 @@ ChatGPT aberto
 colar
 ```
 
-There is still the gluing step.
+The reader still has to paste the prompt into ChatGPT.
 
-But there is no:
+On the site, though, I don’t need any of the following.
 
 - backend;
 - API key;
-- bank;
+- database;
 - session;
 - inference cost for the website;
 - chat infrastructure.

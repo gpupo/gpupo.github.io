@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/semana-games-apps-vibecoding-mu
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-24
-Tags: Inteligencia artificial, Agentes de IA, Muse, Codificación de Vibe, Aplicaciones, Juegos, Aprendizaje
+Tags: Inteligencia artificial, Agentes de IA, Muse, Vibe Coding, Aplicaciones, Juegos, Aprendizaje
 
 ---
 

@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -484,7 +484,7 @@ modelo local  gateway remoto  provedor cloud
   → implementação escolhida para aquele alias
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The client does not need to know whether <code class="language-plaintext highlighter-rouge">chat-rapido</code> is served by a local instance or an external provider. He needs to know that there are capacity limits and that the alias has a clear purpose.</p>
+<p>The client doesn’t need to know whether a local instance or an external provider serves <code class="language-plaintext highlighter-rouge">chat-rapido</code>. It does need to know the alias’s purpose and capacity limits.</p>
 
 <p>That last part is important. I would avoid exposing aliases that just repeat the vendor name, like <code class="language-plaintext highlighter-rouge">modelo-x-provedor-y</code>. This only moves the coupling out of place.</p>
 

@@ -61,8 +61,8 @@
 <meta property="og:title" content="De INBOX a archivo: organización automatizada de documentos" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Una tubería combina OCR, reglas deterministas, modelo local y Markdown para clasificar documentos sin eliminar la revisión humana." />
-<meta property="og:description" content="Una tubería combina OCR, reglas deterministas, modelo local y Markdown para clasificar documentos sin eliminar la revisión humana." />
+<meta name="description" content="Cómo combino OCR, reglas, un modelo local y Markdown para clasificar documentos y dejar los casos dudosos para revisión humana." />
+<meta property="og:description" content="Cómo combino OCR, reglas, un modelo local y Markdown para clasificar documentos y dejar los casos dudosos para revisión humana." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-08T18:41:37-03:00","datePublished":"2026-06-08T18:41:37-03:00","description":"Una tubería combina OCR, reglas deterministas, modelo local y Markdown para clasificar documentos sin eliminar la revisión humana.","headline":"De INBOX a archivo: organización automatizada de documentos","image":{"alt":"Dos armarios metálicos altos tienen cajones con portaetiquetas.","width":242,"height":322,"url":"https://www.gpupo.com/assets/images/automacao-de-documentos-no-inbox/filing-cabinet.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/"},"url":"https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-08T18:41:37-03:00","datePublished":"2026-06-08T18:41:37-03:00","description":"Cómo combino OCR, reglas, un modelo local y Markdown para clasificar documentos y dejar los casos dudosos para revisión humana.","headline":"De INBOX a archivo: organización automatizada de documentos","image":{"alt":"Dos armarios metálicos altos tienen cajones con portaetiquetas.","width":242,"height":322,"url":"https://www.gpupo.com/assets/images/automacao-de-documentos-no-inbox/filing-cabinet.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/"},"url":"https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/de-inbox-a-archivo-organizacion-automatizada-de-documentos/",
   "name": "De INBOX a archivo: organización automatizada de documentos",
   "headline": "De INBOX a archivo: organización automatizada de documentos",
-  "description": "Una tubería combina OCR, reglas deterministas, modelo local y Markdown para clasificar documentos sin eliminar la revisión humana.",
+  "description": "Cómo combino OCR, reglas, un modelo local y Markdown para clasificar documentos y dejar los casos dudosos para revisión humana.",
   "inLanguage": "es-ES",
   "datePublished": "2026-06-08T18:41:37-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Una tubería combina OCR, reglas deterministas, modelo local y Markdown para clasificar documentos sin eliminar la revisión humana.</p>
+    <p class="post-deck" itemprop="description">Cómo combino OCR, reglas, un modelo local y Markdown para clasificar documentos y dejar los casos dudosos para revisión humana.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/automacao-de-documentos-no-inbox/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#el-gasoducto">El gasoducto</a></li><li><a href="#determinación-antes-de-la-ia">Determinación antes de la IA</a></li><li><a href="#el-ser-humano-permanece-en-el-flujo">El ser humano permanece en el flujo</a></li></ul>
+    <ul><li><a href="#cómo-proceso-cada-documento">Cómo proceso cada documento</a></li><li><a href="#qué-puede-comprobar-el-código-antes-de-recurrir-a-la-ia">Qué puede comprobar el código antes de recurrir a la IA</a></li><li><a href="#qué-dejaría-para-revisión-humana">Qué dejaría para revisión humana</a></li></ul>
   </nav>
   
   
@@ -411,60 +411,60 @@
   <figcaption>Archivo de documentos. Atribuido a Verloren Hoop~commonswiki / <a href="https://commons.wikimedia.org/wiki/File:Metal_File_Cabinet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>Configura un pequeño flujo para automatizar esta rutina, extrae el contenido, identifica el tipo de documento, sugiere un nombre con información relevante, reenvía el archivo y genera una versión de Markdown para la búsqueda y el historial.</p>
-<h2 id="el-gasoducto">
+<p>Monté un pequeño flujo para automatizar esa rutina. Extrae el contenido, identifica el tipo de documento, propone un nombre con los datos relevantes y mueve el archivo a su destino. También genera una versión en Markdown para poder buscar en el texto y consultar el historial.</p>
+<h2 id="cómo-proceso-cada-documento">
   
   
-    <a href="#el-gasoducto" class="anchor-heading" aria-labelledby="el-gasoducto"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El gasoducto
+    <a href="#cómo-proceso-cada-documento" class="anchor-heading" aria-labelledby="cómo-proceso-cada-documento"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cómo proceso cada documento
   
   
 </h2>
     
 
-<p>El flujo puede describirse como:</p>
+<p>El archivo pasa por estas etapas.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>entrada → enriquecimento → classificação → nomeação → destino → histórico
+</pre></td><td class="rouge-code"><pre>entrada → enriquecimiento → clasificación → nombre → destino → historial
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Cada paso tiene una responsabilidad diferente:</p>
 
 <ul>
-  <li>OCR transforma la imagen en texto;</li>
-  <li>convertidores extraen contenido de los archivos PDF;</li>
+  <li>el OCR convierte la imagen en texto;</li>
+  <li>los conversores extraen el contenido de los PDF;</li>
   <li>las reglas tratan con formatos conocidos y archivos protegidos por contraseña;</li>
   <li>un modelo local interpreta el contenido y propone metadatos;</li>
   <li>el sistema mueve el original al destino;</li>
   <li>Markdown conserva una copia que se puede buscar para la auditoría.</li>
 </ul>
 
-<p>Los PDF grandes pueden procesarse con límites de página para reducir el coste y la probabilidad de falla. Las facturas, vales, facturas, políticas y estados de cuenta siguen el mismo principio, pero pueden tener reglas de clasificación diferentes.</p>
-<h2 id="determinación-antes-de-la-ia">
+<p>En un PDF grande se puede limitar el número de páginas procesadas para reducir el coste y la probabilidad de fallo. Las órdenes de pago brasileñas (boletos), los justificantes, las facturas, las pólizas y los extractos siguen el mismo recorrido, aunque las reglas de clasificación pueden variar.</p>
+<h2 id="qué-puede-comprobar-el-código-antes-de-recurrir-a-la-ia">
   
   
-    <a href="#determinación-antes-de-la-ia" class="anchor-heading" aria-labelledby="determinación-antes-de-la-ia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Determinación antes de la IA
+    <a href="#qué-puede-comprobar-el-código-antes-de-recurrir-a-la-ia" class="anchor-heading" aria-labelledby="qué-puede-comprobar-el-código-antes-de-recurrir-a-la-ia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué puede comprobar el código antes de recurrir a la IA
   
   
 </h2>
     
 
-<p>No entregaría toda la decisión al modelo. La extensión, el tamaño, la suma de comprobación, los patrones conocidos y el estado de procesamiento son información que puede verificarse por código.</p>
+<p>Puedo comprobar por código la extensión del archivo, su tamaño, la suma de comprobación, los patrones conocidos y el estado del procesamiento. Reservaría el modelo para las decisiones que requieren interpretar el contenido.</p>
 
-<p>Utilizaría la IA donde haya interpretación: identificando que un documento es una factura, extrayendo una fecha o sugiriendo un nombre comprensible. Aun así, el sistema debería guardar el texto fuente, la propuesta del modelo y la decisión final.</p>
+<p>Por ejemplo, usaría la IA para reconocer una factura, extraer una fecha o sugerir un nombre comprensible. Aun así, guardaría el texto original, la propuesta del modelo y la decisión final.</p>
 
 <p>Los documentos pueden contener información financiera, personal y contractual, por lo que el uso de un modelo local reduce la exposición, pero no elimina la necesidad de control de acceso, retención y limpieza de archivos temporales.</p>
-<h2 id="el-ser-humano-permanece-en-el-flujo">
+<h2 id="qué-dejaría-para-revisión-humana">
   
   
-    <a href="#el-ser-humano-permanece-en-el-flujo" class="anchor-heading" aria-labelledby="el-ser-humano-permanece-en-el-flujo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El ser humano permanece en el flujo
+    <a href="#qué-dejaría-para-revisión-humana" class="anchor-heading" aria-labelledby="qué-dejaría-para-revisión-humana"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué dejaría para revisión humana
   
   
 </h2>
     
 
-<p>Un nombre sugerido no debe ser aplicado silenciosamente cuando la confianza es baja. Yo dejaría los casos ambiguos en una cola de revisión, con el original, extracto, y sugerencia disponible en el mismo lugar.</p>
+<p>Si hay poca confianza en el nombre propuesto, evitaría cambiarlo sin avisar. Dejaría los casos dudosos en una cola de revisión con el documento original, el texto extraído y la sugerencia juntos.</p>
 
-<p>El éxito de la automatización no se trata de mover cada archivo sin intervención, se trata de reducir el número de decisiones repetitivas y hacer un seguimiento de lo que sucedió con cada documento.</p>
+<p>Para saber si la automatización funciona, me haría dos preguntas. ¿Tomo menos decisiones repetitivas? ¿Puedo reconstruir lo que pasó con cada documento?</p>
 
   </div>
 

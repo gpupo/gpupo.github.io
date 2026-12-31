@@ -23,19 +23,19 @@ The third part usually appears late.
 
 The app is working locally.
 
-Someone connects a bank.
+Someone connects the app to a database.
 
-Post it on GitHub.
+They push the code to GitHub,
 
-Choose a hosting service.
+choose a hosting service
 
-Click deploy.
+and click Deploy.
 
 The URL opens.
 
 And that's it:
 
-> is in production.
+> It’s in production.
 
 Technically, maybe it is.
 
@@ -57,19 +57,19 @@ I want to show you some things that anyone who has launched a small software pro
 
 <figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Sectional building with foundations, infrastructure and safety, performance, data, compatibility and quality checks." width="1536" height="1024" loading="lazy" decoding="async">
-  <figcaption>Deploy is a step in the cycle; operating requires path back, protection, observability, recovery and maintenance.</figcaption>
+  <figcaption>Deployment is one step. I also need a way to roll back, protect the system, monitor it, recover from failures and keep it running.</figcaption>
 </figure>
 
-## “Goes up” does not mean “is operable”
+## What happens after the app goes live?
 
 The simplest path to a vibe-coded project is usually something like this:
 
 ```text
-meu computador
+my computer
      ↓
 GitHub
      ↓
-plataforma de hospedagem
+hosting platform
      ↓
 internet
 ```
@@ -82,20 +82,20 @@ From there different questions arise:
 
 - if the process crashes, does it come back?
 - if the new deploy breaks, can I go back to the previous version?
-- if the bank disappears, can I restore it?
+- if I lose the database, can I restore it?
 - if someone steals a credential, how far can they get?
 - if the application is slow, how do I find out why?
-- if the disk fills up?
-- if an external API stops?
-- if a critical dependency presents vulnerability?
-- if I need to change servers?
-- if I am traveling when the system stops?
+- what if the disk fills up?
+- what if an external API goes offline?
+- what if someone finds a vulnerability in a critical dependency?
+- what if I need to move to another server?
+- what if the system goes down while I’m traveling?
 
 These questions are no longer about developing a feature.
 
 They are about **operating a system**.
 
-## Have minimally separated environments
+## Keep environments separate
 
 One of the first temptations of a small project is to work directly where the users are.
 
@@ -114,11 +114,11 @@ It is an extremely efficient model until the day it stops being so.
 Even in a small project, I would try to separate at least:
 
 ```text
-desenvolvimento
+development
       ↓
-teste / homologação
+testing / acceptance
       ↓
-produção
+production
 ```
 
 This doesn't always have to mean three expensive infrastructures.
@@ -131,7 +131,7 @@ That's where the real data is.
 
 This is where mistakes have consequences.
 
-## Do not deploy by copying file by hand
+## Why I avoid copying files by hand to deploy
 
 Does it work?
 
@@ -156,7 +156,7 @@ Something like:
 ```text
 Git
  ↓
-testes
+tests
  ↓
 build
  ↓
@@ -171,7 +171,7 @@ This seems like a detail until the first emergency.
 
 The [release engineering chapter of the Google SRE book](https://sre.google/sre-book/release-engineering/) describes reproducible builds, identifiable artifacts, testing, and an audit trail as parts of the release process. The scale there is much larger, but the property that interests the small project is the same: being able to connect what is in production to the code and the process that produced it.
 
-## Know how to go back
+## How to roll back a release
 
 Deploy shouldn't be a door that only opens forward.
 
@@ -191,7 +191,7 @@ Specific technology matters less than ownership:
 
 Rollback discovered during the incident is often a much more emotional process than it should be.
 
-## Database deserves special care
+## The database deserves extra care
 
 Code tends to be relatively easy to recover.
 
@@ -199,7 +199,7 @@ Git is there.
 
 You can rebuild containers.
 
-You can upload another server.
+You can provision another server.
 
 Data is another story.
 
@@ -209,22 +209,22 @@ Then some questions should quickly appear:
 
 - is there a backup?
 - how often?
-- where is he?
+- where is the backup stored?
 - is it separate from the main environment?
 - is it encrypted?
 - how much data can I lose?
 - how long would it take to recover?
-- Has anyone tested the restoration?
+- has anyone tested a restore?
 
 This last point deserves repeating:
 
-**backup without test restore is just a promise.**
+**Until you’ve tested a restore, a backup is just a promise.**
 
-A simple practice is to occasionally set up a new database using the backup.
+Every so often, I’d restore the backup into a fresh database.
 
-If it doesn't go up, you'll find out on a calm day.
+If the restore fails, I’d rather find out on a quiet day
 
-Not during the disaster.
+than in the middle of an outage.
 
 ## Don't put everything on the internet
 
@@ -241,9 +241,9 @@ Internet
 Proxy / Load Balancer
    |
    v
-Aplicação
+Application
    |
-   +---- Banco
+   +---- Database
    |
    +---- Cache
    |
@@ -252,13 +252,13 @@ Aplicação
 
 Perhaps only the first layer needs to accept external connections.
 
-The bank probably won't.
+The database probably doesn’t.
 
-Redis probably not.
+Neither does Redis.
 
-An administrative interface perhaps not.
+I’d also check whether the admin interface
 
-An internal dashboard perhaps not.
+or an internal dashboard needs to be public.
 
 A useful principle here is:
 
@@ -268,19 +268,19 @@ It seems trite.
 
 But a lot of security comes precisely from banal configurations done correctly.
 
-## Credentials need borders
+## Which credentials does each service need?
 
-In the beginning, it is common for there to be a single magic key.
+A small project often starts with one magic key.
 
-She does everything.
+It can do everything.
 
-The application uses.
+The app uses it.
 
 The developer uses it.
 
-CI uses.
+So does the CI pipeline.
 
-Maybe it's even in `.env` on some machines.
+There may even be copies in `.env` files on several machines.
 
 This greatly increases the impact of a leak.
 
@@ -289,17 +289,17 @@ A better practice is to separate credentials by purpose.
 For example:
 
 ```text
-aplicação produção
+production app
       ↓
-credencial própria
+dedicated credential
 
 CI/CD
       ↓
-credencial própria
+dedicated credential
 
-desenvolvimento
+development
       ↓
-credencial própria
+dedicated credential
 ```
 
 And grant only the necessary permissions.
@@ -336,9 +336,9 @@ But it needs to exist.
 
 Software placed on the internet and forgotten does not remain the same.
 
-He ages while the environment around him changes.
+It ages as the environment around it changes.
 
-## Put some type of monitoring
+## What I’d monitor first
 
 Maybe you don't need to start with a huge observability platform.
 
@@ -350,7 +350,7 @@ But you should be able to answer at least:
 
 > is it returning many errors?
 
-> Is the bank healthy?
+> Is the database healthy?
 
 > is the disk filling up?
 
@@ -420,27 +420,27 @@ Some conditions should generate alert.
 For example:
 
 ```text
-aplicação indisponível
+application unavailable
         ↓
-      alerta
+      alert
 ```
 
 or:
 
 ```text
-taxa de erros
+error rate
       ↑
-    limite
+    threshold
       ↓
-    alerta
+    alert
 ```
 
 or:
 
 ```text
-backup falhou
+backup failed
       ↓
-    alerta
+    alert
 ```
 
 A good alert is one that is likely to require some action.
@@ -466,7 +466,7 @@ For example:
 - how many requests does the application support?
 - is there an upload limit?
 - is there rate limiting?
-- how much can the bank grow?
+- how large could the database grow?
 - what happens when a queue builds up?
 - is there any API whose cost increases per call?
 
@@ -510,7 +510,7 @@ It is important to be able to answer:
 
 The more of the answer is versioned in Git, the better.
 
-## Document the five things you only know off the top of your head
+## Write down what only you know
 
 There is extremely simple operating documentation that helps a lot.
 
@@ -523,15 +523,15 @@ OPERATIONS.md
 And inside it:
 
 ```text
-Como fazer deploy
+How to deploy
 
-Como fazer rollback
+How to roll back
 
-Como acessar os logs
+How to access the logs
 
-Como restaurar backup
+How to restore a backup
 
-Como trocar uma credencial comprometida
+How to rotate a compromised credential
 ```
 
 It's not much.
@@ -541,15 +541,15 @@ But it already transforms implicit knowledge into explicit knowledge.
 Then you add:
 
 ```text
-Principais serviços externos
+Key external services
 
-Onde ficam os backups
+Where backups are stored
 
-Quem recebe alertas
+Who receives alerts
 
-Como renovar certificados
+How to renew certificates
 
-Como interromper o sistema em emergência
+How to shut down the system in an emergency
 ```
 
 Little by little you stop operating based solely on memory.
@@ -584,17 +584,17 @@ But there is a distinction here that I consider fundamental.
 
 An agent can produce twenty YAML files in seconds.
 
-Just because they look professional doesn't mean the architecture is good.
+Professional-looking files tell me very little about the architecture.
 
-Even if the insulation is correct.
+Are the services properly isolated?
 
-Even if the backups are protected.
+Are the backups protected?
 
-Not even if the environment can recover from a failure.
+Can the environment recover from a failure?
 
-Not even if the cost will behave as expected.
+Will it cost what I expect?
 
-## There is a time to call someone who knows how to do this
+## When to bring in an experienced operator
 
 Returning to the civil engineering analogy:
 
@@ -667,13 +667,13 @@ DevOps is not a collection of these technologies.
 For a small product, I would think a lot more about properties:
 
 ```text
-consigo reproduzir?
-consigo observar?
-consigo recuperar?
-consigo atualizar?
-consigo voltar atrás?
-consigo limitar acesso?
-consigo entender uma falha?
+Can I reproduce it?
+Can I observe it?
+Can I recover it?
+Can I update it?
+Can I roll back?
+Can I restrict access?
+Can I explain a failure?
 ```
 
 If the response is improving, your operation is maturing.

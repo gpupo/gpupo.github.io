@@ -487,6 +487,24 @@ a contribuição editorial e indica o caminho para o conteúdo original.
   <li>
     <article class="editorial-list-item editorial-list-item--archive">
       
+      <time datetime="2026-01-05T00:00:00-03:00">
+        05 JAN 2026
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/biblioteca/silas-fernandes-starling-cast-248/">O funcionário que mandou Silas Fernandes parar de fazer camiseta</a> </h2>
+        
+        
+        <p>No Starling Cast, Silas Fernandes lembra as noites de improviso com Edu Ardanuy e mostra como escolhe o som da guitarra. Com guia de escuta e discos das bandas citadas.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item editorial-list-item--archive">
+      
       <time datetime="2025-12-05T00:00:00-03:00">
         05 DEZ 2025
       </time>

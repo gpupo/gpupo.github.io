@@ -61,8 +61,8 @@
 <meta property="og:title" content="Whisper.cpp en local, una API de transcripción sin la nube" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación." />
-<meta property="og:description" content="Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación." />
+<meta name="description" content="Cómo configuré una API local con whisper.cpp y la ruta /audio/transcriptions para que clientes como OpenWhispr funcionen sin depender de la implementación." />
+<meta property="og:description" content="Cómo configuré una API local con whisper.cpp y la ruta /audio/transcriptions para que clientes como OpenWhispr funcionen sin depender de la implementación." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-05-22T00:00:00-03:00","datePublished":"2026-05-22T00:00:00-03:00","description":"Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.","headline":"Whisper.cpp en local, una API de transcripción sin la nube","image":{"alt":"Un micrófono plateado con una rejilla horizontal se sienta en un soporte.","width":943,"height":1150,"url":"https://www.gpupo.com/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"},"url":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-05-22T00:00:00-03:00","datePublished":"2026-05-22T00:00:00-03:00","description":"Cómo configuré una API local con whisper.cpp y la ruta /audio/transcriptions para que clientes como OpenWhispr funcionen sin depender de la implementación.","headline":"Whisper.cpp en local, una API de transcripción sin la nube","image":{"alt":"Un micrófono plateado con una rejilla horizontal se sienta en un soporte.","width":943,"height":1150,"url":"https://www.gpupo.com/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"},"url":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/",
   "name": "Whisper.cpp en local, una API de transcripción sin la nube",
   "headline": "Whisper.cpp en local, una API de transcripción sin la nube",
-  "description": "Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.",
+  "description": "Cómo configuré una API local con whisper.cpp y la ruta /audio/transcriptions para que clientes como OpenWhispr funcionen sin depender de la implementación.",
   "inLanguage": "es-ES",
   "datePublished": "2026-05-22T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.</p>
+    <p class="post-deck" itemprop="description">Cómo configuré una API local con whisper.cpp y la ruta /audio/transcriptions para que clientes como OpenWhispr funcionen sin depender de la implementación.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/whisper-cpp-api-local-transcricao-compativel/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -554,12 +554,12 @@ curl <span class="nt">-L</span> <span class="se">\</span>
   | <span class="nb">sha1sum</span> <span class="nt">--check</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>No elegí este archivo porque fuera “el mejor modelo”, porque, para el audio que estaba transcribiendo y la CPU disponible, ofrecía suficiente calidad sin requerir una GPU dedicada.</p>
+<p>Elegí este archivo porque, con la CPU disponible y el tipo de audio que transcribía, me daba suficiente calidad sin tener que dedicarle una GPU.</p>
 
 <p>Este equilibrio debe medirse en el entorno real. Comenzaría respondiendo estas preguntas:</p>
 
 <ul>
-  <li>¿Cuánto tiempo llega el audio por solicitud?</li>
+  <li>¿Cuánto dura el audio que llega en cada petición?</li>
   <li>¿Espera el usuario una respuesta interactiva o puede esperar en una cola?</li>
   <li>¿Cuántas transcripciones pueden ocurrir al mismo tiempo?</li>
   <li>¿Hay suficiente memoria para el modelo y la conversión temporal de archivos?</li>
@@ -773,7 +773,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
   </div>
 
   
-  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: AI, Susurrar, Discurso a texto, Homelab, Infraestructura</footer>
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: AI, Whisper, Voz a texto, Homelab, Infraestructura</footer>
   
   
   

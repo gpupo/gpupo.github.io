@@ -22,7 +22,7 @@ Restarting a project after a bad result is often more difficult than starting. T
   <figcaption>Demolition of a house. Celco85, edited by Georgfotoart / <a href="https://commons.wikimedia.org/wiki/File:House_at_Gilmour_RD_being_demolished_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-I prefer to treat the fresh start as a strategic maneuver. It does not delete previous work. He uses what he has learned to choose a different route.
+I see starting over as a strategic choice. The work I’ve already done gives me a better idea of which route to try next.
 
 ## Four capabilities to change route
 

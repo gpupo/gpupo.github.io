@@ -15,7 +15,7 @@ Tags: AI Agents, Muse, Memory, Customization
 
 ---
 
-On my first day with Muse, I was delegated sorting through an inventory of apps, researching a keyboard, and preparing posts for Instagram. When configuring the agent, I wanted to also record what I expect when the task is still poorly defined. If I arrive with a question or a premise to investigate, I want him to examine what we already have, show what he can check, and say where there is reason to disagree. [My first day using Muse][primeiro-dia]
+On my first day with Muse, I asked it to sort through an inventory of apps, research a keyboard and prepare posts for Instagram. When I set up the agent, I also wanted to spell out what I expect when I’m still defining the task. If I bring a question or a premise to investigate, I want the agent to look at what we already have, show me what it can verify and tell me where it sees grounds for disagreement. [My first day using Muse][primeiro-dia]
 
 <figure class="editorial-photo">
   <img src="/assets/images/como-configurei-a-mira-no-muse/chatbot.webp" alt="A narrow chat window displays a welcome message from FRIDA." width="653" height="1150" loading="lazy" decoding="async">

@@ -180,7 +180,7 @@ O sistema deve preservar cada diagnóstico enviado como um registro de
 auditoria imutável, associado ao incidente e ao autor.
 ```
 
-El banco, el esquema y el protocolo pueden pertenecer a una especificación técnica. Si una de estas opciones ya es una restricción de producto aprobada, puede ser referenciada en el PRD, con la razón. La separación no tiene que ser rígida; necesita evitar que una preferencia de implementación se confunda con una necesidad del usuario.
+La elección de la base de datos, el esquema y el protocolo suele figurar en la especificación técnica. Si el producto ya exige una de esas opciones, la incluiría en el PRD con el motivo de la decisión. Lo importante es evitar que una preferencia de implementación se confunda con una necesidad del usuario.
 
 Una posible división de responsabilidades es:
 

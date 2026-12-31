@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-13
 Source updated: 2026-10-21
-Tags: Neovim, Python, UV, Floaterm, Automation
+Tags: Neovim, Python, uv, Floaterm, Automation
 
 ---
 
@@ -22,7 +22,7 @@ On my Neovim, `F5` saves the Python file and opens a floating terminal to run it
   <figcaption>A Lenovo keyboard with a numeric keypad. Raysonho @ Open Grid Scheduler / Grid Engine / <a href="https://commons.wikimedia.org/wiki/File:LenovoKeyboard.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-The current mapping, however, does not perform the same thing in all modes:
+When I looked at the two mappings, I found a difference.
 
 ```lua
 vim.api.nvim_set_keymap(
@@ -40,32 +40,32 @@ vim.api.nvim_set_keymap(
 )
 ```
 
-In normal mode, it runs `uv run %`. In insert mode, exit to normal mode, save and run `python3 %`.
+In normal mode, `F5` runs `uv run %`. If I press it while typing, Neovim leaves insert mode, saves the file and runs `python3 %`.
 
-I could clean up the story and just show the first case. The difference is precisely the most useful part of this record.
+I could have tidied up the story and shown only the first mapping. That would have left out the most useful part of this note.
 
 ## What the shortcut solves
 
 The symbol `%` is expanded by Vim into the current file. [Floaterm](https://github.com/voldikss/vim-floaterm) documents `FloatermNew` as the command that opens a terminal instance and accepts an external command. The `--autoclose=0` option keeps the window open after the process ends, preserving output and errors.
 
-The shortcut is only created in the `FileType` event for Python. For other file types, `F5` is not supported by this module.
+The module defines the shortcut only on the Python `FileType` event. It leaves `F5` alone for other file types.
 
-Along the way with uv, [official documentation](https://docs.astral.sh/uv/guides/scripts/) explains that `uv run
-arquivo.py` runs a script in a Python environment and can resolve dependencies declared in the file itself. Within a project, `uv run` uses the project environment and checks that it is up to date before running.
+The [uv documentation](https://docs.astral.sh/uv/guides/scripts/) explains how `uv run arquivo.py` runs a script in a Python environment and can resolve dependencies declared in the file itself.
+Inside a project, `uv run` uses the project environment and checks that it’s up to date before running the script.
 
-This makes the shortcut more interesting than calling a global interpreter: the project context or script metadata participates in the execution.
+Calling the global interpreter directly bypasses that choice of environment based on the project or the script’s metadata.
 
-## The difference between modes is not cosmetic
+## Why a script might fail in insert mode
 
-If the script depends on packages available only in the uv-managed environment, pressing the same key may work in normal mode and fail in insert mode with `ModuleNotFoundError`. You can also choose different versions of Python or dependencies.
+If a package is installed only in the environment uv manages, the same script can run in normal mode and fail with `ModuleNotFoundError` in insert mode. The two commands can also pick up different versions of Python or its packages.
 
-The editor does not show this difference before execution. The key and visible action are the same: save and run. The hidden contract changes depending on Neovim's modal state.
+Nothing on screen warns me about that difference. I press the same key and see the file saved and run. The interpreter depends on which mode I was in.
 
-I didn't find a justification in the source for keeping `python3` as a fallback. Maybe it was an earlier stage of the setup. Maybe it was intentional for projectless scripts. Without a record, any causal explanation would be invented.
+I couldn’t find a reason in the source for keeping `python3` around. It might be left over from an earlier setup, or I might have wanted it for standalone scripts. I don’t have a record either way.
 
-## Likely fix is less than a new plugin
+## One function for both mappings
 
-If the current intention is to always respect uv, both mappings can call the same command. A small function prevents future changes from deviating again:
+If I want both modes to use uv, I can have the two mappings call the same function. Then I only have to change the command in one place.
 
 ```lua
 local function run_python_file()
@@ -80,7 +80,7 @@ vim.keymap.set('i', '<F5>', function()
 end, { silent = true })
 ```
 
-This excerpt is a proposal, not the configuration applied during this report. Before adopting it, I would check how `stopinsert()` behaves in the Neovim version used and whether the Floaterm working directory matches the expected project.
+This is a proposal. Before adopting it, I’d check how `stopinsert()` behaves in my version of Neovim and whether Floaterm starts in the right project directory.
 
 There are also cases where `uv run %` should not discover the parent project. The documentation offers `--no-project` for scripts that need to be run outside of that environment. The current shortcut chooses autodiscover, which is convenient for my flow but not universal.
 
@@ -88,4 +88,4 @@ This F5 does not replace tests, lint, CI or a command documented in the project.
 
 It's also a good example of how small automations accumulate contracts. “Running the file” involves saving, choosing an interpreter, discovering the environment, installing or synchronizing dependencies, defining the directory and preserving the output. Two almost identical lines managed to disagree on one of these contracts.
 
-The next adjustment is not to add another layer to the editor. It's deciding whether the difference between `uv` and `python3` still has a purpose. If not, the best documentation would be to make both modes perform exactly the same function.
+I still have to decide whether I want `uv` and `python3` to behave differently here. If I don’t, the clearest way to document that decision would be to have both mappings call the same function.

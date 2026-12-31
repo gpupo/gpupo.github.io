@@ -30,24 +30,24 @@ Cuando no conocemos el número de registros por adelantado, podemos seleccionar 
 
 Para una muestra de tamaño `k`, el algoritmo:
 
-1. Coloca los primeros registros `k` en un depósito;
-2. Para cada registro siguiente, dibuje una posición entre el comienzo y la posición actual;
-3. sustituye un artículo del depósito cuando la posición dibujada está dentro de los lugares `k`;
-4. hasta el final del archivo.
+1. Guarda los primeros `k` registros en un reservorio.
+2. Para cada registro posterior, elige al azar una posición entre la primera y la actual, ambas incluidas.
+3. Si la posición elegida está entre las primeras `k`, sustituye el registro de esa posición del reservorio por el registro actual.
+4. Repite los pasos 2 y 3 hasta llegar al final del archivo.
 
 El tiempo aumenta con el número total de registros porque todos necesitan ser leídos. La memoria utilizada para los datos crece con `k`, no el total de CSV. Los registros individuales muy grandes aún pueden consumir memoria relevante.
 
 Jeffrey Vitter describió y analizó algoritmos de muestreo de reservorios para poblaciones cuyo tamaño no se conoce de antemano. El documento incluye algoritmos más eficientes que la forma simple utilizada aquí; Este ejemplo prioriza la legibilidad y los pasos a través de cada registro. ([artículo original “Muestreo aleatorio con un reservorio”](https://doi.org/10.1145/3147.3165))
 
-## Guión completo
+## Script completo
 
 El programa a continuación:
 
 - trata la primera línea como cabecera por defecto;
-- mantiene un máximo de `k` registros en el depósito;
+- mantiene como máximo `k` registros en el reservorio;
 - conserva el orden original de los registros seleccionados;
-- le permite introducir delimitador y codificación;
-- aceptar una semilla para repetir el sorteo en el mismo entorno;
+- permite especificar el delimitador y la codificación;
+- acepta una semilla para repetir el muestreo en el mismo entorno;
 - no sobrescribe un archivo de salida existente.
 
 ```python
@@ -190,7 +190,7 @@ Para seleccionar 1000 registros de un CSV con encabezado:
 python3 sample_csv.py source.csv sample.csv 1000
 ```
 
-Para un archivo separado por punto y coma y un dibujo reproducible:
+Para obtener una muestra reproducible de un archivo delimitado por puntos y comas:
 
 ```bash
 python3 sample_csv.py source.csv sample.csv 1000 \
@@ -210,22 +210,22 @@ El programa no intenta detectar automáticamente el dialecto. La detección es u
 
 ## ¿Qué significa “aleatorio” en este ejemplo?
 
-Cada posición de registro tiene la misma probabilidad de participar en una muestra de tamaño `k`, siempre que el generador se comporte como se espera. Esto son registros de muestreo, no entidades individuales.
+Si el generador funciona como se espera, cada registro tiene la misma probabilidad de formar parte de la muestra de tamaño `k`. La unidad de muestreo es el registro.
 
-Si el CSV contiene diez líneas de la misma persona, las diez participan separadamente en el sorteo. Si los datos están ordenados por tiempo, la uniformidad por registro no garantiza una representación suficiente de períodos raros, regiones o clases minoritarias. En estos casos, puede ser necesario estratificar la población o grupo por entidad antes del muestreo.
+Si el CSV contiene diez registros de una misma persona, cada uno participa por separado en el sorteo. Una muestra uniforme por registro puede representar mal ciertos períodos, regiones o clases minoritarias. Según la pregunta, puede ser necesario estratificar la población o agrupar los registros por entidad antes del muestreo.
 
-También hay sesgos antes del algoritmo: el archivo ya puede excluir eventos, contener duplicados o representar solo una parte del proceso. El muestreo del depósito no corrige el origen de los datos.
+El archivo de origen ya puede contener duplicados, excluir eventos o cubrir solo una parte del proceso. El muestreo de reservorio conserva esos posibles sesgos.
 
 ## Validaciones mínimas
 
 Antes de usar la muestra en un análisis, comprobaría:
 
 1. el archivo de salida tiene el encabezado esperado;
-2. contiene exactamente registros de datos `k`;
+2. contiene exactamente `k` registros de datos;
 3. los campos con delimitadores, comillas y saltos de línea siguen siendo válidos;
-4. `k` mayor que la población termina con error;
-5. se rechaza el mismo origen y destino;
+4. el programa devuelve un error si `k` supera el número de registros disponibles;
+5. el programa rechaza el uso del mismo archivo como entrada y salida;
 6. dos series con la misma semilla y versión producen la misma selección;
-7. la unidad dibujada — registro, persona, solicitud o evento — corresponde a la pregunta de análisis.
+7. la unidad de muestreo (registro, persona, solicitud o evento) corresponde a la pregunta del análisis.
 
 La ganancia de esta versión es limitada y verificable: el archivo se recorre una vez y solo la muestra permanece en la memoria. Esto le permite trabajar con entradas más grandes, pero no convierte una muestra aleatoria simple en evidencia representativa para cualquier decisión.

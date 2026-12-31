@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/como-eu-lido-com-minhas-notas-p
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Obsidian, Anotación, Registro, Gestión del conocimiento, Zettelkasten, Inteligencia artificial
+Tags: Obsidian, Anotación, Fichas de lectura, Gestión del conocimiento, Zettelkasten, Inteligencia artificial
 
 ---
 

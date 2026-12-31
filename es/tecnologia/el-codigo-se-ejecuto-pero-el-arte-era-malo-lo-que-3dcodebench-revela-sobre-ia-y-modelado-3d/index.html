@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -452,9 +452,9 @@
 <p>Por lo tanto, el benchmark combina diferentes evaluaciones:</p>
 
 <ul>
-  <li><strong>Execubibilidad:</strong> ¿El código se ejecuta en Blender y produce una malla?</li>
+  <li><strong>Ejecución:</strong> ¿El código se ejecuta en Blender y genera una malla?</li>
   <li><strong>Similitud visual:</strong> ¿Las representaciones se parecen a las imágenes de referencia según SigLIP-2 y DINOv3?</li>
-  <li><strong>Similitud geométrica:</strong> ¿La malla está cerca de la referencia según Chaflán Distancia y Uni3D?</li>
+  <li><strong>Similitud geométrica:</strong> ¿Cuánto se parece la malla a la de referencia según Chamfer Distance y Uni3D?</li>
   <li><strong>Preferencia humana:</strong> ¿Qué resultado prefieren las personas al comparar dos alternativas en 3DCodeArena?</li>
 </ul>
 
@@ -526,9 +526,9 @@
 
 <p>La mayor parte de la mejora se debió a errores localizados en la API de Blender 5.0. Con acceso a traceback, los modelos pueden intercambiar una llamada incompatible, corregir un parámetro o ajustar un fragmento de código. Es un escenario familiar para aquellos que trabajan con agentes de programación: la herramienta proporciona evidencia objetiva y el modelo utiliza esa evidencia para reparar la implementación.</p>
 
-<p>El benchmark también colocó los modelos dentro de los agentes de código como Codex CLI, Claude Code, Gemini CLI y Antigravety. Con la autonomía para escribir el archivo, ejecutar Blender y editar el resultado, la tasa de éxito estaba cerca del techo.</p>
+<p>El benchmark también colocó los modelos dentro de los agentes de código como Codex CLI, Claude Code, Gemini CLI y Antigravity. Con la autonomía para escribir el archivo, ejecutar Blender y editar el resultado, la tasa de éxito estaba cerca del techo.</p>
 
-<p>Pero aquí aparece la diferencia decisiva: entre los scripts que ya se ejecutaron, el agente prácticamente no mejoró la calidad condicional de los formularios. En el documento, el cambio promedio fue de solo -0.010 en similitud visual SigLIP-2, +0.001 en Distancia de Chamfer y -0.003 en similitud Uni3D.</p>
+<p>La diferencia decisiva aparece al fijarse en los scripts que ya se ejecutaban. En ese grupo, el agente apenas mejoró la calidad de las formas. El artículo registra una variación media de −0,010 en la similitud visual de SigLIP-2, +0,001 en Chamfer Distance y −0,003 en la similitud de Uni3D.</p>
 
 <p>El agente resolvió los errores de software y no llegó a entender mucho mejor el objeto.</p>
 
@@ -641,7 +641,7 @@
   </div>
 
   
-  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Inteligencia artificial, Modelos de lenguaje, Agentes de IA, Mezclador, 3D, Puntos de referencia</footer>
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Inteligencia artificial, Modelos de lenguaje, Agentes de IA, Blender, 3D, Puntos de referencia</footer>
   
   
   

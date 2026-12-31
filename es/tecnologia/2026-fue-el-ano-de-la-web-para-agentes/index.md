@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/2026-foi-o-ano-do-website-agent
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-10
-Tags: Agentes de IA, web agentica, Arquitectura Web, Jekyll, Markdown, Páginas de GitHub
+Tags: Agentes de IA, web agentica, Arquitectura Web, Jekyll, Markdown, GitHub Pages
 
 ---
 

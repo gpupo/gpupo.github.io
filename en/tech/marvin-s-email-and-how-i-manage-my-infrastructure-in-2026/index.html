@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,7 +395,7 @@
   
 </h2>
     
-    <ul><li><a href="#the-repository-is-not-just-a-set-of-playbooks">The repository is not just a set of playbooks</a></li><li><a href="#the-desired-state-needs-to-declare-versions-and-limits">The desired state needs to declare versions and limits</a></li><li><a href="#upgrade-does-not-start-with-image-pull">Upgrade does not start with image pull</a></li><li><a href="#useful-backup-is-restored-backup">Useful backup is restored backup</a></li><li><a href="#nomad-is-the-execution-layer-not-the-only-evidence">Nomad is the execution layer, not the only evidence</a></li><li><a href="#counting-the-data-is-part-of-the-migration">Counting the data is part of the migration</a></li><li><a href="#documentation-is-a-deployment-step">Documentation is a deployment step</a></li><li><a href="#agents-execute-people-accept-consequences">Agents execute; people accept consequences</a></li><li><a href="#what-the-disk-alert-actually-says">What the disk alert actually says</a></li><li><a href="#infrastructure-management-in-2026-is-an-evidence-system">Infrastructure management in 2026 is an evidence system</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#the-repository-is-not-just-a-set-of-playbooks">The repository is not just a set of playbooks</a></li><li><a href="#the-desired-state-needs-to-declare-versions-and-limits">The desired state needs to declare versions and limits</a></li><li><a href="#what-i-check-before-pulling-an-image">What I check before pulling an image</a></li><li><a href="#useful-backup-is-restored-backup">Useful backup is restored backup</a></li><li><a href="#nomad-is-the-execution-layer-not-the-only-evidence">Nomad is the execution layer, not the only evidence</a></li><li><a href="#counting-the-data-is-part-of-the-migration">Counting the data is part of the migration</a></li><li><a href="#documentation-is-a-deployment-step">Documentation is a deployment step</a></li><li><a href="#agents-execute-people-accept-consequences">Agents execute; people accept consequences</a></li><li><a href="#what-the-disk-alert-actually-says">What the disk alert actually says</a></li><li><a href="#infrastructure-management-in-2026-is-an-evidence-system">Infrastructure management in 2026 is an evidence system</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
   </nav>
   
   
@@ -522,16 +522,16 @@
 <p>The same goes for data mode. The final state uses <code class="language-plaintext highlighter-rouge">events_only</code>, without maintaining a compatibility layer for legacy paths. This is a simplification decision, but it comes with a consequence: customers who still depend on the previous SDK may stop sending new traces until they are updated.</p>
 
 <p>I’d rather record this consequence as accepted impact than hide a compatibility mode indefinitely. The debt is visible, has a reason and can enter the next work cycle.</p>
-<h2 id="upgrade-does-not-start-with-image-pull">
+<h2 id="what-i-check-before-pulling-an-image">
   
   
-    <a href="#upgrade-does-not-start-with-image-pull" class="anchor-heading" aria-labelledby="upgrade-does-not-start-with-image-pull"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Upgrade does not start with image pull
+    <a href="#what-i-check-before-pulling-an-image" class="anchor-heading" aria-labelledby="what-i-check-before-pulling-an-image"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I check before pulling an image
   
   
 </h2>
     
 
-<p>For a service with data, changing versions is just part of the job. Before applying the job, the playbook validates that the Langfuse home is on a dedicated thin logical volume.</p>
+<p>Before applying the Nomad job, the playbook checks that the Langfuse home directory sits on a dedicated thin-provisioned logical volume. For a service that stores data, changing the version is only part of the upgrade.</p>
 
 <p>The reason is straightforward: ClickHouse, temporary data and container images can grow quickly. Letting this pool grow over the host system volume turns an application update into a risk for the entire machine.</p>
 
@@ -557,7 +557,7 @@ backup independente
   → recuperação após falha ou decisão ruim
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The playbook fails if the dedicated volume is not mounted. This type of locking is valuable because it turns an architectural convention into an executable precondition.</p>
+<p>If the dedicated volume isn’t mounted, the playbook stops. That check turns an architectural convention into a prerequisite the playbook can enforce.</p>
 <h2 id="useful-backup-is-restored-backup">
   
   
@@ -569,7 +569,7 @@ backup independente
 
 <p>Before a relevant migration, a PostgreSQL dump was created with restricted permissions. This is the beginning, not the end of protection.</p>
 
-<p>Playbook also restores the file to a temporary bank and verifies the result. Only then does the backup become evidence of possible recovery.</p>
+<p>The playbook also restores the dump to a temporary database and checks the result. That gives me evidence that I can recover the data.</p>
 
 <p>I try to follow a simple rule: a backup that has never been restored is a hypothetical.</p>
 
@@ -595,7 +595,7 @@ backup independente
 
 <p>After preparing storage and configuration, Ansible renders the Nomad job and applies it. The job groups four tasks: web, worker, ClickHouse and Redis.</p>
 
-<p>Each has its own health check. The web application only becomes healthy when it responds to the ready endpoint; The worker, analytics database, and Redis are also independently verified.</p>
+<p>Each task has its own health check. The web app has to respond to its readiness endpoint. The worker, analytics database and Redis are checked independently.</p>
 
 <p>This design is important because “allocation is running” can hide a dependency that is not yet ready. The final state of the email shows four running tasks and zero restarts, but this information is accompanied by other evidence: migrations completed, data preserved and writing to the object storage confirmed.</p>
 
@@ -613,9 +613,9 @@ backup independente
 
 <p>A migration can end with a zero exit code and still leave behind data that should have been available.</p>
 
-<p>Therefore, validation did not stop at the deployment state. She checked the history after the upgrade: 1,380 events in the v4 model, with 660 traces and 718 observations preserved.</p>
+<p>I also checked the historical data after the upgrade. The v4 data model held 1,380 events, with 660 traces and 718 observations preserved.</p>
 
-<p>These counts alone do not prove that each event was converted perfectly. They are a sanity check that reduces the risk of accepting a migration that is empty, truncated, or pointing to the wrong bank.</p>
+<p>Those counts can’t prove that every event was converted correctly. They do help catch an empty or incomplete migration, or one that points to the wrong database.</p>
 
 <p>In a change of this kind, I would look for three levels of evidence:</p>
 

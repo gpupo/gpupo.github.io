@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#1-responsabilidades-separadas">1. Responsabilidades separadas</a></li><li><a href="#2-compruebe-el-entorno-de-ejecución-y-la-identidad">2. Compruebe el entorno de ejecución y la identidad</a></li><li><a href="#3-crear-una-cesta-aislada">3. Crear una cesta aislada</a></li><li><a href="#4-convierte-la-taxonomía-en-configuración">4. Convierte la taxonomía en configuración</a></li><li><a href="#5-escribir-la-política-del-procesador">5. Escribir la política del procesador</a></li><li><a href="#6-construir-el-primer-flujo-sin-publicar-archivos">6. Construir el primer flujo, sin publicar archivos</a></li><li><a href="#7-definir-el-contrato-y-la-cola-de-revisión">7. Definir el contrato y la cola de revisión</a></li><li><a href="#8-separar-el-flujo-de-publicación">8. Separar el flujo de publicación</a></li><li><a href="#9-cree-la-capa-de-validación-en-apps-script">9. Cree la capa de validación en Apps Script</a></li><li><a href="#10-registrar-la-versión-y-reconocer-el-contenido-ya-procesado">10. Registrar la versión y reconocer el contenido ya procesado</a></li><li><a href="#11-mantener-los-estados-y-recuperar-las-operaciones-interrumpidas">11. Mantener los estados y recuperar las operaciones interrumpidas</a></li><li><a href="#12-publicar-comprobar-y-solo-entonces-archivar">12. Publicar, comprobar y solo entonces archivar</a></li><li><a href="#13-añadir-insumos-y-extracción-especializada">13. Añadir insumos y extracción especializada</a></li><li><a href="#14-validar-el-piloto-antes-de-escalar">14. Validar el piloto antes de escalar</a></li><li><a href="#15-poc-un-mundo-de-hola-con-carpeta-géminis-y-cola">15. POC: un mundo de hola con carpeta, Géminis y cola</a><ul><li><a href="#151-preparar-las-carpetas-y-la-hoja-de-cálculo">15.1. Preparar las carpetas y la hoja de cálculo</a></li><li><a href="#152-crear-el-flujo-y-registrar-la-entrada">15.2. Crear el flujo y registrar la entrada</a></li><li><a href="#153-pide-una-propuesta-a-gemini">15.3. Pide una propuesta a Gemini</a></li><li><a href="#154-actualice-la-línea-con-la-respuesta">15.4. Actualice la línea con la respuesta</a></li><li><a href="#155-prueba-la-primera-mitad">15.5. Prueba la primera mitad</a></li><li><a href="#156-cierre-el-bucle-con-el-script-de-aplicaciones">15.6. Cierre el bucle con el script de aplicaciones</a></li></ul></li></ul>
+    <ul><li><a href="#1-responsabilidades-separadas">1. Responsabilidades separadas</a></li><li><a href="#2-compruebe-el-entorno-de-ejecución-y-la-identidad">2. Compruebe el entorno de ejecución y la identidad</a></li><li><a href="#3-preparar-una-carpeta-de-entrada-para-las-pruebas">3. Preparar una carpeta de entrada para las pruebas</a></li><li><a href="#4-convierte-la-taxonomía-en-configuración">4. Convierte la taxonomía en configuración</a></li><li><a href="#5-escribir-la-política-del-procesador">5. Escribir la política del procesador</a></li><li><a href="#6-construir-el-primer-flujo-sin-publicar-archivos">6. Construir el primer flujo, sin publicar archivos</a></li><li><a href="#7-definir-el-contrato-y-la-cola-de-revisión">7. Definir el contrato y la cola de revisión</a></li><li><a href="#8-separar-el-flujo-de-publicación">8. Separar el flujo de publicación</a></li><li><a href="#9-cree-la-capa-de-validación-en-apps-script">9. Cree la capa de validación en Apps Script</a></li><li><a href="#10-registrar-la-versión-y-reconocer-el-contenido-ya-procesado">10. Registrar la versión y reconocer el contenido ya procesado</a></li><li><a href="#11-mantener-los-estados-y-recuperar-las-operaciones-interrumpidas">11. Mantener los estados y recuperar las operaciones interrumpidas</a></li><li><a href="#12-publicar-comprobar-y-solo-entonces-archivar">12. Publicar, comprobar y solo entonces archivar</a></li><li><a href="#13-añadir-insumos-y-extracción-especializada">13. Añadir insumos y extracción especializada</a></li><li><a href="#14-validar-el-piloto-antes-de-escalar">14. Validar el piloto antes de escalar</a></li><li><a href="#15-prueba-de-concepto-con-una-carpeta-gemini-y-una-cola-de-revisión">15. Prueba de concepto con una carpeta, Gemini y una cola de revisión</a><ul><li><a href="#151-preparar-las-carpetas-y-la-hoja-de-cálculo">15.1. Preparar las carpetas y la hoja de cálculo</a></li><li><a href="#152-crear-el-flujo-y-registrar-la-entrada">15.2. Crear el flujo y registrar la entrada</a></li><li><a href="#153-pide-una-propuesta-a-gemini">15.3. Pide una propuesta a Gemini</a></li><li><a href="#154-actualiza-la-fila-con-la-respuesta">15.4. Actualiza la fila con la respuesta</a></li><li><a href="#155-prueba-la-primera-mitad">15.5. Prueba la primera mitad</a></li><li><a href="#156-completa-el-proceso-con-apps-script">15.6. Completa el proceso con Apps Script</a></li></ul></li></ul>
   </nav>
   
   
@@ -411,7 +411,7 @@
   <figcaption>Ilustración conceptual generada por IA del flujo propuesto en Workspace: entrada, cola, validación y publicación; no representa una implementación completada.</figcaption>
 </figure>
 
-<p>En <a href="/es/tecnologia/de-la-bandeja-de-entrada-a-la-carpeta-correcta-un-procesador-de-documentos-con-ia/">artículo anterior</a>, presenté una prueba de concepto en Python que extrae contenido, clasifica documentos, propone nombres y publica archivos a destinos controlados. El entorno que motivó el proyecto tiene siete unidades compartidas, diferentes estándares de organización y una colección acumulada.</p>
+<p>En <a href="/es/tecnologia/de-la-bandeja-de-entrada-a-la-carpeta-correcta-un-procesador-de-documentos-con-ia/">el artículo anterior</a>, presenté una prueba de concepto en Python que extrae contenido, clasifica documentos, propone nombres y publica archivos a destinos controlados. El entorno que motivó el proyecto tiene siete unidades compartidas, diferentes estándares de organización y una colección acumulada.</p>
 
 <p>En este texto, propongo otra ruta: usar Workspace Studio y Gemini para preparar extracciones y clasificaciones, Sheets para organizar la revisión y Apps Script para validar y ejecutar acciones autorizadas. La idea es aprovechar los servicios existentes, sin comenzar con el mantenimiento de un servidor dedicado o base de datos.</p>
 
@@ -439,31 +439,31 @@
   <tbody>
     <tr>
       <td>Google Drive</td>
-      <td>Guardar entradas publicadas, originales y archivos</td>
+      <td>Guardar los archivos de entrada, los originales y las copias publicadas</td>
     </tr>
     <tr>
-      <td>Espacio de trabajo Studio</td>
-      <td>Conectar eventos con pasos piloto</td>
+      <td>Workspace Studio</td>
+      <td>Conectar los eventos con los pasos del piloto</td>
     </tr>
     <tr>
-      <td>Géminis, en el extracto y pregunte a Géminis</td>
-      <td>Extraer campos y proponer clasificación</td>
+      <td>Gemini, en los pasos Extract y Ask Gemini</td>
+      <td>Extraer los campos y proponer una clasificación</td>
     </tr>
     <tr>
-      <td>Hojas de cálculo de Google</td>
-      <td>Mantenga la configuración y la cola de revisión separadas</td>
+      <td>Google Sheets</td>
+      <td>Mantener separadas la configuración y la cola de revisión</td>
     </tr>
     <tr>
       <td>Google Docs</td>
       <td>Registrar la política del documento</td>
     </tr>
     <tr>
-      <td>Aplicaciones Script y Drive API</td>
-      <td>Validar, publicar y conciliar operaciones</td>
+      <td>Apps Script y Drive API</td>
+      <td>Validar, publicar y conciliar las operaciones</td>
     </tr>
     <tr>
-      <td>Chat de Google</td>
-      <td>Notificar a la persona responsable sobre asuntos pendientes</td>
+      <td>Google Chat</td>
+      <td>Avisar a la persona responsable de las tareas pendientes</td>
     </tr>
     <tr>
       <td>Gmail</td>
@@ -482,15 +482,15 @@
 </h2>
     
 
-<p>Yo comenzaría con <a href="https://studio.workspace.google.com/">Espacio de trabajo Studio</a>, Con una cuenta corporativa. <a href="https://support.google.com/workspace-studio/answer/16782648?hl=pt-BR" title="Google — Acceso a los espacios de trabajo">Requisitos de acceso</a> depende de la edición, las aplicaciones habilitadas y la configuración administrativa. Antes del piloto, verificaría la disponibilidad de los pasos de IA, el permiso para usar Apps Script y la capacidad de habilitar el servicio avanzado de Drive. Si tomaba un paso personalizado más tarde, también verificaría los requisitos de instalación y autorización del complemento.</p>
+<p>Empezaría en <a href="https://studio.workspace.google.com/">Workspace Studio</a> con una cuenta corporativa. Los <a href="https://support.google.com/workspace-studio/answer/16782648?hl=pt-BR" title="Google — Acceso a los espacios de trabajo">requisitos de acceso</a> dependen de la edición, las aplicaciones habilitadas y la configuración del administrador. Antes del piloto comprobaría si puedo usar los pasos de IA y Apps Script y habilitar el servicio avanzado de Drive. Si después incorporo un paso personalizado, revisaría también los requisitos de instalación y autorización del complemento.</p>
 
 <p>La automatización necesita tener una persona operativa y una política de continuidad. Esto no se puede resolver simplemente almacenando el script en una carpeta de equipo: <a href="https://developers.google.com/apps-script/guides/triggers/installable" title="Google — Activadores instalables">Los disparadores instalables de Apps Script se ejecutan bajo la cuenta de la persona que los creó</a>. Cambiar a una persona responsable requiere revisar los disparadores, las autorizaciones y el acceso a los documentos.</p>
 
 <p>Yo registraría quién administra la taxonomía, quién revisa los documentos y bajo qué identidad se publica. El editor solo debería tener acceso a las áreas que necesita para servir.</p>
-<h2 id="3-crear-una-cesta-aislada">
+<h2 id="3-preparar-una-carpeta-de-entrada-para-las-pruebas">
   
   
-    <a href="#3-crear-una-cesta-aislada" class="anchor-heading" aria-labelledby="3-crear-una-cesta-aislada"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 3. Crear una cesta aislada
+    <a href="#3-preparar-una-carpeta-de-entrada-para-las-pruebas" class="anchor-heading" aria-labelledby="3-preparar-una-carpeta-de-entrada-para-las-pruebas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 3. Preparar una carpeta de entrada para las pruebas
   
   
 </h2>
@@ -518,7 +518,7 @@
 
 <p>Restringiría la entrada a PDF, JPG, JPEG y PNG, los mismos formatos que el recorte inicial en Python. Esto define lo que se probará, sin asumir que Gemini en Studio puede leer cualquier archivo de estas extensiones. Los PDF protegidos, los escaneos de baja resolución y los archivos grandes deben incluirse en las pruebas de lectura.</p>
 
-<p>Comenzaría con una cesta y probaría objetivos. Las siete unidades entrarían más tarde, con verificación específica de <a href="https://developers.google.com/workspace/drive/api/guides/enable-shareddrives" title="Google Shared Soporte de unidad compartida">soporte de unidad compartida</a> y <a href="https://developers.google.com/workspace/drive/api/guides/ref-roles" title="Google Drive — Roles y permisos">funciones requeridas por la operación</a>. Mover un elemento de una unidad compartida requiere el papel <code class="language-plaintext highlighter-rouge">organizer</code> en una carpeta antecesora; No asumiría que Content Manager es suficiente para cualquier movimiento entre unidades.</p>
+<p>Empezaría con una carpeta de entrada y destinos de prueba. Antes de conectar las siete unidades, comprobaría la <a href="https://developers.google.com/workspace/drive/api/guides/enable-shareddrives" title="Google Shared Soporte de unidad compartida">compatibilidad con unidades compartidas</a> y los <a href="https://developers.google.com/workspace/drive/api/guides/ref-roles" title="Google Drive — Roles y permisos">roles necesarios para cada operación</a>. Para sacar un elemento de una unidad compartida hace falta el rol <code class="language-plaintext highlighter-rouge">organizer</code> en una carpeta antecesora. No daría por hecho que el rol de gestor de contenido basta para cualquier traslado entre unidades.</p>
 <h2 id="4-convierte-la-taxonomía-en-configuración">
   
   
@@ -666,13 +666,13 @@
                     aviso ao responsável
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>En el <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">catálogo de disparadores y pasos</a>, yo elegiría <strong>Cuando se agrega un elemento a una carpeta</strong> por <code class="language-plaintext highlighter-rouge">00 - Entrada/</code>. El evento también puede representar una subcarpeta. Un filtro de extensión en <strong>Compruebe si</strong> reduciría las entradas inapropiadas, pero no comprobaría el tipo: una carpeta puede tener un nombre que termine en <code class="language-plaintext highlighter-rouge">.pdf</code>. La validación por código verificaría <code class="language-plaintext highlighter-rouge">mimeType</code>, tamaño de archivo e identidad.</p>
+<p>En el <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">catálogo de activadores y pasos</a> elegiría <strong>When an item is added to a folder</strong> para <code class="language-plaintext highlighter-rouge">00 - Entrada/</code>. El evento puede corresponder a una subcarpeta. Un filtro por extensión en <strong>Check if</strong> descarta algunas entradas, pero una carpeta también puede acabar en <code class="language-plaintext highlighter-rouge">.pdf</code>. El código tendría que verificar el <code class="language-plaintext highlighter-rouge">mimeType</code>, el tamaño y la identidad del archivo.</p>
 
-<p>Antes de llamar a la IA, usaría <strong>Añadir una línea</strong> para registrar el nombre, el enlace de origen, el instante de entrada y <code class="language-plaintext highlighter-rouge">RECEIVED</code> entonces, ¿qué? <strong>Actualizar filas</strong> registraría la propuesta y el estado <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code>. El <a href="https://support.google.com/workspace-studio/answer/16655443?hl=en" title="Google Watch Ver y administrar hojas con flujos">acciones de hoja de cálculo</a> permite seleccionar filas por condiciones; en la primera prueba, mantendría una entrada activa por archivo y la actualizaría por el enlace de origen y el estado esperado. El nombre del archivo no serviría como clave. En la etapa codificada, cada intento ganaría un <code class="language-plaintext highlighter-rouge">Processing ID</code> por sí mismo.</p>
+<p>Antes de llamar a la IA, usaría <strong>Add a row</strong> para registrar el nombre, el enlace de origen, la hora de entrada y el estado <code class="language-plaintext highlighter-rouge">RECEIVED</code>. Después, <strong>Update rows</strong> guardaría la propuesta y el estado <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code>. Las <a href="https://support.google.com/workspace-studio/answer/16655443?hl=en" title="Google Watch Ver y administrar hojas con flujos">acciones de Sheets</a> permiten seleccionar filas según varias condiciones. En la primera prueba mantendría una sola fila activa por archivo y la buscaría por el enlace de origen y el estado esperado. Evitaría usar el nombre como clave. En la fase con código asignaría a cada intento un <code class="language-plaintext highlighter-rouge">Processing ID</code> propio.</p>
 
-<p>Si un paso de IA deja de ejecutarse, el hilo inicial permanece disponible para el diagnóstico. El <a href="https://support.google.com/workspace-studio/answer/16430806?hl=pt-BR" title="Google — Solucionar problemas com fluxos">panel de actividad de Studio</a> es una fuente para investigar errores; una línea detenida sola no prueba un fallo de extracción. La reconciliación abordaría esta diferencia.</p>
+<p>Si la ejecución se interrumpe en el paso de IA, queda la fila inicial para investigar qué ocurrió. Consultaría el <a href="https://support.google.com/workspace-studio/answer/16430806?hl=pt-BR" title="Google — Solucionar problemas com fluxos">panel de actividad de Studio</a> antes de atribuir el fallo a la extracción. La conciliación serviría para aclarar esas diferencias.</p>
 
-<p>yo habría probado <strong>Extracto</strong> con la variable de origen disponible, configurando campos como tipo, entidad, fecha y valor. Pasaría la respuesta a <strong>Preguntar a Gemini</strong>, eligiendo <strong>Fuentes específicas</strong> para limitar el contexto al documento, la política y las reglas proporcionadas. Recibir un enlace no prueba la lectura del PDF o la imagen. Si la prueba no demuestra el acceso al contenido, agregaría la extracción programática antes de continuar con este formato. Tampoco presumiría descubrimiento recursivo de la colección.</p>
+<p>Probaría <strong>Extract</strong> con la variable de origen disponible y campos como tipo, entidad, fecha e importe. Pasaría el resultado a <strong>Ask Gemini</strong> y elegiría <strong>Specific sources</strong> para limitar el contexto al documento, la política y las reglas facilitadas. Recibir el enlace no demuestra que Gemini haya leído el PDF o la imagen. Si la prueba no confirma el acceso al contenido, añadiría una extracción por código antes de seguir con ese formato. Tampoco daría por hecho que Studio recorre las subcarpetas.</p>
 
 <p>Un primer aviso, propuesto para el piloto, sería:</p>
 
@@ -742,7 +742,7 @@ Produza somente uma proposta para revisão humana.
 </span><span class="p">}</span><span class="w">
 </span></pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Pedir JSON en el prompt no garantiza el cumplimiento de un esquema: <a href="https://support.google.com/workspace-studio/answer/16431105?hl=en" title="Google — Consejos para usar pasos de IA en los flujos">Preguntar a Gemini documentos de texto o lista de salida</a>. Extraer ayuda a separar campos, pero no prueba que los valores sean correctos. La validación del contrato sería responsabilidad del código.</p>
+<p>Pedir JSON en el prompt no garantiza que la respuesta cumpla un esquema. <a href="https://support.google.com/workspace-studio/answer/16431105?hl=en" title="Google — Consejos para usar pasos de IA en los flujos">Ask Gemini admite respuestas en forma de texto o de lista</a>. Extract ayuda a separar los campos, pero aún hay que comprobar los valores. Dejaría la validación del contrato en manos del código.</p>
 
 <p>Crearía otra hoja de cálculo para las operaciones, separada de la configuración. Por lo tanto, revisar las propuestas no requiere editar el acceso a las reglas y los objetivos. La cola tendría al menos:</p>
 
@@ -830,7 +830,7 @@ Audit.gs
 
 <p>Esta es una organización sugerida de archivos de script, no una aplicación lista para pegar en el editor.</p>
 
-<p>El editor tendría que validar el contrato, el tipo de documento, la fecha, el nombre, el destino, la aprobación y la versión de origen.</p>
+<p>Antes de publicar, el sistema tendría que validar el contrato de datos, el tipo de documento, la fecha, el nombre, el destino, la aprobación y la versión del archivo original. Este sería un primer esquema.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -872,7 +872,7 @@ Audit.gs
 <span class="p">}</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>La plantilla no definiría un ID de carpeta arbitrario. La aplicación resolvería el código lógico en la configuración protegida y verificaría que el editor está autorizado para usarlo.</p>
+<p>El modelo no podría elegir un identificador de carpeta arbitrario. La aplicación buscaría el código de destino en la configuración protegida y comprobaría que la cuenta encargada de publicar tiene permiso para usarlo.</p>
 
 <p>Tampoco confiaría en una celda editable con <code class="language-plaintext highlighter-rouge">APPROVED</code> o el nombre ingresado en la columna del cesionario. Un menú o barra lateral puede ofrecer el botón de aprobación, pero la rutina necesita verificar la identidad y autorización del revisor, registrar el instante y un resumen de los valores aprobados: fuente, versión, propuesta, nombre final, destino y reglas.</p>
 
@@ -952,13 +952,13 @@ Audit.gs
 
 <p><code class="language-plaintext highlighter-rouge">DUPLICATE</code>, <code class="language-plaintext highlighter-rouge">REJECTED</code>, <code class="language-plaintext highlighter-rouge">EXTRACTION_FAILED</code>, <code class="language-plaintext highlighter-rouge">VALIDATION_FAILED</code> y <code class="language-plaintext highlighter-rouge">RECONCILIATION_REQUIRED</code> registrarían salidas alternativas, que son estados propuestos para la aplicación, no estados nativos de Studio.</p>
 
-<p>La aprobación estaría asociada a la versión del documento, la suma de comprobación cuando esté disponible, el contenido de la propuesta, el nombre y destino aprobados y la versión de las reglas. Si algo cambia, el editor exigiría una nueva conferencia.</p>
+<p>Vincularía la aprobación a la versión del documento, la suma de comprobación cuando esté disponible, el contenido de la propuesta, el nombre y el destino aprobados y la versión de las reglas. Si cambia cualquiera de esos datos, el sistema exigiría una nueva revisión antes de publicar.</p>
 
-<p>Para las líneas en <code class="language-plaintext highlighter-rouge">RECEIVED</code> más allá de la fecha límite operacional definida en el piloto, la rutina consultaría los diagnósticos disponibles. Un fallo de lectura confirmado justificaría <code class="language-plaintext highlighter-rouge">EXTRACTION_FAILED</code>; sin evidencia de causalidad, usaría <code class="language-plaintext highlighter-rouge">RECONCILIATION_REQUIRED</code>. Antes del reprocesamiento, verificaría si el flujo anterior todavía está en ejecución. Una respuesta retrasada no debería sobrescribir un nuevo intento o una decisión ya aprobada.</p>
+<p>Si una fila siguiera en <code class="language-plaintext highlighter-rouge">RECEIVED</code> pasado el plazo previsto en el piloto, consultaría los diagnósticos. Un fallo de lectura confirmado justificaría <code class="language-plaintext highlighter-rouge">EXTRACTION_FAILED</code>. Si desconozco la causa, usaría <code class="language-plaintext highlighter-rouge">RECONCILIATION_REQUIRED</code>. Antes de reintentar la operación comprobaría si el flujo anterior sigue en marcha. Una respuesta tardía nunca debe sobrescribir un intento posterior ni una decisión ya aprobada.</p>
 
-<p>Para la concurrencia, <a href="https://developers.google.com/apps-script/reference/lock/lock-service" title="Google Apps Script Lock LockService"> <code class="language-plaintext highlighter-rouge">LockService</code></a> le permite proteger fragmentos de ejecución dentro de su alcance. Un bloqueo de script no bloquea ediciones humanas a Drive o coordina automáticamente otro proyecto. Me reservaría el trabajo bajo el control del editor y mantendría la idempotente y la reconciliación más allá del bloqueo.</p>
+<p>Usaría <a href="https://developers.google.com/apps-script/reference/lock/lock-service" title="Google Apps Script Lock LockService"><code class="language-plaintext highlighter-rouge">LockService</code></a> para proteger la reserva del trabajo que va a publicarse. El bloqueo del script no impide que alguien edite el archivo en Drive ni coordina automáticamente otros proyectos. Seguiría necesitando mecanismos de idempotencia y conciliación.</p>
 
-<p>La publicación tendría una clave de operación persistente <strong>antes</strong> copia. Los metadatos de identificación seguirían en la solicitud que crea la salida, como se detalla a continuación. Después de un tiempo de espera, la rutina buscaría la salida por clave y verificaría el origen y el destino antes de reanudar. Una respuesta interrumpida, o una búsqueda inicial sin resultados, no demuestra que la copia falló. Si no hay manera de resolver el problema, mantendré <code class="language-plaintext highlighter-rouge">RECONCILIATION_REQUIRED</code>, sin repetir automáticamente la copia.</p>
+<p>Guardaría una clave de operación <strong>antes de copiar el archivo</strong>. Incluiría los metadatos de identificación en la propia solicitud que crea la copia. Si se agota el tiempo de espera, buscaría la copia por su clave y comprobaría el origen y el destino antes de continuar. Perder la respuesta o no encontrar nada en la primera búsqueda no demuestra que la copia haya fallado. Si persistiera la duda, mantendría el estado <code class="language-plaintext highlighter-rouge">RECONCILIATION_REQUIRED</code> sin repetir la copia automáticamente.</p>
 <h2 id="12-publicar-comprobar-y-solo-entonces-archivar">
   
   
@@ -968,18 +968,18 @@ Audit.gs
 </h2>
     
 
-<p>Para el primer dibujo, usaría una copia del documento para preservar la entrada hasta la conferencia:</p>
+<p>En la primera versión conservaría el original en la carpeta de entrada hasta verificar la copia.</p>
 
 <ol>
-  <li>Revalide la aprobación, la versión de origen, el permiso de copia y el destino.</li>
-  <li>Busque una salida vinculada a la clave de operación y resuelva cualquier intento anterior con un resultado incierto.</li>
-  <li>Si es una operación nueva, cree la copia con <code class="language-plaintext highlighter-rouge">name</code>, <code class="language-plaintext highlighter-rouge">parents</code> y <code class="language-plaintext highlighter-rouge">properties</code> en la misma llamada que <code class="language-plaintext highlighter-rouge">Drive.Files.copy</code>, con soporte para unidades compartidas. Las propiedades contendrían <code class="language-plaintext highlighter-rouge">processing_id</code>, <code class="language-plaintext highlighter-rouge">source_file_id</code> y <code class="language-plaintext highlighter-rouge">operation_key</code>.</li>
-  <li>Compruebe el ID, el nombre, la carpeta, la suma de comprobación cuando esté disponible, el enlace al origen y el acceso efectivo.</li>
-  <li>Registre el ID y el estado <code class="language-plaintext highlighter-rouge">PUBLISHED</code> publicados en la cola.</li>
-  <li>Revalide la fuente y archivela en <code class="language-plaintext highlighter-rouge">04 - Originais preservados/</code>, de acuerdo con la política de retención. Solo entonces registre <code class="language-plaintext highlighter-rouge">ARCHIVED</code>.</li>
+  <li>Vuelve a comprobar la aprobación, la versión del original, el permiso de copia y el destino.</li>
+  <li>Busca una copia asociada a la clave de operación y aclara el resultado de cualquier intento anterior que haya quedado en duda.</li>
+  <li>Si la operación es nueva, crea la copia con <code class="language-plaintext highlighter-rouge">name</code>, <code class="language-plaintext highlighter-rouge">parents</code> y <code class="language-plaintext highlighter-rouge">properties</code> en una sola llamada a <code class="language-plaintext highlighter-rouge">Drive.Files.copy</code>, con soporte para unidades compartidas. Incluye <code class="language-plaintext highlighter-rouge">processing_id</code>, <code class="language-plaintext highlighter-rouge">source_file_id</code> y <code class="language-plaintext highlighter-rouge">operation_key</code> en las propiedades.</li>
+  <li>Comprueba el identificador, el nombre, la carpeta, la suma de comprobación si está disponible, el vínculo con el original y el acceso efectivo.</li>
+  <li>Registra en la cola el identificador de la copia publicada y el estado <code class="language-plaintext highlighter-rouge">PUBLISHED</code>.</li>
+  <li>Vuelve a validar el original y archívalo en <code class="language-plaintext highlighter-rouge">04 - Originais preservados/</code> de acuerdo con la política de conservación. Solo entonces registra el estado <code class="language-plaintext highlighter-rouge">ARCHIVED</code>.</li>
 </ol>
 
-<p>El método <a href="https://developers.google.com/workspace/drive/api/reference/rest/v3/files/copy" title="Google Drive API — archivos.copia"> <code class="language-plaintext highlighter-rouge">files.copy</code></a> acepta metadatos al crearlo. Guardar la clave solo más tarde, en una actualización separada, dejaría una ventana donde existe la copia sin identificación para recuperarla.</p>
+<p>El método <a href="https://developers.google.com/workspace/drive/api/reference/rest/v3/files/copy" title="Google Drive API — archivos.copia"><code class="language-plaintext highlighter-rouge">files.copy</code></a> acepta metadatos al crear la copia. Si guardara la clave en una segunda llamada, durante un tiempo existiría una copia sin el identificador que necesito para recuperarla.</p>
 
 <p>Yo usaría <a href="https://developers.google.com/workspace/drive/api/guides/properties" title="Google Drive — Propiedades de archivo personalizadas"> <code class="language-plaintext highlighter-rouge">properties</code></a> cuando la reconciliación y auditoría necesitan consultar estos identificadores a través de diferentes aplicaciones. <code class="language-plaintext highlighter-rouge">appProperties</code> restringe la visibilidad a la aplicación que los registró. La propiedad pública, en este contexto, significa visible para otras aplicaciones con acceso al archivo, no publica el documento en Internet. Solo almacenaría identificadores operativos allí. La reconciliación necesita verificar estos valores con el registro controlado; una propiedad no convierte Drive y Sheets en una sola transacción.</p>
 
@@ -997,7 +997,7 @@ Audit.gs
 </h2>
     
 
-<p>Gmail sería una entrada complementaria. Colección de documentos de estudio de archivos adjuntos para Drive; Probaría un flujo de colector separado, dirigido a la misma cesta, y vería si realmente desencadena la clasificación. <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">Fuente: Catálogo de estudio.</a></p>
+<p>También probaría Gmail como vía de entrada. El <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">catálogo de Studio</a> explica cómo guardar adjuntos en Drive. Usaría un flujo independiente para enviarlos a la misma carpeta y comprobaría si al llegar se inicia la clasificación.</p>
 
 <p>En <code class="language-plaintext highlighter-rouge">Reconciliation.gs</code>, un análisis periódico compararía archivos estables de la entrada a la cola. Los archivos no registrados obtendrían una entrada <code class="language-plaintext highlighter-rouge">RECEIVED</code> y un intento de clasificación controlada; las líneas discontinuas seguirían el diagnóstico en la sección 11. Hasta que demuestre cómo reiniciar la clasificación, este reinicio sería manual. El análisis tendría que compartir la regla de singularidad con el flujo para no crear dos trabajos para la misma entrada.</p>
 
@@ -1072,7 +1072,7 @@ Audit.gs
 
 <p>Mide los errores de destino, las correcciones humanas, el tiempo por documento y la proporción de artículos que se examinan, y la confianza declarada por el modelo no sustituye a estas medidas.</p>
 
-<p><a href="https://support.google.com/workspace-studio/answer/16765942?hl=pt-BR" title="Google Limit Limites do Workspace Studio">Studio limita</a> puede interrumpir flujos. En la consulta del 20 de noviembre de 2026, la documentación reportada hasta 25 flujos creados por usuario y 100 pasos por flujo, además de un límite de ejecuciones con renovación cada 24 horas. <a href="https://developers.google.com/apps-script/guides/services/quotas" title="Cuotas de script de Google Apps Apps">Apps Script también tiene cuotas y un límite de seis minutos por ejecución</a>. Dimensionaría los lotes para ajustar estos límites y medir el retraso de reconciliación. Si la cola crece sin que la rutina pueda mantenerse, la señal de la infraestructura podrá seguir el ritmo.</p>
+<p>Los <a href="https://support.google.com/workspace-studio/answer/16765942?hl=pt-BR" title="Google Limit Limites do Workspace Studio">límites de Studio</a> pueden interrumpir un flujo. Cuando consulté la documentación el 20 de noviembre de 2026, indicaba hasta 25 flujos creados por usuario y 100 pasos por flujo, además de un límite de ejecuciones que se renovaba cada 24 horas. <a href="https://developers.google.com/apps-script/guides/services/quotas" title="Cuotas de script de Google Apps Apps">Apps Script también tenía cuotas y un límite de seis minutos por ejecución</a>. Ajustaría el tamaño de los lotes a esos límites y mediría el retraso de la conciliación. Si la cola crece porque el proceso no da abasto, revisaría la infraestructura.</p>
 
 <p>La implementación se dividiría en etapas:</p>
 
@@ -1100,18 +1100,18 @@ Audit.gs
 </table></div>
 
 <p><a id="poc-workspace"></a></p>
-<h2 id="15-poc-un-mundo-de-hola-con-carpeta-géminis-y-cola">
+<h2 id="15-prueba-de-concepto-con-una-carpeta-gemini-y-una-cola-de-revisión">
   
   
-    <a href="#15-poc-un-mundo-de-hola-con-carpeta-géminis-y-cola" class="anchor-heading" aria-labelledby="15-poc-un-mundo-de-hola-con-carpeta-géminis-y-cola"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15. POC: un mundo de hola con carpeta, Géminis y cola
+    <a href="#15-prueba-de-concepto-con-una-carpeta-gemini-y-una-cola-de-revisión" class="anchor-heading" aria-labelledby="15-prueba-de-concepto-con-una-carpeta-gemini-y-una-cola-de-revisión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15. Prueba de concepto con una carpeta, Gemini y una cola de revisión
   
   
 </h2>
     
 
-<p>El ciclo más pequeño que juntaría utiliza una carpeta de entrada, un flujo en Workspace Studio y una hoja de cálculo. Un breve Apps Script completa el experimento: lee las líneas aprobadas, copia el archivo y le da un nombre a la copia. Aquí, usaría directamente <strong>Preguntar a Gemini</strong>, sin el paso Extraer, para probar primero si la referencia del archivo permite una lectura útil.</p>
+<p>Para la primera prueba usaría una carpeta de entrada, un flujo en Workspace Studio y una hoja de cálculo. Un pequeño script de Apps Script lee las filas aprobadas, copia cada archivo y da nombre a la copia. Empezaría directamente con <strong>Ask Gemini</strong>, sin pasar por <strong>Extract</strong>, para comprobar si el enlace al archivo basta para obtener una lectura útil.</p>
 
-<p>Yo reservaría alrededor <strong>15 minutos para el montaje</strong>, con Studio y Apps Script ya habilitados en la cuenta. Es una estimación, no un tiempo medido: autorizaciones, ajustes de interfaz y espera de ejecución pueden prolongar la prueba. Yo usaría documentos ficticios, dos carpetas en <strong>Mi unidad</strong>, Las unidades compartidas y la aprobación del equipo son para el controlador descrito en las secciones anteriores.</p>
+<p>Reservaría unos <strong>15 minutos para preparar la prueba</strong> si Studio y Apps Script ya están habilitados. Es una estimación. Los permisos, los ajustes de la interfaz y las esperas pueden alargarla. Usaría documentos ficticios, dos carpetas en <strong>Mi unidad</strong>, una sola persona y ejecución manual. Dejaría las unidades compartidas y la aprobación en equipo para el piloto de las secciones anteriores.</p>
 <h3 id="151-preparar-las-carpetas-y-la-hoja-de-cálculo">
   
   
@@ -1121,58 +1121,58 @@ Audit.gs
 </h3>
     
 
-<p>Crear <code class="language-plaintext highlighter-rouge">HW_Entrada</code> y <code class="language-plaintext highlighter-rouge">HW_Publicados</code>. En la segunda carpeta, copie el ID que aparece en la URL después de <code class="language-plaintext highlighter-rouge">/folders/</code>Se utilizará en el script.</p>
+<p>Crea las carpetas <code class="language-plaintext highlighter-rouge">HW_Entrada</code> y <code class="language-plaintext highlighter-rouge">HW_Publicados</code>. Abre la segunda y copia el identificador que aparece en la URL después de <code class="language-plaintext highlighter-rouge">/folders/</code>. Lo necesitarás en el script.</p>
 
-<p>Cree la hoja de cálculo <code class="language-plaintext highlighter-rouge">HW_Fila_Documentos</code>, cambie el nombre de la primera pestaña a <code class="language-plaintext highlighter-rouge">Fila</code> y complete la línea 1 con estos encabezados, exactamente en este orden:</p>
+<p>Crea la hoja de cálculo <code class="language-plaintext highlighter-rouge">HW_Fila_Documentos</code>. Cambia el nombre de la primera pestaña a <code class="language-plaintext highlighter-rouge">Fila</code> y escribe estos encabezados en la fila 1, en este orden.</p>
 
 <div class="table-wrapper"><table>
   <thead>
     <tr>
       <th>Columna</th>
       <th>Encabezado</th>
-      <th>Quien llena</th>
+      <th>Quién lo rellena</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>A</td>
       <td><code class="language-plaintext highlighter-rouge">Timestamp</code></td>
-      <td>Studio, si hay un tiempo variable disponible; de lo contrario,</td>
+      <td>Studio, si ofrece una variable con la hora. En caso contrario, tú</td>
     </tr>
     <tr>
       <td>B</td>
       <td><code class="language-plaintext highlighter-rouge">File_Name</code></td>
-      <td>Estudio</td>
+      <td>Studio</td>
     </tr>
     <tr>
       <td>C</td>
       <td><code class="language-plaintext highlighter-rouge">File_Link</code></td>
-      <td>Estudio</td>
+      <td>Studio</td>
     </tr>
     <tr>
       <td>D</td>
       <td><code class="language-plaintext highlighter-rouge">Gemini_Proposal</code></td>
-      <td>Estudio, después de la respuesta</td>
+      <td>Studio, al recibir la respuesta</td>
     </tr>
     <tr>
       <td>E</td>
       <td><code class="language-plaintext highlighter-rouge">Suggested_Name</code></td>
-      <td>Usted, durante la revisión</td>
+      <td>Tú, durante la revisión</td>
     </tr>
     <tr>
       <td>F</td>
       <td><code class="language-plaintext highlighter-rouge">Status</code></td>
-      <td>Estudio: <code class="language-plaintext highlighter-rouge">RECEIVED</code> y <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code>; usted: <code class="language-plaintext highlighter-rouge">APPROVED</code>; script: publicación</td>
+      <td>Studio escribe <code class="language-plaintext highlighter-rouge">RECEIVED</code> y <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code>. Tú escribes <code class="language-plaintext highlighter-rouge">APPROVED</code> y el script registra la publicación</td>
     </tr>
     <tr>
       <td>G</td>
       <td><code class="language-plaintext highlighter-rouge">Published_ID</code></td>
-      <td>Script de aplicaciones</td>
+      <td>Apps Script</td>
     </tr>
   </tbody>
 </table></div>
 
-<p>Deje las cabeceras sin celdas combinadas y las siguientes líneas vacías. El script usa las posiciones de estas siete columnas.</p>
+<p>Deja vacías las filas siguientes y evita combinar las celdas de la cabecera. El script identifica las siete columnas por su posición.</p>
 <h3 id="152-crear-el-flujo-y-registrar-la-entrada">
   
   
@@ -1182,16 +1182,16 @@ Audit.gs
 </h3>
     
 
-<p>En <a href="https://studio.workspace.google.com/">Workspace Studio</a>, cree un flujo llamado <code class="language-plaintext highlighter-rouge">HW - Classificador Documental</code>. Los nombres a continuación aparecen en inglés o portugués, según el idioma de la interfaz.</p>
+<p>En <a href="https://studio.workspace.google.com/">Workspace Studio</a>, crea un flujo llamado <code class="language-plaintext highlighter-rouge">HW - Classificador Documental</code>. Uso los nombres en inglés para que puedas reconocer las acciones y variables si tienes la interfaz en ese idioma.</p>
 
 <ol>
-  <li>Elegir <strong>Cuando se agrega un elemento a una carpeta</strong> y señalar a <code class="language-plaintext highlighter-rouge">HW_Entrada</code>.</li>
-  <li>Añadir <strong>Compruebe si</strong> continuar cuando <code class="language-plaintext highlighter-rouge">Name of item</code> termina en <code class="language-plaintext highlighter-rouge">.pdf</code>, <code class="language-plaintext highlighter-rouge">.jpg</code>, <code class="language-plaintext highlighter-rouge">.jpeg</code> <strong>o</strong> <code class="language-plaintext highlighter-rouge">.png</code>. Use extensiones minúsculas en archivos de ensayo. Este filtro es preliminar: una carpeta con una extensión en el nombre todavía puede pasar.</li>
-  <li>Antes de la IA, añadir <strong>Hojas → Añadir una fila</strong>, seleccionando <code class="language-plaintext highlighter-rouge">HW_Fila_Documentos</code> y el <code class="language-plaintext highlighter-rouge">Fila</code> ficha.</li>
-  <li>Mapa <code class="language-plaintext highlighter-rouge">File_Name</code> a <code class="language-plaintext highlighter-rouge">Name of item</code> y <code class="language-plaintext highlighter-rouge">File_Link</code> a <code class="language-plaintext highlighter-rouge">Link to item</code>. En <code class="language-plaintext highlighter-rouge">Status</code>, escribe el texto fijo <code class="language-plaintext highlighter-rouge">RECEIVED</code>. Deje D, E y G vacías. En A, utilice el tiempo de ejecución si la interfaz ofrece esta variable; de lo contrario, rellene manualmente al comprobar la entrada.</li>
+  <li>Selecciona <strong>When an item is added to a folder</strong> y elige <code class="language-plaintext highlighter-rouge">HW_Entrada</code>.</li>
+  <li>Añade <strong>Check if</strong> para continuar si <code class="language-plaintext highlighter-rouge">Name of item</code> termina en <code class="language-plaintext highlighter-rouge">.pdf</code>, <code class="language-plaintext highlighter-rouge">.jpg</code>, <code class="language-plaintext highlighter-rouge">.jpeg</code> <strong>o</strong> <code class="language-plaintext highlighter-rouge">.png</code>. Usa extensiones en minúsculas para la prueba. Recuerda que una carpeta cuyo nombre acabe en una de esas extensiones también puede pasar el filtro.</li>
+  <li>Antes de llamar a la IA, añade <strong>Sheets → Add a row</strong> y selecciona la pestaña <code class="language-plaintext highlighter-rouge">Fila</code> de <code class="language-plaintext highlighter-rouge">HW_Fila_Documentos</code>.</li>
+  <li>Asigna <code class="language-plaintext highlighter-rouge">Name of item</code> a <code class="language-plaintext highlighter-rouge">File_Name</code> y <code class="language-plaintext highlighter-rouge">Link to item</code> a <code class="language-plaintext highlighter-rouge">File_Link</code>. En <code class="language-plaintext highlighter-rouge">Status</code>, escribe el valor fijo <code class="language-plaintext highlighter-rouge">RECEIVED</code>. Deja D, E y G vacías. En A, usa la hora de ejecución si está disponible. En caso contrario, rellénala a mano al revisar la entrada.</li>
 </ol>
 
-<p>Esta orden mantiene un registro si la llamada de Gemini interrumpe la ejecución. Las acciones y variables deben ser elegidas en la interfaz, de acuerdo con el <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">Catálogo de estudio</a> y la <a href="https://support.google.com/workspace-studio/answer/16655443?hl=en" title="Google Watch Ver y administrar hojas con flujos">Guía de hoja de cálculo</a>. En esta prueba, envíe cada archivo solo una vez y mantenga solo una línea activa por enlace.</p>
+<p>Así queda constancia de la entrada aunque la llamada a Gemini interrumpa la ejecución. Elige las acciones y variables en la interfaz siguiendo el <a href="https://support.google.com/workspace-studio/table/17176961?hl=pt-BR" title="Google — Guía de operadores e etapas do Studio">catálogo de Studio</a> y la <a href="https://support.google.com/workspace-studio/answer/16655443?hl=en" title="Google Watch Ver y administrar hojas con flujos">guía de Sheets</a>. En esta prueba, envía cada archivo una sola vez y mantén una única fila activa por enlace.</p>
 <h3 id="153-pide-una-propuesta-a-gemini">
   
   
@@ -1201,7 +1201,7 @@ Audit.gs
 </h3>
     
 
-<p>Añadir <strong>Preguntar a Géminis</strong> y use este mensaje:</p>
+<p>Añade <strong>Gemini → Ask Gemini</strong> y usa este prompt.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -1233,21 +1233,21 @@ Regras:
 Arquivo:
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Justo después <code class="language-plaintext highlighter-rouge">Arquivo:</code>, inserte el <strong>Enlace al artículo</strong> usando el selector de variables. Under <strong>Fuentes</strong>, elige <strong>Fuentes específicas</strong> y restrinja el contexto al archivo referenciado, sin necesidad de realizar búsquedas en la web o en el amplio espacio de trabajo. <a href="https://support.google.com/workspace-studio/answer/16431105?hl=en" title="Google — Consejos para usar pasos de IA en los flujos">Directrices de IA</a> explicar el uso de referencias y variables; leer ese PDF o imagen aún debe ser demostrado por la prueba.</p>
-<h3 id="154-actualice-la-línea-con-la-respuesta">
+<p>Después de <code class="language-plaintext highlighter-rouge">Arquivo:</code>, inserta <strong>Link to item</strong> con el selector de variables. En <strong>Sources</strong>, elige <strong>Specific sources</strong> y limita el contexto al archivo indicado. Deja fuera las búsquedas en la web y en el resto de Workspace. La <a href="https://support.google.com/workspace-studio/answer/16431105?hl=en" title="Google — Consejos para usar pasos de IA en los flujos">guía de IA</a> explica cómo usar las referencias y las variables. La prueba debe confirmar si Gemini pudo leer ese PDF o imagen.</p>
+<h3 id="154-actualiza-la-fila-con-la-respuesta">
   
   
-    <a href="#154-actualice-la-línea-con-la-respuesta" class="anchor-heading" aria-labelledby="154-actualice-la-línea-con-la-respuesta"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15.4. Actualice la línea con la respuesta
+    <a href="#154-actualiza-la-fila-con-la-respuesta" class="anchor-heading" aria-labelledby="154-actualiza-la-fila-con-la-respuesta"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15.4. Actualiza la fila con la respuesta
   
   
 </h3>
     
 
-<p>Después de Géminis, añadir <strong>Hojas → Actualizar filas</strong> en el mismo <code class="language-plaintext highlighter-rouge">Fila</code> configurar las condiciones para encontrar la línea cuyo <code class="language-plaintext highlighter-rouge">File_Link</code> es igual a la variable <strong>Enlace al artículo</strong> y cuyo <code class="language-plaintext highlighter-rouge">Status</code> es <code class="language-plaintext highlighter-rouge">RECEIVED</code>; ambas condiciones deben cumplirse.</p>
+<p>Después de Gemini, añade <strong>Sheets → Update rows</strong> en la misma pestaña <code class="language-plaintext highlighter-rouge">Fila</code>. Busca la fila que cumpla las dos condiciones a la vez. El campo <code class="language-plaintext highlighter-rouge">File_Link</code> debe coincidir con <strong>Link to item</strong> y <code class="language-plaintext highlighter-rouge">Status</code> debe ser <code class="language-plaintext highlighter-rouge">RECEIVED</code>.</p>
 
-<p>Escribir el <strong>Preguntar a Gemini</strong> respuesta a <code class="language-plaintext highlighter-rouge">Gemini_Proposal</code> y el texto fijo <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code> a <code class="language-plaintext highlighter-rouge">Status</code>. Conservar las otras columnas. Utilice el enlace como clave, nunca el nombre del archivo. Si hay más de una línea coincidente, resuelva la duplicación antes de continuar.</p>
+<p>Guarda la respuesta de <strong>Ask Gemini</strong> en <code class="language-plaintext highlighter-rouge">Gemini_Proposal</code> y escribe <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code> en <code class="language-plaintext highlighter-rouge">Status</code>. Conserva las demás columnas. Usa el enlace como clave y evita buscar por nombre de archivo. Si coinciden varias filas, resuelve la duplicación antes de continuar.</p>
 
-<p>Activar el flujo en <strong>Activar</strong>. No hay ninguna acción de copiar o mover en este flujo.</p>
+<p>Activa el flujo con <strong>Turn on</strong>. En esta fase el flujo no copia ni mueve archivos.</p>
 <h3 id="155-prueba-la-primera-mitad">
   
   
@@ -1257,7 +1257,7 @@ Arquivo:
 </h3>
     
 
-<p>Enviar un nuevo PDF ficticio a <code class="language-plaintext highlighter-rouge">HW_Entrada</code> y track <strong>Actividad</strong> El tiempo hasta que una propuesta aparece depende del servicio; no trataría una espera de 30 segundos como una señal de fracaso.</p>
+<p>Sube un PDF ficticio nuevo a <code class="language-plaintext highlighter-rouge">HW_Entrada</code> y consulta <strong>Activity</strong> en Studio. El tiempo de respuesta depende del servicio. Una espera de 30 segundos por sí sola no me indicaría un fallo.</p>
 
 <p>Cuando termine, la hoja de cálculo debe mostrar <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code> y una propuesta como esta, también ficticia:</p>
 
@@ -1265,17 +1265,17 @@ Arquivo:
 </pre></td><td class="rouge-code"><pre>boleto | 2026-11-30 | energia-sa | 2026-11-30-boleto-energia-sa
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Compare cada campo con el documento. Una línea llena muestra la secuencia de pasos; solo la comparación le permite evaluar la lectura. Si aparece <code class="language-plaintext highlighter-rouge">ERRO_LEITURA</code>, conserve el elemento para el diagnóstico. Esta respuesta registra la limitación encontrada en ese intento, sin demostrar que todos los archivos en el formato son ilegibles. Si la ejecución se detiene antes de la respuesta, la línea estará en <code class="language-plaintext highlighter-rouge">RECEIVED</code>: vea el error en Actividad, como se describe en <a href="https://support.google.com/workspace-studio/answer/16430806?hl=pt-BR" title="Google — Solucionar problemas com fluxos">guía de diagnóstico</a>.</p>
-<h3 id="156-cierre-el-bucle-con-el-script-de-aplicaciones">
+<p>Compara cada campo con el documento. Una fila completa confirma que los pasos se encadenaron. Para evaluar la lectura hay que contrastar el contenido. Si aparece <code class="language-plaintext highlighter-rouge">ERRO_LEITURA</code>, conserva el elemento para investigar ese intento antes de sacar conclusiones sobre el formato. Si el flujo se detiene antes de recibir la respuesta, el estado seguirá en <code class="language-plaintext highlighter-rouge">RECEIVED</code>. Consulta el error en <strong>Activity</strong>, como indica la <a href="https://support.google.com/workspace-studio/answer/16430806?hl=pt-BR" title="Google — Solucionar problemas com fluxos">guía de diagnóstico</a>.</p>
+<h3 id="156-completa-el-proceso-con-apps-script">
   
   
-    <a href="#156-cierre-el-bucle-con-el-script-de-aplicaciones" class="anchor-heading" aria-labelledby="156-cierre-el-bucle-con-el-script-de-aplicaciones"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15.6. Cierre el bucle con el script de aplicaciones
+    <a href="#156-completa-el-proceso-con-apps-script" class="anchor-heading" aria-labelledby="156-completa-el-proceso-con-apps-script"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 15.6. Completa el proceso con Apps Script
   
   
 </h3>
     
 
-<p>En la hoja de cálculo, abra <strong>Extensiones → Script de aplicaciones</strong>. Pega el código de abajo y reemplaza <code class="language-plaintext highlighter-rouge">ID_DA_PASTA_HW_PUBLICADOS</code>. Este ejemplo utiliza el servicio básico <a href="https://developers.google.com/apps-script/reference/drive/drive-app" title="Google Apps Script Drive DriveApp"><code class="language-plaintext highlighter-rouge">DriveApp</code></a>, Para trabajar con unidades compartidas, vuelva al servicio avanzado propuesto en la sección 9.</p>
+<p>En la hoja de cálculo, abre <strong>Extensiones → Apps Script</strong>. Pega el código y sustituye <code class="language-plaintext highlighter-rouge">ID_DA_PASTA_HW_PUBLICADOS</code>. El ejemplo usa el servicio básico <a href="https://developers.google.com/apps-script/reference/drive/drive-app" title="Google Apps Script Drive DriveApp"><code class="language-plaintext highlighter-rouge">DriveApp</code></a>. Para trabajar con unidades compartidas, vuelve al servicio avanzado de la sección 9.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -1349,31 +1349,31 @@ Arquivo:
 <span class="p">}</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Los <a href="https://developers.google.com/apps-script/reference/drive/file#makeCopy(String,Folder)" title="Google Apps Script — File.makeCopy"><code class="language-plaintext highlighter-rouge">makeCopy</code></a> El método crea una copia con el nombre y el destino especificados. El nombre base debe rellenarse: el ejemplo no se publica en silencio con el nombre original. Acepta letras minúsculas sin acentos, números y guiones y agrega la extensión obtenida del archivo en Drive.</p>
+<p>El método <a href="https://developers.google.com/apps-script/reference/drive/file#makeCopy(String,Folder)" title="Google Apps Script — File.makeCopy"><code class="language-plaintext highlighter-rouge">makeCopy</code></a> crea una copia con el nombre y el destino indicados. El nombre base es obligatorio. Si falta, el script no publica el archivo con el nombre original. Admite letras minúsculas sin acentos, números y guiones, y añade la extensión del archivo de Drive.</p>
 
 <p>Para ejecutar la prueba:</p>
 
 <ol>
-  <li>Consulta el documento y la propuesta. Rellenar <code class="language-plaintext highlighter-rouge">Suggested_Name</code> con el nombre aprobado, <strong>sin extensión</strong>, Como en el <code class="language-plaintext highlighter-rouge">2026-11-30-boleto-energia-sa</code>. Si falta información, mantenga el artículo bajo revisión.</li>
-  <li>Cambio <code class="language-plaintext highlighter-rouge">Status</code> a <code class="language-plaintext highlighter-rouge">APPROVED</code>. Durante la ejecución, no edite la línea ni el archivo de origen.</li>
-  <li>En el editor de Apps Script, seleccione <code class="language-plaintext highlighter-rouge">publicarAprovados</code> y haga clic <strong>Ejecutar</strong>. Autorizar el acceso solicitado en la primera ejecución. Cambiar la celda sola no activa este script.</li>
-  <li>Compruebe la copia en <code class="language-plaintext highlighter-rouge">HW_Publicados</code>, el nombre completo, el contenido, <code class="language-plaintext highlighter-rouge">Published_ID</code> y el estado <code class="language-plaintext highlighter-rouge">PUBLISHED</code>. La entrada original permanece en <code class="language-plaintext highlighter-rouge">HW_Entrada</code>.</li>
-  <li>Ejecutar de nuevo sin cambiar la línea publicada. Debe ser ignorado. Repita el ciclo con dos o tres archivos diferentes y también mantener una línea en <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code> para comprobar que no se copia.</li>
+  <li>Compara la propuesta con el documento. Introduce el nombre aprobado en <code class="language-plaintext highlighter-rouge">Suggested_Name</code>, <strong>sin extensión</strong>, por ejemplo <code class="language-plaintext highlighter-rouge">2026-11-30-boleto-energia-sa</code>. Si falta información, deja el archivo en revisión.</li>
+  <li>Cambia <code class="language-plaintext highlighter-rouge">Status</code> a <code class="language-plaintext highlighter-rouge">APPROVED</code>. Durante la ejecución, deja intactos la fila y el archivo de origen.</li>
+  <li>En el editor de Apps Script, selecciona <code class="language-plaintext highlighter-rouge">publicarAprovados</code> y pulsa <strong>Ejecutar</strong>. Concede los permisos solicitados en la primera ejecución. El cambio de la celda por sí solo no inicia el script.</li>
+  <li>Comprueba la copia en <code class="language-plaintext highlighter-rouge">HW_Publicados</code>, el nombre completo, el contenido, el <code class="language-plaintext highlighter-rouge">Published_ID</code> y el estado <code class="language-plaintext highlighter-rouge">PUBLISHED</code>. El original sigue en <code class="language-plaintext highlighter-rouge">HW_Entrada</code>.</li>
+  <li>Vuelve a ejecutar el script sin editar la fila publicada. Debe omitirla. Repite el proceso con dos o tres archivos distintos y deja también una fila en <code class="language-plaintext highlighter-rouge">PENDING_REVIEW</code> para comprobar que el script no copia ese archivo.</li>
 </ol>
 
-<p>Los <a href="https://developers.google.com/apps-script/reference/lock/lock-service" title="Google Apps Script Lock LockService">bloqueo de script</a> evita la superposición entre ejecuciones de este script. El estado <code class="language-plaintext highlighter-rouge">PUBLISHING</code>, escrito antes de copiar con <a href="https://developers.google.com/apps-script/reference/spreadsheet/spreadsheet-app#flush()" title="Guía de Google Apps — Hoja de cálculoApp.flush"><code class="language-plaintext highlighter-rouge">flush</code></a>, impide que un intento interrumpido se reanude automáticamente como si nunca hubiera comenzado. <strong>Si una línea está en <code class="language-plaintext highlighter-rouge">PUBLISHING</code>, compruebe el destino y el historial de ejecución antes de volver a intentarlo.</strong> El ejemplo no busca copias por clave de operación; la recuperación completa sigue siendo la de la sección 12.</p>
+<p>El <a href="https://developers.google.com/apps-script/reference/lock/lock-service" title="Google Apps Script Lock LockService">bloqueo del script</a> evita que se solapen dos ejecuciones. Antes de copiar, el script guarda el estado <code class="language-plaintext highlighter-rouge">PUBLISHING</code> con <a href="https://developers.google.com/apps-script/reference/spreadsheet/spreadsheet-app#flush()" title="Guía de Google Apps — Hoja de cálculoApp.flush"><code class="language-plaintext highlighter-rouge">flush</code></a>. Así, si el proceso se interrumpe, no vuelve a empezar automáticamente. <strong>Si una fila queda en <code class="language-plaintext highlighter-rouge">PUBLISHING</code>, revisa el destino y el historial de ejecución antes de volver a intentarlo.</strong> El ejemplo no busca copias por clave de operación. Para la recuperación completa, consulta la sección 12.</p>
 
-<p>Este POC prueba el paso de variables, la calidad de algunas propuestas y la copia condicionada al estado de la línea en ejecución manual. La celda <code class="language-plaintext highlighter-rouge">APPROVED</code> es una convención para esta prueba de una sola persona: no autentica un aprobador, no vincula la decisión a la versión del archivo y no anula los controles arquitectónicos. Completar Hello World le da una base para decidir la próxima prueba; todavía hay casos de falla de la sección 14 antes de ampliar el uso.</p>
+<p>Esta prueba permite comprobar el paso de variables, la calidad de algunas propuestas y si la ejecución manual copia solo los archivos aprobados. Aquí <code class="language-plaintext highlighter-rouge">APPROVED</code> es una convención para una sola persona. No autentica a quien aprueba, no vincula la decisión a una versión del archivo ni sustituye los controles de la arquitectura. Antes de ampliar el uso, todavía hay que probar los fallos de la sección 14.</p>
 
 <p>La versión Python sigue siendo una alternativa para aquellos que necesitan controlar modelos, extracción e integración fuera de Workspace. La ruta de Google puede reducir su propia infraestructura, pero sigue requiriendo operación, código y personas responsables.</p>
 
-<p>Yo elegiría entre los dos después de una pequeña prueba: ¿el documento se leyó correctamente, la corrección de pruebas fue más simple y la publicación se pudo recuperar sin pérdida o duplicación? Si estas respuestas no son ya demostrables, conectar las siete unidades solo magnifica el problema.</p>
+<p>Elegiría entre las dos opciones después de una prueba pequeña. ¿Se leyó bien el documento? ¿Fue más fácil revisarlo? ¿Pude recuperar una publicación interrumpida sin perder ni duplicar el archivo? Si aún no puedo demostrarlo, conectar las siete unidades solo agrandará el problema.</p>
 
 
   </div>
 
   
-  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Inteligencia artificial, Automatización, Gestión de documentos, Espacio de trabajo de Google, Guión de aplicación</footer>
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Inteligencia artificial, Automatización, Gestión de documentos, Espacio de trabajo de Google, Apps Script</footer>
   
   
   

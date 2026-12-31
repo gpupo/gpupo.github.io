@@ -19,7 +19,7 @@ No necesitaba otra fuente de noticias, necesitaba dedicar menos atención a filt
 
 <figure class="editorial-photo">
   <img src="/assets/images/curadoria-tecnica-local-com-ia/sieve.webp" alt="Tres tamices de laboratorio con bordes metálicos descansan sobre un banco de trabajo." width="1200" height="900" loading="lazy" decoding="async">
-  <figcaption>Tamices separa materiales por tamaño de partícula. BMK Wikimedia / <a href="https://commons.wikimedia.org/wiki/File:Laboratory_sieves_BMK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+  <figcaption>Los tamices separan materiales por tamaño de partícula. BMK Wikimedia / <a href="https://commons.wikimedia.org/wiki/File:Laboratory_sieves_BMK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
 Construí un pequeño canal de curaduría para el homelab. Miniflux recopila artículos de varias fuentes, un modelo local analiza cada elemento y los aprobados se publican en un canal Mattermost.
@@ -42,7 +42,7 @@ El objetivo era aplicar mis propios criterios antes de pasar tiempo leyendo.
 
 El filtro rechazó la exageración de la IA, las opiniones que carecen de profundidad técnica, los anuncios corporativos, el contenido introductorio y las tendencias sociales no relacionadas con la ingeniería.
 
-Priorizó temas como el kernel de Linux, BPF, sistemas operativos, hardware, ingeniería de datos, tuberías y herramientas dirigidas a desarrolladores.
+El filtro dio prioridad a temas como el kernel de Linux, BPF, sistemas operativos, hardware, ingeniería de datos, pipelines y herramientas de desarrollo.
 
 Esta lista no debe ser tratada como una regla definitiva. Un elemento fuera de los temas favoritos puede ser importante. Por lo tanto, mantendría una forma de consultar los descartados y revisar las muestras periódicamente.
 

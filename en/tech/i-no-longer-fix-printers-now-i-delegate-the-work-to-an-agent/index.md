@@ -26,7 +26,7 @@ This time, I started with the intention:
 
 The agent investigated the queue, reproduced the error, found the incompatibility, installed the necessary component after my authorization, and submitted a new job. I remained responsible for decisions that should not be automated: granting administrative privilege, accepting a license, and physically confirming the result.
 
-This division was more interesting than the printer. I did not deliver a sequence of commands to the agent. I delivered a verifiable result and tracked the points where he needed to stop.
+That division of labor interested me more than the printer. I gave the agent a result I could verify and kept track of the points where it needed to stop.
 
 ## A sentence became a procedure
 
@@ -72,7 +72,7 @@ The connection to port 9100 worked, the equipment was identified and Ghostscript
 
 The test fulfilled an important function: it transformed “does not print” into a localized and reproducible failure.
 
-## The agent stopped where he needed my decision
+## Where the agent stopped for my decision
 
 The fix required the proprietary plugin corresponding to HPLIP version 3.24.4. HP itself maintains a [plugin catalog by version](https://developers.hp.com/hp-linux-imaging-and-printing/plugins), including the file and signature used in this case.
 
@@ -80,7 +80,7 @@ Installing this component required administrative privilege and acceptance of HP
 
 After I authorized the fix, it checked to see if there was a `sudo` session already available without further interaction. There wasn't. As I was in a Wayland graphical session, the system's own authentication dialog opened.
 
-I entered the password in this window. She didn't go through the conversation, the terminal or the command history.
+I typed my password into that window. It never appeared in the chat, the terminal or the command history.
 
 With the upgrade authorized, the agent ran the official tool `hp-plugin -i`. The installer downloaded the HPLIP 3.24.4 compatible plugin, imported the digital key, verified the file integrity, and presented HP's terms. The installation only continued after my acceptance.
 
@@ -125,7 +125,7 @@ In about seven seconds, it left the pending queue and appeared among the complet
   <figcaption>A HP LaserJet P1102w ready again and no active jobs after plugin installation.</figcaption>
 </figure>
 
-This evidence has a limit. CUPS demonstrated that it processed the document and delivered it to the equipment. He can't look at the tray. The final confirmation continued to be physical: checking whether the sheet really came out.
+CUPS could confirm that it had processed the document and sent it to the printer. It couldn’t see the output tray. I still had to check whether a sheet of paper had actually come out.
 
 ## What I actually delegated
 
@@ -147,7 +147,7 @@ validar
 
 The agent collected state and logs, reduced hypotheses, tracked work, found the compatible tool, and verified the change. I defined the expected outcome and upheld decisions that required identity, consent, or contact with the physical world.
 
-This boundary avoids two bad simplifications. The first is to transform the agent into a chatbot that just returns a tutorial for me to execute. The second is to give him unrestricted freedom and expect all decisions to be reversible or harmless.
+I wanted to avoid two extremes. At one end, the agent hands me a tutorial and leaves me to run every command. At the other, I give it free rein and assume every decision is harmless or reversible.
 
 In this case, the collaboration had clear pauses:
 
@@ -161,10 +161,10 @@ In between these breaks, there was plenty of work that didn't need to consume my
 
 The initial sentence contained little implementation and a lot of criteria: there was a specific printer, a known error and a test that would allow observing the result.
 
-The agent translated this intention into a technical investigation. He consulted the state before changing anything, reproduced the problem, asked for authorization at the right time and repeated the test after the correction.
+The agent turned my request into a technical investigation. It checked the initial state before changing anything, reproduced the problem, asked for permission when needed and repeated the test after the fix.
 
 I did not outsource responsibility for the printer. I outsourced the friction of operating each step.
 
 Problems of this type are good candidates for delegation because they mix diagnostics, repetitive commands, logs, and a concrete result. The agent can travel this path energetically. I continue to decide what can change, providing credentials only through the appropriate interface and verifying what only a person at the machine can verify.
 
-I was still responsible for the result. I stopped being the operator of every command necessary to get to him.
+I was still responsible for the result. I just didn’t have to run every command myself.

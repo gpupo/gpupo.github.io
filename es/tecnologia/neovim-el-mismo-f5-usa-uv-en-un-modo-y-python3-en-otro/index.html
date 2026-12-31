@@ -61,8 +61,8 @@
 <meta property="og:title" content="Neovim: el mismo F5 usa uv en un modo y python3 en otro" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Un atajo corto convirtió a Neovim en un corredor de guiones, pero dos mapeos casi idénticos preservaron una verdadera inconsistencia." />
-<meta property="og:description" content="Un atajo corto convirtió a Neovim en un corredor de guiones, pero dos mapeos casi idénticos preservaron una verdadera inconsistencia." />
+<meta name="description" content="En mi configuración de Neovim, F5 guarda el archivo y lo ejecuta. El modo en el que pulso la tecla determina qué entorno de Python se usa." />
+<meta property="og:description" content="En mi configuración de Neovim, F5 guarda el archivo y lo ejecuta. El modo en el que pulso la tecla determina qué entorno de Python se usa." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"Un atajo corto convirtió a Neovim en un corredor de guiones, pero dos mapeos casi idénticos preservaron una verdadera inconsistencia.","headline":"Neovim: el mismo F5 usa uv en un modo y python3 en otro","image":{"alt":"Un teclado negro con cable con una fila de teclas de función a lo largo de la parte superior.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/"},"url":"https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"En mi configuración de Neovim, F5 guarda el archivo y lo ejecuta. El modo en el que pulso la tecla determina qué entorno de Python se usa.","headline":"Neovim: el mismo F5 usa uv en un modo y python3 en otro","image":{"alt":"Un teclado negro con cable con una fila de teclas de función a lo largo de la parte superior.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/"},"url":"https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/neovim-el-mismo-f5-usa-uv-en-un-modo-y-python3-en-otro/",
   "name": "Neovim: el mismo F5 usa uv en un modo y python3 en otro",
   "headline": "Neovim: el mismo F5 usa uv en un modo y python3 en otro",
-  "description": "Un atajo corto convirtió a Neovim en un corredor de guiones, pero dos mapeos casi idénticos preservaron una verdadera inconsistencia.",
+  "description": "En mi configuración de Neovim, F5 guarda el archivo y lo ejecuta. El modo en el que pulso la tecla determina qué entorno de Python se usa.",
   "inLanguage": "es-ES",
   "datePublished": "2026-08-25T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Un atajo corto convirtió a Neovim en un corredor de guiones, pero dos mapeos casi idénticos preservaron una verdadera inconsistencia.</p>
+    <p class="post-deck" itemprop="description">En mi configuración de Neovim, F5 guarda el archivo y lo ejecuta. El modo en el que pulso la tecla determina qué entorno de Python se usa.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,20 +398,20 @@
   
 </h2>
     
-    <ul><li><a href="#lo-que-resuelve-el-atajo">Lo que resuelve el atajo</a></li><li><a href="#la-diferencia-entre-modos-no-es-cosmética">La diferencia entre modos no es cosmética</a></li><li><a href="#probablemente-la-solución-sea-menos-que-un-nuevo-plugin">Probablemente la solución sea menos que un nuevo plugin</a></li></ul>
+    <ul><li><a href="#lo-que-resuelve-el-atajo">Lo que resuelve el atajo</a></li><li><a href="#por-qué-el-mismo-script-puede-fallar-en-modo-de-inserción">Por qué el mismo script puede fallar en modo de inserción</a></li><li><a href="#una-función-para-los-dos-modos">Una función para los dos modos</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>En mi Neovim, <code class="language-plaintext highlighter-rouge">F5</code> guarda el archivo Python y abre una terminal flotante para ejecutarlo. Es un pequeño acceso directo para editar, ejecutar, leer la salida y volver al ciclo de código.</p>
+    <p>En mi Neovim, <code class="language-plaintext highlighter-rouge">F5</code> guarda el archivo de Python y abre una terminal flotante para ejecutarlo. Así puedo editar, ejecutar el script, leer la salida y volver al código sin salir del editor.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp" alt="Un teclado negro con cable con una fila de teclas de función a lo largo de la parte superior." width="1280" height="848" loading="lazy" decoding="async" />
   <figcaption>Un teclado Lenovo con un teclado numérico. Raysonho @ Programador de cuadrícula abierta / Motor de cuadrícula / <a href="https://commons.wikimedia.org/wiki/File:LenovoKeyboard.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>Sin embargo, la asignación actual no realiza lo mismo en todos los modos:</p>
+<p>Al revisar la configuración me di cuenta de que las dos asignaciones de la tecla hacen cosas distintas.</p>
 
 <div class="language-lua highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -441,9 +441,9 @@
 <span class="p">)</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>En el modo normal, ejecuta <code class="language-plaintext highlighter-rouge">uv run %</code>. En el modo de inserción, salga al modo normal, guarde y ejecute <code class="language-plaintext highlighter-rouge">python3 %</code>.</p>
+<p>En modo normal, <code class="language-plaintext highlighter-rouge">F5</code> ejecuta <code class="language-plaintext highlighter-rouge">uv run %</code>. Si pulso la tecla mientras escribo, Neovim sale del modo de inserción, guarda el archivo y ejecuta <code class="language-plaintext highlighter-rouge">python3 %</code>.</p>
 
-<p>Podría limpiar la historia y mostrar el primer caso. La diferencia es precisamente la parte más útil de este disco.</p>
+<p>Podría haber mostrado solo la primera asignación. Me habría dejado fuera lo más interesante de esta nota.</p>
 <h2 id="lo-que-resuelve-el-atajo">
   
   
@@ -453,38 +453,38 @@
 </h2>
     
 
-<p>Vim expande el símbolo <code class="language-plaintext highlighter-rouge">%</code> en el archivo actual. <a href="https://github.com/voldikss/vim-floaterm">Floaterm</a> documenta <code class="language-plaintext highlighter-rouge">FloatermNew</code> como el comando que abre una instancia de terminal y acepta un comando externo. La opción <code class="language-plaintext highlighter-rouge">--autoclose=0</code> mantiene la ventana abierta después de que finalice el proceso, preservando la salida y los errores.</p>
+<p>Vim sustituye <code class="language-plaintext highlighter-rouge">%</code> por el nombre del archivo actual. Según la documentación de <a href="https://github.com/voldikss/vim-floaterm">Floaterm</a>, <code class="language-plaintext highlighter-rouge">FloatermNew</code> abre una terminal y acepta un comando externo. Con <code class="language-plaintext highlighter-rouge">--autoclose=0</code>, la ventana sigue abierta cuando termina el proceso y puedo leer tanto la salida como los errores.</p>
 
-<p>El acceso directo solo se crea en el evento <code class="language-plaintext highlighter-rouge">FileType</code> para Python. Para otros tipos de archivo, <code class="language-plaintext highlighter-rouge">F5</code> no es compatible con este módulo.</p>
+<p>Este módulo solo define el atajo al recibir el evento <code class="language-plaintext highlighter-rouge">FileType</code> para Python. En los demás tipos de archivo deja <code class="language-plaintext highlighter-rouge">F5</code> sin tocar.</p>
 
-<p>En el camino con uv, <a href="https://docs.astral.sh/uv/guides/scripts/">documentación oficial</a> explica que <code class="language-plaintext highlighter-rouge">uv se ejecuta
-arquivo.py</code> runs a script in a Python environment and can resolve dependencies declared in the file itself. Within a project, <code class="language-plaintext highlighter-rouge">uv run</code> utiliza el entorno del proyecto y comprueba que esté actualizado antes de ejecutarse.</p>
+<p>La <a href="https://docs.astral.sh/uv/guides/scripts/">documentación de uv</a> explica que <code class="language-plaintext highlighter-rouge">uv run arquivo.py</code> ejecuta el script en un entorno de Python y puede resolver las dependencias declaradas en el propio archivo.
+Dentro de un proyecto, <code class="language-plaintext highlighter-rouge">uv run</code> usa el entorno del proyecto y comprueba que esté al día antes de ejecutar el script.</p>
 
-<p>Esto hace que el acceso directo sea más interesante que llamar a un intérprete global: el contexto del proyecto o los metadatos del script participan en la ejecución.</p>
-<h2 id="la-diferencia-entre-modos-no-es-cosmética">
+<p>Al invocar directamente el intérprete global pierdo esa selección del entorno a partir del proyecto o de los metadatos del script.</p>
+<h2 id="por-qué-el-mismo-script-puede-fallar-en-modo-de-inserción">
   
   
-    <a href="#la-diferencia-entre-modos-no-es-cosmética" class="anchor-heading" aria-labelledby="la-diferencia-entre-modos-no-es-cosmética"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La diferencia entre modos no es cosmética
+    <a href="#por-qué-el-mismo-script-puede-fallar-en-modo-de-inserción" class="anchor-heading" aria-labelledby="por-qué-el-mismo-script-puede-fallar-en-modo-de-inserción"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Por qué el mismo script puede fallar en modo de inserción
   
   
 </h2>
     
 
-<p>Si el script depende de paquetes disponibles solo en el entorno uv-managed, al pulsar la misma tecla puede funcionar en modo normal y fallar en modo de inserción con <code class="language-plaintext highlighter-rouge">ModuleNotFoundError</code>. También puede elegir diferentes versiones de Python o dependencias.</p>
+<p>Si un paquete solo está instalado en el entorno que gestiona uv, el script puede funcionar en modo normal y fallar con <code class="language-plaintext highlighter-rouge">ModuleNotFoundError</code> en modo de inserción. También pueden cambiar la versión de Python o las versiones de las dependencias.</p>
 
-<p>El editor no muestra esta diferencia antes de la ejecución. La clave y la acción visible son las mismas: guardar y ejecutar. El contrato oculto cambia dependiendo del estado modal de Neovim.</p>
+<p>Antes de pulsar la tecla no hay ninguna pista en pantalla. En ambos casos veo que el archivo se guarda y se ejecuta. Lo que cambia es el intérprete que lo ejecuta.</p>
 
-<p>No encontré una justificación en la fuente para mantener <code class="language-plaintext highlighter-rouge">python3</code> como un recurso alternativo. Tal vez fue una etapa anterior de la configuración. Tal vez fue intencional para guiones sin proyecto. Sin un registro, se inventaría cualquier explicación causal.</p>
-<h2 id="probablemente-la-solución-sea-menos-que-un-nuevo-plugin">
+<p>No encontré en el código una explicación de por qué conservé <code class="language-plaintext highlighter-rouge">python3</code>. Quizá sea un resto de una configuración anterior. Quizá quisiera usarlo para scripts sin proyecto. No tengo un registro que me permita elegir entre esas dos explicaciones.</p>
+<h2 id="una-función-para-los-dos-modos">
   
   
-    <a href="#probablemente-la-solución-sea-menos-que-un-nuevo-plugin" class="anchor-heading" aria-labelledby="probablemente-la-solución-sea-menos-que-un-nuevo-plugin"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Probablemente la solución sea menos que un nuevo plugin
+    <a href="#una-función-para-los-dos-modos" class="anchor-heading" aria-labelledby="una-función-para-los-dos-modos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una función para los dos modos
   
   
 </h2>
     
 
-<p>Si la intención actual es respetar siempre uv, ambas asignaciones pueden llamar al mismo comando. Una pequeña función evita que los cambios futuros se desvíen nuevamente:</p>
+<p>Si quiero que ambos modos usen uv, puedo hacer que las dos asignaciones llamen a la misma función. Así evito que vuelvan a divergir al cambiar el comando.</p>
 
 <div class="language-lua highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -508,20 +508,20 @@ arquivo.py</code> runs a script in a Python environment and can resolve dependen
 <span class="k">end</span><span class="p">,</span> <span class="p">{</span> <span class="n">silent</span> <span class="o">=</span> <span class="kc">true</span> <span class="p">})</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Este extracto es una propuesta, no la configuración aplicada durante este informe. Antes de adoptarlo, comprobaría cómo se comporta <code class="language-plaintext highlighter-rouge">stopinsert()</code> en la versión Neovim utilizada y si el directorio de trabajo Floaterm coincide con el proyecto esperado.</p>
+<p>Este código es una propuesta. Antes de adoptarla, comprobaría cómo se comporta <code class="language-plaintext highlighter-rouge">stopinsert()</code> en mi versión de Neovim y si el directorio de trabajo de Floaterm coincide con el proyecto que quiero ejecutar.</p>
 
-<p>También hay casos en los que <code class="language-plaintext highlighter-rouge">uv run %</code> no debería descubrir el proyecto padre. La documentación ofrece <code class="language-plaintext highlighter-rouge">--no-project</code> para scripts que deben ejecutarse fuera de ese entorno. El acceso directo actual elige autodescubrir, lo que es conveniente para mi flujo pero no universal.</p>
+<p>A veces prefiero que <code class="language-plaintext highlighter-rouge">uv run %</code> ignore el proyecto del directorio superior. Para esos scripts existe <code class="language-plaintext highlighter-rouge">--no-project</code>. A mí me resulta cómoda la detección automática que usa ahora el atajo.</p>
 
-<p>Este F5 no sustituye a tests, lint, CI o un comando documentado en el proyecto. Reduce la fricción de una ejecución local y deja el error visible en un terminal que no se cierra.</p>
+<p>Sigo necesitando las pruebas, el linter, la integración continua y un comando documentado en el proyecto. Lo que me ahorra <code class="language-plaintext highlighter-rouge">F5</code> son pasos para ejecutar el archivo en local y leer el error antes de que se cierre la terminal.</p>
 
-<p>También es un buen ejemplo de cómo las pequeñas automatizaciones acumulan contratos. “Ejecutar el archivo” implica guardar, elegir un intérprete, descubrir el entorno, instalar o sincronizar dependencias, definir el directorio y preservar la salida. Dos líneas casi idénticas lograron estar en desacuerdo en uno de estos contratos.</p>
+<p>Hasta un atajo tan pequeño toma varias decisiones. Guarda el archivo, elige un intérprete, localiza el entorno, instala o sincroniza las dependencias, fija el directorio de trabajo y conserva la salida. Dos líneas casi idénticas acabaron tomando decisiones distintas.</p>
 
-<p>El siguiente ajuste no es añadir otra capa al editor. Es decidir si la diferencia entre <code class="language-plaintext highlighter-rouge">uv</code> y <code class="language-plaintext highlighter-rouge">python3</code> todavía tiene un propósito. Si no, la mejor documentación sería hacer que ambos modos realicen exactamente la misma función.</p>
+<p>Me queda decidir si aún necesito esa diferencia entre <code class="language-plaintext highlighter-rouge">uv</code> y <code class="language-plaintext highlighter-rouge">python3</code>. Si no encuentro un motivo para mantenerla, haré que ambos modos llamen a la misma función.</p>
 
   </div>
 
   
-  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Neovim, Python, UV, Flotador, Automatización</footer>
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Neovim, Python, uv, Floaterm, Automatización</footer>
   
   
   

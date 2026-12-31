@@ -97,13 +97,13 @@ In a short time, we created a machine specialized in producing guilt.
 
 That's why I try to separate two things:
 
-> **Registering does not mean deciding to do so.**
+> **Writing something down doesn’t commit me to doing it.**
 
-I may want to save an idea without making any commitment to it. I can register a book that I might read someday. I can put a possibility in a kind of “one day, maybe”.
+I may want to keep an idea without making any promises. I can jot down the title of a book I might read someday or put an idea on a “someday, maybe” list.
 
-She is safe. I don't need to do it now, and I don't need to keep remembering it.
+The idea is safe there. I don’t have to act on it now, and I can stop trying to remember it.
 
-A task carries a commitment. A note can only preserve a possibility.
+A task carries a commitment. A note can simply keep a possibility open.
 
 ## Paper still works great
 

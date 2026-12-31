@@ -19,17 +19,17 @@ En los dos textos anteriores, presenté la [tesis de que la vibe coding no elimi
 
 **hacer que el software funcione, hacer que el software sea confiable y realmente operar el software.**
 
-La tercera parte suele aparecer tardía.
+La tercera parte suele llegar tarde.
 
 La app funciona localmente.
 
-Alguien conecta un banco.
+Alguien conecta la aplicación a una base de datos.
 
-Publícalo en GitHub.
+Sube el código a GitHub,
 
-Elija un servicio de alojamiento.
+elige un servicio de alojamiento
 
-Haz clic en desplegar.
+y pulsa el botón de despliegue.
 
 Se abre la URL.
 
@@ -37,7 +37,7 @@ Y eso es todo:
 
 > está en producción.
 
-Técnicamente, quizás lo sea.
+Técnicamente, puede que ya esté en producción.
 
 Pero la producción no es solo un lugar donde se ejecuta el código.
 
@@ -57,19 +57,19 @@ Quiero mostrarle algunas cosas que cualquiera que haya lanzado un pequeño progr
 
 <figure class="editorial-photo">
   <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Edificio seccional con cimientos, infraestructura y seguridad, rendimiento, datos, compatibilidad y controles de calidad." width="1536" height="1024" loading="lazy" decoding="async">
-  <figcaption>La implementación es un paso en el ciclo; la operación requiere un camino de regreso, protección, observabilidad, recuperación y mantenimiento.</figcaption>
+  <figcaption>El despliegue es un paso. También hay que poder volver atrás, proteger el sistema, observar su comportamiento, recuperarse de los fallos y mantenerlo.</figcaption>
 </figure>
 
-## “Subir” no significa “es operable”
+## Qué pasa después de poner la aplicación en marcha
 
 El camino más simple para un proyecto con vibe coding suele ser algo como esto:
 
 ```text
-meu computador
+mi ordenador
      ↓
 GitHub
      ↓
-plataforma de hospedagem
+plataforma de alojamiento
      ↓
 internet
 ```
@@ -82,43 +82,43 @@ De ahí surgen diferentes preguntas:
 
 - si el proceso falla, ¿vuelve?
 - si se rompe el nuevo despliegue, ¿puedo volver a la versión anterior?
-- si el banco desaparece, ¿puedo restaurarlo?
+- si pierdo la base de datos, ¿puedo restaurarla?
 - si alguien roba una credencial, ¿hasta dónde puede llegar?
 - si la aplicación es lenta, ¿cómo puedo saber por qué?
-- ¿Si el disco se llena?
-- ¿Se detiene una API externa?
-- ¿Si una dependencia crítica presenta vulnerabilidad?
-- ¿Tengo que cambiar de servidor?
-- ¿Si estoy viajando cuando el sistema se detiene?
+- ¿qué pasa si se llena el disco?
+- ¿y si deja de responder una API externa?
+- ¿y si se descubre una vulnerabilidad en una dependencia crítica?
+- ¿y si tengo que cambiar de servidor?
+- ¿y si el sistema se cae mientras estoy de viaje?
 
-Estas preguntas ya no se tratan de desarrollar una característica.
+Para responder a estas preguntas tengo que pensar en lo que ocurre después de desarrollar una función.
 
-Ellos son acerca de **operar un sistema**.
+Ahora me toca **mantener el sistema en marcha**.
 
-## Tener ambientes mínimamente separados
+## Separar los entornos
 
 Una de las primeras tentaciones de un proyecto pequeño es trabajar directamente donde están los usuarios.
 
-Cambias.
+Modificas el código.
 
-Despliegue.
+Despliegas el cambio.
 
-Abre la pantalla.
+Abres la pantalla.
 
-A ver si funcionó.
+Compruebas si funciona.
 
-Cuando no funciona, arréglalo corriendo.
+Si algo falla, lo arreglas a toda prisa.
 
 Es un modelo extremadamente eficiente hasta el día en que deja de serlo.
 
 Incluso en un proyecto pequeño, trataría de separar al menos:
 
 ```text
-desenvolvimento
+desarrollo
       ↓
-teste / homologação
+pruebas / aceptación
       ↓
-produção
+producción
 ```
 
 Esto no siempre tiene que significar tres infraestructuras caras.
@@ -131,7 +131,7 @@ Ahí es donde están los datos reales.
 
 Aquí es donde los errores tienen consecuencias.
 
-## No implementar copiando archivos a mano
+## El riesgo de desplegar copiando archivos a mano
 
 ¿Funciona?
 
@@ -143,7 +143,7 @@ El problema aparece unos meses después:
 
 > ¿Qué versión estás ejecutando?
 
-> ¿Es este cambio en Git?
+> ¿Está el cambio en Git?
 
 > ¿Quién cambió esto?
 
@@ -156,11 +156,11 @@ Algo así como:
 ```text
 Git
  ↓
-testes
+pruebas
  ↓
-build
+compilación
  ↓
-deploy
+despliegue
 ```
 
 Y que puedas responder fácilmente:
@@ -171,7 +171,7 @@ Esto parece un detalle hasta la primera emergencia.
 
 Los [el libro de Google SRE](https://sre.google/sre-book/release-engineering/) describe construcciones reproducibles, artefactos identificables, pruebas y un rastro de auditoría como partes del proceso de lanzamiento. La escala es mucho más grande, pero la propiedad que interesa al pequeño proyecto es la misma: poder conectar lo que está en producción con el código y el proceso que lo produjo.
 
-## Saber cómo volver
+## Cómo volver a la versión anterior
 
 El despliegue no debería ser una puerta que solo se abre hacia adelante.
 
@@ -207,24 +207,24 @@ Cuando la aplicación comienza a almacenar información real, la base de datos p
 
 Entonces algunas preguntas deben aparecer rápidamente:
 
-- ¿Hay un respaldo?
-- ¿Con qué frecuencia?
+- ¿Hay una copia de seguridad?
+- ¿Cada cuánto se hace?
 - ¿Dónde está?
-- ¿Está separado del entorno principal?
-- ¿Está encriptado?
+- ¿Se guarda fuera del entorno principal?
+- ¿Está cifrada?
 - ¿Cuántos datos puedo perder?
-- ¿Cuánto tiempo se tardaría en recuperar?
+- ¿Cuánto tardaría en recuperar los datos?
 - ¿Alguien ha probado la restauración?
 
 Este último punto merece ser repetido:
 
-**copia de seguridad sin restauración de prueba es solo una promesa.**
+**Hasta que pruebas a restaurarla, una copia de seguridad es solo una promesa.**
 
-Una práctica simple es configurar ocasionalmente una nueva base de datos utilizando la copia de seguridad.
+De vez en cuando, probaría a restaurar la copia en una base de datos nueva.
 
-Si no sube, lo descubrirás en un día tranquilo.
+Si algo falla, prefiero enterarme un día tranquilo
 
-No durante el desastre.
+que en plena emergencia.
 
 ## No pongas todo en Internet
 
@@ -238,27 +238,27 @@ Imagine:
 Internet
    |
    v
-Proxy / Load Balancer
+Proxy / Balanceador de carga
    |
    v
-Aplicação
+Aplicación
    |
-   +---- Banco
+   +---- Base de datos
    |
-   +---- Cache
+   +---- Caché
    |
-   +---- Storage
+   +---- Almacenamiento
 ```
 
 Tal vez solo la primera capa necesita aceptar conexiones externas.
 
-El banco probablemente no lo hará.
+Probablemente la base de datos pueda quedar fuera del alcance de Internet.
 
-Probablemente no.
+Y Redis también.
 
-Una interfaz administrativa tal vez no.
+Me preguntaría lo mismo sobre la interfaz de administración
 
-Un tablero interno quizás no.
+y los paneles internos.
 
 Un principio útil aquí es:
 
@@ -268,19 +268,19 @@ Parece trillado.
 
 Pero mucha seguridad proviene precisamente de configuraciones banales hechas correctamente.
 
-## Las credenciales necesitan fronteras
+## Qué credenciales necesita cada servicio
 
-Al principio, es común que haya una sola llave mágica.
+Al principio es habitual tener una única clave mágica.
 
-Ella hace todo.
+Sirve para todo.
 
-La aplicación utiliza.
+La usa la aplicación.
 
-El desarrollador lo usa.
+La usa quien desarrolla el código.
 
-CI utiliza.
+También la usa el sistema de integración continua.
 
-Tal vez incluso en `.env` en algunas máquinas.
+Puede que incluso haya copias en archivos `.env` en varias máquinas.
 
 Esto aumenta en gran medida el impacto de una fuga.
 
@@ -289,17 +289,17 @@ Una mejor práctica es separar las credenciales por propósito.
 Por ejemplo:
 
 ```text
-aplicação produção
+aplicación en producción
       ↓
-credencial própria
+credencial propia
 
 CI/CD
       ↓
-credencial própria
+credencial propia
 
-desenvolvimento
+desarrollo
       ↓
-credencial própria
+credencial propia
 ```
 
 Y conceder sólo los permisos necesarios.
@@ -312,7 +312,7 @@ Es una idea simple pero muy poderosa.
 
 ## La actualización también es parte de la operación
 
-Su software no está congelado en el momento de la implementación.
+El software sigue cambiando después del despliegue.
 
 Mientras se ejecuta:
 
@@ -338,7 +338,7 @@ El software colocado en Internet y olvidado no permanece igual.
 
 Envejece mientras el entorno a su alrededor cambia.
 
-## Poner algún tipo de monitoreo
+## Qué conviene supervisar
 
 Tal vez no necesites comenzar con una gran plataforma de observación.
 
@@ -350,27 +350,27 @@ Pero deberías poder responder al menos:
 
 > ¿Está devolviendo muchos errores?
 
-> ¿El banco está sano?
+> ¿Funciona bien la base de datos?
 
-> ¿Está lleno el disco?
+> ¿Se está llenando el disco?
 
-> ¿Están funcionando los trabajos?
+> ¿Se ejecutan las tareas en segundo plano?
 
-> ¿Hay fracasos repetidos?
+> ¿Hay fallos que se repiten?
 
 El simple monitoreo ya cambia mucho.
 
 Porque hay una diferencia importante entre:
 
-**el usuario descubre que su sistema se ha estrellado**
+**que un usuario te avise de que el sistema se ha caído**
 
 y:
 
-**lo sabes antes de que lo haga el usuario.**
+**que te enteres antes que él.**
 
 Para proyectos pequeños, unas pocas métricas bien elegidas pueden ser más útiles que cincuenta paneles.
 
-Los [Monitoreo de sistemas distribuidos](https://sre.google/sre-book/monitoring-distributed-systems/) Este capítulo separa el monitoreo de tendencias, comparación, alertas, paneles e investigación. Esta distinción ayuda a elegir algunas medidas para el uso previsto, en lugar de recopilar gráficos sin una decisión asociada.
+El capítulo [Monitorización de sistemas distribuidos](https://sre.google/sre-book/monitoring-distributed-systems/) distingue varios usos de las métricas. Sirven para analizar tendencias, comparar resultados, generar alertas, preparar paneles e investigar fallos. Antes de añadir otro gráfico, me preguntaría qué decisión me ayudará a tomar.
 
 ## Los registros deben existir antes del problema
 
@@ -420,7 +420,7 @@ Algunas condiciones deben generar alerta.
 Por ejemplo:
 
 ```text
-aplicação indisponível
+aplicación no disponible
         ↓
       alerta
 ```
@@ -428,9 +428,9 @@ aplicação indisponível
 o:
 
 ```text
-taxa de erros
+tasa de errores
       ↑
-    limite
+    umbral
       ↓
     alerta
 ```
@@ -438,7 +438,7 @@ taxa de erros
 o:
 
 ```text
-backup falhou
+fallo de la copia de seguridad
       ↓
     alerta
 ```
@@ -466,7 +466,7 @@ Por ejemplo:
 - ¿Cuántas solicitudes admite la aplicación?
 - ¿Hay un límite de carga?
 - ¿Hay limitación de velocidad?
-- ¿Cuánto puede crecer el banco?
+- ¿Cuánto puede crecer la base de datos?
 - ¿Qué sucede cuando se acumula una cola?
 - ¿Hay alguna API cuyo coste aumenta por llamada?
 
@@ -510,7 +510,7 @@ Es importante poder responder:
 
 Cuanto más de la respuesta se versiona en Git, mejor.
 
-## Documenta las cinco cosas que solo sabes de la parte superior de tu cabeza
+## Documenta lo que solo tú sabes
 
 Hay una documentación operativa extremadamente simple que ayuda mucho.
 
@@ -523,15 +523,15 @@ OPERATIONS.md
 Y dentro de ella:
 
 ```text
-Como fazer deploy
+Cómo desplegar
 
-Como fazer rollback
+Cómo volver a la versión anterior
 
-Como acessar os logs
+Cómo consultar los registros
 
-Como restaurar backup
+Cómo restaurar una copia de seguridad
 
-Como trocar uma credencial comprometida
+Cómo sustituir una credencial comprometida
 ```
 
 No es mucho.
@@ -541,15 +541,15 @@ Pero ya transforma el conocimiento implícito en conocimiento explícito.
 Luego agregas:
 
 ```text
-Principais serviços externos
+Principales servicios externos
 
-Onde ficam os backups
+Dónde se guardan las copias de seguridad
 
-Quem recebe alertas
+Quién recibe las alertas
 
-Como renovar certificados
+Cómo renovar los certificados
 
-Como interromper o sistema em emergência
+Cómo detener el sistema en caso de emergencia
 ```
 
 Poco a poco vas dejando de funcionar basándote únicamente en la memoria.
@@ -558,23 +558,23 @@ Poco a poco vas dejando de funcionar basándote únicamente en la memoria.
 
 Hasta ahora he descrito varias prácticas relativamente accesibles.
 
-Muchos de ellos incluso se pueden ensamblar hoy con la ayuda de IA.
+Hoy la IA puede ayudar a poner en práctica muchas de ellas.
 
-Puedes ordenar:
+Puedes pedirle a un agente que se encargue de tareas concretas.
 
-> crear mi pipeline.
+> Crea mi pipeline.
 
-> escribir un Dockerfile.
+> Escribe un Dockerfile.
 
-> configurar los controles de salud.
+> Configura las comprobaciones de estado.
 
-> configure un panel de control.
+> Prepara un panel de control.
 
-> haga el script de copia de seguridad.
+> Escribe el script de copias de seguridad.
 
-> escribe un libro de jugadas de Ansible.
+> Escribe un playbook de Ansible.
 
-> revisar mis permisos.
+> Revisa mis permisos.
 
 Todo esto puede acelerar enormemente el trabajo.
 
@@ -584,17 +584,17 @@ Pero hay una distinción que considero fundamental.
 
 Un agente puede producir veinte archivos YAML en segundos.
 
-El hecho de que parezcan profesionales no significa que la arquitectura sea buena.
+Por muy profesionales que parezcan los archivos, todavía tengo que evaluar la arquitectura.
 
-Incluso si el aislamiento es correcto.
+¿Están bien aislados los servicios?
 
-Incluso si las copias de seguridad están protegidas.
+¿Están protegidas las copias de seguridad?
 
-Ni siquiera si el entorno puede recuperarse de un fallo.
+¿Podría recuperarse el entorno de un fallo?
 
-Ni siquiera si el coste se comportará como se espera.
+¿Será el coste el que espero?
 
-## Hay un tiempo para llamar a alguien que sabe cómo hacer esto
+## Cuándo pedir ayuda a alguien con experiencia
 
 Volviendo a la analogía de la ingeniería civil:
 
@@ -667,13 +667,13 @@ DevOps no es una colección de estas tecnologías.
 Para un producto pequeño, pensaría mucho más sobre las propiedades:
 
 ```text
-consigo reproduzir?
-consigo observar?
-consigo recuperar?
-consigo atualizar?
-consigo voltar atrás?
-consigo limitar acesso?
-consigo entender uma falha?
+¿Puedo reproducirlo?
+¿Puedo observarlo?
+¿Puedo recuperarlo?
+¿Puedo actualizarlo?
+¿Puedo volver atrás?
+¿Puedo limitar el acceso?
+¿Puedo explicar un fallo?
 ```
 
 Si la respuesta está mejorando, su operación está madurando.

@@ -46,7 +46,7 @@ Deja preguntas importantes sin respuesta:
 * ¿Cómo sabe el usuario que la operación ha terminado?
 * ¿Qué caracteriza a una exportación correcta?
 
-Una persona experimentada puede descubrir estas brechas hablando con el equipo. Un agente también puede hacer preguntas, pero también puede asumir respuestas y seguir adelante. Cuanta más autonomía tenga para editar, ejecutar comandos y abrir solicitudes de extracción, mayor será el valor de hacer estas decisiones explícitas antes de la implementación.
+Una persona con experiencia quizá detecte esas lagunas al hablar con el equipo. Un agente también puede preguntar, pero podría dar las respuestas por supuestas y seguir adelante. Cuanta más autonomía tenga para editar, ejecutar comandos y abrir pull requests, más conviene dejar claras esas decisiones antes de implementar el cambio.
 
 ## La especificación registra la intención; los otros artefactos tienen diferentes funciones
 
@@ -218,7 +218,7 @@ Una simple revisión podría usar esta tabla:
 
 El primer error es reemplazar la especificación con un indicador gigantesco. Demasiado contexto no equivale a contexto útil. El agente necesita recibir las partes relevantes para la tarea actual, con una jerarquía clara entre reglas permanentes, requisitos y plan.
 
-La segunda es escribir una especificación que defina solo la tecnología: “use la cola X, el banco Y y el marco Z”. Puede guiar la implementación, pero no explica qué problema resuelve el usuario o cómo evaluar el resultado. La tecnología pertenece principalmente al plano; el comportamiento y los límites pertenecen a la especificación.
+El segundo error es limitar la especificación a una lista de tecnologías. «Usa la cola X, la base de datos Y y el framework Z» puede orientar la implementación, pero deja dos preguntas abiertas. ¿Qué problema resuelve el usuario? ¿Cómo evaluaremos el resultado? Dejaría la elección de tecnologías para el plan y describiría en la especificación el comportamiento esperado y sus límites.
 
 Si el documento no sigue las decisiones reales, se convierte en una fuente de errores más peligrosa que la ausencia de documentación.
 

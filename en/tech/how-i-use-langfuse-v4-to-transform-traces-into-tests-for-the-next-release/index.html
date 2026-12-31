@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#the-problem-appears-when-the-application-becomes-a-system">The problem appears when the application becomes a system</a></li><li><a href="#observation-trace-and-session-have-different-roles">Observation, trace and session have different roles</a></li><li><a href="#manual-instrumentation-needs-to-tell-the-same-story">Manual instrumentation needs to tell the same story</a></li><li><a href="#automatic-integrations-and-opentelemetry-can-coexist">Automatic integrations and OpenTelemetry can coexist</a></li><li><a href="#context-transforms-volume-into-diagnosis">Context transforms volume into diagnosis</a></li><li><a href="#observing-still-doesnt-tell-you-if-the-answer-was-good">Observing still doesn’t tell you if the answer was good</a></li><li><a href="#llm-as-a-judge-is-a-sign-not-a-sentence">LLM-as-a-Judge is a sign, not a sentence</a></li><li><a href="#dataset-experiment-and-prompt-close-the-loop">Dataset, experiment and prompt close the loop</a></li><li><a href="#self-hosting-controls-the-destination-not-the-captured-content">Self-hosting controls the destination, not the captured content</a></li><li><a href="#i-would-start-with-the-critical-path">I would start with the critical path</a></li><li><a href="#the-dashboard-is-not-the-goal">The dashboard is not the goal</a></li></ul>
+    <ul><li><a href="#the-problem-appears-when-the-application-becomes-a-system">The problem appears when the application becomes a system</a></li><li><a href="#observation-trace-and-session-have-different-roles">Observation, trace and session have different roles</a></li><li><a href="#manual-instrumentation-needs-to-tell-the-same-story">Manual instrumentation needs to tell the same story</a></li><li><a href="#automatic-integrations-and-opentelemetry-can-coexist">Automatic integrations and OpenTelemetry can coexist</a></li><li><a href="#context-transforms-volume-into-diagnosis">Context transforms volume into diagnosis</a></li><li><a href="#observing-still-doesnt-tell-you-if-the-answer-was-good">Observing still doesn’t tell you if the answer was good</a></li><li><a href="#how-much-weight-should-i-give-an-llms-score">How much weight should I give an LLM’s score?</a></li><li><a href="#dataset-experiment-and-prompt-close-the-loop">Dataset, experiment and prompt close the loop</a></li><li><a href="#self-hosting-controls-the-destination-not-the-captured-content">Self-hosting controls the destination, not the captured content</a></li><li><a href="#i-would-start-with-the-critical-path">I would start with the critical path</a></li><li><a href="#the-dashboard-is-not-the-goal">The dashboard is not the goal</a></li></ul>
   </nav>
   
   
@@ -489,11 +489,11 @@
     └── observation
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>An <strong>observation</strong> is a unit of work: generation, tool recall, retrieval, evaluation, or other step. Observations can be nested.</p>
+<p>An <strong>observation</strong> is a unit of work: generation, a tool call, retrieval, evaluation, or other step. Observations can be nested.</p>
 
 <p>A <strong>trace</strong> groups observations of a logical operation, such as processing a message. A <strong>session</strong> can group several related traces, for example the turns of a conversation.</p>
 
-<p><a href="https://langfuse.com/docs/observability/features/observation-types">Observation types</a> include <code class="language-plaintext highlighter-rouge">generation</code>, <code class="language-plaintext highlighter-rouge">agent</code>, <code class="language-plaintext highlighter-rouge">tool</code>, <code class="language-plaintext highlighter-rouge">chain</code>, <code class="language-plaintext highlighter-rouge">retriever</code>, <code class="language-plaintext highlighter-rouge">evaluator</code>, <code class="language-plaintext highlighter-rouge">embedding</code>, <code class="language-plaintext highlighter-rouge">guardrail</code>, <code class="language-plaintext highlighter-rouge">span</code> and <code class="language-plaintext highlighter-rouge">event</code>. Typing is not decorative. A <code class="language-plaintext highlighter-rouge">generation</code>, for example, includes model, use and cost; a <code class="language-plaintext highlighter-rouge">tool</code> can be filtered separately when I want to evaluate selection and arguments.</p>
+<p><a href="https://langfuse.com/docs/observability/features/observation-types">Observation types</a> include <code class="language-plaintext highlighter-rouge">generation</code>, <code class="language-plaintext highlighter-rouge">agent</code>, <code class="language-plaintext highlighter-rouge">tool</code>, <code class="language-plaintext highlighter-rouge">chain</code>, <code class="language-plaintext highlighter-rouge">retriever</code>, <code class="language-plaintext highlighter-rouge">evaluator</code>, <code class="language-plaintext highlighter-rouge">embedding</code>, <code class="language-plaintext highlighter-rouge">guardrail</code>, <code class="language-plaintext highlighter-rouge">span</code> and <code class="language-plaintext highlighter-rouge">event</code>. A <code class="language-plaintext highlighter-rouge">generation</code> records the model, usage and cost. I can filter for <code class="language-plaintext highlighter-rouge">tool</code> to check which tool the agent chose and what arguments it passed.</p>
 
 <p>A useful tree preserves the application vocabulary:</p>
 
@@ -757,23 +757,23 @@
   <tbody>
     <tr>
       <td>retrieval</td>
-      <td style="text-align: right">400ms</td>
+      <td style="text-align: right">400 ms</td>
     </tr>
     <tr>
       <td>generation 1</td>
       <td style="text-align: right">1,800 ms</td>
     </tr>
     <tr>
-      <td>tool HTTP</td>
+      <td>HTTP tool call</td>
       <td style="text-align: right">4,700 ms</td>
     </tr>
     <tr>
       <td>generation 2</td>
-      <td style="text-align: right">900ms</td>
+      <td style="text-align: right">900 ms</td>
     </tr>
     <tr>
       <td>validation</td>
-      <td style="text-align: right">200ms</td>
+      <td style="text-align: right">200 ms</td>
     </tr>
   </tbody>
 </table></div>
@@ -788,7 +788,7 @@
 </h2>
     
 
-<p>An execution may have low latency, small cost, and no technical errors, but deliver an incorrect answer. Therefore, tracing and evaluation need to meet.</p>
+<p>A response can be fast, cheap and wrong even when every call succeeds. That’s why I link the trace to an evaluation of the response.</p>
 
 <p>In Langfuse, <strong>scores</strong> stores assessment results. They can come from user feedback, human review, code, LLM-as-a-Judge or another pipeline and can be linked to trace, observation, session or dataset run. The <a href="https://langfuse.com/docs/evaluation/scores/overview">scores documentation</a> distinguishes numeric, categorical, Boolean, and textual values.</p>
 
@@ -827,10 +827,10 @@
 </table></div>
 
 <p>A bad answer can come from a good generation supported by the wrong document. A single score would hide this difference.</p>
-<h2 id="llm-as-a-judge-is-a-sign-not-a-sentence">
+<h2 id="how-much-weight-should-i-give-an-llms-score">
   
   
-    <a href="#llm-as-a-judge-is-a-sign-not-a-sentence" class="anchor-heading" aria-labelledby="llm-as-a-judge-is-a-sign-not-a-sentence"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> LLM-as-a-Judge is a sign, not a sentence
+    <a href="#how-much-weight-should-i-give-an-llms-score" class="anchor-heading" aria-labelledby="how-much-weight-should-i-give-an-llms-score"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How much weight should I give an LLM’s score?
   
   
 </h2>
@@ -921,8 +921,8 @@ proteção contra regressão
     </tr>
     <tr>
       <td>latency</td>
-      <td style="text-align: right">2.1s</td>
-      <td style="text-align: right">2.4s</td>
+      <td style="text-align: right">2.1 s</td>
+      <td style="text-align: right">2.4 s</td>
     </tr>
     <tr>
       <td>cost per case</td>
@@ -932,7 +932,7 @@ proteção contra regressão
   </tbody>
 </table></div>
 
-<p>There is no universal winner in this table. Version B improves two signs and worsens another; the choice depends on the latency limit, the relevance of the quality gain and the reliability of the method that produced the score.</p>
+<p>In this example, version B costs less per case and scores higher, but takes an extra 0.3 seconds. My choice depends on how much latency the application can tolerate, whether the improvement matters and how much I trust the evaluation.</p>
 
 <p>Prompt Management adds provenance. Versions preserve the exact content; labels like <code class="language-plaintext highlighter-rouge">staging</code> and <code class="language-plaintext highlighter-rouge">production</code> point to the version used by each environment. <a href="https://langfuse.com/docs/prompt-management/features/prompt-version-control">Version control documentation</a> shows that moving the label also allows rollback.</p>
 
@@ -966,7 +966,7 @@ traces e scores
 </h2>
     
 
-<p>Langfuse can run on the infrastructure itself. The current architecture is made up of Web, Worker, PostgreSQL, ClickHouse, Redis or Valkey and object storage. A simplified drawing is:</p>
+<p>I can host Langfuse on my own infrastructure. The main components are Web, Worker, PostgreSQL, ClickHouse, Redis or Valkey, and object storage. Here’s a simplified view.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -1048,8 +1048,8 @@ response
 <p>Then I would add:</p>
 
 <ol>
-  <li><code class="language-plaintext highlighter-rouge">user_id</code>, <code class="language-plaintext highlighter-rouge">session_id</code>, environment, release and agent and prompt versions;</li>
-  <li>entry and exit strictly necessary to review the case;</li>
+  <li><code class="language-plaintext highlighter-rouge">user_id</code>, <code class="language-plaintext highlighter-rouge">session_id</code>, environment, release, agent version and prompt version;</li>
+  <li>only the input and output I need to review the case;</li>
   <li>latency, usage, cost and user feedback;</li>
   <li>one or two deterministic checks linked to the contract;</li>
   <li>a short semantic rubric, when there is reason to use a Judge;</li>

@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#start-with-the-decision-not-the-model">Start with the decision, not the model</a></li><li><a href="#what-jev-and-clef-offer">What Jev and Clef offer</a></li><li><a href="#zero-hallucinations-does-not-mean-zero-wrong-decisions">“Zero hallucinations” does not mean zero wrong decisions</a></li><li><a href="#nine-places-to-examine-using-an-llm">Nine Places to Examine Using an LLM</a><ul><li><a href="#1-routing-between-models">1. Routing between models</a></li><li><a href="#2-guardrails-and-risk-identification">2. Guardrails and risk identification</a></li><li><a href="#3-control-of-tool-calls">3. Control of tool calls</a></li><li><a href="#4-information-screening">4. Information screening</a></li><li><a href="#5-reranking-and-context-selection">5. Reranking and context selection</a></li><li><a href="#6-evaluating-llms-answers">6. Evaluating LLMs Answers</a></li><li><a href="#7-batch-sort">7. Batch sort</a></li><li><a href="#8-real-time-decisions">8. Real-time decisions</a></li><li><a href="#9-trust-based-routing">9. Trust-based routing</a></li></ul></li><li><a href="#where-would-i-apply-this-in-practice">Where would I apply this in practice</a><ul><li><a href="#markdown-and-obsidian">Markdown and Obsidian</a></li><li><a href="#ad-generation">Ad generation</a></li><li><a href="#technical-documentation">Technical documentation</a></li><li><a href="#observability-and-operation">Observability and operation</a></li></ul></li><li><a href="#not-every-decision-needs-artificial-intelligence">Not every decision needs artificial intelligence</a></li><li><a href="#the-model-participates-in-the-flow-the-code-keeps-control">The model participates in the flow; the code keeps control</a></li><li><a href="#the-business-case-needs-to-include-errors">The business case needs to include errors</a></li><li><a href="#calibrated-probability-needs-to-work-on-our-data">Calibrated probability needs to work on our data</a></li><li><a href="#i-would-implement-it-in-five-steps">I would implement it in five steps</a><ul><li><a href="#1-choosing-a-narrow-decision">1. Choosing a narrow decision</a></li><li><a href="#2-build-an-internal-assessment">2. Build an internal assessment</a></li><li><a href="#3-run-in-shadow-mode">3. Run in shadow mode</a></li><li><a href="#4-automate-safe-lane-only">4. Automate Safe Lane Only</a></li><li><a href="#5-monitor-the-result-not-just-the-model">5. Monitor the result, not just the model</a></li><li><a href="#sources-consulted">Sources consulted</a></li></ul></li></ul>
+    <ul><li><a href="#start-with-the-decision-not-the-model">Start with the decision, not the model</a></li><li><a href="#what-jev-and-clef-offer">What Jev and Clef offer</a></li><li><a href="#zero-hallucinations-does-not-mean-zero-wrong-decisions">“Zero hallucinations” does not mean zero wrong decisions</a></li><li><a href="#nine-places-to-examine-using-an-llm">Nine Places to Examine Using an LLM</a><ul><li><a href="#1-routing-between-models">1. Routing between models</a></li><li><a href="#2-guardrails-and-risk-identification">2. Guardrails and risk identification</a></li><li><a href="#3-control-of-tool-calls">3. Control of tool calls</a></li><li><a href="#4-information-screening">4. Information screening</a></li><li><a href="#5-reranking-and-context-selection">5. Reranking and context selection</a></li><li><a href="#6-evaluating-llms-answers">6. Evaluating LLMs Answers</a></li><li><a href="#7-batch-sort">7. Batch sort</a></li><li><a href="#8-real-time-decisions">8. Real-time decisions</a></li><li><a href="#9-trust-based-routing">9. Trust-based routing</a></li></ul></li><li><a href="#where-would-i-apply-this-in-practice">Where would I apply this in practice</a><ul><li><a href="#markdown-and-obsidian">Markdown and Obsidian</a></li><li><a href="#ad-generation">Ad generation</a></li><li><a href="#technical-documentation">Technical documentation</a></li><li><a href="#observability-and-operation">Observability and operation</a></li></ul></li><li><a href="#not-every-decision-needs-artificial-intelligence">Not every decision needs artificial intelligence</a></li><li><a href="#the-model-participates-in-the-flow-the-code-keeps-control">The model participates in the flow; the code keeps control</a></li><li><a href="#the-business-case-needs-to-include-errors">The business case needs to include errors</a></li><li><a href="#calibrated-probability-needs-to-work-on-our-data">Calibrated probability needs to work on our data</a></li><li><a href="#i-would-implement-it-in-five-steps">I would implement it in five steps</a><ul><li><a href="#1-choose-a-narrowly-defined-decision">1. Choose a narrowly defined decision</a></li><li><a href="#2-build-an-internal-assessment">2. Build an internal assessment</a></li><li><a href="#3-run-in-shadow-mode">3. Run in shadow mode</a></li><li><a href="#4-automate-only-low-risk-cases">4. Automate only low-risk cases</a></li><li><a href="#5-monitor-the-result-not-just-the-model">5. Monitor the result, not just the model</a></li><li><a href="#sources-consulted">Sources consulted</a></li></ul></li></ul>
   </nav>
   
   
@@ -681,7 +681,7 @@ modelo especializado em avaliar opções predefinidas
 </h3>
     
 
-<p>Imagine an agent responsible for organizing information in an Obsidian note vault, as in the example of <a href="/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/">harness as note assistant</a>. Before writing, he needs to select notes, load applicable instructions, and check file change permissions.</p>
+<p>Imagine an agent responsible for organizing information in an Obsidian note vault, as in the example of <a href="/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/">harness as note assistant</a>. Before writing, the agent needs to select notes, load applicable instructions, and check file change permissions.</p>
 
 <p>A classifier could identify the nature of the request, while a relevance engine would select notes. Instruction loading and writing permissions would follow explicit rules, without depending on classification to be respected.</p>
 
@@ -862,11 +862,11 @@ modelo especializado em avaliar opções predefinidas
   <tbody>
     <tr>
       <td>Jev</td>
-      <td style="text-align: right">524.1ms</td>
+      <td style="text-align: right">524.1 ms</td>
     </tr>
     <tr>
       <td>Clef</td>
-      <td style="text-align: right">209.3ms</td>
+      <td style="text-align: right">209.3 ms</td>
     </tr>
     <tr>
       <td>Clef-flash</td>
@@ -874,7 +874,7 @@ modelo especializado em avaliar opções predefinidas
     </tr>
     <tr>
       <td>Laya</td>
-      <td style="text-align: right">5.8ms</td>
+      <td style="text-align: right">5.8 ms</td>
     </tr>
   </tbody>
 </table></div>
@@ -963,10 +963,10 @@ autorizar uma ação irreversível
   
 </h2>
     
-<h3 id="1-choosing-a-narrow-decision">
+<h3 id="1-choose-a-narrowly-defined-decision">
   
   
-    <a href="#1-choosing-a-narrow-decision" class="anchor-heading" aria-labelledby="1-choosing-a-narrow-decision"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 1. Choosing a narrow decision
+    <a href="#1-choose-a-narrowly-defined-decision" class="anchor-heading" aria-labelledby="1-choose-a-narrowly-defined-decision"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 1. Choose a narrowly defined decision
   
   
 </h3>
@@ -1007,10 +1007,10 @@ autorizar uma ação irreversível
 <p>The model would receive real inputs and record decisions without controlling the outcome. This step allows you to measure latency, cost, calibration and divergences without exposing customers to the new flow.</p>
 
 <p>Shadow mode does not eliminate data risk. Before activating it, it is still necessary to verify retention, residence, access, personal data and the supplier’s terms of use.</p>
-<h3 id="4-automate-safe-lane-only">
+<h3 id="4-automate-only-low-risk-cases">
   
   
-    <a href="#4-automate-safe-lane-only" class="anchor-heading" aria-labelledby="4-automate-safe-lane-only"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 4. Automate Safe Lane Only
+    <a href="#4-automate-only-low-risk-cases" class="anchor-heading" aria-labelledby="4-automate-only-low-risk-cases"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> 4. Automate only low-risk cases
   
   
 </h3>
@@ -1046,7 +1046,7 @@ autorizar uma ação irreversível
   <li><a href="https://docs.typesafe.ai/confidence">TypeSafe AI — Confidence</a></li>
   <li><a href="https://typesafe.ai/blog/introducing-system-one-models-and-jev">TypeSafe AI — Introducing System One Models &amp; Jev</a></li>
   <li><a href="https://blog.cloudflare.com/clef-decision-models/">Cloudflare — Introducing Clef</a></li>
-  <li><a href="https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/">Cloudflare Developers — Clef no Workers AI</a></li>
+  <li><a href="https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/">Cloudflare Developers — Clef on Workers AI</a></li>
   <li><a href="https://openai.com/index/introducing-structured-outputs-in-the-api/">OpenAI — Introducing Structured Outputs in the API</a></li>
   <li><a href="https://scikit-learn.org/stable/modules/calibration.html">scikit-learn — Probability calibration</a></li>
 </ul>

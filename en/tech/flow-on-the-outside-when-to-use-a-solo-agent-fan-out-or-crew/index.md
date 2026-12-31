@@ -23,11 +23,11 @@ This distinction comes in handy when a seemingly simple question starts to mix u
 
 Consider:
 
-> How much do I have outstanding and not yet due?
+> What’s the total outstanding amount that isn’t overdue?
 
-To respond, the system may need to interpret the meaning of “not due,” define the period, query the records, calculate the total, validate the data, and compose the response.
+To respond, the system may need to interpret the meaning of “not overdue,” define the period, query the records, calculate the total, validate the data, and compose the response.
 
-It is possible to put everything inside an Agent. Possibility, however, does not decide whether this is a good frontier.
+I could put all of that in one Agent. How much of it do I actually want the Agent to decide?
 
 ## Flow controls the path
 
@@ -59,7 +59,7 @@ comunicar             → LLM
 
 Flow is not “the deterministic part”. It is the place where order, dependencies, exceptions and stopping rules are visible. Within it there may be probabilistic and deterministic stages.
 
-## Simple question: Agent solo
+## One Agent for a simple question
 
 If the question clearly belongs to a single domain, I would call the expert directly:
 
@@ -73,7 +73,7 @@ verificação
 resposta
 ```
 
-There is no automatic reason to create a Crew. The Agent can interpret the request and ask the Tool for the necessary data. Flow still maintains the check and decides what to do if it fails.
+The Agent can interpret the request and ask the Tool for the data. Flow checks the result and decides what to do if the check fails. So far, I see no need for a Crew.
 
 This route also reduces the cost of an unnecessary decision: a manager does not need to choose between experts who have no relation to the question.
 
@@ -105,9 +105,9 @@ I would call this design fan-out/fan-in: the process distributes the parts, wait
 
 `merge` also needs a contract. Flow must know which fields each Agent needs to return, how to represent missing data and what to do when one of the analyzes fails.
 
-## Solution recommendation: Crew
+## When I’d use a Crew to recommend a solution
 
-Crew appears when the investigation changes depending on the contributions of experts.
+I’d consider a Crew when one specialist’s findings change the direction of the investigation.
 
 Consider:
 
@@ -126,13 +126,13 @@ Crew Soluções
   Agent A Agent B Agent C
 ```
 
-Here there is a concrete reason for Crew: dynamic delegation. An expert can choose a combination of performers and use the result of one analysis to guide the next.
+Dynamic delegation gives me a reason to use a Crew here. A specialist can choose which agents to involve and use the results of one analysis to guide the next.
 
-In the proposal that motivated this series, this was the clearest case of collaboration. The design, still untested in production, separates the place where Crew appears necessary from the paths that can be coordinated by Flow.
+This was the clearest case for collaboration in the proposal behind this series. The design hadn’t been deployed to production yet. It separated this case from the paths Flow could coordinate on its own.
 
 ## Qualitative audit and factual verification
 
-The same care applies to an Agent auditor.
+I use the same distinction when I ask an agent to review a result.
 
 An auditor may assess:
 
@@ -183,14 +183,14 @@ seguir        interromper
             revisão humana
 ```
 
-A factual discrepancy should not be treated as an invitation to draw a new number. It needs a new consultation, an independent calculation or an interruption.
+If the numbers disagree, I need to query the data again, run an independent calculation or stop. Asking the model for another number won’t settle the discrepancy.
 
 ## The risk that Flow introduces
 
-Separating paths also creates a new point of failure: the intent classifier. If he sends a combined question to a solo Agent, the answer may appear complete and leave a domain out.
+Splitting the work across routes creates another point of failure. If the intent classifier sends a question spanning two domains to a single specialist, the answer may look complete even though it leaves one domain out.
 
-I would test this boundary before claiming that the new design improved the system. A small set helps: phrasing variations for the same question, accounts with different volumes and cases that require pagination. The criterion would not just be a correct answer; It would also be directing each case to the path that can answer it completely.
+Before claiming that the design improved the system, I’d test several ways of asking the same question, accounts with different volumes of data and requests that require pagination. I’d check both the answer and whether the classifier chose a route that could handle the whole question.
 
-Flow on the outside is not a defense against Agents. It's a way of reserving autonomy for decisions that require it and keeping the process observable when the pieces begin to interact.
+With Flow coordinating the work, I can follow what happens as the components interact and reserve autonomy for decisions that need it.
 
-In [third text](/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/), I deal with the most concrete boundary of this architecture: the LLM can decide which calculation should happen, but it shouldn't be the calculator.
+In [the third article in this series](/en/tech/llms-and-calculations-the-model-interprets-the-software-adds/), I deal with the most concrete boundary of this architecture: the LLM can decide which calculation should happen, but it shouldn't be the calculator.

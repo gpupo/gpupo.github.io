@@ -1,4 +1,4 @@
-# LLM y cálculos: el modelo interpreta, el software agrega
+# El modelo interpreta la pregunta y el software hace la suma
 
 Published: 2026-08-20
 Author: Gilmar Pupo
@@ -17,25 +17,25 @@ Tags: Agentes de IA, LLM, Ingeniería de software, Fiabilidad, Orquestación
 
 En los dos primeros textos, organicé la arquitectura en torno a tres conceptos:
 
-**El agente decide.**
+**Agent decide.**
 
-**La tripulación colabora.**
+**Crew colabora.**
 
-**Controles de flujo.**
+**Flow controla la ejecución.**
 
-Falta una capa que no debería estar implícita:
+Quedaba una responsabilidad por hacer explícita.
 
-**garantías de software.**
+**El software hace cumplir las reglas.**
 
-Esta conclusión se obtuvo de un análisis de caso de un agente financiero. La herramienta devolvió registros, pero el modelo recibió docenas de líneas e hizo la suma en texto libre. La misma pregunta, repetida seis veces para la misma cuenta, generó seis valores diferentes; ninguno era correcto.
+Llegué a esa conclusión al analizar un agente financiero. La herramienta devolvió decenas de filas y el modelo sumó los importes en texto libre. La misma pregunta sobre la misma cuenta dio seis totales distintos en seis intentos. Los seis eran incorrectos.
 
-El problema no era solo de estilo de respuesta. La definición de “no caducado”, el tratamiento de la fecha actual y el límite de paginación también debían incluirse en el contrato de la herramienta. Estos puntos pertenecían a la capa de datos y ejecución, no al número de agentes dentro de Crew.
+¿Qué significa «no vencido»? ¿Se incluye el día de hoy? ¿Qué ocurre al llegar al límite de paginación? Son reglas que deben quedar claras en el contrato de la herramienta. Añadir más agentes a Crew no las resuelve.
 
 ## Cuando los datos son correctos y la conclusión es incorrecta
 
-Imagine una herramienta que consulta registros financieros. No falla, no pierde líneas y devuelve los datos que solicitó.
+Imagina una herramienta que devuelve exactamente los registros financieros solicitados, sin perder una sola fila.
 
-Luego el agente recibe:
+El agente recibe estos importes.
 
 ```text
 10
@@ -43,7 +43,7 @@ Luego el agente recibe:
 30
 ```
 
-si el modelo calcula en texto, una ejecución podría producir una respuesta al usuario. `60`, otro `50`, Y un tercio `70`.
+Ahora tiene que responder al usuario. Si hace la suma en texto libre, podría devolver `60` en un intento, `50` en otro y `70` en un tercero.
 
 El ejemplo es deliberadamente pequeño. El punto no es la dificultad de la suma. Esta es la propiedad esperada:
 
@@ -51,9 +51,9 @@ El ejemplo es deliberadamente pequeño. El punto no es la dificultad de la suma.
 
 Eso es un `Deterministic Step`.
 
-Una suma, un recuento, una comparación, una regla de pedido y una regla de fecha no necesitan creatividad. Necesitan una implementación que se pueda ejecutar, probar y auditar.
+Para sumar, contar, comparar, ordenar o aplicar una regla de fechas necesito código que pueda ejecutar, probar y auditar.
 
-## El reintento no es verificación
+## Por qué repetir el cálculo no sirve para verificarlo
 
 Es tentador corregir una respuesta incorrecta con:
 
@@ -77,7 +77,7 @@ El segundo LLM puede criticar la explicación, pero no tiene una fuente independ
 
 Esto no significa eliminar el LLM del proceso. La pregunta:
 
-> ¿Cuánto tengo pendiente y aún no se me debe?
+> ¿Cuál es el importe total pendiente que aún no ha vencido?
 
 puede convertirse en una intención estructurada:
 
@@ -125,19 +125,19 @@ El agente decide los parámetros que coinciden con la intención. La herramienta
 
 Esta división le permite responder muchas preguntas sin crear una función especial para cada frase de usuario.
 
-## El contrato de la herramienta debe cargar las reglas
+## Qué reglas debe especificar el contrato de la herramienta
 
-El caso que motivó esta serie mostró por qué una herramienta no es solo el acceso al banco. También necesita explicar el contrato de datos.
+El caso que dio origen a esta serie me hizo ver que, además de dar acceso a la base de datos, la herramienta tiene que explicar qué representan los datos que devuelve.
 
 Al menos comprobaría:
 
-- ¿Cuál es la definición de “abierto”, “vencido” y “no vencido”?
-- qué zona y qué fecha del servidor representan `today`;
+- cómo se definen «abierto», «vencido» y «no vencido»;
+- qué zona horaria y qué fecha del servidor determinan el valor de `today`;
 - si el día actual está incluido o no en cada filtro;
 - qué campo monetario puede agregarse;
 - si la respuesta se truncó debido al límite de páginas;
-- cómo el consumidor descubre que los registros aún existen;
-- que acompaña a las filas devueltas.
+- cómo sabe quien hace la consulta que quedan registros por recuperar;
+- qué resumen calculado de forma determinista acompaña a las filas devueltas.
 
 Si el límite de la herramienta se excede silenciosamente, el cálculo puede ser correcto para las filas recibidas y incorrecto para el conjunto que el usuario solicitó. El modelo no debería tener que deducir esto mirando una lista parcial.
 
@@ -163,13 +163,13 @@ LLM explica
 
 Sandboxing no transforma automáticamente el código generado en código de confianza. Necesita límites de recursos, acceso restringido a datos, operaciones permitidas, tiempo máximo y grabación de ejecución. La elección depende del impacto de la operación y del entorno en el que se ejecute.
 
-## La barandilla no debería ser solo una frase
+## Cómo hacer cumplir una regla en el código
 
-Considere la instrucción:
+Pensemos en esta instrucción.
 
-> si hay desacuerdo, no continúe.
+> Si los resultados no coinciden, detente.
 
-Puede estar en el prompt. También puede existir en Flow y en el código:
+Puedo incluirla en el prompt. También puedo aplicarla en Flow mediante código.
 
 ```text
 if result != deterministic_result:
@@ -178,9 +178,9 @@ if result != deterministic_result:
 
 Son mecanismos diferentes. El primero es la guía que el modelo puede interpretar. El segundo es una condición del sistema.
 
-Cuanto mayor sea el impacto de una operación, más prefiero que la regla importante sea ejecutable: límite de valor, autorización, idempotency, consistencia, reintento, parada y escalada.
+Cuanto mayor sea el impacto de una operación, más me interesa que el código haga cumplir las reglas de autorización, límites de importe, idempotencia, coherencia, reintentos, parada y escalado.
 
-## El lugar del humano
+## Cuándo pedir una revisión humana
 
 La automatización no tiene que significar que cada excepción será resuelta por el modelo.
 
@@ -198,7 +198,7 @@ revisão humana
 
 Esto no es un defecto en la arquitectura, es la consecuencia de reconocer que el proceso tiene estados en los que la evidencia no apoya una decisión automática.
 
-## El dibujo completo
+## Cómo encajan las piezas
 
 Después de esta serie, el modelo mental que estoy usando es:
 

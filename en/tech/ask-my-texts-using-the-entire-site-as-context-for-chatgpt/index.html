@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#does-not-mean-putting-the-entire-site-in-the-prompt">Does not mean putting the entire site in the prompt</a></li><li><a href="#the-prompt-can-act-as-a-small-contract">The prompt can act as a small contract</a></li><li><a href="#a-test-with-a-wrong-question">A test with a wrong question</a></li><li><a href="#now-the-same-question-in-2026">Now the same question in 2026</a></li><li><a href="#then-another-idea-appeared-a-form">Then another idea appeared: a form</a></li><li><a href="#a-first-implementation-without-a-backend">A first implementation without a backend</a></li><li><a href="#and-why-not-call-the-api-directly">And why not call the API directly?</a></li><li><a href="#the-website-remains-the-website">The website remains the website</a></li><li><a href="#maybe-the-name-is-really-ask-my-texts">Maybe the name is really “Ask my texts”</a></li><li><a href="#llmstxt-changes-its-role-a-little">llms.txt changes its role a little</a></li><li><a href="#it-continues-to-be-an-experience">It continues to be an experience</a></li></ul>
+    <ul><li><a href="#how-much-of-the-site-goes-into-the-prompt">How much of the site goes into the prompt?</a></li><li><a href="#the-prompt-can-act-as-a-small-contract">The prompt can act as a small contract</a></li><li><a href="#a-test-with-a-wrong-question">A test with a wrong question</a></li><li><a href="#now-the-same-question-in-2026">Now the same question in 2026</a></li><li><a href="#then-another-idea-appeared-a-form">Then another idea appeared: a form</a></li><li><a href="#a-first-implementation-without-a-backend">A first implementation without a backend</a></li><li><a href="#and-why-not-call-the-api-directly">And why not call the API directly?</a></li><li><a href="#the-website-remains-the-website">The website remains the website</a></li><li><a href="#maybe-the-name-is-really-ask-my-texts">Maybe the name is really “Ask my texts”</a></li><li><a href="#llmstxt-changes-its-role-a-little">llms.txt changes its role a little</a></li><li><a href="#it-continues-to-be-an-experience">It continues to be an experience</a></li></ul>
   </nav>
   
   
@@ -428,11 +428,11 @@
 
 <p>Then I thought about the next step.</p>
 
-<p>What if, instead of passing <strong>one article</strong>, I could pass <strong>the entire site as a reference</strong>?</p>
-<h2 id="does-not-mean-putting-the-entire-site-in-the-prompt">
+<p>What if I could point ChatGPT to <strong>the whole site</strong> instead of giving it <strong>a single article</strong>?</p>
+<h2 id="how-much-of-the-site-goes-into-the-prompt">
   
   
-    <a href="#does-not-mean-putting-the-entire-site-in-the-prompt" class="anchor-heading" aria-labelledby="does-not-mean-putting-the-entire-site-in-the-prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Does not mean putting the entire site in the prompt
+    <a href="#how-much-of-the-site-goes-into-the-prompt" class="anchor-heading" aria-labelledby="how-much-of-the-site-goes-into-the-prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How much of the site goes into the prompt?
   
   
 </h2>
@@ -441,7 +441,7 @@
 <p>The first interpretation would be something like:</p>
 
 <blockquote>
-  <p>Read the entire gpupo.com and then answer my question.</p>
+  <p>Read everything on gpupo.com and then answer my question.</p>
 </blockquote>
 
 <p>It’s not that.</p>
@@ -457,9 +457,9 @@ relevant to the question, read these texts and answer based on them.</p>
 
 <p>It’s an important difference.</p>
 
-<p>The prompt does not deliver all the knowledge.</p>
+<p>The prompt gives the model a starting point.</p>
 
-<p>It delivers <strong>an entry point and discovery strategy</strong>.</p>
+<p>It also tells it <strong>how to find the relevant articles</strong>.</p>
 
 <p>In my case, the site already has some things that help:</p>
 
@@ -591,7 +591,7 @@ the historical part with external sources.</p>
 
 <p>This is much better than producing a plausible answer and indirectly putting it in my mouth.</p>
 
-<p>The test showed that the prompt needed to not only tell <strong>where to look</strong>, but establish a small epistemological contract:</p>
+<p>That test showed me what was missing from the prompt. Besides <strong>where to look</strong>, I needed to spell out how to distinguish what I’d written from what came from elsewhere.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -637,7 +637,7 @@ admita quando não souber
 
 <ul>
   <li>Git;</li>
-  <li>Forge;</li>
+  <li>Forgejo;</li>
   <li>Ansible;</li>
   <li>Nomad;</li>
   <li>Consul;</li>
@@ -900,14 +900,14 @@ ChatGPT aberto
 colar
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>There is still the gluing step.</p>
+<p>The reader still has to paste the prompt into ChatGPT.</p>
 
-<p>But there is no:</p>
+<p>On the site, though, I don’t need any of the following.</p>
 
 <ul>
   <li>backend;</li>
   <li>API key;</li>
-  <li>bank;</li>
+  <li>database;</li>
   <li>session;</li>
   <li>inference cost for the website;</li>
   <li>chat infrastructure.</li>

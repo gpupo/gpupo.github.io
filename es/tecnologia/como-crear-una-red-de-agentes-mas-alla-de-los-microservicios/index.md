@@ -81,8 +81,8 @@ Algunos se ejecutan en paralelo. Otros solo se activan cuando se cumple una dete
 Esta vista cambia la discusión sobre el control de versiones.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/pipeline-agentes-rede-versionada.png" alt="Diagrama de una tubería tradicional en comparación con una red de agentes organizados en capas." width="1536" height="1024" loading="lazy" decoding="async">
-  <figcaption>Diagrama editorial que compara una tubería tradicional con la red de agentes versionada en este artículo.</figcaption>
+  <img src="/assets/images/pipeline-agentes-rede-versionada.png" alt="Comparación entre un pipeline tradicional y una red de agentes con seis capas de entrada, interpretación, contexto, decisión, ejecución y salida." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>A la izquierda se versiona cada servicio por separado. A la derecha, el comportamiento depende de las conexiones entre los agentes de la red.</figcaption>
 </figure>
 
 ## Cada agente funciona como un nodo en la red

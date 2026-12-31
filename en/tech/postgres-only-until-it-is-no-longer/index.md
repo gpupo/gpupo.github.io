@@ -34,7 +34,7 @@ In June 2026, I was working on a way to use AI to summarize stories from my Mini
 
 I could have put the summaries in a separate database. But how would that database know when Miniflux deleted a story?
 
-Miniflux already had a row for each story in its PostgreSQL database. I added a table of my own.
+Miniflux already stored each story in the `entries` table in PostgreSQL. I added a table of my own in the same database.
 
 ```sql
 CREATE TABLE entries_summaries (
@@ -46,7 +46,7 @@ CREATE TABLE entries_summaries (
 );
 ```
 
-I particularly like how little there is to explain here. The foreign key ties the summary to the story. With `ON DELETE CASCADE`, PostgreSQL takes care of the cleanup. The application that puts together my news digest can fetch the story and both texts in a single join.
+I particularly like how little there is to explain here. The foreign key ties the summary to the story. With `ON DELETE CASCADE`, PostgreSQL takes care of the cleanup. The application that puts together my news digest can fetch the story and both texts in a single `JOIN`.
 
 That saved me the trouble of matching up story identifiers across systems. It also left me with just one database to restore from backup.
 

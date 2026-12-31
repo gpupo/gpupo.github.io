@@ -19,7 +19,7 @@ La solicitud fue fácil de entender: coloque un archivo en una “cesta de docum
 
 <figure class="editorial-photo">
   <img src="/assets/images/processador-documentos-ia-caixa-entrada-taxonomia.webp" alt="Dibujo en pluma azul de una bandeja con documentos, cuaderno con propuestas de clasificación, lupa y carpetas organizadas; encima, una secuencia representa el análisis y la revisión antes de archivar." width="1200" height="800" loading="eager" decoding="async">
-  <figcaption>Ilustración conceptual generada por IA: desde la entrada de documentos hasta la organización, con análisis y conferencia.</figcaption>
+  <figcaption>Ilustración generada por IA del recorrido de un documento desde su recepción hasta el archivo, con las etapas de análisis y revisión.</figcaption>
 </figure>
 
 El entorno tenía siete unidades compartidas. Cada gerente organizaba los archivos de una manera diferente, y también había una colección acumulada en una unidad fuera de esta estructura. Se incluyeron fotos e informes postventa, facturas, órdenes de compra, comprobante de pago y propuestas comerciales.

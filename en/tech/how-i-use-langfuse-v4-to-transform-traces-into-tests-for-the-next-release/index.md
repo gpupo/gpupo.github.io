@@ -74,11 +74,11 @@ session
     └── observation
 ```
 
-An **observation** is a unit of work: generation, tool recall, retrieval, evaluation, or other step. Observations can be nested.
+An **observation** is a unit of work: generation, a tool call, retrieval, evaluation, or other step. Observations can be nested.
 
 A **trace** groups observations of a logical operation, such as processing a message. A **session** can group several related traces, for example the turns of a conversation.
 
-[Observation types](https://langfuse.com/docs/observability/features/observation-types) include `generation`, `agent`, `tool`, `chain`, `retriever`, `evaluator`, `embedding`, `guardrail`, `span` and `event`. Typing is not decorative. A `generation`, for example, includes model, use and cost; a `tool` can be filtered separately when I want to evaluate selection and arguments.
+[Observation types](https://langfuse.com/docs/observability/features/observation-types) include `generation`, `agent`, `tool`, `chain`, `retriever`, `evaluator`, `embedding`, `guardrail`, `span` and `event`. A `generation` records the model, usage and cost. I can filter for `tool` to check which tool the agent chose and what arguments it passed.
 
 A useful tree preserves the application vocabulary:
 
@@ -231,17 +231,17 @@ Latency needs to be broken down for the same reason. The numbers below are illus
 
 | Step | Illustrative latency |
 | --- | ---: |
-| retrieval | 400ms |
+| retrieval | 400 ms |
 | generation 1 | 1,800 ms |
-| tool HTTP | 4,700 ms |
-| generation 2 | 900ms |
-| validation | 200ms |
+| HTTP tool call | 4,700 ms |
+| generation 2 | 900 ms |
+| validation | 200 ms |
 
 “The agent took eight seconds” describes the symptom. The tree shows which border deserves investigation.
 
 ## Observing still doesn't tell you if the answer was good
 
-An execution may have low latency, small cost, and no technical errors, but deliver an incorrect answer. Therefore, tracing and evaluation need to meet.
+A response can be fast, cheap and wrong even when every call succeeds. That’s why I link the trace to an evaluation of the response.
 
 In Langfuse, **scores** stores assessment results. They can come from user feedback, human review, code, LLM-as-a-Judge or another pipeline and can be linked to trace, observation, session or dataset run. The [scores documentation](https://langfuse.com/docs/evaluation/scores/overview) distinguishes numeric, categorical, Boolean, and textual values.
 
@@ -256,7 +256,7 @@ Granularity changes the diagnosis. Instead of a single “good” or “bad” f
 
 A bad answer can come from a good generation supported by the wrong document. A single score would hide this difference.
 
-## LLM-as-a-Judge is a sign, not a sentence
+## How much weight should I give an LLM’s score?
 
 A Judge receives input, output, context and rubric, and returns a score with a justification. [LLM-as-a-Judge documentation](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge) allows you to apply evaluators to production observations or experiments with datasets.
 
@@ -295,10 +295,10 @@ The same dataset allows you to compare agent prompts, models, retrievers or rele
 | Metric | Version A | Version B |
 | --- | ---: | ---: |
 | correctness | 0.82 | 0.89 |
-| latency | 2.1s | 2.4s |
+| latency | 2.1 s | 2.4 s |
 | cost per case | US$0.011 | US$0.008 |
 
-There is no universal winner in this table. Version B improves two signs and worsens another; the choice depends on the latency limit, the relevance of the quality gain and the reliability of the method that produced the score.
+In this example, version B costs less per case and scores higher, but takes an extra 0.3 seconds. My choice depends on how much latency the application can tolerate, whether the improvement matters and how much I trust the evaluation.
 
 Prompt Management adds provenance. Versions preserve the exact content; labels like `staging` and `production` point to the version used by each environment. [Version control documentation](https://langfuse.com/docs/prompt-management/features/prompt-version-control) shows that moving the label also allows rollback.
 
@@ -318,7 +318,7 @@ The trace must remain linked to the version actually used. Otherwise, the prompt
 
 ## Self-hosting controls the destination, not the captured content
 
-Langfuse can run on the infrastructure itself. The current architecture is made up of Web, Worker, PostgreSQL, ClickHouse, Redis or Valkey and object storage. A simplified drawing is:
+I can host Langfuse on my own infrastructure. The main components are Web, Worker, PostgreSQL, ClickHouse, Redis or Valkey, and object storage. Here’s a simplified view.
 
 ```text
 SDKs e usuários
@@ -372,8 +372,8 @@ response
 
 Then I would add:
 
-1. `user_id`, `session_id`, environment, release and agent and prompt versions;
-2. entry and exit strictly necessary to review the case;
+1. `user_id`, `session_id`, environment, release, agent version and prompt version;
+2. only the input and output I need to review the case;
 3. latency, usage, cost and user feedback;
 4. one or two deterministic checks linked to the contract;
 5. a short semantic rubric, when there is reason to use a Judge;

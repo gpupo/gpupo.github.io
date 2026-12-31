@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/lessons/bash-um-interpretador-de-coma
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-13
 Source updated: 2026-10-21
-Tags: Gists, Schedule, Infrastructure
+Tags: Gists, Programming, Infrastructure
 
 ---
 
@@ -24,7 +24,7 @@ Bash is a good choice when the work mainly consists of combining commands, files
   <figcaption>The DEC VT100, an early example of a command-line terminal. Gorthmog / <a href="https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal_transparent.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-This material was created for programming classes applied to infrastructure components. The revision corrects some simplifications from the original version and focuses the example into a flow that can be executed and validated.
+I prepared this material for classes on programming infrastructure components. This revision corrects a few oversimplifications in the original and walks through an example you can run and verify.
 
 ## Shell, terminal and Bash are different things
 

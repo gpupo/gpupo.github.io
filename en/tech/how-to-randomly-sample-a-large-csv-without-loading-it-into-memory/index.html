@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -425,10 +425,10 @@
 <p>For a sample of size <code class="language-plaintext highlighter-rouge">k</code>, the algorithm:</p>
 
 <ol>
-  <li>Places the first <code class="language-plaintext highlighter-rouge">k</code> records in a reservoir;</li>
-  <li>for each following record, draw a position between the beginning and the current position;</li>
-  <li>replaces an item from the reservoir when the drawn position is within the <code class="language-plaintext highlighter-rouge">k</code> places;</li>
-  <li>continues until the end of the file.</li>
+  <li>Store the first <code class="language-plaintext highlighter-rouge">k</code> records in a reservoir.</li>
+  <li>For each subsequent record, pick a position uniformly at random from the first position through the current one, inclusive.</li>
+  <li>If the chosen position is among the first <code class="language-plaintext highlighter-rouge">k</code>, replace the record at that position in the reservoir with the current record.</li>
+  <li>Repeat steps 2 and 3 until the end of the file.</li>
 </ol>
 
 <p>Time increases with the total number of records because they all need to be read. The memory used for data grows with <code class="language-plaintext highlighter-rouge">k</code>, not the CSV total. Very large individual records can still consume relevant memory.</p>
@@ -726,7 +726,7 @@
 </pre></td><td class="rouge-code"><pre>python3 sample_csv.py source.csv sample.csv 1000
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>For a semicolon separated file and a reproducible draw:</p>
+<p>To take a reproducible sample from a semicolon-delimited file:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -760,11 +760,11 @@
 </h2>
     
 
-<p>Each record position has the same probability of participating in a sample of size <code class="language-plaintext highlighter-rouge">k</code>, as long as the generator behaves as expected. This is sampling records, not single entities.</p>
+<p>Assuming the generator works as expected, each record has the same chance of appearing in a sample of size <code class="language-plaintext highlighter-rouge">k</code>. The sampling unit is a record.</p>
 
-<p>If the CSV contains ten lines from the same person, the ten participate separately in the draw. If the data is ordered by time, uniformity by record does not guarantee sufficient representation of rare periods, regions or minority classes. In these cases, it may be necessary to stratify the population or group by entity before sampling.</p>
+<p>If the CSV contains ten records for one person, each enters the draw separately. A uniform sample of records may underrepresent certain time periods, regions or minority classes. Depending on the question, you may need to stratify the population or group records by entity before sampling.</p>
 
-<p>There is also bias prior to the algorithm: the file may already exclude events, contain duplicates or represent only a part of the process. Reservoir sampling does not correct the origin of the data.</p>
+<p>The source file may already exclude events, contain duplicates or cover only part of the process. Reservoir sampling cannot correct those biases.</p>
 <h2 id="minimum-validations">
   
   
@@ -778,10 +778,10 @@
 
 <ol>
   <li>the output file has the expected header;</li>
-  <li>contains exactly <code class="language-plaintext highlighter-rouge">k</code> data records;</li>
+  <li>the output contains exactly <code class="language-plaintext highlighter-rouge">k</code> data records;</li>
   <li>fields with delimiters, quotation marks and line breaks remain valid;</li>
-  <li><code class="language-plaintext highlighter-rouge">k</code> greater than population ends with error;</li>
-  <li>same origin and destination are rejected;</li>
+  <li>the program reports an error if <code class="language-plaintext highlighter-rouge">k</code> exceeds the number of available records;</li>
+  <li>the program rejects attempts to use the same file for input and output;</li>
   <li>two runs with the same seed and version produce the same selection;</li>
   <li>the unit drawn — record, person, request or event — corresponds to the analysis question.</li>
 </ol>

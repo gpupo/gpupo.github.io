@@ -24,7 +24,7 @@ Este trabajo sigue siendo relevante, pero la posibilidad de ampliar la investiga
 No estoy diciendo que cada diagnóstico se haya vuelto fácil o que los agentes sustituyan a una evaluación especializada. Mi hipótesis es más limitada: en ciertas situaciones, el cuello de botella puede migrar de la investigación a la decisión y la ejecución.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="Una lupa magnifica las fichas de una pila alta. A la derecha, una hoja marcada con una conferencia se encuentra junto a una caja de herramientas." width="1600" height="900" loading="eager" decoding="async">
+  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="Una lupa amplía varias fichas de una pila. A la derecha hay una hoja con una marca de verificación, un bolígrafo y una caja de herramientas." width="1600" height="900" loading="eager" decoding="async">
   <figcaption>Ilustración editorial generada por IA para este artículo.</figcaption>
 </figure>
 

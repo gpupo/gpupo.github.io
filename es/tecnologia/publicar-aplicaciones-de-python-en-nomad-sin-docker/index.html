@@ -61,8 +61,8 @@
 <meta property="og:title" content="Publicar aplicaciones de Python en Nomad sin Docker" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Cómo uso Forgejo Actions, uv, Nomad, Cónsul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes." />
-<meta property="og:description" content="Cómo uso Forgejo Actions, uv, Nomad, Cónsul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes." />
+<meta name="description" content="Cómo uso Forgejo Actions, uv, Nomad, Consul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes." />
+<meta property="og:description" content="Cómo uso Forgejo Actions, uv, Nomad, Consul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-05T00:00:00-03:00","datePublished":"2026-08-05T00:00:00-03:00","description":"Cómo uso Forgejo Actions, uv, Nomad, Cónsul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.","headline":"Publicar aplicaciones de Python en Nomad sin Docker","image":{"alt":"Las filas de servidores y cables son visibles a través de puertas abiertas del gabinete.","width":1280,"height":853,"url":"https://www.gpupo.com/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/"},"url":"https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-05T00:00:00-03:00","datePublished":"2026-08-05T00:00:00-03:00","description":"Cómo uso Forgejo Actions, uv, Nomad, Consul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.","headline":"Publicar aplicaciones de Python en Nomad sin Docker","image":{"alt":"Las filas de servidores y cables son visibles a través de puertas abiertas del gabinete.","width":1280,"height":853,"url":"https://www.gpupo.com/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/"},"url":"https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/publicar-aplicaciones-de-python-en-nomad-sin-docker/",
   "name": "Publicar aplicaciones de Python en Nomad sin Docker",
   "headline": "Publicar aplicaciones de Python en Nomad sin Docker",
-  "description": "Cómo uso Forgejo Actions, uv, Nomad, Cónsul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.",
+  "description": "Cómo uso Forgejo Actions, uv, Nomad, Consul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.",
   "inLanguage": "es-ES",
   "datePublished": "2026-08-05T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Cómo uso Forgejo Actions, uv, Nomad, Cónsul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.</p>
+    <p class="post-deck" itemprop="description">Cómo uso Forgejo Actions, uv, Nomad, Consul y Traefik para publicar aplicaciones Python en un homelab sin mantener un registro de imágenes.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/publicando-apps-python-no-nomad-sem-docker/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#el-problema-no-estaba-ejecutando-python">El problema no estaba ejecutando Python</a></li><li><a href="#tres-fronteras-hacen-que-el-despliegue-sea-más-fácil-de-operar">Tres fronteras hacen que el despliegue sea más fácil de operar</a></li><li><a href="#lo-que-nomad-necesita-saber">Lo que Nomad necesita saber</a></li><li><a href="#nomad-job-run-no-nota-un-cambio-de-código">nomad job run no nota un cambio de código</a></li><li><a href="#el-gasoducto-debe-tener-poco-contexto">El gasoducto debe tener poco contexto</a></li><li><a href="#cuando-esta-elección-funciona">Cuando esta elección funciona</a></li><li><a href="#qué-mejoraría-antes-de-tratar-esto-como-una-plataforma">¿Qué mejoraría antes de tratar esto como una plataforma?</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+    <ul><li><a href="#lo-difícil-viene-después-de-arrancar-python">Lo difícil viene después de arrancar Python</a></li><li><a href="#tres-fronteras-hacen-que-el-despliegue-sea-más-fácil-de-operar">Tres fronteras hacen que el despliegue sea más fácil de operar</a></li><li><a href="#lo-que-nomad-necesita-saber">Lo que Nomad necesita saber</a></li><li><a href="#por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución">Por qué nomad job run puede dejar el código anterior en ejecución</a></li><li><a href="#qué-necesita-saber-el-pipeline-de-despliegue">Qué necesita saber el pipeline de despliegue</a></li><li><a href="#cuando-esta-elección-funciona">Cuando esta elección funciona</a></li><li><a href="#qué-mejoraría-antes-de-tratar-esto-como-una-plataforma">¿Qué mejoraría antes de tratar esto como una plataforma?</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
   </nav>
   
   
@@ -411,7 +411,7 @@
   <figcaption>Servidores de la Fundación Wikimedia, mostrados como ejemplo de infraestructura física. Victor Grigas / <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>Tenía pocas aplicaciones internas de Python para publicar en un homelab con Nomad, Cónsul y Traefik. Necesitaban una API, una URL, TLS, <em>controles sanitarios</em> y un camino predecible para volver a estar en línea después de un <code class="language-plaintext highlighter-rouge">git push</code>. No necesitaban portabilidad entre proveedores o docenas de réplicas.</p>
+<p>Tenía que desplegar unas cuantas aplicaciones internas de Python en mi homelab con Nomad, Consul y Traefik. Necesitaban una API, una URL, TLS, comprobaciones de estado y una forma previsible de volver a estar disponibles después de un <code class="language-plaintext highlighter-rouge">git push</code>. Podía prescindir de la portabilidad entre proveedores y de decenas de réplicas.</p>
 
 <p>Para este contexto, mi decisión fue ejecutar Python directamente a través del controlador <code class="language-plaintext highlighter-rouge">raw_exec</code> de Nomad. El entorno de la aplicación está aislado en <code class="language-plaintext highlighter-rouge">.venv</code>, creado por <code class="language-plaintext highlighter-rouge">uv</code>, y el proceso de publicación sigue este flujo:</p>
 
@@ -438,28 +438,28 @@
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>En este entorno, la ruta completa suele tardar entre 15 y 20 segundos. Este número describe una pequeña aplicación, una red local y una sola réplica. No es una promesa de latencia para ninguna canalización.</p>
-<h2 id="el-problema-no-estaba-ejecutando-python">
+<h2 id="lo-difícil-viene-después-de-arrancar-python">
   
   
-    <a href="#el-problema-no-estaba-ejecutando-python" class="anchor-heading" aria-labelledby="el-problema-no-estaba-ejecutando-python"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El problema no estaba ejecutando Python
+    <a href="#lo-difícil-viene-después-de-arrancar-python" class="anchor-heading" aria-labelledby="lo-difícil-viene-después-de-arrancar-python"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lo difícil viene después de arrancar Python
   
   
 </h2>
     
 
-<p>Cargar una FastAPI con <code class="language-plaintext highlighter-rouge">uvicorn</code> es sencillo. El trabajo comienza cuando el servicio necesita permanecer operativo después de la primera demostración.</p>
+<p>Arrancar una aplicación FastAPI con <code class="language-plaintext highlighter-rouge">uvicorn</code> es sencillo. El trabajo empieza cuando hay que mantenerla en funcionamiento después de la primera demostración.</p>
 
 <p>Necesitaba responder a preguntas básicas:</p>
 
 <ul>
-  <li>¿Dónde están los datos que sobreviven a una implementación?</li>
-  <li>¿Qué usuario puede cambiar un trabajo en Nomad?</li>
+  <li>¿Dónde se guardan los datos que deben sobrevivir a cada despliegue?</li>
+  <li>¿Qué usuario puede modificar un job de Nomad?</li>
   <li>¿Cómo descubre el proxy el puerto de la nueva instancia?</li>
   <li>¿Cómo deja de recibir tráfico una asignación cuando falla la aplicación?</li>
   <li>¿Cómo asegurar que el proceso en ejecución recibió el nuevo código?</li>
 </ul>
 
-<p>Una imagen de contenedor es una respuesta común a parte de estas preguntas. En este caso, crearía otro ciclo operativo: compilar, versión, enviar a un registro y descargar la imagen al nodo elegido por el planificador. Esto es adecuado cuando hay muchos servicios, múltiples entornos o una gran necesidad de portabilidad. Para una pequeña colección de aplicaciones internas, preferí mantener el artefacto desplegable como un repositorio Git y una solución reproducible. <em>entorno virtual</em>.</p>
+<p>Una imagen de contenedor resuelve parte del problema, pero tendría que construirla, asignarle una versión, subirla a un registro y descargarla en el nodo que elija el planificador. Con muchos servicios, varios entornos o requisitos de portabilidad, ese trabajo puede compensar. Para mis pocas aplicaciones internas preferí desplegar el código desde un repositorio Git y recrear el entorno virtual.</p>
 <h2 id="tres-fronteras-hacen-que-el-despliegue-sea-más-fácil-de-operar">
   
   
@@ -483,9 +483,9 @@
 
 <p>Esta distinción evita un error común en implementaciones simples: tratar todo el directorio de aplicaciones como si tuviera el mismo ciclo de vida. El código debe ser reemplazable. Los datos deben sobrevivir al reemplazo.</p>
 
-<p>El segundo límite es la identidad. La canalización utiliza un usuario dedicado a la implementación, no una cuenta personal o <code class="language-plaintext highlighter-rouge">root</code>. En mi caso, este usuario puede consultar el clúster y realizar solo las operaciones necesarias para planificar, aplicar y reiniciar trabajos.</p>
+<p>El segundo límite es la identidad. El pipeline usa una cuenta exclusiva para el despliegue, distinta de mi cuenta personal y de <code class="language-plaintext highlighter-rouge">root</code>. Puede consultar el clúster y ejecutar solo las operaciones necesarias para planificar, aplicar y reiniciar los jobs.</p>
 
-<p>No es una frontera de seguridad completa. En una infraestructura más sensible, reemplazaría los permisos amplios <code class="language-plaintext highlighter-rouge">sudo</code> con ACL Nomad, políticas de espacio de nombres y un administrador secreto. Aún así, limitar la cuenta de canalización ya reduce en gran medida el riesgo de convertir una clave de CI en acceso administrativo sin restricciones al host.</p>
+<p>En un entorno más sensible sustituiría los permisos amplios de <code class="language-plaintext highlighter-rouge">sudo</code> por ACL de Nomad, políticas por espacio de nombres y un gestor de secretos. Limitar la cuenta del pipeline ya reduce el riesgo de que una clave de CI dé acceso administrativo sin restricciones al servidor.</p>
 <h2 id="lo-que-nomad-necesita-saber">
   
   
@@ -495,7 +495,7 @@
 </h2>
     
 
-<p>El trabajo describe el proceso, el puerto, los recursos y cómo comprobar si la aplicación está en buen estado. Un fragmento suficiente para una API pequeña es este:</p>
+<p>En el job de Nomad describo el proceso, el puerto, los recursos y la comprobación de estado de la aplicación. Para una API pequeña basta con algo así.</p>
 
 <div class="language-hcl highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -583,13 +583,13 @@
 <span class="p">}</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>El Cónsul recibe el registro de servicio y el resultado de la operación. <em>chequeo de salud</em>. Traefik utiliza esta información para encontrar una asignación saludable y enrutar la solicitud. La aplicación no necesita conocer el puerto externo, ni el proxy necesita configurarse manualmente con cada implementación.</p>
+<p>Nomad elige el puerto. Consul recibe el registro del servicio y el resultado de la comprobación de estado. Traefik usa esa información para dirigir la petición a una instancia que funciona. La aplicación puede ignorar el puerto externo y me ahorro reconfigurar el proxy a mano en cada despliegue.</p>
 
 <p>El punto final <code class="language-plaintext highlighter-rouge">/health</code> merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.</p>
-<h2 id="nomad-job-run-no-nota-un-cambio-de-código">
+<h2 id="por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución">
   
   
-    <a href="#nomad-job-run-no-nota-un-cambio-de-código" class="anchor-heading" aria-labelledby="nomad-job-run-no-nota-un-cambio-de-código"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> <code class="language-plaintext highlighter-rouge">nomad job run</code> no nota un cambio de código
+    <a href="#por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución" class="anchor-heading" aria-labelledby="por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Por qué <code class="language-plaintext highlighter-rouge">nomad job run</code> puede dejar el código anterior en ejecución
   
   
 </h2>
@@ -597,9 +597,9 @@
 
 <p>Esta fue la lección más importante del flujo.</p>
 
-<p>El programador compara la especificación del trabajo. No realiza un seguimiento del contenido del directorio Git utilizado por el proceso. Si la HCL sigue siendo la misma y solo el código Python ha cambiado, ejecutando <code class="language-plaintext highlighter-rouge">nomad job run</code> puede mantener la asignación existente. <code class="language-plaintext highlighter-rouge">uvicorn</code> continúa ejecutando la versión que ya estaba en memoria.</p>
+<p>El planificador compara la especificación del job. No sigue los cambios en el directorio Git que usa el proceso. Si solo cambia el código Python y el HCL sigue igual, <code class="language-plaintext highlighter-rouge">nomad job run</code> puede conservar la asignación existente. En ese caso, <code class="language-plaintext highlighter-rouge">uvicorn</code> sigue ejecutando la versión que tenía en memoria.</p>
 
-<p>Por lo tanto, después de actualizar el repositorio y sincronizar las dependencias, la canalización reinicia explícitamente el trabajo:</p>
+<p>Por eso el pipeline reinicia explícitamente el job después de actualizar el repositorio y sincronizar las dependencias.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -621,17 +621,17 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 
 <p><code class="language-plaintext highlighter-rouge">plan</code> hace visible un cambio de especificación antes de aplicarlo. <code class="language-plaintext highlighter-rouge">restart</code> reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro <code class="language-plaintext highlighter-rouge">-on-error=fail</code> también evita que una ejecución sin TTY deje de esperar una confirmación de que el corredor no puede responder.</p>
 
-<p>Hay un costo: un reinicio puede causar una breve falta de disponibilidad cuando hay una sola réplica. Para las aplicaciones que no pueden aceptar este rango, usaría más de una asignación, una estrategia de actualización compatible con la carga de trabajo y una forma de compartir o externalizar el estado.</p>
-<h2 id="el-gasoducto-debe-tener-poco-contexto">
+<p>Con una sola réplica, el reinicio puede interrumpir el servicio unos instantes. Si la aplicación no admite esa pausa, usaría varias asignaciones, una estrategia de actualización adecuada a la carga y una forma de compartir el estado o guardarlo fuera del proceso.</p>
+<h2 id="qué-necesita-saber-el-pipeline-de-despliegue">
   
   
-    <a href="#el-gasoducto-debe-tener-poco-contexto" class="anchor-heading" aria-labelledby="el-gasoducto-debe-tener-poco-contexto"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El gasoducto debe tener poco contexto
+    <a href="#qué-necesita-saber-el-pipeline-de-despliegue" class="anchor-heading" aria-labelledby="qué-necesita-saber-el-pipeline-de-despliegue"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué necesita saber el pipeline de despliegue
   
   
 </h2>
     
 
-<p>El flujo de trabajo de Forgejo tiene una pequeña responsabilidad: autenticarse con el host, actualizar la comprobación y llamar al script versionado dentro de la aplicación.</p>
+<p>El flujo de Forgejo solo tiene que autenticarse en el servidor, actualizar la copia de trabajo de Git y llamar al script que versiono junto con la aplicación.</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -681,9 +681,9 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 
 <ul>
   <li>pocas réplicas y bajo volumen inicial;</li>
-  <li>anfitriones que el equipo gestiona directamente;</li>
+  <li>servidores que el equipo administra directamente;</li>
   <li>simple aplicación Python, lanzada por un proceso conocido;</li>
-  <li>datos de pago separados y cubiertos por la copia de seguridad;</li>
+  <li>datos guardados fuera de la copia de trabajo de Git e incluidos en las copias de seguridad;</li>
   <li>dependencias reproducibles por <code class="language-plaintext highlighter-rouge">uv.lock</code>;</li>
   <li>necesita publicar rápidamente sin mantener su propio registro.</li>
 </ul>
@@ -705,11 +705,11 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 <p>Yo pondría estas evoluciones antes de aumentar demasiado el número de servicios:</p>
 
 <ol>
-  <li>automatizar el retroceso a una versión anterior del trabajo y el pago;</li>
+  <li>automatizar la vuelta a una versión anterior tanto del job como de la copia de trabajo de Git;</li>
   <li>reemplazar los secretos en las variables de entorno con una integración con Vault o mecanismo equivalente;</li>
   <li>habilitar ACL y eliminar permisos genéricos de <code class="language-plaintext highlighter-rouge">sudo</code>;</li>
-  <li>versión Git, versión de trabajo y <em>chequeo de salud</em> en cada despliegue;</li>
-  <li>Definir una estrategia para compartir datos antes de agregar réplicas.</li>
+  <li>registrar la versión de Git, la del job y el resultado de la comprobación de estado en cada despliegue;</li>
+  <li>definir una estrategia para compartir datos antes de agregar réplicas.</li>
 </ol>
 
 <p>Estos puntos no invalidan la elección inicial. Indican dónde la simplicidad comienza a pasar factura. La ventaja de comenzar pequeño es poder ver este momento claramente, en lugar de cargar una plataforma más compleja antes de que la necesite.</p>
@@ -729,7 +729,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
   </div>
 
   
-  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Python, Nómada, DevOps, Despliegue, Homelab</footer>
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Python, Nomad, DevOps, Despliegue, Homelab</footer>
   
   
   

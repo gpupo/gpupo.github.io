@@ -72,7 +72,7 @@ alias find='lowfat find'
 
 `.zshrc` comenzó a cargar este script. La lista ya no fue descubierta por `shell-init`: si quería incluir otro comando, tendría que cambiar el archivo. Era la configuración que guardé.
 
-También consideré integrar Lowfat usando ganchos específicos para cada agente. Esto habría separado la configuración de Claude Code, Codex y otras herramientas. En ese momento, quería que los mismos comandos funcionaran en el shell sin depender de qué agente hubiera iniciado la sesión, así que no fui a esa ruta.
+También consideré integrar Lowfat mediante hooks específicos para cada agente. Así tendría configuraciones separadas para Claude Code, Codex y otras herramientas. Descarté esa opción porque quería usar los mismos comandos en el shell independientemente del agente que iniciara la sesión.
 
 El episodio se registró en un ADR con el error, las alternativas y la decisión. No registra mediciones de economía de token, diferencias de rendimiento o una comparación controlada entre integraciones. La prueba solo trató la inicialización de mi Zsh y el conflicto que apareció allí.
 
@@ -85,4 +85,4 @@ alias docker='lowfat docker'
 
 La documentación actual del proyecto sigue presentando `shell-init` con `eval` como una de las opciones, junto a hooks, plugins y uso directo. Mi resultado no muestra que esta integración falle en ninguna instalación. Solo muestra lo que sucedió cuando el script generado encontró un alias `grep` que ya existía en mi Zsh.
 
-Hoy el archivo contiene una función, siete alias y la comprobación binaria. Abro el shell, los comandos pasan por Lowfat y el error de análisis no vuelve a aparecer. Es el estado en el que se dejó después de esa prueba.
+Hoy el archivo contiene una función, siete alias y una comprobación de que el binario está disponible. Al abrir el shell, los comandos pasan por Lowfat y el error de sintaxis ya no aparece. Así quedó la configuración después de aquella prueba.

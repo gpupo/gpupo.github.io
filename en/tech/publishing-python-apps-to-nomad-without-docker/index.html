@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#the-problem-was-not-running-python">The problem was not running Python</a></li><li><a href="#three-borders-make-deployment-easier-to-operate">Three borders make deployment easier to operate</a></li><li><a href="#what-nomad-needs-to-know">What Nomad needs to know</a></li><li><a href="#nomad-job-run-does-not-notice-a-code-change">nomad job run does not notice a code change</a></li><li><a href="#the-pipeline-should-carry-little-context">The pipeline should carry little context</a></li><li><a href="#when-this-choice-works">When this choice works</a></li><li><a href="#what-would-i-improve-before-treating-this-as-a-platform">What would I improve before treating this as a platform</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#what-happens-after-python-starts">What happens after Python starts?</a></li><li><a href="#three-boundaries-that-make-deployments-easier-to-manage">Three boundaries that make deployments easier to manage</a></li><li><a href="#what-nomad-needs-to-know">What Nomad needs to know</a></li><li><a href="#why-nomad-job-run-can-leave-the-old-code-running">Why nomad job run can leave the old code running</a></li><li><a href="#what-the-deployment-pipeline-needs-to-know">What the deployment pipeline needs to know</a></li><li><a href="#when-this-choice-works">When this choice works</a></li><li><a href="#what-id-improve-before-turning-this-into-a-platform">What I’d improve before turning this into a platform</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
   </nav>
   
   
@@ -410,7 +410,7 @@
   <figcaption>Wikimedia Foundation servers, shown as an example of physical infrastructure. Victor Grigas / <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>I had few internal Python applications to publish in a homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, <em>health checks</em> and a predictable path to get back online after a <code class="language-plaintext highlighter-rouge">git push</code>. They didn’t need portability between providers or dozens of replicas.</p>
+<p>I had a few internal Python apps to deploy in my homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, health checks and a predictable way to come back online after a <code class="language-plaintext highlighter-rouge">git push</code>. I didn’t need dozens of replicas or the ability to move between providers.</p>
 
 <p>For this context, my decision was to run Python directly through Nomad’s <code class="language-plaintext highlighter-rouge">raw_exec</code> driver. The application environment is isolated in <code class="language-plaintext highlighter-rouge">.venv</code>, created by <code class="language-plaintext highlighter-rouge">uv</code>, and the publication process follows this flow:</p>
 
@@ -437,16 +437,16 @@
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>In this environment, the complete path usually takes between 15 and 20 seconds. This number describes a small application, a local network, and a single replica. It is not a promise of latency for any pipeline.</p>
-<h2 id="the-problem-was-not-running-python">
+<h2 id="what-happens-after-python-starts">
   
   
-    <a href="#the-problem-was-not-running-python" class="anchor-heading" aria-labelledby="the-problem-was-not-running-python"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The problem was not running Python
+    <a href="#what-happens-after-python-starts" class="anchor-heading" aria-labelledby="what-happens-after-python-starts"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What happens after Python starts?
   
   
 </h2>
     
 
-<p>Uploading a FastAPI with <code class="language-plaintext highlighter-rouge">uvicorn</code> is simple. Work begins when the service needs to remain operable after the first demonstration.</p>
+<p>Starting a FastAPI app with <code class="language-plaintext highlighter-rouge">uvicorn</code> is easy. Keeping it running after the first demo takes more work.</p>
 
 <p>I needed to answer basic questions:</p>
 
@@ -459,10 +459,10 @@
 </ul>
 
 <p>A container image is a common answer to part of these questions. In this case, it would create another operational cycle: build, version, send to a registry and download the image to the node chosen by the scheduler. This is suitable when there are many services, multiple environments, or a strong need for portability. For a small collection of internal applications, I preferred to keep the deployable artifact as a Git repository and a reproducible <em>virtual environment</em>.</p>
-<h2 id="three-borders-make-deployment-easier-to-operate">
+<h2 id="three-boundaries-that-make-deployments-easier-to-manage">
   
   
-    <a href="#three-borders-make-deployment-easier-to-operate" class="anchor-heading" aria-labelledby="three-borders-make-deployment-easier-to-operate"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Three borders make deployment easier to operate
+    <a href="#three-boundaries-that-make-deployments-easier-to-manage" class="anchor-heading" aria-labelledby="three-boundaries-that-make-deployments-easier-to-manage"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Three boundaries that make deployments easier to manage
   
   
 </h2>
@@ -582,13 +582,13 @@
 <span class="p">}</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Nomad chooses the door. The Consul receives the service record and the result of the <em>health check</em>. Traefik uses this information to find a healthy allocation and route the request. The application does not need to know the external port, nor does the proxy need to be manually configured with each deployment.</p>
+<p>Nomad picks the port. Consul receives the service registration and the health check result. Traefik uses that information to route requests to a healthy allocation. The app doesn’t need to know the external port, and I don’t have to reconfigure the proxy by hand on every deployment.</p>
 
 <p>The <code class="language-plaintext highlighter-rouge">/health</code> endpoint deserves attention. It should not rely on a slow or unstable call to an external service just to prove that the process exists. I would start with a short check of the application and add critical dependencies only when the semantics of the service justify it.</p>
-<h2 id="nomad-job-run-does-not-notice-a-code-change">
+<h2 id="why-nomad-job-run-can-leave-the-old-code-running">
   
   
-    <a href="#nomad-job-run-does-not-notice-a-code-change" class="anchor-heading" aria-labelledby="nomad-job-run-does-not-notice-a-code-change"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> <code class="language-plaintext highlighter-rouge">nomad job run</code> does not notice a code change
+    <a href="#why-nomad-job-run-can-leave-the-old-code-running" class="anchor-heading" aria-labelledby="why-nomad-job-run-can-leave-the-old-code-running"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Why <code class="language-plaintext highlighter-rouge">nomad job run</code> can leave the old code running
   
   
 </h2>
@@ -596,7 +596,7 @@
 
 <p>This was the most important lesson from the flow.</p>
 
-<p>The scheduler compares the job specification. It does not keep track of the contents of the Git directory used by the process. If the HCL remains the same and only the Python code has changed, running <code class="language-plaintext highlighter-rouge">nomad job run</code> can maintain the existing allocation. <code class="language-plaintext highlighter-rouge">uvicorn</code> continues running the version that was already in memory.</p>
+<p>The scheduler compares job specifications. It doesn’t track the contents of the Git checkout the process uses. If only the Python code changes and the HCL stays the same, <code class="language-plaintext highlighter-rouge">nomad job run</code> may keep the existing allocation. In that case, <code class="language-plaintext highlighter-rouge">uvicorn</code> keeps running the code it already has in memory.</p>
 
 <p>Therefore, after updating the repository and synchronizing dependencies, the pipeline explicitly restarts the job:</p>
 
@@ -621,16 +621,16 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 <p><code class="language-plaintext highlighter-rouge">plan</code> makes a specification change visible before applying it. <code class="language-plaintext highlighter-rouge">restart</code> restarts the process within the existing allocation, causing it to load the content that was just downloaded by Git. The <code class="language-plaintext highlighter-rouge">-on-error=fail</code> parameter also prevents an execution without TTY from stopping waiting for a confirmation that the runner cannot respond to.</p>
 
 <p>There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that cannot accept this range, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.</p>
-<h2 id="the-pipeline-should-carry-little-context">
+<h2 id="what-the-deployment-pipeline-needs-to-know">
   
   
-    <a href="#the-pipeline-should-carry-little-context" class="anchor-heading" aria-labelledby="the-pipeline-should-carry-little-context"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The pipeline should carry little context
+    <a href="#what-the-deployment-pipeline-needs-to-know" class="anchor-heading" aria-labelledby="what-the-deployment-pipeline-needs-to-know"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What the deployment pipeline needs to know
   
   
 </h2>
     
 
-<p>The Forgejo workflow has a small responsibility: authenticating with the host, updating the checkout and calling the versioned script within the application.</p>
+<p>The Forgejo workflow only needs to authenticate to the host, update the Git checkout and run the script I keep under version control alongside the app.</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -682,7 +682,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
   <li>few replicas and low initial volume;</li>
   <li>hosts that the team manages directly;</li>
   <li>simple Python application, launched by a known process;</li>
-  <li>separate checkout data and covered by backup;</li>
+  <li>data stored outside the Git checkout and covered by backups;</li>
   <li>dependencies reproducible by <code class="language-plaintext highlighter-rouge">uv.lock</code>;</li>
   <li>need to publish quickly without maintaining your own registry.</li>
 </ul>
@@ -690,10 +690,10 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 <p>It’s also a good starting point for internal tools, prototypes that already need disciplined operation, and small APIs that will be evolved little by little.</p>
 
 <p>The model is no longer comfortable when the service needs to scale horizontally with local state, meet strong isolation requirements, or run in environments that do not support native processes on the host. In these cases, a container image, registry, complete ACLs and a more structured platform compensate for the additional complexity.</p>
-<h2 id="what-would-i-improve-before-treating-this-as-a-platform">
+<h2 id="what-id-improve-before-turning-this-into-a-platform">
   
   
-    <a href="#what-would-i-improve-before-treating-this-as-a-platform" class="anchor-heading" aria-labelledby="what-would-i-improve-before-treating-this-as-a-platform"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What would I improve before treating this as a platform
+    <a href="#what-id-improve-before-turning-this-into-a-platform" class="anchor-heading" aria-labelledby="what-id-improve-before-turning-this-into-a-platform"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I’d improve before turning this into a platform
   
   
 </h2>
@@ -704,7 +704,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 <p>I would put these evolutions before increasing the number of services too much:</p>
 
 <ol>
-  <li>automate rollback to a previous version of the job and checkout;</li>
+  <li>automate rollback of both the Nomad job and the Git checkout to their previous versions;</li>
   <li>replace secrets in environment variables with an integration with Vault or equivalent mechanism;</li>
   <li>enable ACLs and remove generic permissions from <code class="language-plaintext highlighter-rouge">sudo</code>;</li>
   <li>record Git version, job version and <em>health check</em> result in each deployment;</li>

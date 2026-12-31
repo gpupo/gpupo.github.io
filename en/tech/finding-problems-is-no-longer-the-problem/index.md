@@ -24,7 +24,7 @@ This work remains relevant. But the possibility of expanding the investigation w
 I am not saying that every diagnosis has become easy or that agents replace a specialized evaluation. My hypothesis is more limited: in certain situations, the bottleneck can migrate from investigation to decision and execution.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="A magnifying glass magnifies chips from a high pile. On the right, a conference-marked sheet sits next to a toolbox." width="1600" height="900" loading="eager" decoding="async">
+  <img src="/assets/images/encontrar-problemas-deixou-de-ser-o-problema.webp" alt="A magnifying glass enlarges cards in a tall stack. A check mark, a pen and a toolbox sit to the right." width="1600" height="900" loading="eager" decoding="async">
   <figcaption>AI-generated editorial illustration for this article.</figcaption>
 </figure>
 

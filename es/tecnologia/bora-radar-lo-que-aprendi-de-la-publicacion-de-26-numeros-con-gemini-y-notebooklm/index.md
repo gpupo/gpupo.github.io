@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/posts/bora-radar-experimento-gemini-n
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-24
-Tags: AI, Automatización, Curaduría, Ingeniería rápida, Géminis, NotebookLM
+Tags: AI, Automatización, Curaduría, Ingeniería rápida, Gemini, NotebookLM
 
 ---
 
@@ -72,7 +72,7 @@ fontes da semana
 El flujo a continuación resume la división del trabajo. IA hizo la investigación, síntesis y adaptación de formatos; la curaduría humana decidió lo que merecía ser incluido en la edición y cómo se debería explicar el tema.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/bora-radar-pipeline-editorial.svg" alt="Diagrama de la cartera editorial de Bora Radar, con cinco etapas: fuentes, Géminis, curaduría, NotebookLM y salidas multimedia." loading="lazy">
+  <img src="/assets/images/bora-radar-pipeline-editorial.svg" alt="Cinco etapas de la producción de Bora Radar. Las fuentes pasan por Gemini, la selección editorial y NotebookLM antes de convertirse en texto, podcast y vídeo." width="1200" height="560" loading="lazy">
   <figcaption>Una fuente canónica le permitió obtener texto, podcast y vídeo sin reconstruir el contenido cada vez.</figcaption>
 </figure>
 
@@ -84,7 +84,7 @@ Las fuentes se reunieron en un espacio de tiempo correspondiente a la edición, 
 
 ### 2. Búsqueda y síntesis con Gemini
 
-Géminis ayudó principalmente con la búsqueda, organización y condensación de información.
+Gemini me ayudó sobre todo a buscar, organizar y resumir la información.
 
 Los avisos definían el período, los criterios de relevancia y el tipo de noticias solicitadas, y pedían también evitar pequeñas actualizaciones de productos y buscar desarrollos con un impacto técnico, estratégico o económico más amplio.
 

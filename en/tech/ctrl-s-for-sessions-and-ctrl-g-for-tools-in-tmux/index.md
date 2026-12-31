@@ -33,11 +33,11 @@ They are not independent global shortcuts like `Ctrl+Shift+Alt+alguma-coisa`. Th
   <figcaption>A tmux session in the Rio terminal, with Vim open. Reference capture; The shortcuts and configuration in this article are not represented. Author: Avelino0. <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Optimized copy.</figcaption>
 </figure>
 
-## Vocabulary changes by one key
+## The first key changes what the next key does
 
 The [official tmux documentation](https://github.com/tmux/tmux/wiki/Getting-Started) explains that each binding belongs to a named table. The table `root` receives keys without a prefix; `prefix` receives the keys after the default prefix; other tables can be created for specific modes.
 
-My sessions mode input is:
+Here’s how I enter session mode:
 
 ```tmux
 bind -n C-s \
@@ -68,11 +68,11 @@ bind -T tools-key-table   C-g send-keys C-g
 
 It's an explicit escape. Still, it changes the habit: to deliver `Ctrl+s` to the program, I need to type `Ctrl+s Ctrl+s` when tmux intercepts the first occurrence.
 
-There is another historical edge. On some endpoints, `Ctrl+s` participates in XON/XOFF flow control and may pause the output before tmux receives it. The configuration does not document a defense for all environments. The shortcut is only portable when terminal, shell and tmux deliver the string as expected.
+On some terminals, XON/XOFF flow control can intercept `Ctrl+s` and pause output before tmux receives the keystroke. My configuration documents no universal workaround. The shortcut depends on the terminal, shell and tmux handling the sequence as expected.
 
 ## Tools gain reusable windows
 
-`Ctrl+g` mode calls a script with the current panel's window name, command, and directory:
+In `Ctrl+g` mode, the script takes a window name, a command and the current pane’s working directory:
 
 ```tmux
 tool-window.sh LazyGit lazygit "#{pane_current_path}"
@@ -80,15 +80,15 @@ tool-window.sh Nvim    nvim    "#{pane_current_path}"
 tool-window.sh Yazi    yazi    "#{pane_current_path}"
 ```
 
-The script looks for a window with that name in the session. If found, select; if not, create it in the received directory. So repeating `Ctrl+g g` tends to fall back to the already open LazyGit rather than creating another instance.
+The script searches the session for a window with that name. If it finds one, it selects it. Otherwise, it creates one in the specified directory. Pressing `Ctrl+g g` again usually takes me back to the running instance of LazyGit.
 
-This identity by name has a consequence. A session only holds one window called `LazyGit` under this contract, even though I want tools in two different directories. Grouping favors reuse, not multiplicity.
+Because the script identifies windows by name, it reuses a single `LazyGit` window per session, even when I want to work in two different directories.
 
-## The cost is to add state
+## I have to keep track of the active mode
 
 Two tables reduce the number of combinations I need to memorize, but the next key depends on the previous one. `f` can be text in the shell, sessionizer after `Ctrl+s`, or Yazi after `Ctrl+g`.
 
-The configuration shows “SESSIONS” or “TOOLS” in the message line for two seconds when entering each table. There is also a help file accessible from the tools mode itself. These clues are important because grouping does not remove complexity; he organizes it into temporary states.
+When I enter a key table, tmux displays “SESSIONS” or “TOOLS” on the message line for two seconds. I can also open a help file from tools mode. These cues help me remember which mode is active and what each key does.
 
 The configuration expresses two stable categories and avoids occupying a global combination for each action. The design makes sense as long as the categories remain small and distinct.
 

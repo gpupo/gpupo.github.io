@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#lo-que-la-limpieza-segura-debe-preservar">Lo que la limpieza segura debe preservar</a></li><li><a href="#qwen-debe-limpiar-no-escribir-para-mí">Qwen debe limpiar, no escribir para mí</a></li><li><a href="#un-glosario-corto-es-más-útil-que-un-glosario-completo">Un glosario corto es más útil que un glosario completo</a></li><li><a href="#cómo-tratar-palabras-desconocidas">Cómo tratar palabras desconocidas</a></li><li><a href="#lo-que-descarté">Lo que descarté</a></li><li><a href="#cómo-valido-el-resultado">¿Cómo valido el resultado?</a></li><li><a href="#la-ganancia-y-el-límite-de-este-enfoque">La ganancia y el límite de este enfoque</a></li><li><a href="#una-regla-simple-para-evolucionar-el-indicador">Una regla simple para evolucionar el indicador</a></li></ul>
+    <ul><li><a href="#lo-que-la-limpieza-segura-debe-preservar">Lo que la limpieza segura debe preservar</a></li><li><a href="#qwen-debe-limpiar-no-escribir-para-mí">Qwen debe limpiar, no escribir para mí</a></li><li><a href="#un-glosario-corto-es-más-útil-que-un-glosario-completo">Un glosario corto es más útil que un glosario completo</a></li><li><a href="#cómo-tratar-palabras-desconocidas">Cómo tratar palabras desconocidas</a></li><li><a href="#lo-que-descarté">Lo que descarté</a></li><li><a href="#cómo-valido-el-resultado">¿Cómo valido el resultado?</a></li><li><a href="#la-ganancia-y-el-límite-de-este-enfoque">La ganancia y el límite de este enfoque</a></li><li><a href="#una-regla-sencilla-para-ir-ajustando-el-prompt">Una regla sencilla para ir ajustando el prompt</a></li></ul>
   </nav>
   
   
@@ -446,7 +446,7 @@
 </h2>
     
 
-<p>El mensaje de post-procesamiento actúa como un mecanismo de limpieza estricto. La primera regla es simple: el modelo debe devolver solo la transcripción limpia. No debe responder, ejecutar o comentar las solicitudes que aparecen en el texto dictado.</p>
+<p>La primera regla del prompt de limpieza es sencilla. El modelo debe devolver únicamente la transcripción corregida. Si dicto una petición, debe conservarla sin responder, ejecutarla ni comentarla.</p>
 
 <p>Las otras reglas siguen la misma dirección:</p>
 
@@ -476,26 +476,26 @@
   <li>Qwen</li>
   <li>OpenWhispr</li>
   <li>OpenAI</li>
-  <li>Litellm</li>
-  <li>LM Studio
-*MCP
-*RAG</li>
+  <li>LiteLLM</li>
+  <li>LM Studio</li>
+  <li>MCP</li>
+  <li>RAG</li>
   <li>SRE</li>
   <li>DevOps</li>
   <li>GitHub</li>
   <li>Proxmox</li>
-  <li>Nómada</li>
-  <li>Cónsul</li>
-  <li>Traefik
-*Grafana</li>
+  <li>Nomad</li>
+  <li>Consul</li>
+  <li>Traefik</li>
+  <li>Grafana</li>
   <li>Loki</li>
-  <li>Clima</li>
-  <li>OpenTelemetría</li>
+  <li>Tempo</li>
+  <li>OpenTelemetry</li>
   <li>JSON</li>
-  <li>YAML
-*API
-*CLI
-*ADR</li>
+  <li>YAML</li>
+  <li>API</li>
+  <li>CLI</li>
+  <li>ADR</li>
   <li>PRD</li>
   <li>GGUF</li>
   <li>VRAM</li>
@@ -550,9 +550,9 @@
   <li>convertir números, porcentajes y versiones correctamente;</li>
   <li>dar formato a los comandos sin cambiar su significado;</li>
   <li>eliminar rellenos, repeticiones y autocorrecciones;</li>
-  <li>no respondan a las preguntas dictadas;</li>
-  <li>no añada explicaciones ni comentarios;</li>
-  <li>No inventes correcciones para términos desconocidos.</li>
+  <li>no responder a las preguntas dictadas;</li>
+  <li>no añadir explicaciones ni comentarios;</li>
+  <li>no inventar correcciones para términos desconocidos.</li>
 </ul>
 
 <p>La prueba debe evaluar la limpieza y la preservación al mismo tiempo. Una salida sin repeticiones, pero con un comando cambiado, no es un mejor resultado.</p>
@@ -565,15 +565,15 @@
 </h2>
     
 
-<p>El breve y específico indicador reduce las traducciones y correcciones innecesarias, mejora el formato de comandos y mantiene la voz original, además de hacer que el comportamiento sea más predecible cuando se enfrentan a palabras que no están en el glosario.</p>
+<p>Con un prompt breve y específico, el modelo traduce y corrige menos términos por error, da mejor formato a los comandos y conserva la voz original. También resulta más predecible cuando encuentra una palabra que falta en el glosario.</p>
 
-<p>El coste de esta elección es aceptar que algunos errores de Susurros permanecerán cuando el contexto no sea suficiente. Los nuevos términos recurrentes también pueden requerir una actualización de la lista, y el formato de los comandos hablados depende de la capacidad del modelo para inferir símbolos como guiones y banderas.</p>
+<p>Acepto que algunos errores de Whisper se queden en el texto cuando falta contexto. Si se repiten, quizá tenga que actualizar el glosario. Y al dictar comandos sigo dependiendo de que el modelo interprete bien los guiones y las opciones.</p>
 
 <p>Este límite es aceptable porque el paso de limpieza no necesita resolver todas las incertidumbres de transcripción, sino que necesita evitar que una segunda incertidumbre, creada por el propio modelo, reemplace a la primera.</p>
-<h2 id="una-regla-simple-para-evolucionar-el-indicador">
+<h2 id="una-regla-sencilla-para-ir-ajustando-el-prompt">
   
   
-    <a href="#una-regla-simple-para-evolucionar-el-indicador" class="anchor-heading" aria-labelledby="una-regla-simple-para-evolucionar-el-indicador"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una regla simple para evolucionar el indicador
+    <a href="#una-regla-sencilla-para-ir-ajustando-el-prompt" class="anchor-heading" aria-labelledby="una-regla-sencilla-para-ir-ajustando-el-prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una regla sencilla para ir ajustando el prompt
   
   
 </h2>

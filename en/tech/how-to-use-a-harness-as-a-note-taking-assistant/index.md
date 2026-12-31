@@ -97,7 +97,7 @@ Intelligence can change. The knowledge base doesn't need to change with it.
 
 If the agent is going to change our grades, they need to know how we want it to be done.
 
-That's where a file like `AGENTS.md` comes in handy. He can explain:
+That’s where a file like `AGENTS.md` comes in handy. I can use it to spell out the following.
 
 - that that directory is a banknote vault;
 - how to name the files;

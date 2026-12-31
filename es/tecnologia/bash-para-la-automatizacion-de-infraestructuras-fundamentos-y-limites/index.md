@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/lessons/bash-um-interpretador-de-coma
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Gists, Horario, Infraestructura
+Tags: Gists, Programación, Infraestructura
 
 ---
 
@@ -24,7 +24,7 @@ Bash es una buena opción cuando el trabajo consiste principalmente en combinar 
   <figcaption>El DEC VT100, un ejemplo temprano de terminal de línea de comandos. Gorthmog / <a href="https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal_transparent.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Este material fue creado para programar clases aplicadas a componentes de infraestructura. La revisión corrige algunas simplificaciones de la versión original y enfoca el ejemplo en un flujo que puede ser ejecutado y validado.
+Preparé este material para clases de programación aplicada a componentes de infraestructura. En esta revisión corrijo algunas simplificaciones del original y desarrollo un ejemplo que se puede ejecutar y comprobar.
 
 ## Shell, terminal y Bash son cosas diferentes
 
@@ -53,7 +53,7 @@ Bash tiende a funcionar bien para:
 
 Consideraría otro lenguaje cuando el script comienza a acumular análisis complejos, modelos de datos, pruebas difíciles de aislar o manejo de errores distribuidos en muchas rutas. Migrar no es un castigo de tamaño; es una decisión sobre el coste de continuar expresando el problema como comandos de shell.
 
-## La variable Shell no es automáticamente una variable de entorno
+## Cuándo una variable del shell pasa al entorno
 
 Una asignación sin espacios crea una variable en el shell actual:
 

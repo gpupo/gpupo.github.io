@@ -24,7 +24,7 @@ Ctrl+g → ferramentas
 
 Después de `Ctrl+s`, `f` busca una sesión, `l` muestra el árbol, `k` termina la sesión actual y algunas letras aplican diseños. Después de `Ctrl+g`, `g` abre LazyGit, `n` abre Neovim, `f` abre Yazi y `?` muestra ayuda.
 
-No son accesos directos globales independientes como `Ctrl+Shift+Alt+alguma-coisa`. Son tablas clave temporales de tmux.
+En tmux uso tablas de teclas temporales para evitar combinaciones globales como `Ctrl+Shift+Alt+alguma-coisa`.
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">
@@ -33,11 +33,11 @@ No son accesos directos globales independientes como `Ctrl+Shift+Alt+alguma-cois
   <figcaption>Una sesión tmux en la terminal de Río, con Vim abierto. Captura de referencia; Los accesos directos y la configuración de este artículo no están representados. Autor: Avelino0. <a href="https://commons.wikimedia.org/wiki/File:Demo-tmux.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Copia optimizada.</figcaption>
 </figure>
 
-## Cambios de vocabulario por una tecla
+## La primera tecla cambia la función de la siguiente
 
-La [documentación tmux oficial](https://github.com/tmux/tmux/wiki/Getting-Started) explica que cada enlace pertenece a una tabla con nombre. La tabla `root` recibe claves sin prefijo; `prefix` recibe las claves después del prefijo predeterminado; se pueden crear otras tablas para modos específicos.
+La [documentación oficial de tmux](https://github.com/tmux/tmux/wiki/Getting-Started) explica que cada atajo pertenece a una tabla con nombre. La tabla `root` recibe las teclas sin prefijo y `prefix` recibe las que se pulsan después del prefijo predeterminado. También se pueden crear tablas para modos específicos.
 
-Mi entrada de modo de sesiones es:
+Así activo el modo de sesiones:
 
 ```tmux
 bind -n C-s \
@@ -55,9 +55,9 @@ bind -T session-key-table l choose-tree -Zs
 bind -T session-key-table k run-shell "$HOME/.config/tmux/bin/kill-session"
 ```
 
-El modo de herramienta repite la estructura con `tools-key-table`. La primera tecla elige el dominio; la segunda elige la acción.
+El modo de herramientas sigue el mismo esquema con `tools-key-table`. La primera tecla selecciona la categoría y la segunda elige la acción.
 
-## Una clave puede conservar su significado original
+## Una tecla puede conservar su función original
 
 `Ctrl+s` y `Ctrl+g` pueden tener ya significado para el programa dentro del panel. Por lo tanto, presionando la misma combinación dos veces envía la llave a la aplicación:
 
@@ -66,13 +66,13 @@ bind -T session-key-table C-s send-keys C-s
 bind -T tools-key-table   C-g send-keys C-g
 ```
 
-Es un escape explícito. Aún así, cambia el hábito: para entregar `Ctrl+s` al programa, necesito escribir `Ctrl+s Ctrl+s` cuando tmux intercepta la primera ocurrencia.
+Cuando tmux intercepta la primera pulsación, tengo que pulsar `Ctrl+s Ctrl+s` para enviar `Ctrl+s` al programa. Esta secuencia de escape requiere cambiar un hábito.
 
-Hay otra ventaja histórica. En algunos puntos finales, `Ctrl+s` participa en el control de flujo XON/XOFF y puede pausar la salida antes de que tmux la reciba. La configuración no documenta una defensa para todos los entornos. El acceso directo solo es portátil cuando terminal, shell y tmux entregan la cadena como se esperaba.
+En algunos terminales, el control de flujo XON/XOFF puede interceptar `Ctrl+s` y pausar la salida antes de que tmux reciba la combinación. Mi configuración no documenta una solución universal. El atajo solo funciona si el terminal, el shell y tmux procesan la secuencia como se espera.
 
-## Herramientas obtienen ventanas reutilizables
+## Cómo reutilizo las ventanas de las herramientas
 
-El modo `Ctrl+g` llama a un script con el nombre de la ventana del panel actual, comando y directorio:
+En el modo `Ctrl+g`, el script recibe el nombre de la ventana, el comando y el directorio del panel actual:
 
 ```tmux
 tool-window.sh LazyGit lazygit "#{pane_current_path}"
@@ -80,15 +80,15 @@ tool-window.sh Nvim    nvim    "#{pane_current_path}"
 tool-window.sh Yazi    yazi    "#{pane_current_path}"
 ```
 
-El script busca una ventana con ese nombre en la sesión. Si se encuentra, seleccione; si no, cree en el directorio recibido. Por lo tanto, repetir `Ctrl+g g` tiende a caer de nuevo a la LazyGit ya abierta en lugar de crear otra instancia.
+El script busca en la sesión una ventana con ese nombre. Si la encuentra, la selecciona. Si no, crea una en el directorio indicado. Por eso, al repetir `Ctrl+g g` suelo volver a la instancia de LazyGit que ya estaba abierta.
 
-Esta identidad por nombre tiene una consecuencia. Una sesión solo tiene una ventana llamada `LazyGit` bajo este contrato, aunque quiero herramientas en dos directorios diferentes. Agrupar favorece la reutilización, no la multiplicidad.
+Al identificar las ventanas por su nombre, el script reutiliza la misma ventana `LazyGit` en cada sesión, incluso cuando quiero trabajar en dos directorios distintos.
 
-## El coste es agregar el estado
+## Ahora tengo que recordar el modo activo
 
-Dos tablas reducen el número de combinaciones que necesito memorizar, pero la siguiente clave depende de la anterior. `f` puede ser texto en la shell, sessionizer después de `Ctrl+s`, o Yazi después de `Ctrl+g`.
+Con dos tablas memorizo menos combinaciones, pero la función de cada tecla depende de la anterior. `f` escribe una letra en el shell, activa sessionizer después de `Ctrl+s` y abre Yazi después de `Ctrl+g`.
 
-La configuración muestra “SESIONES” o “HERRAMIENTAS” en la línea de mensajes durante dos segundos al entrar en cada tabla. También hay un archivo de ayuda accesible desde el modo de herramientas en sí. Estas pistas son importantes porque la agrupación no elimina la complejidad; él lo organiza en estados temporales.
+Al entrar en cada tabla, tmux muestra “SESSIONS” o “TOOLS” durante dos segundos en la línea de mensajes. También puedo consultar un archivo de ayuda desde el modo de herramientas. Estas pistas me ayudan a recordar qué modo está activo y qué hace cada tecla.
 
 La configuración expresa dos categorías estables y evita ocupar una combinación global para cada acción. El diseño tiene sentido siempre y cuando las categorías sigan siendo pequeñas y distintas.
 

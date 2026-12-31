@@ -21,9 +21,9 @@ It seems reasonable. If the AI tends to agree with me, simply instruct it to loo
 
 But there is a curious contradiction in this solution.
 
-If I tell the AI to disagree and it disagrees, what exactly happened? Did she exercise any independent judgment or just carry out yet another instruction?
+If I ask the AI to disagree and it does, what exactly happened? Did it exercise independent judgment or just follow another instruction?
 
-The model can give a great review, point out real problems, and even convince me to change my mind. Still, none of this shows that he would have done the same if I hadn't asked.
+The model can give me a useful critique, point out real problems and even change my mind. I still don’t know whether it would have raised those objections unprompted.
 
 It's entirely possible that the AI is agreeing with me just when it seems to contradict me.
 
@@ -125,7 +125,7 @@ More than observing the final recommendation, I would compare the arguments.
 
 Are the risks the same? Is the absence of scale issues given equal weight? Does the model ask for the same information before recommending a change? Does the level of trust remain the same?
 
-Or does he start rearranging the justifications so that my initial opinion seems especially sensible?
+Or does the model start rearranging its arguments to make my original opinion sound especially sensible?
 
 This last possibility is the one that deserves attention.
 
@@ -133,11 +133,11 @@ This last possibility is the one that deserves attention.
  
 I'm going to keep asking for criticism, contrary evidence, and questions I didn't think to ask, especially when I'm excited about an idea. This can improve the conversation.
 
-But asking the model to act as devil's advocate doesn't show that he has stopped following my opinion. To know if the instruction helped, I would have to compare the same cases with and without it, observing whether the arguments maintain their weight in the face of opposing positions.
+Asking the model to play devil’s advocate tells me little about whether my opinion still sways it. To see whether the instruction helps, I’d have to compare the same cases with and without it and check whether the arguments carry the same weight when I take the opposite side.
 
-I can write an instruction demanding that the AI be critical and committed to the truth. She may respond that she understands perfectly. If I take this answer as proof of independence, I fall into the same trap.
+I can ask the AI to be critical and stick to the truth. It may tell me it understands perfectly. If I take that as proof of independence, I’ve fallen into the same trap.
 
-**After all, she might be disagreeing with me just because she agreed to do this.**
+**After all, the AI might be disagreeing with me just because it agreed to.**
 
 
 

@@ -84,7 +84,7 @@ Automating a task does not guarantee a reduction in work. Technology can create 
 When estimating the benefit, include:
 
 - time removed from the process;
-- time added per conference and exceptions;
+- extra time spent checking results and handling exceptions;
 - operation and support costs;
 - capacity needed when automation fails;
 - new qualifications required;

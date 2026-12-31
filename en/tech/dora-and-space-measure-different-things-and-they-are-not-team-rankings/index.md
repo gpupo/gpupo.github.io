@@ -108,7 +108,7 @@ An internal API, a mobile app, and a regulated system have different risk, deplo
 
 ### Transform the metric into an individual goal
 
-Charging the number of commits, pull requests or deployments encourages artificial division of work and other forms of manipulation. System metrics should guide conversations about the system, not serve as a grade on a person's performance.
+Holding people to a target number of commits, pull requests or deployments gives them an incentive to split work artificially or game the numbers in other ways. I’d use those metrics to discuss how the system works and keep them out of individual performance ratings.
 
 ### Measure speed only
 

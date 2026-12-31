@@ -25,27 +25,27 @@ O, más específicamente, QA.
 
 Es común ver a alguien terminar una función, abrir la aplicación, hacer clic en algunos botones y concluir:
 
-> probado, está funcionando.
+> Ya lo he probado. Funciona.
 
 Yo también lo hago.
 
 El problema es confundir este tipo de verificación con un proceso de calidad.
 
-Hacer clic en la ruta que acaba de construir y confirmar que funciona es útil.
+Es útil recorrer el camino que acabas de programar y comprobar que funciona.
 
-Pero es probablemente la prueba más favorable posible.
+También es la prueba que más fácil se lo pone al sistema.
 
 Conoces el sistema.
 
 Sabes lo que esperas encontrar.
 
-Conocer el orden correcto de las acciones.
+Sigues los pasos en el orden correcto.
 
-Introduzca datos razonables.
+Introduces datos razonables.
 
-No intentes meterte en problemas deliberadamente.
+No estás intentando provocar un fallo.
 
-Y, sobre todo, está emocionalmente interesado en verlo funcionar.
+Y, sobre todo, tienes ganas de que funcione.
 
 Esto es casi lo contrario de una buena prueba.
 
@@ -61,52 +61,52 @@ Hay una curiosa diferencia entre usar software y probarlo.
 Quien lo desarrolló piensa:
 
 ```text
-preencha nome
-preencha e-mail
-clique em salvar
+escribe tu nombre
+escribe tu correo electrónico
+pulsa Guardar
 ```
 
 El usuario piensa:
 
 ```text
-e se eu deixar isso vazio?
+¿y si dejo esto en blanco?
 ```
 
 O:
 
 ```text
-posso colar 30 mil caracteres aqui?
+¿puedo pegar aquí 30.000 caracteres?
 ```
 
 O:
 
 ```text
-cliquei duas vezes.
+he pulsado dos veces.
 ```
 
-O simplemente cierre la solapa en el medio de la operación.
+O simplemente cierra la pestaña a mitad de la operación.
 
 Y algunas personas tienen un talento casi sobrenatural para hacer exactamente lo que nunca imaginarías que alguien más haría.
 
-QA profesional aprende precisamente a explorar este espacio.
+Quien trabaja en QA aprende a explorar esas posibilidades.
 
-No solo revises:
+La primera pregunta es
 
 > ¿Funciona?
 
-Pero pregunte:
+La siguiente es
 
-> ¿De cuántas maneras no podría funcionar esto?
+> ¿De cuántas maneras puede fallar?
 
-## El camino feliz engaña
+## Lo que se nos escapa cuando todo sale bien
 
-Imagine una pantalla de registro simple.
+Imagina un formulario de registro sencillo.
 
-Usted escribe:
+Escribes lo siguiente.
 
 ```text
-Nome: João Silva
-E-mail: joao@example.com
+Nombre: João Silva
+Correo: joao@example.com
 ```
 
 Haz clic en Guardar.
@@ -120,15 +120,15 @@ Excelente.
 Ahora intente:
 
 ```text
-Nome:
-E-mail:
+Nombre:
+Correo:
 ```
 
 Después:
 
 ```text
-Nome: João
-E-mail: joao
+Nombre: João
+Correo: joao
 ```
 
 Entonces un correo electrónico ya registrado.
@@ -191,13 +191,13 @@ Acceso sin permiso.
 
 El software real pasa una enorme cantidad de tiempo lidiando con situaciones que no estaban en el guión ideal.
 
-### Prueba de límite
+### Pruebas de valores límite
 
 Cada sistema tiene límites.
 
 Tal vez no has encontrado el tuyo todavía.
 
-Si el campo acepta 100 caracteres, pruebe:
+Si el campo admite hasta 100 caracteres, prueba con estas tres longitudes.
 
 ```text
 99
@@ -217,33 +217,33 @@ Si una regla permite un máximo de diez ítems, prueba nueve, diez y once.
 
 A los problemas les encanta vivir en las fronteras.
 
-Para las pruebas de seguridad web, el [Guía de pruebas de seguridad web de OWASP](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/) organiza áreas como autenticación, autorización, sesiones, validación de entradas, manejo de errores, lógica de negocio y API. La lista es útil para ampliar preguntas; el contexto del producto continúa decidiendo qué riesgos importan.
+Para las pruebas de seguridad web, la [Guía de pruebas de seguridad web de OWASP](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/) organiza áreas como autenticación, autorización, sesiones, validación de entradas, manejo de errores, lógica de negocio y API. La lista es útil para ampliar preguntas; el contexto del producto continúa decidiendo qué riesgos importan.
 
 ## Prueba todo el flujo
 
 Otro error común es probar componentes aislados y asumir que todo el proceso funcionará.
 
-Imagine:
+Imagina esta secuencia.
 
 ```text
-cadastro
+registro
    ↓
-pagamento
+pago
    ↓
-confirmação
+confirmación
    ↓
-e-mail
+correo electrónico
    ↓
-ativação
+activación
 ```
 
 Cada parte puede funcionar individualmente.
 
-Aún así, el flujo puede romperse.
+Aun así, el proceso completo puede fallar.
 
-El pago puede ser aprobado y la activación falla.
+El pago puede aprobarse y la activación fallar.
 
-La activación puede funcionar y el correo electrónico no puede ser enviado.
+La cuenta puede quedar activa sin que llegue el correo de confirmación.
 
 El usuario puede actualizar la página durante el pago.
 
@@ -277,17 +277,17 @@ Vale la pena preguntar:
 
 > ¿Puede ocurrir esta operación dos veces?
 
-Imagina una carga.
+Piensa en un cobro.
 
-Una creación de orden.
+En la creación de un pedido.
 
-Un correo electrónico de envío.
+En el envío de un correo.
 
-Una transferencia.
+En una transferencia.
 
 Crear dos registros porque alguien hizo clic dos veces podría ser un inconveniente.
 
-Cargar dos veces es un problema ligeramente más grave.
+Cobrar dos veces ya es un problema un poco más serio.
 
 Este es un ejemplo de cómo QA comienza a tocar la ingeniería.
 
@@ -295,7 +295,7 @@ La prueba revela un comportamiento.
 
 Pero tal vez la solución tiene que estar en el diseño del sistema.
 
-## Interrupciones de prueba
+## Qué pasa si el proceso se interrumpe
 
 Las aplicaciones a menudo se desarrollan como si cada operación comenzara y terminara perfectamente.
 
@@ -304,11 +304,11 @@ En la práctica, las cosas se detienen en el medio.
 Trata de imaginar:
 
 ```text
-começou
+se inicia la operación
    ↓
-alguma coisa aconteceu
+ocurre algo
    ↓
-falhou
+la operación falla
 ```
 
 ¿El sistema era coherente?
@@ -329,18 +329,18 @@ Estas situaciones son especialmente importantes cuando hay integración con:
 - colas;
 - inteligencia artificial.
 
-## No solo pruebe la interfaz
+## Mira también qué ocurre detrás de la interfaz
 
 Una aplicación hermosa puede ocultar un comportamiento terrible.
 
-Haga clic en la interfaz, por supuesto.
+Por supuesto, prueba los botones.
 
 Pero también vale la pena mirar:
 
 - API;
-- banco;
+- base de datos;
 - registros;
-- puestos de trabajo;
+- tareas en segundo plano;
 - integraciones;
 - permisos;
 - estados intermedios.
@@ -349,33 +349,33 @@ A veces la pantalla dice:
 
 > operación completada.
 
-Mientras que el servidor escribió tres errores en el registro y dejó la mitad de los datos inconsistentes.
+Mientras tanto, el servidor ha registrado tres errores y la mitad de los datos han quedado en un estado incoherente.
 
-La experiencia visual es parte de la calidad.
+La pantalla me permite comprobar cómo se comportó la interfaz.
 
-No todo es calidad.
+Todavía tengo que averiguar qué datos se guardaron.
 
 ## Las pruebas automatizadas son muy útiles
 
 Es un punto en el que la IA puede ayudar mucho.
 
-Puede preguntar al agente:
+Puedes pedirle al agente que empiece por una regla.
 
-> escribir pruebas unitarias para esta regla.
-
-Después:
-
-> escribir pruebas para casos de error.
+> Escribe pruebas unitarias para esta regla.
 
 Después:
 
-> encontrar casos de borde que no hemos probado todavía.
+> Escribe pruebas para los casos de error.
 
 Después:
 
-> crear pruebas de integración para esta API.
+> Busca casos límite que aún no hayamos probado.
 
-Esto le permite construir rápidamente una buena base de regresión.
+Después:
+
+> Crea pruebas de integración para esta API.
+
+Así puedes reunir en poco tiempo un primer conjunto de pruebas de regresión.
 
 La palabra importante aquí es **regresión**.
 
@@ -388,13 +388,13 @@ Una prueba automatizada puede evitar que esto pase desapercibido.
 Por lo tanto, una solución interesante generalmente debería terminar con:
 
 ```text
-bug encontrado
+se detecta un fallo
       ↓
-teste que reproduz o bug
+una prueba reproduce el fallo
       ↓
-correção
+se corrige el fallo
       ↓
-teste continua existindo
+la prueba se conserva
 ```
 
 El bug se convierte en conocimiento ejecutable.
@@ -415,9 +415,9 @@ No necesariamente responde:
 
 > ¿Se ha probado correctamente este comportamiento?
 
-Puede ejecutar una función completa y nunca comprobar si el resultado tiene sentido.
+Puedes ejecutar una función entera sin comprobar si el resultado tiene sentido.
 
-Puede probar varios componentes de forma aislada y no probar el flujo crítico.
+Puedes probar cada componente por separado y dejar sin probar el proceso crítico.
 
 Puedes tener cientos de pruebas y no darte cuenta de que un usuario puede perder su trabajo.
 
@@ -434,23 +434,23 @@ Tal vez solo cinco corrientes son absolutamente críticas.
 Por ejemplo:
 
 ```text
-usuário cria conta
+el usuario crea una cuenta
 ```
 
 ```text
-cliente compra
+el cliente compra
 ```
 
 ```text
-pagamento é reconhecido
+el sistema reconoce el pago
 ```
 
 ```text
-produto é entregue
+se entrega el producto
 ```
 
 ```text
-cliente consegue acessar novamente depois
+el cliente puede volver a acceder más tarde
 ```
 
 Estas rutas merecen una atención diferente a la destinada a una configuración poco utilizada.
@@ -476,34 +476,34 @@ escribe algunos ejemplos de comportamiento esperado.
 Algo así como:
 
 ```text
-Dado que tenho uma conta ativa
-Quando altero meu nome
-Então o novo nome deve aparecer no perfil
+Dado que tengo una cuenta activa
+Cuando cambio mi nombre
+Entonces el nuevo nombre debe aparecer en mi perfil
 ```
 
 Y también:
 
 ```text
-Dado que não estou autenticado
-Quando tento alterar um perfil
-Então a operação deve ser rejeitada
+Dado que no he iniciado sesión
+Cuando intento modificar un perfil
+Entonces el sistema debe rechazar la operación
 ```
 
-Usted acaba de hacer parte de la expectativa explícita.
+Acabas de poner por escrito parte de lo que esperas del sistema.
 
-Puedes llamar a esto los criterios de aceptación.
+Puedes llamarlo criterios de aceptación.
 
 Puedes usar BDD.
 
-Puedes ponerlo en el billete.
+Puedes anotarlo en el ticket.
 
-Simplemente puedes escribir al PRD.
+O escribirlo directamente en el PRD.
 
 El nombre importa menos que el principio:
 
-**defina lo que significa “hecho” antes de averiguarlo después de implementarlo.**
+**Define qué significa «terminado» antes de desplegar la aplicación.**
 
-## Utilice la producción con cuidado
+## Cómo probar en producción con cuidado
 
 Hay una frase recurrente:
 
@@ -527,7 +527,7 @@ Retroalimentación.
 
 Pero cuanto más crítico es el sistema, más problemas se deben encontrar antes de llegar allí.
 
-## Los insectos deben ser reproducibles
+## Cómo reproducir un fallo
 
 Cuando alguien dice:
 
@@ -553,29 +553,29 @@ Comienza la investigación.
 
 Esto suena como burocracia hasta que intentas solucionar un problema que no puedes reproducir.
 
-Una buena descripción de bug puede ser extremadamente simple:
+Basta con una descripción sencilla del fallo.
 
 ```text
 Contexto
-Passos
+Pasos
 Resultado esperado
-Resultado encontrado
-Evidência
+Resultado obtenido
+Evidencia
 ```
 
 Por ejemplo:
 
 ```text
-1. Entre como usuário comum.
-2. Abra Pedidos.
-3. Edite o pedido 123.
-4. Clique duas vezes em Salvar.
+1. Inicia sesión como usuario normal.
+2. Abre Pedidos.
+3. Edita el pedido 123.
+4. Haz doble clic en Guardar.
 
-Esperado:
-um pedido atualizado.
+Resultado esperado:
+Se actualiza un pedido.
 
-Encontrado:
-dois registros de cobrança foram criados.
+Resultado obtenido:
+Se crean dos registros de cobro.
 ```
 
 Ahora tenemos algo que se puede investigar.
@@ -586,19 +586,19 @@ Aquí de nuevo hay una oportunidad interesante.
 
 Puedes entregar una función a otro agente y decir:
 
-> actúa como QA y trata de encontrar maneras de romper esta funcionalidad.
+> No implementes nada. Actúa como especialista en QA e intenta encontrar maneras de hacer que falle esta función.
 
 O:
 
-> casos de borde de lista.
+> Enumera los casos límite.
 
 O:
 
-> crear una matriz que combine estados, permisos y entradas no válidas.
+> Crea una matriz que combine estados, permisos y entradas no válidas.
 
 O:
 
-> criticar mis criterios de aceptación.
+> Cuestiona mis criterios de aceptación.
 
 Me gusta mucho separar los roles.
 
@@ -645,36 +645,36 @@ Para un pequeño pedazo de software, comenzaría con algo simple.
 Antes de publicar un cambio:
 
 ```text
-requisitos entendidos?
+¿Se entienden los requisitos?
         ↓
-casos principais testados?
+¿Se han probado los casos principales?
         ↓
-casos de erro testados?
+¿Y los casos de error?
         ↓
-permissões verificadas?
+¿Se han comprobado los permisos?
         ↓
-testes automatizados passam?
+¿Pasan las pruebas automatizadas?
         ↓
-fluxo crítico funciona?
+¿Funciona el flujo crítico?
         ↓
-rollback possível?
+¿Se puede volver atrás?
         ↓
-deploy
+despliegue
 ```
 
 Después del despliegue:
 
 ```text
-smoke test
+prueba de humo
     ↓
-logs
+registros
     ↓
 métricas
     ↓
-feedback
+comentarios
 ```
 
-A **prueba de humo** puede ser ridículamente pequeña.
+Una **prueba de humo** puede ser muy breve.
 
 Para entrar.
 
@@ -692,7 +692,7 @@ Todo esto es una guía para comenzar.
 
 No es una formación profesional en QA.
 
-Hay una gran diferencia entre saber que existen pruebas de umbral y ser una persona de calidad con experiencia.
+Saber qué es una prueba de valores límite dista mucho de tener experiencia profesional en QA.
 
 Un buen profesional de control de calidad desarrolla una forma diferente de ver el producto.
 
@@ -838,31 +838,31 @@ Esto cambia enormemente nuestra capacidad para producir software.
 Podemos preguntar a los agentes:
 
 ```text
-implemente
+implementa la función
 ```
 
 entonces:
 
 ```text
-gere testes
+genera pruebas
 ```
 
 entonces:
 
 ```text
-critique os testes
+revisa las pruebas con ojo crítico
 ```
 
 entonces:
 
 ```text
-tente quebrar o sistema
+intenta provocar fallos en el sistema
 ```
 
 entonces:
 
 ```text
-automatize os cenários encontrados
+automatiza los escenarios que hayas encontrado
 ```
 
 Esto es excelente.

@@ -87,7 +87,7 @@ El 15 de septiembre de 2026, TypeSafe IA anunció [Jev](https://typesafe.ai/blog
 
 Las respuestas de <code>choice</code> y <code>score</code> incluyen distribuciones de probabilidad y un campo de confianza. El código utiliza estos valores para decidir el siguiente paso, aplicar límites o solicitar una revisión.
 
-El 1 de octubre de 2026, [Cloudflare anunció Clef y Clef-flash](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/), con 27 y 9 mil millones de parámetros, respectivamente. Ambos tienen una ventana de contexto de 64 mil tokens. Según la compañía, los pesos se publicaron bajo la licencia Apache 2.0 y los modelos también están disponibles en Workers IA.
+El 1 de octubre de 2026, [Cloudflare anunció Clef y Clef-flash](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/), con 27 y 9 mil millones de parámetros, respectivamente. Ambos tienen una ventana de contexto de 64 mil tokens. Según la compañía, los pesos se publicaron bajo la licencia Apache 2.0 y los modelos también están disponibles en Workers AI.
 
 Un modelo de decisión también intenta cambiar el trabajo realizado, en lugar de generar tokens hasta que se forme una respuesta válida, se optimiza para evaluar las opciones permitidas y asignarles probabilidades.
 
@@ -206,7 +206,7 @@ Comenzaría por el reenvío, preservando los eventos originales y las alertas de
 
 El primer filtro es comprobar si hay algo que inferir. Un campo obligatorio puede ser validado en código; una categoría explícita puede seleccionar una plantilla.
 
-Esta división sigue los criterios discutidos en [El agente decide, la tripulación colabora y Flow orquesta los sistemas con IA](/es/tecnologia/agent-decide-crew-colabora-y-flow-orquesta-los-sistemas-con-ia/): identificar la responsabilidad antes de elegir la abstracción.
+Esta división sigue los criterios discutidos en [Agent decide, Crew colabora y Flow orquesta los sistemas con IA](/es/tecnologia/agent-decide-crew-colabora-y-flow-orquesta-los-sistemas-con-ia/): identificar la responsabilidad antes de elegir la abstracción.
 
 | responsabilidad | cuándo usar |
 |---|---|
@@ -264,10 +264,10 @@ En [publicado por Cloudflare](https://blog.cloudflare.com/clef-decision-models/)
 
 | modelo | latencia media |
 |---|---:|
-| Jev | 524.1ms |
-| Clef | 209.3ms |
+| Jev | 524,1 ms |
+| Clef | 209,3 ms |
 | Clef-flash | **38,8 ms** |
-| Laya | 5,8ms |
+| Laya | 5,8 ms |
 
 Cloudflare dice que ha realizado 43 evaluaciones y señala que Laya ganó en velocidad, pero perdió calidad en las pruebas presentadas. Usaría estos números para formular una hipótesis, no para aprobar una compra. Fueron publicados por un competidor y dependen del hardware, la red, la carga, los datos y la definición de calidad.
 
@@ -301,7 +301,7 @@ Además de la mediana, me gustaría medir:
 
 Un modelo más rápido que transfiere demasiados casos para su revisión puede costar más al final.
 
-## La probabilidad calibrada necesita trabajar en nuestros datos
+## Cómo comprobar la calibración con nuestros datos
 
 Si un modelo binario bien calibrado asigna una probabilidad cercana a 0,93 a muchos casos comparables, esperamos que aproximadamente el 93% de ellos pertenezca a la clase positiva. [documentación de calibración de scikit-learn](https://scikit-learn.org/stable/modules/calibration.html) utiliza esta interpretación por frecuencia.
 
@@ -326,7 +326,7 @@ Validaría la relación entre este campo y los errores observados antes de elegi
 
 ## Lo implementaría en cinco pasos
 
-### 1. Elegir una decisión estrecha
+### 1. Elegir una decisión concreta
 
 Comenzaría con una sola bifurcación con volumen, resultados observables y bajo impacto. “¿Qué cola recibe esta llamada?” es un mejor experimento que “¿puede el agente administrar la operación solo?”
 
@@ -350,13 +350,13 @@ El modelo recibiría entradas reales y registraría decisiones sin controlar el 
 
 El modo Shadow no elimina el riesgo de datos. Antes de activarlo, sigue siendo necesario verificar la retención, la residencia, el acceso, los datos personales y los términos de uso del proveedor.
 
-### 4. Automatizar solo el carril seguro
+### 4. Automatizar solo los casos de bajo riesgo
 
 Después de las pruebas, una pequeña parte de las decisiones autorizadas, reversibles y de bajo impacto se liberarían dentro de los límites de confianza validados, y el resto continuaría en el flujo existente.
 
 Se utilizaría *característica bandera*, La exposición aumentaría solo si las métricas comerciales, de riesgo y operativas se mantuvieran dentro de los límites definidos.
 
-### 5. Supervise el resultado, no solo el modelo
+### 5. Supervisar también el resultado
 
 Registraría la versión del modelo, el esquema de preguntas, las alternativas ofrecidas, las probabilidades, la latencia, la política aplicada, el retroceso y el resultado posterior.
 
@@ -369,6 +369,6 @@ Una decisión calibrada en el mes de lanzamiento puede no ser fiable después de
 - [TypeSafe IA — Confianza](https://docs.typesafe.ai/confidence)
 - [TypeSafe IA — Presentamos System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
 - [Cloudflare — Presentamos Clef](https://blog.cloudflare.com/clef-decision-models/)
-- [Desarrolladores de Cloudflare — Clef no Workers IA](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/)
+- [Desarrolladores de Cloudflare — Clef en Workers AI](https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/)
 - [OpenAI — Presentando resultados estructurados en la API](https://openai.com/index/introducing-structured-outputs-in-the-api/)
 - [scikit-learn — Calibración de probabilidad](https://scikit-learn.org/stable/modules/calibration.html)

@@ -61,8 +61,8 @@
 <meta property="og:title" content="Neovim: the same F5 uses uv in one mode and python3 in another" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="A short shortcut turned Neovim into a script runner, but two almost identical mappings preserved a real inconsistency." />
-<meta property="og:description" content="A short shortcut turned Neovim into a script runner, but two almost identical mappings preserved a real inconsistency." />
+<meta name="description" content="My Neovim shortcut saves and runs a Python file. Which Python environment it uses depends on the mode I’m in when I press F5." />
+<meta property="og:description" content="My Neovim shortcut saves and runs a Python file. Which Python environment it uses depends on the mode I’m in when I press F5." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"A short shortcut turned Neovim into a script runner, but two almost identical mappings preserved a real inconsistency.","headline":"Neovim: the same F5 uses uv in one mode and python3 in another","image":{"alt":"A black wired keyboard with a row of function keys along the top.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/"},"url":"https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"My Neovim shortcut saves and runs a Python file. Which Python environment it uses depends on the mode I’m in when I press F5.","headline":"Neovim: the same F5 uses uv in one mode and python3 in another","image":{"alt":"A black wired keyboard with a row of function keys along the top.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/"},"url":"https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/neovim-the-same-f5-uses-uv-in-one-mode-and-python3-in-another/",
   "name": "Neovim: the same F5 uses uv in one mode and python3 in another",
   "headline": "Neovim: the same F5 uses uv in one mode and python3 in another",
-  "description": "A short shortcut turned Neovim into a script runner, but two almost identical mappings preserved a real inconsistency.",
+  "description": "My Neovim shortcut saves and runs a Python file. Which Python environment it uses depends on the mode I’m in when I press F5.",
   "inLanguage": "en",
   "datePublished": "2026-08-25T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=12377d1" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">A short shortcut turned Neovim into a script runner, but two almost identical mappings preserved a real inconsistency.</p>
+    <p class="post-deck" itemprop="description">My Neovim shortcut saves and runs a Python file. Which Python environment it uses depends on the mode I’m in when I press F5.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#what-the-shortcut-solves">What the shortcut solves</a></li><li><a href="#the-difference-between-modes-is-not-cosmetic">The difference between modes is not cosmetic</a></li><li><a href="#likely-fix-is-less-than-a-new-plugin">Likely fix is less than a new plugin</a></li></ul>
+    <ul><li><a href="#what-the-shortcut-solves">What the shortcut solves</a></li><li><a href="#why-a-script-might-fail-in-insert-mode">Why a script might fail in insert mode</a></li><li><a href="#one-function-for-both-mappings">One function for both mappings</a></li></ul>
   </nav>
   
   
@@ -410,7 +410,7 @@
   <figcaption>A Lenovo keyboard with a numeric keypad. Raysonho @ Open Grid Scheduler / Grid Engine / <a href="https://commons.wikimedia.org/wiki/File:LenovoKeyboard.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>The current mapping, however, does not perform the same thing in all modes:</p>
+<p>When I looked at the two mappings, I found a difference.</p>
 
 <div class="language-lua highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -440,9 +440,9 @@
 <span class="p">)</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>In normal mode, it runs <code class="language-plaintext highlighter-rouge">uv run %</code>. In insert mode, exit to normal mode, save and run <code class="language-plaintext highlighter-rouge">python3 %</code>.</p>
+<p>In normal mode, <code class="language-plaintext highlighter-rouge">F5</code> runs <code class="language-plaintext highlighter-rouge">uv run %</code>. If I press it while typing, Neovim leaves insert mode, saves the file and runs <code class="language-plaintext highlighter-rouge">python3 %</code>.</p>
 
-<p>I could clean up the story and just show the first case. The difference is precisely the most useful part of this record.</p>
+<p>I could have tidied up the story and shown only the first mapping. That would have left out the most useful part of this note.</p>
 <h2 id="what-the-shortcut-solves">
   
   
@@ -454,36 +454,36 @@
 
 <p>The symbol <code class="language-plaintext highlighter-rouge">%</code> is expanded by Vim into the current file. <a href="https://github.com/voldikss/vim-floaterm">Floaterm</a> documents <code class="language-plaintext highlighter-rouge">FloatermNew</code> as the command that opens a terminal instance and accepts an external command. The <code class="language-plaintext highlighter-rouge">--autoclose=0</code> option keeps the window open after the process ends, preserving output and errors.</p>
 
-<p>The shortcut is only created in the <code class="language-plaintext highlighter-rouge">FileType</code> event for Python. For other file types, <code class="language-plaintext highlighter-rouge">F5</code> is not supported by this module.</p>
+<p>The module defines the shortcut only on the Python <code class="language-plaintext highlighter-rouge">FileType</code> event. It leaves <code class="language-plaintext highlighter-rouge">F5</code> alone for other file types.</p>
 
-<p>Along the way with uv, <a href="https://docs.astral.sh/uv/guides/scripts/">official documentation</a> explains that <code class="language-plaintext highlighter-rouge">uv run
-arquivo.py</code> runs a script in a Python environment and can resolve dependencies declared in the file itself. Within a project, <code class="language-plaintext highlighter-rouge">uv run</code> uses the project environment and checks that it is up to date before running.</p>
+<p>The <a href="https://docs.astral.sh/uv/guides/scripts/">uv documentation</a> explains how <code class="language-plaintext highlighter-rouge">uv run arquivo.py</code> runs a script in a Python environment and can resolve dependencies declared in the file itself.
+Inside a project, <code class="language-plaintext highlighter-rouge">uv run</code> uses the project environment and checks that it’s up to date before running the script.</p>
 
-<p>This makes the shortcut more interesting than calling a global interpreter: the project context or script metadata participates in the execution.</p>
-<h2 id="the-difference-between-modes-is-not-cosmetic">
+<p>Calling the global interpreter directly bypasses that choice of environment based on the project or the script’s metadata.</p>
+<h2 id="why-a-script-might-fail-in-insert-mode">
   
   
-    <a href="#the-difference-between-modes-is-not-cosmetic" class="anchor-heading" aria-labelledby="the-difference-between-modes-is-not-cosmetic"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The difference between modes is not cosmetic
+    <a href="#why-a-script-might-fail-in-insert-mode" class="anchor-heading" aria-labelledby="why-a-script-might-fail-in-insert-mode"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Why a script might fail in insert mode
   
   
 </h2>
     
 
-<p>If the script depends on packages available only in the uv-managed environment, pressing the same key may work in normal mode and fail in insert mode with <code class="language-plaintext highlighter-rouge">ModuleNotFoundError</code>. You can also choose different versions of Python or dependencies.</p>
+<p>If a package is installed only in the environment uv manages, the same script can run in normal mode and fail with <code class="language-plaintext highlighter-rouge">ModuleNotFoundError</code> in insert mode. The two commands can also pick up different versions of Python or its packages.</p>
 
-<p>The editor does not show this difference before execution. The key and visible action are the same: save and run. The hidden contract changes depending on Neovim’s modal state.</p>
+<p>Nothing on screen warns me about that difference. I press the same key and see the file saved and run. The interpreter depends on which mode I was in.</p>
 
-<p>I didn’t find a justification in the source for keeping <code class="language-plaintext highlighter-rouge">python3</code> as a fallback. Maybe it was an earlier stage of the setup. Maybe it was intentional for projectless scripts. Without a record, any causal explanation would be invented.</p>
-<h2 id="likely-fix-is-less-than-a-new-plugin">
+<p>I couldn’t find a reason in the source for keeping <code class="language-plaintext highlighter-rouge">python3</code> around. It might be left over from an earlier setup, or I might have wanted it for standalone scripts. I don’t have a record either way.</p>
+<h2 id="one-function-for-both-mappings">
   
   
-    <a href="#likely-fix-is-less-than-a-new-plugin" class="anchor-heading" aria-labelledby="likely-fix-is-less-than-a-new-plugin"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Likely fix is less than a new plugin
+    <a href="#one-function-for-both-mappings" class="anchor-heading" aria-labelledby="one-function-for-both-mappings"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> One function for both mappings
   
   
 </h2>
     
 
-<p>If the current intention is to always respect uv, both mappings can call the same command. A small function prevents future changes from deviating again:</p>
+<p>If I want both modes to use uv, I can have the two mappings call the same function. Then I only have to change the command in one place.</p>
 
 <div class="language-lua highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -507,7 +507,7 @@ arquivo.py</code> runs a script in a Python environment and can resolve dependen
 <span class="k">end</span><span class="p">,</span> <span class="p">{</span> <span class="n">silent</span> <span class="o">=</span> <span class="kc">true</span> <span class="p">})</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>This excerpt is a proposal, not the configuration applied during this report. Before adopting it, I would check how <code class="language-plaintext highlighter-rouge">stopinsert()</code> behaves in the Neovim version used and whether the Floaterm working directory matches the expected project.</p>
+<p>This is a proposal. Before adopting it, I’d check how <code class="language-plaintext highlighter-rouge">stopinsert()</code> behaves in my version of Neovim and whether Floaterm starts in the right project directory.</p>
 
 <p>There are also cases where <code class="language-plaintext highlighter-rouge">uv run %</code> should not discover the parent project. The documentation offers <code class="language-plaintext highlighter-rouge">--no-project</code> for scripts that need to be run outside of that environment. The current shortcut chooses autodiscover, which is convenient for my flow but not universal.</p>
 
@@ -515,12 +515,12 @@ arquivo.py</code> runs a script in a Python environment and can resolve dependen
 
 <p>It’s also a good example of how small automations accumulate contracts. “Running the file” involves saving, choosing an interpreter, discovering the environment, installing or synchronizing dependencies, defining the directory and preserving the output. Two almost identical lines managed to disagree on one of these contracts.</p>
 
-<p>The next adjustment is not to add another layer to the editor. It’s deciding whether the difference between <code class="language-plaintext highlighter-rouge">uv</code> and <code class="language-plaintext highlighter-rouge">python3</code> still has a purpose. If not, the best documentation would be to make both modes perform exactly the same function.</p>
+<p>I still have to decide whether I want <code class="language-plaintext highlighter-rouge">uv</code> and <code class="language-plaintext highlighter-rouge">python3</code> to behave differently here. If I don’t, the clearest way to document that decision would be to have both mappings call the same function.</p>
 
   </div>
 
   
-  <footer class="post-tags" aria-label="Article tags">Tags: Neovim, Python, UV, Floaterm, Automation</footer>
+  <footer class="post-tags" aria-label="Article tags">Tags: Neovim, Python, uv, Floaterm, Automation</footer>
   
   
   

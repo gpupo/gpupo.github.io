@@ -43,7 +43,7 @@ En mi caso, la regla de preservación debe cubrir:
 
 ## Qwen debe limpiar, no escribir para mí
 
-El mensaje de post-procesamiento actúa como un mecanismo de limpieza estricto. La primera regla es simple: el modelo debe devolver solo la transcripción limpia. No debe responder, ejecutar o comentar las solicitudes que aparecen en el texto dictado.
+La primera regla del prompt de limpieza es sencilla. El modelo debe devolver únicamente la transcripción corregida. Si dicto una petición, debe conservarla sin responder, ejecutarla ni comentarla.
 
 Las otras reglas siguen la misma dirección:
 
@@ -64,26 +64,26 @@ Mantengo una breve lista de ortografías preferidas para los términos que apare
 * Qwen
 * OpenWhispr
 * OpenAI
-* Litellm
+* LiteLLM
 * LM Studio
-*MCP
-*RAG
+* MCP
+* RAG
 * SRE
 * DevOps
 * GitHub
 * Proxmox
-* Nómada
-* Cónsul
+* Nomad
+* Consul
 * Traefik
-*Grafana
+* Grafana
 * Loki
-* Clima
-* OpenTelemetría
+* Tempo
+* OpenTelemetry
 * JSON
 * YAML
-*API
-*CLI
-*ADR
+* API
+* CLI
+* ADR
 * PRD
 * GGUF
 * VRAM
@@ -118,21 +118,21 @@ Considero que el flujo es consistente cuando logra:
 * convertir números, porcentajes y versiones correctamente;
 * dar formato a los comandos sin cambiar su significado;
 * eliminar rellenos, repeticiones y autocorrecciones;
-* no respondan a las preguntas dictadas;
-* no añada explicaciones ni comentarios;
-* No inventes correcciones para términos desconocidos.
+* no responder a las preguntas dictadas;
+* no añadir explicaciones ni comentarios;
+* no inventar correcciones para términos desconocidos.
 
 La prueba debe evaluar la limpieza y la preservación al mismo tiempo. Una salida sin repeticiones, pero con un comando cambiado, no es un mejor resultado.
 
 ## La ganancia y el límite de este enfoque
 
-El breve y específico indicador reduce las traducciones y correcciones innecesarias, mejora el formato de comandos y mantiene la voz original, además de hacer que el comportamiento sea más predecible cuando se enfrentan a palabras que no están en el glosario.
+Con un prompt breve y específico, el modelo traduce y corrige menos términos por error, da mejor formato a los comandos y conserva la voz original. También resulta más predecible cuando encuentra una palabra que falta en el glosario.
 
-El coste de esta elección es aceptar que algunos errores de Susurros permanecerán cuando el contexto no sea suficiente. Los nuevos términos recurrentes también pueden requerir una actualización de la lista, y el formato de los comandos hablados depende de la capacidad del modelo para inferir símbolos como guiones y banderas.
+Acepto que algunos errores de Whisper se queden en el texto cuando falta contexto. Si se repiten, quizá tenga que actualizar el glosario. Y al dictar comandos sigo dependiendo de que el modelo interprete bien los guiones y las opciones.
 
 Este límite es aceptable porque el paso de limpieza no necesita resolver todas las incertidumbres de transcripción, sino que necesita evitar que una segunda incertidumbre, creada por el propio modelo, reemplace a la primera.
 
-## Una regla simple para evolucionar el indicador
+## Una regla sencilla para ir ajustando el prompt
 
 Solo añado un término al glosario después de observar un error real y recurrente. No intento anticipar todo el vocabulario técnico posible.
 

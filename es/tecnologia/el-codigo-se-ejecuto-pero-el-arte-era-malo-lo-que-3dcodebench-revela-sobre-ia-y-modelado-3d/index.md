@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/o-codigo-rodou-mas-a-arte-fic
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: Inteligencia artificial, Modelos de lenguaje, Agentes de IA, Mezclador, 3D, Puntos de referencia
+Tags: Inteligencia artificial, Modelos de lenguaje, Agentes de IA, Blender, 3D, Puntos de referencia
 
 ---
 
@@ -50,9 +50,9 @@ Esta pregunta es necesaria, pero insuficiente: un código puede funcionar perfec
 
 Por lo tanto, el benchmark combina diferentes evaluaciones:
 
-- **Execubibilidad:** ¿El código se ejecuta en Blender y produce una malla?
+- **Ejecución:** ¿El código se ejecuta en Blender y genera una malla?
 - **Similitud visual:** ¿Las representaciones se parecen a las imágenes de referencia según SigLIP-2 y DINOv3?
-- **Similitud geométrica:** ¿La malla está cerca de la referencia según Chaflán Distancia y Uni3D?
+- **Similitud geométrica:** ¿Cuánto se parece la malla a la de referencia según Chamfer Distance y Uni3D?
 - **Preferencia humana:** ¿Qué resultado prefieren las personas al comparar dos alternativas en 3DCodeArena?
 
 Esta separación explica parte del mal arte que vimos: el modelo puede conocer Python, recordar nombres de API de Blender y producir una escena válida sin comprender bien la anatomía, el soporte, la continuidad, el grosor o la alineación estructural.
@@ -86,9 +86,9 @@ En uno de los experimentos, cuando el script falla, el modelo recibe el código 
 
 La mayor parte de la mejora se debió a errores localizados en la API de Blender 5.0. Con acceso a traceback, los modelos pueden intercambiar una llamada incompatible, corregir un parámetro o ajustar un fragmento de código. Es un escenario familiar para aquellos que trabajan con agentes de programación: la herramienta proporciona evidencia objetiva y el modelo utiliza esa evidencia para reparar la implementación.
 
-El benchmark también colocó los modelos dentro de los agentes de código como Codex CLI, Claude Code, Gemini CLI y Antigravety. Con la autonomía para escribir el archivo, ejecutar Blender y editar el resultado, la tasa de éxito estaba cerca del techo.
+El benchmark también colocó los modelos dentro de los agentes de código como Codex CLI, Claude Code, Gemini CLI y Antigravity. Con la autonomía para escribir el archivo, ejecutar Blender y editar el resultado, la tasa de éxito estaba cerca del techo.
 
-Pero aquí aparece la diferencia decisiva: entre los scripts que ya se ejecutaron, el agente prácticamente no mejoró la calidad condicional de los formularios. En el documento, el cambio promedio fue de solo -0.010 en similitud visual SigLIP-2, +0.001 en Distancia de Chamfer y -0.003 en similitud Uni3D.
+La diferencia decisiva aparece al fijarse en los scripts que ya se ejecutaban. En ese grupo, el agente apenas mejoró la calidad de las formas. El artículo registra una variación media de −0,010 en la similitud visual de SigLIP-2, +0,001 en Chamfer Distance y −0,003 en la similitud de Uni3D.
 
 El agente resolvió los errores de software y no llegó a entender mucho mejor el objeto.
 

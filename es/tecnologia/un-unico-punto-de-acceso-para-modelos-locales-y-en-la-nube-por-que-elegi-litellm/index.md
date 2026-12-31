@@ -11,7 +11,7 @@ Portuguese original: https://www.gpupo.com/artigos/litellm-gateway-modelos-locai
 Translation: machine-assisted; the Portuguese original is the reference. Code and text in illustrations retain their original language.
 Translated on: 2026-12-28
 Source updated: 2026-12-16
-Tags: AI, Litellm, LLM, Arquitectura, Infraestructura
+Tags: AI, LiteLLM, LLM, Arquitectura, Infraestructura
 
 ---
 

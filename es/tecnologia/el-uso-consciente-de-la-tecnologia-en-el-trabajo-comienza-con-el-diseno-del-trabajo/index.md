@@ -84,7 +84,7 @@ La automatización de una tarea no garantiza una reducción del trabajo. La tecn
 Al estimar el beneficio, incluya:
 
 - tiempo retirado del proceso;
-- tiempo añadido por conferencia y excepciones;
+- tiempo adicional para comprobar resultados y gestionar excepciones;
 - costes de operación y soporte;
 - capacidad necesaria cuando falla la automatización;
 - nuevas cualificaciones requeridas;

@@ -179,7 +179,7 @@ The result should not necessarily be a binary classification between legitimate 
 
 In many cases, the most useful response is to identify a set of risks, spell out the available evidence, and indicate what checks are still needed.
 
-A security agent also needs to know how to recognize what he was unable to verify.
+A security agent also needs to recognize what it couldn’t verify.
 
 ## How to check an opportunity
 
