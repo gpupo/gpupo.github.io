@@ -134,6 +134,41 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2026-12-31T00:00:00-03:00">
+              31/12/2026
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#engenharia-de-software">Engenharia de software</a>
+              
+              <a class="article-tag" href="/posts/tags/#arquitetura-de-software">Arquitetura de software</a>
+              
+              <a class="article-tag" href="/posts/tags/#inteligência-artificial">Inteligência Artificial</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/a-enchente-de-software/">A enchente de software</a></h4>
+        
+          
+          <p class="post-archive-summary">Uma pergunta de Silas Fernandes sobre marcas de guitarra me levou aos aplicativos por assinatura e ao trabalho de quem precisa avaliar e manter software.</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2026-12-25T00:00:00-03:00">
               25/12/2026
             </time>
