@@ -1,0 +1,1679 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Whisper.cpp en local, una API de transcripción sin la nube | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Whisper.cpp en local, una API de transcripción sin la nube" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación." />
+<meta property="og:description" content="Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp" />
+<meta property="og:image:height" content="1150" />
+<meta property="og:image:width" content="943" />
+<meta property="og:image:alt" content="Un micrófono plateado con una rejilla horizontal se sienta en un soporte." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-05-22T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp" />
+<meta name="twitter:image:alt" content="Un micrófono plateado con una rejilla horizontal se sienta en un soporte." />
+<meta property="twitter:title" content="Whisper.cpp en local, una API de transcripción sin la nube" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-05-22T00:00:00-03:00","datePublished":"2026-05-22T00:00:00-03:00","description":"Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.","headline":"Whisper.cpp en local, una API de transcripción sin la nube","image":{"alt":"Un micrófono plateado con una rejilla horizontal se sienta en un soporte.","width":943,"height":1150,"url":"https://www.gpupo.com/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"},"url":"https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/whisper-cpp-running-locally-a-transcription-api-without-the-cloud/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/artigos/whisper-cpp-api-local-transcricao-compativel/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/artigos/whisper-cpp-api-local-transcricao-compativel/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/",
+  "name": "Whisper.cpp en local, una API de transcripción sin la nube",
+  "headline": "Whisper.cpp en local, una API de transcripción sin la nube",
+  "description": "Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-05-22T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/artigos/whisper-cpp-api-local-transcricao-compativel/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/whisper-cpp-running-locally-a-transcription-api-without-the-cloud/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Whisper.cpp en local, una API de transcripción sin la nube
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-05-22T00:00:00-03:00" itemprop="datePublished">22/05/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/artigos/whisper-cpp-api-local-transcricao-compativel/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/whisper-cpp-running-locally-a-transcription-api-without-the-cloud/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Cómo exponer susurro.cpp en una API local compatible con /audio/transcripciones y mantener a los clientes como OpenWhispr independiente de la implementación.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/whisper-cpp-api-local-transcricao-compativel/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#el-problema-no-fue-instalar-whisper">El problema no fue instalar Whisper</a></li><li><a href="#la-compatibilidad-es-más-valiosa-de-lo-que-parece">La compatibilidad es más valiosa de lo que parece</a></li><li><a href="#el-detalle-que-suele-romper-la-primera-versión-los-formatos-de-audio">El detalle que suele romper la primera versión: los formatos de audio</a></li><li><a href="#elegir-el-modelo-significa-elegir-un-presupuesto-de-latencia-y-memoria">Elegir el modelo significa elegir un presupuesto de latencia y memoria</a></li><li><a href="#un-pequeño-servidor-con-responsabilidades-explícitas">Un pequeño servidor, con responsabilidades explícitas</a></li><li><a href="#transforme-el-comando-en-servicio">Transforme el comando en servicio</a></li><li><a href="#la-prueba-que-valida-la-integración">La prueba que valida la integración</a></li><li><a href="#la-privacidad-local-no-elimina-la-responsabilidad-operativa">La privacidad local no elimina la responsabilidad operativa</a></li><li><a href="#cuándo-elegiría-otra-arquitectura">¿Cuándo elegiría otra arquitectura?</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Quería usar la transcripción de voz en mi flujo diario sin convertir cada audio en una llamada a un servicio externo. El requisito, sin embargo, no era solo ejecutar un modelo localmente. El cliente ya estaba trabajando con un contrato de API de transcripción. Cambiar el motor de inferencia no debería requerir cambiar la interfaz, reescribir integraciones o enseñar un nuevo flujo a aquellos que ya graban audio.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/whisper-cpp-api-local-transcricao-compativel/microphone.webp" alt="Un micrófono plateado con una rejilla horizontal se sienta en un soporte." width="943" height="1150" loading="lazy" decoding="async" />
+  <figcaption>Un micrófono Shure 55S. Holger.Ellgaard / <a href="https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+</figure>
+
+<p>Es por eso que configuré un servicio local con <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> que responde a <code class="language-plaintext highlighter-rouge">/audio/transcriptions</code>.</p>
+
+<p>El resultado es una simple separación:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre>Cliente de voz
+    → API local de transcrição
+        → conversão do áudio quando necessária
+            → modelo Whisper executado localmente
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El cliente envía el audio. El servicio normaliza el formato cuando es necesario y devuelve la transcripción. Para el cliente, el contrato sigue siendo el mismo; detrás de él, puedo cambiar el modelo, ajustar el número de hilos o mover el servicio de la máquina sin cambiar la integración.</p>
+
+<p>Esta elección tenía sentido para uso personal e interno, con un volumen predecible y un servidor que ya estaba disponible.</p>
+<h2 id="el-problema-no-fue-instalar-whisper">
+  
+  
+    <a href="#el-problema-no-fue-instalar-whisper" class="anchor-heading" aria-labelledby="el-problema-no-fue-instalar-whisper"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El problema no fue instalar Whisper
+  
+  
+</h2>
+    
+
+<p>El problema operativo aparece más tarde: el audio grabado por los navegadores y los clientes de voz rara vez llega en el formato más conveniente para la inferencia.</p>
+
+<p>Una prueba local suele comenzar con un WAV conocido. En producción, el servicio puede recibir WEBM con Opus, MP3, M4A o archivos con metadatos extraños. Si el proceso de transcripción solo acepta un formato, la integración funciona en la prueba y falla cuando alguien graba una nota de voz real.</p>
+
+<p>Necesitaba cumplir cuatro condiciones:</p>
+
+<ul>
+  <li>mantener el audio dentro de la red local;</li>
+  <li>aceptar los formatos que el cliente ya produce;</li>
+  <li>no dependa de GPU, Ollama o una cuenta de API;</li>
+  <li>preservar el punto final que el cliente esperaba.</li>
+</ul>
+
+<p><a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> aborda bien el último punto porque incluye un servidor HTTP. Con <code class="language-plaintext highlighter-rouge">--inference-path /audio/transcriptions</code>, puede exponer una ruta compatible con la interfaz de transcripción con la que muchas aplicaciones ya están familiarizadas.</p>
+<h2 id="la-compatibilidad-es-más-valiosa-de-lo-que-parece">
+  
+  
+    <a href="#la-compatibilidad-es-más-valiosa-de-lo-que-parece" class="anchor-heading" aria-labelledby="la-compatibilidad-es-más-valiosa-de-lo-que-parece"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La compatibilidad es más valiosa de lo que parece
+  
+  
+</h2>
+    
+
+<p>Una API estable crea un límite entre el producto y la infraestructura de IA.</p>
+
+<p>En el cliente, el envío se ve así:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre>curl <span class="nt">-X</span> POST http://stt.interno:8080/audio/transcriptions <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">file</span><span class="o">=</span><span class="s2">"@nota-de-voz.webm"</span> <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">language</span><span class="o">=</span><span class="s2">"pt"</span> <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">response_format</span><span class="o">=</span><span class="s2">"json"</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No importa si en el servidor la implementación utiliza un binario C++, una GPU, un servicio en la nube o una versión más pequeña del modelo, el cliente solo necesita conocer el formato de entrada y la respuesta esperada.</p>
+
+<p>Esta separación es útil en tres situaciones:</p>
+
+<ul>
+  <li>cuando el equipo quiere empezar localmente y mantener la opción abierta para usar otro backend más tarde;</li>
+  <li>cuando el mismo cliente necesita trabajar en entornos con diferentes políticas de datos;</li>
+  <li>Cuando la parte más costosa o experimental de la infraestructura cambia más rápido que la aplicación.</li>
+</ul>
+
+<p>En mi caso, también redujo la fricción por usar OpenWhispr. En lugar de adaptar la aplicación a una herramienta de inferencia específica, adapté el servicio local al contrato del que la aplicación ya estaba hablando.</p>
+<h2 id="el-detalle-que-suele-romper-la-primera-versión-los-formatos-de-audio">
+  
+  
+    <a href="#el-detalle-que-suele-romper-la-primera-versión-los-formatos-de-audio" class="anchor-heading" aria-labelledby="el-detalle-que-suele-romper-la-primera-versión-los-formatos-de-audio"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El detalle que suele romper la primera versión: los formatos de audio
+  
+  
+</h2>
+    
+
+<p><code class="language-plaintext highlighter-rouge">whisper.cpp</code> puede usar FFmpeg para convertir audio entrante antes de la transcripción. Esto no es una optimización opcional cuando el cliente envía WEBM/Opus: es la diferencia entre aceptar una escritura desde el navegador y devolver un error de decodificación.</p>
+
+<p>Al compilar, habilité el soporte de FFmpeg:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+</pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>apt update
+<span class="nb">sudo </span>apt <span class="nb">install</span> <span class="nt">-y</span> <span class="se">\</span>
+  git build-essential cmake ffmpeg <span class="se">\</span>
+  libavcodec-dev libavformat-dev libavutil-dev libswresample-dev pkg-config
+
+git clone https://github.com/ggml-org/whisper.cpp.git
+<span class="nb">cd </span>whisper.cpp
+cmake <span class="nt">-B</span> build <span class="nt">-DWHISPER_FFMPEG</span><span class="o">=</span>ON
+cmake <span class="nt">--build</span> build <span class="nt">-j</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Antes de seguir adelante, comprobaría que la configuración realmente encontrara FFmpeg:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>rg <span class="s1">'WHISPER_FFMPEG'</span> build/CMakeCache.txt
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El resultado esperado es la opción habilitada. Compilar sin esta característica y activar <code class="language-plaintext highlighter-rouge">--convert</code> más tarde solo cambia el problema a la primera solicitud real.</p>
+
+<p>También vale la pena señalar que las opciones del servidor evolucionan entre versiones. Trataría la <code class="language-plaintext highlighter-rouge">--help</code> binaria instalada como la referencia final para los parámetros disponibles, especialmente antes de automatizar la unidad systemd.</p>
+<h2 id="elegir-el-modelo-significa-elegir-un-presupuesto-de-latencia-y-memoria">
+  
+  
+    <a href="#elegir-el-modelo-significa-elegir-un-presupuesto-de-latencia-y-memoria" class="anchor-heading" aria-labelledby="elegir-el-modelo-significa-elegir-un-presupuesto-de-latencia-y-memoria"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Elegir el modelo significa elegir un presupuesto de latencia y memoria
+  
+  
+</h2>
+    
+
+<p>Para este servicio, utilicé <code class="language-plaintext highlighter-rouge">ggml-large-v3-turbo-q8_0.bin</code>. El repositorio de modelos convertido para <code class="language-plaintext highlighter-rouge">whisper.cpp</code> lo pone a disposición en alrededor de 834 MiB, mientras que la variante no cuantificada ocupa aproximadamente 1.5 GiB. <a href="https://huggingface.co/ggerganov/whisper.cpp">La lista de modelos oficial</a> muestra tamaños y hashes para verificar el archivo descargado.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre><span class="nb">mkdir</span> <span class="nt">-p</span> models
+curl <span class="nt">-L</span> <span class="se">\</span>
+  <span class="nt">-o</span> models/ggml-large-v3-turbo-q8_0.bin <span class="se">\</span>
+  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q8_0.bin
+
+<span class="nb">echo</span> <span class="s2">"01bf15bedffe9f39d65c1b6ff9b687ea91f59e0e  models/ggml-large-v3-turbo-q8_0.bin"</span> <span class="se">\</span>
+  | <span class="nb">sha1sum</span> <span class="nt">--check</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No elegí este archivo porque fuera “el mejor modelo”, porque, para el audio que estaba transcribiendo y la CPU disponible, ofrecía suficiente calidad sin requerir una GPU dedicada.</p>
+
+<p>Este equilibrio debe medirse en el entorno real. Comenzaría respondiendo estas preguntas:</p>
+
+<ul>
+  <li>¿Cuánto tiempo llega el audio por solicitud?</li>
+  <li>¿Espera el usuario una respuesta interactiva o puede esperar en una cola?</li>
+  <li>¿Cuántas transcripciones pueden ocurrir al mismo tiempo?</li>
+  <li>¿Hay suficiente memoria para el modelo y la conversión temporal de archivos?</li>
+  <li>¿La ganancia de calidad justifica el aumento de la latencia?</li>
+</ul>
+
+<p>Un modelo más grande puede mejorar casos difíciles. Pero, si una máquina CPU comienza a acumular audios, la experiencia empeora incluso si la transcripción individual es mejor. Para uso concurrente, evaluaría la cola, el límite de tamaño de carga, una segunda instancia o la aceleración de la GPU antes de simplemente aumentar el número de hilos.</p>
+<h2 id="un-pequeño-servidor-con-responsabilidades-explícitas">
+  
+  
+    <a href="#un-pequeño-servidor-con-responsabilidades-explícitas" class="anchor-heading" aria-labelledby="un-pequeño-servidor-con-responsabilidades-explícitas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Un pequeño servidor, con responsabilidades explícitas
+  
+  
+</h2>
+    
+
+<p>El comando de prueba estaba cerca de esto:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+</pre></td><td class="rouge-code"><pre>./build/bin/whisper-server <span class="se">\</span>
+  <span class="nt">-m</span> ./models/ggml-large-v3-turbo-q8_0.bin <span class="se">\</span>
+  <span class="nt">--host</span> 127.0.0.1 <span class="se">\</span>
+  <span class="nt">--port</span> 8080 <span class="se">\</span>
+  <span class="nt">--convert</span> <span class="se">\</span>
+  <span class="nt">-ng</span> <span class="se">\</span>
+  <span class="nt">-l</span> pt <span class="se">\</span>
+  <span class="nt">--inference-path</span> /audio/transcriptions <span class="se">\</span>
+  <span class="nt">-t</span> 4
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Hay algunas decisiones construidas aquí.</p>
+
+<p><code class="language-plaintext highlighter-rouge">--convert</code> delega el procesamiento de formatos que llegan del cliente a FFmpeg. <code class="language-plaintext highlighter-rouge">-ng</code> desactiva la GPU, consistente con la decisión de ejecutar el servicio en la CPU. <code class="language-plaintext highlighter-rouge">-t 4</code> limita el trabajo a cuatro hilos; ajustaría este número mirando la competencia de CPU, memoria y host, no por el número máximo de núcleos.</p>
+
+<p>La dirección también merece atención. Para un servicio publicado por un proxy inverso en el mismo host, prefiero <code class="language-plaintext highlighter-rouge">127.0.0.1</code>. Por lo tanto, la API no está directamente expuesta en la red. Cuando el cliente necesita acceder desde otra máquina, la alternativa no debería ser simplemente cambiar a <code class="language-plaintext highlighter-rouge">0.0.0.0</code>: es necesario definir firewall, autenticación y el punto de entrada apropiado.</p>
+<h2 id="transforme-el-comando-en-servicio">
+  
+  
+    <a href="#transforme-el-comando-en-servicio" class="anchor-heading" aria-labelledby="transforme-el-comando-en-servicio"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Transforme el comando en servicio
+  
+  
+</h2>
+    
+
+<p>Después de que la prueba manual funcione, el siguiente paso es dejar que el proceso se reinicie y regrese después de un reinicio. Para un solo servicio en un host pequeño, systemd es suficiente.</p>
+
+<p>Crearía un usuario de servicio sin inicio de sesión y mantendría archivos binarios, templates y temporales en sus propios directorios. El siguiente ejemplo usa rutas genéricas precisamente para evitar que el servicio dependa del directorio principal de alguien.</p>
+
+<div class="language-ini highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+</pre></td><td class="rouge-code"><pre><span class="c"># /etc/systemd/system/whisper-server.service
+</span><span class="nn">[Unit]</span><span class="w">
+</span><span class="py">Description</span><span class="p">=</span><span class="s">whisper.cpp local transcription API</span>
+<span class="py">After</span><span class="p">=</span><span class="s">network.target</span>
+<span class="w">
+</span><span class="nn">[Service]</span><span class="w">
+</span><span class="py">Type</span><span class="p">=</span><span class="s">simple</span>
+<span class="py">User</span><span class="p">=</span><span class="s">stt</span>
+<span class="py">Group</span><span class="p">=</span><span class="s">stt</span>
+<span class="py">WorkingDirectory</span><span class="p">=</span><span class="s">/opt/whisper.cpp</span>
+<span class="py">ExecStart</span><span class="p">=</span><span class="s">/opt/whisper.cpp/build/bin/whisper-server </span><span class="se">\
+</span><span class="w">  </span><span class="s">-m /var/lib/whisper/models/ggml-large-v3-turbo-q8_0.bin </span><span class="se">\
+</span><span class="w">  </span><span class="s">--host 127.0.0.1 </span><span class="se">\
+</span><span class="w">  </span><span class="s">--port 8080 </span><span class="se">\
+</span><span class="w">  </span><span class="s">--convert </span><span class="se">\
+</span><span class="w">  </span><span class="s">-ng </span><span class="se">\
+</span><span class="w">  </span><span class="s">-l pt </span><span class="se">\
+</span><span class="w">  </span><span class="s">--inference-path /audio/transcriptions </span><span class="se">\
+</span><span class="w">  </span><span class="s">-t 4</span>
+<span class="py">Restart</span><span class="p">=</span><span class="s">on-failure</span>
+<span class="py">RestartSec</span><span class="p">=</span><span class="s">5</span>
+<span class="py">Environment</span><span class="p">=</span><span class="s">OMP_NUM_THREADS=4</span>
+<span class="w">
+</span><span class="nn">[Install]</span><span class="w">
+</span><span class="py">WantedBy</span><span class="p">=</span><span class="s">multi-user.target</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Siguiente:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>systemctl daemon-reload
+<span class="nb">sudo </span>systemctl <span class="nb">enable</span> <span class="nt">--now</span> whisper-server
+<span class="nb">sudo </span>systemctl status whisper-server
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Lo importante es no copiar la unidad literalmente. Está haciendo explícito el comportamiento de usuario, directorio de trabajo, modelo cargado, puerto y reinicio. Cuando alguno de ellos está implícito, el servicio generalmente funciona hasta el próximo mantenimiento.</p>
+<h2 id="la-prueba-que-valida-la-integración">
+  
+  
+    <a href="#la-prueba-que-valida-la-integración" class="anchor-heading" aria-labelledby="la-prueba-que-valida-la-integración"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La prueba que valida la integración
+  
+  
+</h2>
+    
+
+<p>No consideraría que el servicio está listo solo porque el puerto responda. La prueba debe enviar un archivo en el mismo formato que el cliente usa y verificar el formato de respuesta que espera.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre>curl <span class="nt">--fail-with-body</span> <span class="nt">-X</span> POST http://127.0.0.1:8080/audio/transcriptions <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">file</span><span class="o">=</span><span class="s2">"@nota-de-voz.webm"</span> <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">language</span><span class="o">=</span><span class="s2">"pt"</span> <span class="se">\</span>
+  <span class="nt">-F</span> <span class="nv">response_format</span><span class="o">=</span><span class="s2">"json"</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Validaría al menos cuatro cosas:</p>
+
+<ul>
+  <li>el servidor acepta WEBM/Opus, además de un WAV de laboratorio;</li>
+  <li>la respuesta contiene el campo que el cliente lee;</li>
+  <li>una grabación en portugués no está pegada al entorno inglés;</li>
+  <li>Los fallos de conversión aparecen en los registros con suficiente información para el diagnóstico.</li>
+</ul>
+
+<p>Si el registro dice que no fue capaz de decodificar el audio, primero revisaría la compilación con FFmpeg y la disponibilidad del binario <code class="language-plaintext highlighter-rouge">ffmpeg</code> para el usuario del servicio. Este fue el punto de integración más sensible en la configuración.</p>
+<h2 id="la-privacidad-local-no-elimina-la-responsabilidad-operativa">
+  
+  
+    <a href="#la-privacidad-local-no-elimina-la-responsabilidad-operativa" class="anchor-heading" aria-labelledby="la-privacidad-local-no-elimina-la-responsabilidad-operativa"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La privacidad local no elimina la responsabilidad operativa
+  
+  
+</h2>
+    
+
+<p>Mantener la inferencia local evita enviar el audio a un proveedor externo, pero no hace que el servicio sea seguro automáticamente.</p>
+
+<p>Todavía hay archivos temporales, registros, copias de seguridad, permisos de directorio y un puerto HTTP para administrar. Si el audio contiene información confidencial, decidiría conscientemente:</p>
+
+<ul>
+  <li>cuánto tiempo pueden existir los archivos temporales;</li>
+  <li>quien puede llamar al endpoint;</li>
+  <li>si el proxy necesita autenticar al cliente;</li>
+  <li>qué datos pueden aparecer en los registros;</li>
+  <li>cómo se actualizarán y verificarán los modelos y binarios.</li>
+</ul>
+
+<p>En un entorno compartido, evitaría exponer la ruta sin autenticación solo porque está dentro de la red privada. La red privada reduce la superficie; no reemplaza una política de acceso.</p>
+<h2 id="cuándo-elegiría-otra-arquitectura">
+  
+  
+    <a href="#cuándo-elegiría-otra-arquitectura" class="anchor-heading" aria-labelledby="cuándo-elegiría-otra-arquitectura"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Cuándo elegiría otra arquitectura?
+  
+  
+</h2>
+    
+
+<p>Este enfoque es adecuado para una instancia pequeña, uso interno y carga que se ajusta al host. Comienza a perder su ventaja cuando cambia el requisito.</p>
+
+<p>Buscaría otra solución cuando fuera necesario:</p>
+
+<ul>
+  <li>Procesar muchos audios simultáneos con latencia predecible.</li>
+  <li>utilizar la GPU para reducir el tiempo de transcripción;</li>
+  <li>escalar horizontalmente y distribuir colas;</li>
+  <li>mantener una alta disponibilidad entre las máquinas;</li>
+  <li>ofrecer el servicio como un producto público con control de consumo;</li>
+  <li>aplicar la diarización, el postprocesamiento o la retención de artefactos más complejos.</li>
+</ul>
+
+<p>En estas situaciones, el punto final soportado sigue siendo útil. La implementación detrás de él puede migrar a una cola, un grupo de trabajadores u otro backend sin obligar a los clientes a volver a aprender el contrato.</p>
+<h2 id="conclusión">
+  
+  
+    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
+  
+  
+</h2>
+    
+
+<p>La principal ventaja de esta configuración no era solo transcribir audio sin una API externa, sino mantener la transcripción como una capacidad local con una interfaz estable.</p>
+
+<p>Para un escenario de volumen bajo a medio, comenzaría con una sola instancia de <code class="language-plaintext highlighter-rouge">whisper.cpp</code>, conversión a través de FFmpeg y una ruta que admita <code class="language-plaintext highlighter-rouge">/audio/transcriptions</code>. Mediría la calidad, el tiempo de respuesta y el uso de la CPU con audio real. Solo entonces decidiría si vale la pena invertir en GPU, cola o múltiples trabajadores.</p>
+
+<p>El cliente continúa hablando con una API de transcripción. La infraestructura detrás de ella puede evolucionar al ritmo que el entorno permite.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: AI, Susurrar, Discurso a texto, Homelab, Infraestructura</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/tecnologia-en-2026-de-un-regreso-a-la-luna-a-los-agentes-de-ia/">Tecnología en 2026, de un regreso a la Luna a los agentes de IA</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/">¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/">AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/la-calidad-la-latencia-y-la-disponibilidad-tienen-un-precio-en-los-modelos-de-ia/">La calidad, la latencia y la disponibilidad tienen un precio en los modelos de IA</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/artigos/whisper-cpp-api-local-transcricao-compativel/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/whisper-cpp-running-locally-a-transcription-api-without-the-cloud/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/" rel="canonical">https://www.gpupo.com/es/tecnologia/whisper-cpp-en-local-una-api-de-transcripcion-sin-la-nube/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

@@ -1,0 +1,1474 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Cómo usar un harness como asistente para tomar notas | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Cómo usar un harness como asistente para tomar notas" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Cómo conectar un agente a mis notas en Markdown para guardar, relacionar y buscar información sin que se quede en la conversación." />
+<meta property="og:description" content="Cómo conectar un agente a mis notas en Markdown para guardar, relacionar y buscar información sin que se quede en la conversación." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/codex-vault-assistente-anotacao.webp" />
+<meta property="og:image:height" content="1035" />
+<meta property="og:image:width" content="1361" />
+<meta property="og:image:alt" content="Terminal con Codex comprobando enlaces Markdown y creando un mapa de contenido en un almacén de notas" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-10-02T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/codex-vault-assistente-anotacao.webp" />
+<meta name="twitter:image:alt" content="Terminal con Codex comprobando enlaces Markdown y creando un mapa de contenido en un almacén de notas" />
+<meta property="twitter:title" content="Cómo usar un harness como asistente para tomar notas" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-10-02T00:00:00-03:00","datePublished":"2026-10-02T00:00:00-03:00","description":"Cómo conectar un agente a mis notas en Markdown para guardar, relacionar y buscar información sin que se quede en la conversación.","headline":"Cómo usar un harness como asistente para tomar notas","image":{"alt":"Terminal con Codex comprobando enlaces Markdown y creando un mapa de contenido en un almacén de notas","width":1361,"height":1035,"url":"https://www.gpupo.com/assets/images/codex-vault-assistente-anotacao.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/"},"url":"https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/como-usar-um-harness-como-assistente-de-anotacao/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/como-usar-um-harness-como-assistente-de-anotacao/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/",
+  "name": "Cómo usar un harness como asistente para tomar notas",
+  "headline": "Cómo usar un harness como asistente para tomar notas",
+  "description": "Cómo conectar un agente a mis notas en Markdown para guardar, relacionar y buscar información sin que se quede en la conversación.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-10-02T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/como-usar-um-harness-como-assistente-de-anotacao/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Cómo usar un harness como asistente para tomar notas
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-10-02T00:00:00-03:00" itemprop="datePublished">02/10/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/como-usar-um-harness-como-assistente-de-anotacao/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Cómo conectar un agente a mis notas en Markdown para guardar, relacionar y buscar información sin que se quede en la conversación.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/como-usar-um-harness-como-assistente-de-anotacao/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#el-modelo-por-sí-solo-no-es-el-asistente">El modelo por sí solo no es el asistente</a></li><li><a href="#basta-con-pedirle-al-agente-que-tome-nota">Basta con pedirle al agente que tome nota</a></li><li><a href="#archivos-que-siguen-siendo-nuestros">Archivos que siguen siendo nuestros</a></li><li><a href="#agentsmd-funciona-como-un-manual-de-trabajo">AGENTS.md funciona como un manual de trabajo</a></li><li><a href="#la-estructura-puede-crecer-con-el-uso">La estructura puede crecer con el uso</a></li><li><a href="#un-ejemplo-estoy-pensando-en-comprar-algo">Un ejemplo: estoy pensando en comprar algo</a></li><li><a href="#otro-ejemplo-una-lectura">Otro ejemplo: una lectura</a></li><li><a href="#el-agente-también-puede-buscar">El agente también puede buscar</a></li><li><a href="#local-no-significa-automáticamente-privado">Local no significa automáticamente privado</a></li><li><a href="#tomar-notas-deja-de-ser-gestionar-archivos">Tomar notas deja de ser gestionar archivos</a></li><li><a href="#harness-assistente-anotacao-title">Un asistente para el cuaderno</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body post-body--editorial-code" itemprop="articleBody">
+    <p>Durante mucho tiempo, tomar notas significaba elegir dónde almacenar algo.</p>
+
+<p>Abrimos una aplicación, creamos una nota, pensamos en un título, elegimos una carpeta, tal vez agregamos algunas etiquetas, enlazamos a otras notas y seguimos adelante.</p>
+
+<p>Funciona.</p>
+
+<p>Pero hay un coste oculto: además de tener la idea, necesitamos gestionar el sistema que almacena la idea.</p>
+
+<p>Aquí es donde empieza a interesarme el <em>harness</em>.</p>
+<h2 id="el-modelo-por-sí-solo-no-es-el-asistente">
+  
+  
+    <a href="#el-modelo-por-sí-solo-no-es-el-asistente" class="anchor-heading" aria-labelledby="el-modelo-por-sí-solo-no-es-el-asistente"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El modelo por sí solo no es el asistente
+  
+  
+</h2>
+    
+
+<p>En este texto, utilizo <em>harness</em> como el nombre del entorno que pone el modelo a trabajar: instrucciones, herramientas, permisos y el flujo que convierte una respuesta en acción.</p>
+
+<p>El término no identifica una sola arquitectura. Dependiendo del producto, este entorno puede tener capacidades y límites muy diferentes.</p>
+
+<p>Cuando hablamos con un modelo de lenguaje en una ventana de chat, puede escribir, resumir, clasificar y sugerir. Esto no significa, en sí mismo, que pueda cuidar de nuestras calificaciones.</p>
+
+<p>Para ello, el sistema debe ofrecer acceso al lugar donde existen y las operaciones necesarias para trabajar allí. Puede incluir herramientas para:</p>
+
+<ul>
+  <li>leer y escribir archivos;</li>
+  <li>navegar por directorios;</li>
+  <li>ejecutar comandos;</li>
+  <li>buscar en la web;</li>
+  <li>consultar servicios externos.</li>
+</ul>
+
+<p>El modelo interpreta la solicitud y propone qué hacer. El harness proporciona herramientas, aplica permisos y realiza operaciones autorizadas.</p>
+
+<p>Esta distinción importa. La capacidad no está solo en el modelo. También depende de lo que el entorno le permita leer, cambiar y consultar.</p>
+<h2 id="basta-con-pedirle-al-agente-que-tome-nota">
+  
+  
+    <a href="#basta-con-pedirle-al-agente-que-tome-nota" class="anchor-heading" aria-labelledby="basta-con-pedirle-al-agente-que-tome-nota"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Basta con pedirle al agente que tome nota
+  
+  
+</h2>
+    
+
+<p>Imagina que nuestras notas son archivos Markdown dentro de un directorio. Obsidian puede abrir esta misma carpeta para navegar y editar, pero también puede entregarla a un agente a través de un harness.</p>
+
+<p>A partir de ahí, en lugar de hacer todo el trabajo manual, podemos decir:</p>
+
+<blockquote>
+  <p>Escribe esta recomendación de la película.</p>
+</blockquote>
+
+<p>En un entorno configurado para ello, el agente puede crear la nota, registrar la fecha y la fuente de la indicación y buscar relaciones con personas, directores o sujetos ya presentes en el archivo.</p>
+
+<p>Entonces podemos preguntar:</p>
+
+<blockquote>
+  <p>¿Cuál fue la película que grabé hace algún tiempo?</p>
+</blockquote>
+
+<p>El agente tiene un lugar para mirar.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/codex-vault-assistente-anotacao.webp" alt="Terminal con Codex comprobando enlaces Markdown y creando un mapa de contenido en un almacén de notas." width="1361" height="1035" loading="lazy" decoding="async" />
+  <figcaption>O Codex trabajando directamente en mi bóveda de notas: creando el mapa de contenido del proyecto y comprobando los enlaces Markdown.</figcaption>
+</figure>
+
+<p>Esto es diferente de usar un chatbot como bloc de notas. El conocimiento no solo permanece en la conversación. Se persiste en un sistema que permanece disponible para otras sesiones, herramientas y modelos.</p>
+<h2 id="archivos-que-siguen-siendo-nuestros">
+  
+  
+    <a href="#archivos-que-siguen-siendo-nuestros" class="anchor-heading" aria-labelledby="archivos-que-siguen-siendo-nuestros"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Archivos que siguen siendo nuestros
+  
+  
+</h2>
+    
+
+<p>No es necesario comenzar con una base de datos creada especialmente para IA. Podemos trabajar con elementos simples:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>meu-caderno/
+├── AGENTS.md
+├── inbox/
+├── notes/
+├── attachments/
+└── templates/
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Las notas pueden permanecer en Markdown. Imágenes, PDFs y otros archivos adjuntos pueden sentarse junto a ellos.</p>
+
+<p>Sin embargo, estar en el directorio no hace que todos los archivos adjuntos se puedan buscar automáticamente. El harness aún necesita herramientas capaces de extraer texto, leer metadatos o aplicar OCR cuando el contenido es solo una imagen.</p>
+
+<p>Si mañana cambiamos el agente, modelo o harness, los archivos seguirán ahí. Obsidian continúa abriendo el directorio. Un editor de texto continúa abriendo las notas. Git continúa pudiendo cambiar versiones.</p>
+
+<p>Sin embargo, esta portabilidad no se realiza automáticamente, sino que se basa en mantener los datos en formatos legibles por humanos, documentar las convenciones y evitar que una parte esencial del sistema exista únicamente dentro de un servicio propietario.</p>
+
+<p>Los archivos planos tampoco resuelven todos los escenarios. Si el volumen crece demasiado, varias personas necesitan editar al mismo tiempo, o las consultas requieren una estructura rígida, puede ser necesario un índice o una base de datos. El punto es que no necesitamos comenzar allí para experimentar el flujo.</p>
+
+<p>La inteligencia puede cambiar. La base de conocimientos no necesita cambiar con ella.</p>
+<h2 id="agentsmd-funciona-como-un-manual-de-trabajo">
+  
+  
+    <a href="#agentsmd-funciona-como-un-manual-de-trabajo" class="anchor-heading" aria-labelledby="agentsmd-funciona-como-un-manual-de-trabajo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> <code class="language-plaintext highlighter-rouge">AGENTS.md</code> funciona como un manual de trabajo
+  
+  
+</h2>
+    
+
+<p>Si el agente va a cambiar nuestras calificaciones, necesita saber cómo queremos que se haga.</p>
+
+<p>Ahí es donde un archivo como <code class="language-plaintext highlighter-rouge">AGENTS.md</code> es útil. Él puede explicar:</p>
+
+<ul>
+  <li>que ese directorio es una bóveda de notas;</li>
+  <li>cómo nombrar los archivos;</li>
+  <li>cuándo crear una nota y cuándo actualizar una existente;</li>
+  <li>cómo representar a personas, empresas, obras y decisiones;</li>
+  <li>cómo guardar fuentes y fechas de consulta;</li>
+  <li>cómo relacionar temas;</li>
+  <li>qué información no puede ser cambiada;</li>
+  <li>los cambios requieren revisión humana.</li>
+</ul>
+
+<p>Esta convención no se aplica a todos los harnesses. En concreto, en Codex <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">documentación oficial sobre <code class="language-plaintext highlighter-rouge">AGENTS.md</code></a> explica que los archivos se leen al comienzo de la ejecución y se combinan desde el ámbito global hasta el directorio de trabajo. Instrucciones más cercanas al archivo en el que trabaja el agente pueden especializar las reglas más generales.</p>
+
+<p>Esto reduce la necesidad de repetir el mismo contexto cada sesión. Una regla como esta puede estar en el entorno mismo:</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>Quando uma nova nota mencionar uma pessoa, livro ou empresa já existente,
+adicione o link correspondente.
+
+Não invente relações apenas porque duas notas usam palavras parecidas.
+
+Registre a origem e a data de consulta de toda informação trazida da web.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El agente no necesita recordar la conversación anterior. Necesita poder volver a leer las instrucciones y encontrar los archivos nuevamente.</p>
+<h2 id="la-estructura-puede-crecer-con-el-uso">
+  
+  
+    <a href="#la-estructura-puede-crecer-con-el-uso" class="anchor-heading" aria-labelledby="la-estructura-puede-crecer-con-el-uso"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La estructura puede crecer con el uso
+  
+  
+</h2>
+    
+
+<p>Tampoco es necesario dibujar toda la taxonomía antes de comenzar.</p>
+
+<p>Existe el riesgo de crear un árbol de directorios grande cuando todavía no hay suficiente material para mostrar qué divisiones serán útiles. Podemos comenzar con una bandeja de entrada y algunas notas:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>um livro
+uma reunião
+um produto em avaliação
+uma ideia
+uma decisão
+uma empresa
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>A medida que el material aparece, comienzan a surgir patrones. Tal vez tenga sentido separar las empresas. Tal vez aparezcan proyectos, equipos, libros, decisiones o investigaciones.</p>
+
+<p>El sistema puede ganar estructura en respuesta al uso real. El harness disminuye el trabajo mecánico de renombrar, mover y actualizar enlaces, pero no debe reorganizar todo en silencio. Los cambios amplios deben ser revisables y, cuando sea posible, versionados.</p>
+<h2 id="un-ejemplo-estoy-pensando-en-comprar-algo">
+  
+  
+    <a href="#un-ejemplo-estoy-pensando-en-comprar-algo" class="anchor-heading" aria-labelledby="un-ejemplo-estoy-pensando-en-comprar-algo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Un ejemplo: estoy pensando en comprar algo
+  
+  
+</h2>
+    
+
+<p>Estamos navegando por la web y encontramos un interesante equipo. Copiamos la dirección y decimos:</p>
+
+<blockquote>
+  <p>Estoy pensando en comprar esto.</p>
+</blockquote>
+
+<p>El agente puede registrar el producto, la URL, el precio encontrado y la razón del interés. A medida que los precios cambian, también vale la pena preservar la moneda, la tienda y la fecha de la consulta:</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre><span class="gh"># Interface de áudio — modelo X</span>
+<span class="p">
+-</span> Estado: considerando
+<span class="p">-</span> Fonte: https://exemplo.com/produto
+<span class="p">-</span> Preço observado: R$ 999
+<span class="p">-</span> Consultado em: 2026-10-02
+<span class="p">-</span> Motivo: usar nas gravações em casa
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Unos días después encontramos a un competidor:</p>
+
+<blockquote>
+  <p>Compara con el que estaba considerando y registrando.</p>
+</blockquote>
+
+<p>Ahora puede haber una relación entre los dos. Luego compramos uno de ellos:</p>
+
+<blockquote>
+  <p>Yo compré esto.</p>
+</blockquote>
+
+<p>El agente puede actualizar el estado o crear el registro de compra y vincularlo a la búsqueda anterior.</p>
+
+<p>Meses después, esa corta secuencia cuenta una historia:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>pesquisa → comparação → decisão → compra
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No era necesario diseñar una base de datos completa antes de comenzar. La estructura apareció durante el uso.</p>
+<h2 id="otro-ejemplo-una-lectura">
+  
+  
+    <a href="#otro-ejemplo-una-lectura" class="anchor-heading" aria-labelledby="otro-ejemplo-una-lectura"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Otro ejemplo: una lectura
+  
+  
+</h2>
+    
+
+<p>Mientras lees un libro surge una idea:</p>
+
+<blockquote>
+  <p>Escribe esta idea y relatélala con el libro.</p>
+</blockquote>
+
+<p>Más tarde, aparece otra reflexión sobre el mismo tema. El agente puede sugerir una conexión con la primera nota. Luego encontramos otro libro que trata el tema y el sistema comienza a formar una pequeña red de conocimiento.</p>
+
+<p>Meses después, al investigar el tema, podemos redescubrir ideas que ya habían salido de nuestra memoria.</p>
+
+<p>Es la misma posibilidad que me interesa en la historia de <a href="/es/tecnologia/zettelkasten-la-larga-historia-de-pensar-con-trozos-de-papel/">Zettelkasten</a>: el valor no está solo en las notas individuales, sino en los caminos que logramos seguir entre ellas.</p>
+
+<p>El agente puede ayudar a encontrar candidatos de conexión. La decisión de que dos ideas realmente tienen una relación sigue mereciendo juicio. Coincidencia de palabras no es lo mismo que relación de significado.</p>
+<h2 id="el-agente-también-puede-buscar">
+  
+  
+    <a href="#el-agente-también-puede-buscar" class="anchor-heading" aria-labelledby="el-agente-también-puede-buscar"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El agente también puede buscar
+  
+  
+</h2>
+    
+
+<p>Un harness puede ofrecer herramientas más allá del sistema de archivos. Si hay acceso a la web, podemos pedirle al agente que consulte el sitio web de una empresa, recupere la hoja de datos técnicos de un equipo o busque datos bibliográficos de un libro.</p>
+
+<p>En este punto, deja de ser solo un archivista y comienza a ayudar con la investigación del archivo en sí.</p>
+
+<p>Pero la información externa debe entrar correctamente. Yo mantendría al menos tres distinciones visibles:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>o que eu escrevi
+o que veio de uma fonte
+o que o agente inferiu
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Sin esta separación, una síntesis producida por el modelo puede parecer una nota personal antigua, y una inferencia puede reaparecer meses después como si fuera un hecho confirmado.</p>
+
+<p>También evitaría permitir que una búsqueda web sobrescriba silenciosamente el contenido original. Es más seguro agregar la fuente, la fecha y el resultado en una sección identificada o proponer un cambio para su revisión.</p>
+<h2 id="local-no-significa-automáticamente-privado">
+  
+  
+    <a href="#local-no-significa-automáticamente-privado" class="anchor-heading" aria-labelledby="local-no-significa-automáticamente-privado"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Local no significa automáticamente privado
+  
+  
+</h2>
+    
+
+<p>No necesitamos transformar inmediatamente este sistema en un servidor, aplicación o servicio accesible a través del teléfono móvil.</p>
+
+<p>Si el agente tiene acceso a notas personales, archivos y otras herramientas informáticas, exponerlos en Internet aumenta la superficie de riesgo. En muchos escenarios, tiene sentido mantener el harness restringido a la máquina y otorgar solo los permisos necesarios para el trabajo.</p>
+
+<p>Aún así, “local” no garantiza que todos los datos permanezcan en el equipo. Esto depende del modelo utilizado, los servicios conectados, las herramientas y la configuración de la red. Un agente que se ejecuta localmente puede enviar contenido a una API remota.</p>
+
+<p>Antes de darle acceso a mi bóveda personal, comprobaría:</p>
+
+<ul>
+  <li>a qué directorios puede leer y escribir;</li>
+  <li>a qué servicios se pueden enviar los contenidos;</li>
+  <li>qué operaciones requieren aprobación;</li>
+  <li>cómo revisar y revertir los cambios</li>
+  <li>donde se encuentran los registros, las copias de seguridad y el historial;</li>
+  <li>que las notas contienen datos que no deben ser expuestos.</li>
+</ul>
+
+<p>Durante el día, una alternativa sencilla es escribirlo en papel o en una bandeja de entrada limitada. Luego transferimos lo que vale la pena al sistema. Este paso parece menos conveniente, pero también funciona como proyección: no todo necesita entrar en el archivo permanente.</p>
+<h2 id="tomar-notas-deja-de-ser-gestionar-archivos">
+  
+  
+    <a href="#tomar-notas-deja-de-ser-gestionar-archivos" class="anchor-heading" aria-labelledby="tomar-notas-deja-de-ser-gestionar-archivos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Tomar notas deja de ser gestionar archivos
+  
+  
+</h2>
+    
+
+<p>Con un asistente trabajando en el sistema, la preocupación cambia.</p>
+
+<p>Antes de preguntar:</p>
+
+<blockquote>
+  <p>¿Dónde debo guardar esto?</p>
+</blockquote>
+
+<p>Ahora podemos preguntar:</p>
+
+<blockquote>
+  <p>¿Vale la pena conservarlo?</p>
+</blockquote>
+
+<p>La primera pregunta es sobre la gestión de archivos. La segunda es sobre el conocimiento.</p>
+
+<p>Si decidimos grabar algo, podemos delegar parte del trabajo mecánico: crear, nombrar, estructurar, relacionar y, cuando se autorice, enriquecer la nota.</p>
+
+<p>Esto no significa que se registre automáticamente todo lo que sucede, ya que un sistema que lo capture todo puede producir un gran volumen de ruido.</p>
+
+<p>La elección humana sigue siendo esencial:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>isto foi interessante
+isto foi uma decisão
+quero lembrar desta conversa
+esta ideia talvez volte a ser útil
+esta informação merece sobreviver ao momento
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El agente no necesita decidir todo lo que importa solo, sino que necesita abaratar la conservación, encontrar y revisar lo que elegimos conservar.</p>
+
+<p>Seguimos haciendo lo que llevamos siglos haciendo: tomar notas para no depender exclusivamente de la memoria.</p>
+
+<p>Pero ahora el cuaderno puede tener un asistente.</p>
+
+<section class="editorial-carousel" data-editorial-carousel="" data-carousel-separator=" de " aria-roledescription="carrusel" aria-labelledby="harness-assistente-anotacao-title">
+<h2 id="harness-assistente-anotacao-title">
+  
+  
+    <a href="#harness-assistente-anotacao-title" class="anchor-heading" aria-labelledby="harness-assistente-anotacao-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Un asistente para el cuaderno
+  
+  
+</h2>
+    
+  <p>Collages editoriales generados con IA de este artículo. Las imágenes conservan el texto original en portugués. La transcripción está en español.</p>
+  <p class="editorial-carousel__hint">Desliza el dedo para pasar de diapositiva. Con el foco en el carrusel, puedes usar las flechas del teclado.</p>
+  <div class="editorial-carousel__viewport" id="harness-assistente-anotacao-slides" data-carousel-viewport="" tabindex="0" role="group" aria-label="Diapositivas del carrusel">
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/01.webp" title="Abrir la diapositiva 1 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/01.webp" alt="Original en portugués. El cuaderno puede tener un asistente. Un arnés reúne instrucciones, herramientas y permisos para que el agente trabaje en las notas. Ilustración editorial de collage de papel." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 1 de 6 · El cuaderno puede tener un asistente · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/02.webp" title="Abrir la diapositiva 2 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/02.webp" alt="Diapositiva original en portugués. Podemos decir: “Escribir esto abajo.” Con acceso autorizado, el agente puede crear la nota, grabar la fuente y la fecha, y buscar relaciones en el archivo. Ilustración de collage de papel editorial." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 2 de 6 · Podríamos decir: “Escribe esto” · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/03.webp" title="Abrir la diapositiva 3 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/03.webp" alt="Diapositiva original en portugués. Las notas permanecen en archivos. Markdown puede ser abierto por otros editores y herramientas. La portabilidad depende de los formatos y convenciones que mantenemos. Ilustración editorial de collage de papel." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 3 de 6 · Las notas permanecen en los archivos · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/04.webp" title="Abrir la diapositiva 4 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/04.webp" alt="Diapositiva original en portugués. Reglas para conectar y buscar. AGENTS.md puede guiar el trabajo. Escritura personal separada, fuentes externas e inferencias. Palabras similares no garantizan una relación. Ilustración de collage de papel editorial." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 4 de 6 · Reglas para conectar y buscar · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/05.webp" title="Abrir la diapositiva 5 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/05.webp" alt="La ubicación no garantiza la privacidad. Un agente en su máquina puede enviar contenido a servicios remotos. Compruebe el acceso, los destinos de datos y las formas de revertir los cambios. Ilustración editorial de collage de papel." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 5 de 6 · La ubicación no garantiza privacidad · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+    <figure class="editorial-carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 6">
+      <a href="/assets/images/carousels/harness-assistente-anotacao/06.webp" title="Abrir la diapositiva 6 a tamaño original">
+        <img src="/assets/images/carousels/harness-assistente-anotacao/06.webp" alt="Original diapositiva en portugués. ¿Vale la pena mantener esto? El agente puede reducir el trabajo de creación, organización y recuperación de notas. La elección de lo que merece permanecer sigue siendo nuestra. Ilustración de collage de papel editorial." width="1080" height="1350" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Diapositiva 6 de 6 · ¿Vale la pena conservarlo? · Ilustración generada por IA.</figcaption>
+    </figure>
+    
+  </div>
+  <div class="editorial-carousel__controls" data-carousel-controls="" hidden="">
+    <button class="btn" type="button" data-carousel-previous="" aria-controls="harness-assistente-anotacao-slides" aria-label="Diapositiva anterior" disabled=""><span aria-hidden="true">←</span> Anterior</button>
+    <span class="editorial-carousel__status" data-carousel-status="" role="status" aria-live="polite" aria-atomic="true">1 de 6</span>
+    <button class="btn" type="button" data-carousel-next="" aria-controls="harness-assistente-anotacao-slides" aria-label="Diapositiva siguiente">Siguiente <span aria-hidden="true">→</span></button>
+  </div>
+  <details class="editorial-carousel__transcript">
+    <summary>Leer la transcripción</summary>
+    <ol>
+      <li><p>El cuaderno puede tener un asistente<br />
+<br />
+Un arnés reúne instrucciones, herramientas y permisos para que el agente trabaje en las notas.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+      <li><p>Podríamos decir: “Escribe esto”<br />
+<br />
+Con acceso autorizado, el agente puede crear la nota, registrar la fuente y la fecha, y buscar relaciones en el archivo.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+      <li><p>Las notas permanecen en los archivos<br />
+<br />
+Markdown puede ser abierto por otros editores y herramientas.<br />
+La portabilidad depende de los formatos y convenciones que mantengamos.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+      <li><p>Reglas para conectar y buscar<br />
+<br />
+AGENTS.md puede guiar el trabajo.<br />
+La escritura personal separada, las fuentes externas y las inferencias. Palabras similares no garantizan una relación.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+      <li><p>La ubicación no garantiza privacidad<br />
+<br />
+Un agente en su máquina puede enviar contenido a servicios remotos.<br />
+Compruebe el acceso, los destinos de los datos y las formas de revertir los cambios.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+      <li><p>¿Vale la pena conservarlo?<br />
+<br />
+El agente puede reducir el trabajo de crear, organizar y recuperar notas.<br />
+La elección de lo que merece permanecer sigue siendo nuestra.<br />
+<br />
+Gilmar Pupo · gpupo.com</p></li>
+    </ol>
+  </details>
+</section>
+<script src="/assets/js/editorial-carousel.js" defer=""></script>
+
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Agentes de IA, Gestión del conocimiento, Markdown, Obsidian, AGENTS.md</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pueden-descubrir-los-agentes-de-ia-en-mi-correo-electronico/">¿Qué pueden descubrir los agentes de IA en mi correo electrónico?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-significa-conocer-a-alguien-cuando-eres-una-inteligencia-artificial/">¿Qué significa conocer a alguien cuando eres una inteligencia artificial?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/lo-que-aprendi-al-recibir-correcciones-por-una-agente-de-ia-invitada/">Lo que aprendí al recibir correcciones, por una agente de IA invitada</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pasa-cuando-ponemos-a-trabajar-a-agentes-de-ia-en-contabilidad/">¿Qué pasa cuando ponemos a trabajar a agentes de IA en contabilidad?</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/como-usar-um-harness-como-assistente-de-anotacao/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/" rel="canonical">https://www.gpupo.com/es/tecnologia/como-usar-un-harness-como-asistente-para-tomar-notas/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

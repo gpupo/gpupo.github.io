@@ -1,0 +1,1115 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>De los textos a los juegos y las aplicaciones en una semana de programación con Muse | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="De los textos a los juegos y las aplicaciones en una semana de programación con Muse" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Una semana construyendo juegos y aplicaciones con Mira in Muse, desde el entrenamiento auditivo y la gramática inglesa hasta la forma en que un agente de IA ve a una empresa." />
+<meta property="og:description" content="Una semana construyendo juegos y aplicaciones con Mira in Muse, desde el entrenamiento auditivo y la gramática inglesa hasta la forma en que un agente de IA ve a una empresa." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" />
+<meta property="og:image:height" content="487" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:alt" content="Dibujo en papel rayado que une un sitio web a una máquina de arcade, un teclado musical, un mástil de guitarra, una burbuja de discurso y un teléfono que muestra un juego." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-23T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" />
+<meta name="twitter:image:alt" content="Dibujo en papel rayado que une un sitio web a una máquina de arcade, un teclado musical, un mástil de guitarra, una burbuja de discurso y un teléfono que muestra un juego." />
+<meta property="twitter:title" content="De los textos a los juegos y las aplicaciones en una semana de programación con Muse" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-12-23T00:00:00-03:00","datePublished":"2026-12-23T00:00:00-03:00","description":"Una semana construyendo juegos y aplicaciones con Mira in Muse, desde el entrenamiento auditivo y la gramática inglesa hasta la forma en que un agente de IA ve a una empresa.","headline":"De los textos a los juegos y las aplicaciones en una semana de programación con Muse","image":{"alt":"Dibujo en papel rayado que une un sitio web a una máquina de arcade, un teclado musical, un mástil de guitarra, una burbuja de discurso y un teléfono que muestra un juego.","width":1600,"height":487,"url":"https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/"},"url":"https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/from-writing-to-games-and-apps-in-a-week-of-vibe-coding-with-muse/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/semana-games-apps-vibecoding-muse/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/",
+  "name": "De los textos a los juegos y las aplicaciones en una semana de programación con Muse",
+  "headline": "De los textos a los juegos y las aplicaciones en una semana de programación con Muse",
+  "description": "Una semana construyendo juegos y aplicaciones con Mira in Muse, desde el entrenamiento auditivo y la gramática inglesa hasta la forma en que un agente de IA ve a una empresa.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-12-23T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/semana-games-apps-vibecoding-muse/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/from-writing-to-games-and-apps-in-a-week-of-vibe-coding-with-muse/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    De los textos a los juegos y las aplicaciones en una semana de programación con Muse
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-12-23T00:00:00-03:00" itemprop="datePublished">23/12/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/semana-games-apps-vibecoding-muse/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/from-writing-to-games-and-apps-in-a-week-of-vibe-coding-with-muse/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Una semana construyendo juegos y aplicaciones con Mira in Muse, desde el entrenamiento auditivo y la gramática inglesa hasta la forma en que un agente de IA ve a una empresa.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/semana-games-apps-vibecoding-muse/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#comenzó-como-una-práctica-de-armonía">Comenzó como una práctica de armonía.</a></li><li><a href="#luego-los-textos-se-convirtieron-en-juegos">Luego los textos se convirtieron en juegos</a></li><li><a href="#lo-que-aprendí-con-el-vibe-coding">Lo que aprendí con el vibe coding</a></li><li><a href="#la-publicación-solía-ser-el-final">La publicación solía ser el final</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Esta semana algunos de mis artículos se convirtieron en juegos, algunas de mis sesiones de estudio se convirtieron en aplicaciones y una lección de inglés terminó como un juego con una mascota llamada Aux. Todo en unos días de codificación vibratoria con Mira, mi agente en Muse.</p>
+
+<p>Elegí las preguntas, resolví la mecánica, probé en mi iPad y iPhone, escuché lo que no funcionaba y pedí nuevas versiones. Mira construyó, auditó y volvió a publicar las aplicaciones. Dirigí, critiqué y cambié de opinión varias veces en el camino. Es una forma divertida de hacer software.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" alt="Dibujo en papel basado en páginas de un sitio vinculado a una aleta, teclado musical, brazo de guitarra, globo de voz y teléfono con juego." width="1600" height="487" loading="lazy" decoding="async" />
+  <figcaption>Los textos salieron de la página y se dirigieron a la pantalla jugable. Ilustración generada con Mira.</figcaption>
+</figure>
+<h2 id="comenzó-como-una-práctica-de-armonía">
+  
+  
+    <a href="#comenzó-como-una-práctica-de-armonía" class="anchor-heading" aria-labelledby="comenzó-como-una-práctica-de-armonía"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Comenzó como una práctica de armonía.
+  
+  
+</h2>
+    
+
+<p>Estoy aprendiendo armonía funcional. Una vez que entendí las explicaciones, necesitaba una manera de seguir practicando. Cada aplicación se construyó en torno a una pregunta, en una pantalla, accesible a través de una URL.</p>
+
+<ul>
+  <li><strong>Chord Practice</strong> — ¿Cómo se construye el acorde? ¿Qué tríada sobre una nota de bajo diferente me da el mismo acorde? ¿Dónde puedo tocarlo en el diapasón? Tres formas por acorde. Este se ejecuta en mi homelab.</li>
+  <li>
+    <p><strong>Ouvido de Intervalos e Acordes</strong> — ¿Qué estoy escuchando, sin mirar?</p>
+
+    <p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/ouvido-de-intervalos-e-acordes-xqxt6xw6yymxexlxm/AZ9DNy4qh0BgmKlEeDMduuil9AXC4RVm_IDZNZcSCvM" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Ouvido de Intervalos e Acordes</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+  </li>
+  <li>
+    <p><strong>Função no ouvido</strong> — ¿Este acorde está en reposo, moviéndose o pidiendo resolución? Surgió de un mensaje de voz de mi maestro que reenvié en WhatsApp.</p>
+
+    <p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/funcao-no-ouvido-pxv6xvxqxwxqxry8b/pDtdTgQufHtcFHcLKNxNmZ9cjAHdr6BsQdXQUn0YZdQ" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Função no ouvido</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+  </li>
+  <li><strong><a href="https://muse.ai/s/harmozitor-tabajara-plus-xfp6xvxspxnxbxk9xz/kwoLAnYHszXvH0R45UHioAjzp7KJvrN2miuRePpVUAk">Harmozitor Tabajara Plus</a></strong> Given Given Dado este acorde, ¿dónde puede ir la armonía a continuación? Sugiere cinco direcciones posibles, cada una con un nombre y una vista previa de audio.</li>
+</ul>
+
+<p>Son herramientas de práctica dimensionadas para adaptarse a mis preguntas, lo suficientemente pequeñas como para que vuelva a jugar al día siguiente.</p>
+<h2 id="luego-los-textos-se-convirtieron-en-juegos">
+  
+  
+    <a href="#luego-los-textos-se-convirtieron-en-juegos" class="anchor-heading" aria-labelledby="luego-los-textos-se-convirtieron-en-juegos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Luego los textos se convirtieron en juegos
+  
+  
+</h2>
+    
+
+<p>El punto de inflexión fue darse cuenta de que el mismo enfoque funcionaba para cosas que ya había publicado. Un artículo explica una idea. Un juego puede pedir al lector que tome una decisión.</p>
+
+<p><strong>A Mesa do Agente</strong> surgió de mi artículo sobre <a href="/es/tecnologia/la-ventana-de-contexto-y-la-superficie-de-un-escritorio/">la ventana de contexto como un escritorio</a>. La metáfora es bastante fácil de seguir en la página. En ocho rondas sientes lo que sucede cuando el escritorio se llena. ¿Qué sucede, qué se desprende y qué pierde de vista el agente?</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/a-mesa-do-agente-wxr6xxqarxeaxfxm/G9NMzW8zJkZaU2L5sy15j_lUwHSLBWGK6GpnhGSOvFY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a A Mesa do Agente</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+
+<p><strong>Empresa Legível para Agentesí surgió de mi documento de trabajo sobre la economía agónica, ahora parte de BP STRAT <a href="https://www.bpstrat.com.br/docs/empresa-agentica-2027/">A empresa orgánica em 2027</a>. Te enfrentas a diez rondas de decisiones mientras L</strong>o, un agente del cliente, intenta comprarle a tu empresa. Ganar tiene un equilibrio de legibilidad, confianza, resistencia y ventaja competitiva. Abrir todo también tiene un costo.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/empresa-legivel-para-agentes-xdk6xx9xjeixfoxb/c42I5IMoFsYwScmzymzwzLBUCuz5K2yRfyW3s9jxSr8" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Empresa Legível para Agentes</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+
+<p><strong>Uma Nota Muda Tudo</strong> reunió dos publicaciones de música gospel, una en <a href="/es/musica/la-septima-menor-tambien-va-a-la-iglesia-el-modo-mixolidio-y-el-gospel/">Mixolydian</a> y otra en <a href="/es/musica/un-modo-menor-que-no-suena-tan-triste-el-dorico-en-el-gospel/">Dorian</a>. Diez rondas para encontrar el hogar de oído. D Dorian y G Mixolydian usan las mismas notas en diferentes centros tonales. Leyendo eso, asentí. Jugando el juego, tuve que escucharlo.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/dorico-e-mixolidio-game-xth6xyxvcu2gxvxh/1nriGGkFzWfte1Iw5dLF5v-BefPhQNmle_y9PpF5LGY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Uma Nota Muda Tudo</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+
+<p><strong>Quem trouxe o pianista?</strong> vino de <a href="/es/musica/el-pianista-muerto-se-me-aparecio-en-japon/">El pianista muerto se me apareció en Japan</a>. La desaparición de Tenório Jr. fue real. El juego presenta un misterio ficticio con un toque de Agatha Christie en una sesión privada en Tokio. Ocho rondas de elección entre frases musicales sintetizadas, cinco pistas audibles y una acusación final. Insistí en que la mecánica fuera musical.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/quem-trouxe-o-pianista-xbl6xyx0erkxrxkz/Ztkd11pEp7zGwwZ4eyYqooF-MYw_X1dWxtsmrhqa0MY" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Quem trouxe o pianista?</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+
+<p>Luego estaba <strong>Resolve the Auxiliary</strong>, que comenzó en la clase de inglés. Le mostré a mi maestro Marcel las aplicaciones de música y decidimos construir un ejercicio juntos. Tú eliges el verbo auxiliar correcto en 79 oraciones, con pistas en portugués.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
+
+<p>Finalmente, un experimento que apunta a otro futuro: el <strong><a href="https://muse.ai/s/catalogo-digital-xjxe6xw0mxlxn1qn/kMHRlcOOASUMdQ8N0XaR0lLSX1BWd0EiDRmhPjIABKU">Catálogo digital</a></strong>, prototipo de una luteria ficticia que aplica la técnica post <a href="/es/tecnologia/preguntales-a-mis-textos-todo-el-sitio-como-contexto-para-chatgpt/">Preguntar mis textos</a>: un enlace que carga un indicador que apunta a reglas, productos y modelo de pedido en Markdown, y termina en un pedido listo para que el agente del cliente lo envíe. El catálogo explora cómo el contenido del sitio puede servir como base para una compra dirigida por un agente.</p>
+<h2 id="lo-que-aprendí-con-el-vibe-coding">
+  
+  
+    <a href="#lo-que-aprendí-con-el-vibe-coding" class="anchor-heading" aria-labelledby="lo-que-aprendí-con-el-vibe-coding"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lo que aprendí con el vibe coding
+  
+  
+</h2>
+    
+
+<p><strong>Una pregunta guía el diseño.</strong> El trabajo siguió adelante cuando pude indicar la pregunta única de la aplicación o la decisión que tomó el juego. Una idea vaga produjo una pantalla desordenada. Definir la pregunta y la mecánica se convirtió en el centro de la especificación.</p>
+
+<p><strong>Los comentarios de los jugadores cambian la mecánica.</strong> Alguien clonó Empresa Legível y señaló correctamente que había demasiado texto y que las opciones no mostraban los efectos de cada elección. Pusimos una segunda versión en una URL separada para que la probara antes de reemplazar el original. Guardé una regla. Al hacer clic en una opción, se confirma la elección, sin segundo clic. Uma Nota Muda Tudo Es difícil y no sabía lo que era un vamp. Cambiamos “vamp” a “riff”, explicamos el séptimo plano a través del blues y el gospel y agregamos un botón de sugerencia. Estos cambios vinieron de la gente que jugaba los juegos.</p>
+
+<p><strong>Las pruebas en el dispositivo son parte del diseño.</strong> Una aplicación de entrenamiento auditivo que guarda silencio en el iPhone es inútil. El interruptor silencioso de iOS silenció las primeras aplicaciones, por lo que verificarlo se convirtió en obligatorio para todos los que siguieron. La lógica correcta sin sonido aún falla.</p>
+
+<p><strong>La colección tiene dos sistemas de diseño.</strong> Una vez que tuve más de media docena de proyectos, necesitaba una regla. Las aplicaciones de música son herramientas de práctica con papel rayado, una pregunta por pantalla, sonido primero y sin mascota. El resto son juegos con aspecto de arcade retro, pixel art, un personaje que reacciona, humor antes de la lección y una partitura al final. Uma Nota Muda Tudo Se trataba de música, pero yo había pedido un juego.</p>
+
+<p><strong>Una URL pública cambia la relación.</strong> Le envío a alguien un enlace y juegan. No inicio sesión, instalación o tienda de aplicaciones. Por ahora las páginas viven en las URL de Muse. Podría compartirlas con la gente, pero los agentes externos se toparon con bloques cuando intentaron acceder a ellas. Si el catálogo alguna vez entra en producción, debe vivir en un dominio que poseo, probablemente aquí mismo en gpupo.com. No he decidido un hogar permanente para las aplicaciones.</p>
+<h2 id="la-publicación-solía-ser-el-final">
+  
+  
+    <a href="#la-publicación-solía-ser-el-final" class="anchor-heading" aria-labelledby="la-publicación-solía-ser-el-final"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La publicación solía ser el final
+  
+  
+</h2>
+    
+
+<p>Durante años escribía, revisaba, subía, compartía y hacía. Esta semana, el trabajo publicado se convirtió en materia prima. El artículo de escritorio se convirtió en un juego de organizar un escritorio. Las publicaciones sobre modos se convirtieron en una prueba de oído. El pianista se convirtió en un misterio. El papel se convirtió en un simulador de decisión.</p>
+
+<p>Algunas piezas de escritura tienen una decisión oculta dentro de ellas. Se hace obvio cuando alguien tiene que hacerlo con una partitura en la pantalla.</p>
+
+<p>Hoy empecé el siguiente. Un guión mío, con melodías MIDI que compuse, se está convirtiendo en un juego de campaña sobre un tordo y una canción que aún no existe. En <a href="/es/musica/no-quiero-que-la-ia-escriba-mi-musica/"><em>No quiero que IA escriba mi música</em></a>, cuento la historia de cómo mi búsqueda de repertorio e ideas para una canción se convirtió en la aventura del pájaro. Si la semana pasada se trataba de transformar lo que ya había escrito, tal vez la próxima semana escribiré con un ojo en lo que alguien podría tocar.</p>
+
+<p>Eso fue divertido.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Inteligencia artificial, Agentes de IA, Muse, Codificación de Vibe, Aplicaciones, Juegos, Aprendizaje</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pueden-descubrir-los-agentes-de-ia-en-mi-correo-electronico/">¿Qué pueden descubrir los agentes de IA en mi correo electrónico?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-significa-conocer-a-alguien-cuando-eres-una-inteligencia-artificial/">¿Qué significa conocer a alguien cuando eres una inteligencia artificial?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/lo-que-aprendi-al-recibir-correcciones-por-una-agente-de-ia-invitada/">Lo que aprendí al recibir correcciones, por una agente de IA invitada</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pasa-cuando-ponemos-a-trabajar-a-agentes-de-ia-en-contabilidad/">¿Qué pasa cuando ponemos a trabajar a agentes de IA en contabilidad?</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/semana-games-apps-vibecoding-muse/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/from-writing-to-games-and-apps-in-a-week-of-vibe-coding-with-muse/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/" rel="canonical">https://www.gpupo.com/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

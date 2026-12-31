@@ -1,0 +1,1967 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="¿Y si el nombre de cada servicio de AWS explicara para qué sirve? Una guía con servidores virtuales, cubos gigantes y un servicio para averiguar quién ha tocado qué." />
+<meta property="og:description" content="¿Y si el nombre de cada servicio de AWS explicara para qué sirve? Una guía con servidores virtuales, cubos gigantes y un servicio para averiguar quién ha tocado qué." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/amazon-web-services-in-plain-english/cloud-storage.webp" />
+<meta property="og:image:height" content="436" />
+<meta property="og:image:width" content="472" />
+<meta property="og:image:alt" content="Diagrama en inglés que conecta las API públicas con los servidores de cómputo, los grupos de almacenamiento y los servidores de almacenamiento físico en distintas ubicaciones de la nube." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-21T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/amazon-web-services-in-plain-english/cloud-storage.webp" />
+<meta name="twitter:image:alt" content="Diagrama en inglés que conecta las API públicas con los servidores de cómputo, los grupos de almacenamiento y los servidores de almacenamiento físico en distintas ubicaciones de la nube." />
+<meta property="twitter:title" content="AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-21T00:00:00-03:00","datePublished":"2026-08-21T00:00:00-03:00","description":"¿Y si el nombre de cada servicio de AWS explicara para qué sirve? Una guía con servidores virtuales, cubos gigantes y un servicio para averiguar quién ha tocado qué.","headline":"AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios","image":{"alt":"Diagrama en inglés que conecta las API públicas con los servidores de cómputo, los grupos de almacenamiento y los servidores de almacenamiento físico en distintas ubicaciones de la nube.","width":472,"height":436,"url":"https://www.gpupo.com/assets/images/amazon-web-services-in-plain-english/cloud-storage.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/"},"url":"https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/aws-in-plain-english-what-ec2-iam-s3-and-other-services-do/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/amazon-web-services-in-plain-english/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/amazon-web-services-in-plain-english/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/",
+  "name": "AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios",
+  "headline": "AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios",
+  "description": "¿Y si el nombre de cada servicio de AWS explicara para qué sirve? Una guía con servidores virtuales, cubos gigantes y un servicio para averiguar quién ha tocado qué.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-08-21T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/amazon-web-services-in-plain-english/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/aws-in-plain-english-what-ec2-iam-s3-and-other-services-do/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-21T00:00:00-03:00" itemprop="datePublished">21/08/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/amazon-web-services-in-plain-english/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/aws-in-plain-english-what-ec2-iam-s3-and-other-services-do/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">¿Y si el nombre de cada servicio de AWS explicara para qué sirve? Una guía con servidores virtuales, cubos gigantes y un servicio para averiguar quién ha tocado qué.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/amazon-web-services-in-plain-english/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#lo-básico-para-empezar">Lo básico para empezar</a><ul><li><a href="#ec2">EC2</a></li><li><a href="#iam">IAM</a></li><li><a href="#s3">S3</a></li><li><a href="#vpc">VPC</a></li><li><a href="#lambda">Lambda</a></li></ul></li><li><a href="#aplicaciones-web">Aplicaciones web</a><ul><li><a href="#api-gateway">API Gateway</a></li><li><a href="#rds">RDS</a></li><li><a href="#route-53">Route 53</a></li><li><a href="#ses">SES</a></li><li><a href="#cloudfront">CloudFront</a></li><li><a href="#elasticache">ElastiCache</a></li><li><a href="#dynamodb">DynamoDB</a></li></ul></li><li><a href="#mensajes-e-integración">Mensajes e integración</a><ul><li><a href="#sqs">SQS</a></li><li><a href="#sns">SNS</a></li><li><a href="#eventbridge">EventBridge</a></li></ul></li><li><a href="#contenedores">Contenedores</a><ul><li><a href="#ecs">ECS</a></li><li><a href="#eks">EKS</a></li><li><a href="#fargate">Fargate</a></li></ul></li><li><a href="#despliegue-e-infraestructura">Despliegue e infraestructura</a><ul><li><a href="#cloudformation">CloudFormation</a></li><li><a href="#codepipeline">CodePipeline</a></li><li><a href="#codedeploy">CodeDeploy</a></li><li><a href="#elastic-beanstalk">Elastic Beanstalk</a></li></ul></li><li><a href="#datos">Datos</a><ul><li><a href="#kinesis">Kinesis</a></li><li><a href="#redshift">Redshift</a></li><li><a href="#glue">Glue</a></li><li><a href="#athena">Athena</a></li></ul></li><li><a href="#copias-de-seguridad-y-archivos-que-quizá-no-quieras-volver-a-ver">Copias de seguridad y archivos que quizá no quieras volver a ver</a><ul><li><a href="#glacier">Glacier</a></li></ul></li><li><a href="#redes-corporativas">Redes corporativas</a><ul><li><a href="#direct-connect">Direct Connect</a></li><li><a href="#storage-gateway">Storage Gateway</a></li><li><a href="#workspaces">WorkSpaces</a></li></ul></li><li><a href="#seguridad">Seguridad</a><ul><li><a href="#waf">WAF</a></li><li><a href="#inspector">Inspector</a></li><li><a href="#secrets-manager">Secrets Manager</a></li></ul></li><li><a href="#los-servicios-para-gestionar-los-servicios">Los servicios para gestionar los servicios</a><ul><li><a href="#cloudwatch">CloudWatch</a></li><li><a href="#cloudtrail">CloudTrail</a></li><li><a href="#aws-config">AWS Config</a></li><li><a href="#trusted-advisor">Trusted Advisor</a></li></ul></li><li><a href="#por-qué-funciona-la-broma">Por qué funciona la broma</a></li><li><a href="#sigo-empezando-por-la-misma-pregunta">Sigo empezando por la misma pregunta</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Hay una vieja broma sobre AWS que reaparece de vez en cuando en internet. A mí me sigue haciendo gracia.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/amazon-web-services-in-plain-english/cloud-storage.webp" alt="Diagrama en inglés que conecta las API públicas con los servidores de cómputo, los grupos de almacenamiento y los servidores de almacenamiento físico en distintas ubicaciones de la nube." width="472" height="436" loading="lazy" decoding="async" />
+  <figcaption>Un ejemplo de arquitectura de almacenamiento en la nube. Leoinspace / <a href="https://commons.wikimedia.org/wiki/File:Cloud_storage_architecture.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+</figure>
+
+<p>AWS anuncia un servicio llamado <strong>ContainerCache</strong>, <strong>ElastiCast</strong> o <strong>QR72</strong> y por un momento te entra la duda.</p>
+
+<blockquote>
+  <p>¿Eso existe de verdad o acaba de inventárselo alguien?</p>
+</blockquote>
+
+<p>Los tres nombres me los acabo de inventar yo. Lo malo es que podrían existir perfectamente.</p>
+
+<p>Después de tantos años trabajando con infraestructura, nube y arquitectura, me apetecía dejar en el blog mi versión de la broma. <strong>¿Cómo se llamarían los servicios de AWS si el nombre explicara para qué sirven?</strong></p>
+
+<p>Para consultar la documentación oficial o el catálogo completo tendrás que ir a AWS. Lo que sigue es un pequeño traductor del idioma de AWS al castellano.</p>
+<h2 id="lo-básico-para-empezar">
+  
+  
+    <a href="#lo-básico-para-empezar" class="anchor-heading" aria-labelledby="lo-básico-para-empezar"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lo básico para empezar
+  
+  
+</h2>
+    
+
+<p>Estos servicios salen en casi cualquier conversación sobre AWS.</p>
+<h3 id="ec2">
+  
+  
+    <a href="#ec2" class="anchor-heading" aria-labelledby="ec2"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> EC2
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Servidores virtuales de Amazon</strong>.</p>
+
+<p>Eliges la CPU, la memoria, el disco y el sistema operativo. Arrancas la máquina virtual. Antes de la nube, a eso lo llamábamos <strong>servidor</strong>.</p>
+
+<blockquote>
+  <p>Necesito un Linux encendido en alguna parte.</p>
+</blockquote>
+
+<p>EC2.</p>
+<h3 id="iam">
+  
+  
+    <a href="#iam" class="anchor-heading" aria-labelledby="iam"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> IAM
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Usuarios, permisos y claves de Amazon</strong>.</p>
+
+<p>¿Quién puede entrar? ¿Qué puede hacer? ¿A qué servicio puede acceder cada aplicación? ¿Qué credenciales hay y qué permisos hemos concedido?</p>
+
+<blockquote>
+  <p>¿Quién puede pulsar este botón?</p>
+</blockquote>
+
+<p>IAM. Como casi todo en seguridad, empieza siendo sencillo y puede acabar en una política en JSON que nadie quiere tocar un viernes a las 17:42.</p>
+<h3 id="s3">
+  
+  
+    <a href="#s3" class="anchor-heading" aria-labelledby="s3"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> S3
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El cubo gigante de archivos de Amazon</strong>.</p>
+
+<p>Aquí guardas imágenes, copias de seguridad, registros, artefactos de compilación, exportaciones, conjuntos de datos, documentos y archivos estáticos. Da la impresión de que, en algún momento, media AWS quiere meter algo en S3 o sacarlo de allí.</p>
+
+<blockquote>
+  <p>Necesito guardar un archivo y me gustaría ahorrarme la administración de un sistema de archivos.</p>
+</blockquote>
+
+<p>S3.</p>
+<h3 id="vpc">
+  
+  
+    <a href="#vpc" class="anchor-heading" aria-labelledby="vpc"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> VPC
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Red privada de Amazon</strong>.</p>
+
+<p>Es tu red virtual dentro de AWS. Con las subredes, las rutas, las puertas de enlace, las direcciones IP y las reglas tienes todos los ingredientes para que cambie tu forma de describir la red. Al principio dices algo así.</p>
+
+<blockquote>
+  <p>Tengo unas cuantas máquinas en la nube.</p>
+</blockquote>
+
+<p>Al poco tiempo, la cosa cambia.</p>
+
+<blockquote>
+  <p>Tengo una arquitectura de red y ahora necesito un diagrama.</p>
+</blockquote>
+
+<p>Si conoces las redes tradicionales, piensa en conmutadores, segmentos, enrutamiento y cortafuegos, todo definido por software.</p>
+<h3 id="lambda">
+  
+  
+    <a href="#lambda" class="anchor-heading" aria-labelledby="lambda"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lambda
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, ejecuta esta función por mí</strong>.</p>
+
+<p>Le das a AWS una pequeña función para que la ejecute cuando ocurra algo. Llega un archivo, alguien llama a una API, aparece un mensaje.</p>
+
+<blockquote>
+  <p>Cuando pase X, ejecuta este código.</p>
+</blockquote>
+
+<p>Es sencillo hasta que alguien monta una aplicación entera con 137 funciones y 46 disparadores y ya nadie recuerda quién llama a quién.</p>
+<h2 id="aplicaciones-web">
+  
+  
+    <a href="#aplicaciones-web" class="anchor-heading" aria-labelledby="aplicaciones-web"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Aplicaciones web
+  
+  
+</h2>
+    
+
+<p>En cuanto decides alojar una aplicación en AWS, empiezan a aparecer estos nombres.</p>
+<h3 id="api-gateway">
+  
+  
+    <a href="#api-gateway" class="anchor-heading" aria-labelledby="api-gateway"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> API Gateway
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>La puerta de entrada de Amazon para mi API</strong>.</p>
+
+<p>Se coloca delante de la API. Puede recibir peticiones, gestionar rutas, autenticación, límites y versiones, y reenviar las llamadas a otros componentes.</p>
+
+<blockquote>
+  <p>Todo lo que llegue a mi API pasa primero por aquí.</p>
+</blockquote>
+<h3 id="rds">
+  
+  
+    <a href="#rds" class="anchor-heading" aria-labelledby="rds"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> RDS
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Base de datos SQL de Amazon</strong>.</p>
+
+<p>Quieres PostgreSQL, MySQL u otra base de datos relacional y prefieres que alguien se ocupe de los detalles de la máquina donde se ejecuta.</p>
+
+<blockquote>
+  <p>Quiero PostgreSQL. También me gustaría dedicar el domingo a algo que no sea actualizar PostgreSQL.</p>
+</blockquote>
+<h3 id="route-53">
+  
+  
+    <a href="#route-53" class="anchor-heading" aria-labelledby="route-53"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Route 53
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>DNS de Amazon</strong>.</p>
+
+<p>Es DNS. Dominios, registros, resolución de nombres, comprobaciones de estado y enrutamiento.</p>
+
+<p>El nombre alude al puerto 53 que usa el DNS. Naturalmente, el número de puerto es lo primero que se le pasa por la cabeza a cualquier desarrollador cuando tiene que configurar un dominio.</p>
+
+<blockquote>
+  <p>Quiero que api.exemplo.com apunte a algún sitio.</p>
+</blockquote>
+
+<p>Route 53.</p>
+<h3 id="ses">
+  
+  
+    <a href="#ses" class="anchor-heading" aria-labelledby="ses"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> SES
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, envía este correo</strong>.</p>
+
+<p>Tu aplicación puede enviar confirmaciones de registro, mensajes para recuperar la contraseña, alertas y notificaciones. Según cómo la montes, también campañas de correo.</p>
+
+<blockquote>
+  <p>Mi aplicación necesita enviar correos.</p>
+</blockquote>
+<h3 id="cloudfront">
+  
+  
+    <a href="#cloudfront" class="anchor-heading" aria-labelledby="cloudfront"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CloudFront
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>La CDN de Amazon</strong>.</p>
+
+<p>AWS distribuye el contenido por distintos puntos de su red para servirlo desde un lugar más cercano al usuario.</p>
+
+<blockquote>
+  <p>Quiero que este archivo le llegue antes a alguien que está en la otra punta del planeta.</p>
+</blockquote>
+<h3 id="elasticache">
+  
+  
+    <a href="#elasticache" class="anchor-heading" aria-labelledby="elasticache"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ElastiCache
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Caché gestionada de Amazon</strong>.</p>
+
+<p>Redis, Valkey, Memcached y compañía. Te ahorras una consulta a la base de datos cada vez que alguien vuelve a preguntar lo mismo.</p>
+
+<blockquote>
+  <p>Ya lo he calculado una vez. ¿Puedo guardar el resultado unos minutos?</p>
+</blockquote>
+<h3 id="dynamodb">
+  
+  
+    <a href="#dynamodb" class="anchor-heading" aria-labelledby="dynamodb"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> DynamoDB
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Base de datos NoSQL rapidísima de Amazon</strong>.</p>
+
+<p>Una base de datos distribuida y gestionada, diseñada para trabajar a gran escala. AWS se ocupa de administrar los servidores de bases de datos.</p>
+
+<blockquote>
+  <p>Necesito guardar y recuperar datos muy deprisa. Para esto puedo prescindir de SQL.</p>
+</blockquote>
+<h2 id="mensajes-e-integración">
+  
+  
+    <a href="#mensajes-e-integración" class="anchor-heading" aria-labelledby="mensajes-e-integración"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Mensajes e integración
+  
+  
+</h2>
+    
+
+<p>Las aplicaciones distribuidas acaban descubriendo una verdad universal. <strong>A veces es mejor dejar un recado que quedarse esperando a que conteste el otro sistema.</strong></p>
+
+<p>Ahí entran las colas, los eventos y la mensajería.</p>
+<h3 id="sqs">
+  
+  
+    <a href="#sqs" class="anchor-heading" aria-labelledby="sqs"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> SQS
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>La cola de Amazon</strong>.</p>
+
+<p>Es una cola. Un componente deja un mensaje y otro lo recoge más tarde.</p>
+
+<blockquote>
+  <p>Haz esto cuando puedas.</p>
+</blockquote>
+
+<p>Una de las ideas más sencillas y útiles de la arquitectura distribuida. El mensaje es una unidad de trabajo pendiente de que alguien la procese. Aquí puedes olvidarte de WhatsApp, los SMS y el correo electrónico.</p>
+<h3 id="sns">
+  
+  
+    <a href="#sns" class="anchor-heading" aria-labelledby="sns"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> SNS
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, publica esto en todas partes</strong>.</p>
+
+<p>Publicas un mensaje una vez y pueden recibirlo varios suscriptores.</p>
+
+<blockquote>
+  <p>Ha pasado algo. Avisa a quien le interese.</p>
+</blockquote>
+<h3 id="eventbridge">
+  
+  
+    <a href="#eventbridge" class="anchor-heading" aria-labelledby="eventbridge"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> EventBridge
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, ha pasado algo</strong>.</p>
+
+<p>Se ha creado un pedido, se ha procesado un archivo, ha terminado un despliegue o se ha confirmado un pago. Los demás sistemas pueden reaccionar al evento.</p>
+
+<blockquote>
+  <p>Cuando pase X, quien quiera puede hacer Y.</p>
+</blockquote>
+<h2 id="contenedores">
+  
+  
+    <a href="#contenedores" class="anchor-heading" aria-labelledby="contenedores"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Contenedores
+  
+  
+</h2>
+    
+
+<p>Por supuesto, AWS necesitaba varias respuestas distintas para una sola pregunta.</p>
+
+<blockquote>
+  <p>¿Dónde ejecuto mi contenedor?</p>
+</blockquote>
+<h3 id="ecs">
+  
+  
+    <a href="#ecs" class="anchor-heading" aria-labelledby="ecs"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ECS
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, ejecuta mis contenedores</strong>.</p>
+
+<p>Tú pones los contenedores. AWS coordina dónde y cómo se ejecutan.</p>
+
+<blockquote>
+  <p>Tengo Docker. ¿Puedo ejecutar esto en AWS sin tener que adoptar Kubernetes?</p>
+</blockquote>
+
+<p>ECS.</p>
+<h3 id="eks">
+  
+  
+    <a href="#eks" class="anchor-heading" aria-labelledby="eks"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> EKS
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Kubernetes de Amazon</strong>.</p>
+
+<p>Kubernetes gestionado por AWS.</p>
+
+<blockquote>
+  <p>Quiero Kubernetes.</p>
+</blockquote>
+
+<p>EKS. Conviene recordar que la frase de arriba y la de abajo significan cosas distintas.</p>
+
+<blockquote>
+  <p>Quiero sencillez.</p>
+</blockquote>
+<h3 id="fargate">
+  
+  
+    <a href="#fargate" class="anchor-heading" aria-labelledby="fargate"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Fargate
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Contenedores de Amazon sin pensar en servidores</strong>.</p>
+
+<p>Ejecutas los contenedores y te ahorras elegir y administrar los servidores que hay debajo.</p>
+
+<blockquote>
+  <p>Tú ejecuta mi contenedor y ya está.</p>
+</blockquote>
+<h2 id="despliegue-e-infraestructura">
+  
+  
+    <a href="#despliegue-e-infraestructura" class="anchor-heading" aria-labelledby="despliegue-e-infraestructura"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Despliegue e infraestructura
+  
+  
+</h2>
+    
+
+<p>En algún momento alguien se dio cuenta de que hacer cincuenta clics en la consola dejaba bastante que desear como estrategia de operaciones.</p>
+<h3 id="cloudformation">
+  
+  
+    <a href="#cloudformation" class="anchor-heading" aria-labelledby="cloudformation"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CloudFormation
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Archivo de definición de infraestructura de Amazon</strong>.</p>
+
+<p>Describes tu infraestructura y AWS intenta montarla. Servidores, redes, bases de datos, balanceadores de carga, permisos y otros servicios.</p>
+
+<blockquote>
+  <p>Quiero dejar escrito cómo debe ser mi infraestructura para no tener que repetir todos esos clics.</p>
+</blockquote>
+
+<p>Hay quien ha ido un poco más lejos.</p>
+
+<blockquote>
+  <p>Ahora mi centro de datos lo administra un YAML.</p>
+</blockquote>
+<h3 id="codepipeline">
+  
+  
+    <a href="#codepipeline" class="anchor-heading" aria-labelledby="codepipeline"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CodePipeline
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El proceso de integración y entrega continuas de Amazon</strong>.</p>
+
+<p>Organiza las etapas de compilación, pruebas y despliegue.</p>
+
+<blockquote>
+  <p>Cuando alguien haga un commit, quiero que se ponga en marcha una serie de tareas.</p>
+</blockquote>
+<h3 id="codedeploy">
+  
+  
+    <a href="#codedeploy" class="anchor-heading" aria-labelledby="codedeploy"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CodeDeploy
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, pon esta versión en producción</strong>.</p>
+
+<p>Distribuye nuevas versiones de las aplicaciones en los entornos donde se ejecutan.</p>
+
+<blockquote>
+  <p>La versión nueva está lista. Llévala a los servidores sin convertir el despliegue en un ritual.</p>
+</blockquote>
+<h3 id="elastic-beanstalk">
+  
+  
+    <a href="#elastic-beanstalk" class="anchor-heading" aria-labelledby="elastic-beanstalk"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Elastic Beanstalk
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, por favor, despliega mi aplicación</strong>.</p>
+
+<p>Le das tu aplicación y el servicio configura buena parte de la infraestructura necesaria para ejecutarla.</p>
+
+<blockquote>
+  <p>Tengo una aplicación. Preferiría saltarme la parte de dibujar subredes.</p>
+</blockquote>
+
+<p>Beanstalk intenta echarte una mano.</p>
+<h2 id="datos">
+  
+  
+    <a href="#datos" class="anchor-heading" aria-labelledby="datos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Datos
+  
+  
+</h2>
+    
+
+<p>En cuanto acumulas suficientes datos, AWS tiene otra colección entera de servicios para ti.</p>
+<h3 id="kinesis">
+  
+  
+    <a href="#kinesis" class="anchor-heading" aria-labelledby="kinesis"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Kinesis
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El torrente de eventos de Amazon</strong>.</p>
+
+<p>Recibe grandes flujos continuos de datos de telemetría, eventos, registros, clics, lecturas de sensores y transacciones.</p>
+
+<blockquote>
+  <p>Está llegando una barbaridad de datos. Y siguen llegando.</p>
+</blockquote>
+<h3 id="redshift">
+  
+  
+    <a href="#redshift" class="anchor-heading" aria-labelledby="redshift"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Redshift
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El almacén de datos de Amazon</strong>.</p>
+
+<p>Almacena grandes volúmenes de datos y permite consultarlos para hacer análisis.</p>
+
+<blockquote>
+  <p>Tenemos muchos datos y ahora alguien quiere un panel de control.</p>
+</blockquote>
+<h3 id="glue">
+  
+  
+    <a href="#glue" class="anchor-heading" aria-labelledby="glue"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Glue
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>La fontanería de datos de Amazon</strong>.</p>
+
+<p>Ayuda a localizar, preparar, catalogar y transformar datos.</p>
+
+<blockquote>
+  <p>Tenemos los datos desperdigados por todas partes y necesitamos hacer algo útil con ellos.</p>
+</blockquote>
+
+<p>Curiosamente, este es uno de los pocos nombres que tiene sentido. <em>Glue</em> significa «pegamento».</p>
+<h3 id="athena">
+  
+  
+    <a href="#athena" class="anchor-heading" aria-labelledby="athena"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Athena
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>SQL sobre archivos de Amazon</strong>.</p>
+
+<p>Puedes hacer consultas SQL sobre los archivos que tienes en S3.</p>
+
+<blockquote>
+  <p>¿Puedo consultar todo este montón de archivos CSV y Parquet sin montar una base de datos?</p>
+</blockquote>
+
+<p>Sí.</p>
+<h2 id="copias-de-seguridad-y-archivos-que-quizá-no-quieras-volver-a-ver">
+  
+  
+    <a href="#copias-de-seguridad-y-archivos-que-quizá-no-quieras-volver-a-ver" class="anchor-heading" aria-labelledby="copias-de-seguridad-y-archivos-que-quizá-no-quieras-volver-a-ver"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Copias de seguridad y archivos que quizá no quieras volver a ver
+  
+  
+</h2>
+    
+<h3 id="glacier">
+  
+  
+    <a href="#glacier" class="anchor-heading" aria-labelledby="glacier"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Glacier
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, guarda esto donde salga barato</strong>.</p>
+
+<p>Sirve para archivar datos a largo plazo.</p>
+
+<blockquote>
+  <p>Tengo que conservar esto durante años, pero dudo que alguien vaya a abrirlo mañana.</p>
+</blockquote>
+
+<p>El sitio perfecto para <code class="language-plaintext highlighter-rouge">backup_final_final_agora-vai_2019.zip</code>.</p>
+<h2 id="redes-corporativas">
+  
+  
+    <a href="#redes-corporativas" class="anchor-heading" aria-labelledby="redes-corporativas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Redes corporativas
+  
+  
+</h2>
+    
+
+<p>AWS tiene servicios específicos para las empresas que aún tienen centros de datos. Es decir, para casi cualquier empresa lo bastante grande.</p>
+<h3 id="direct-connect">
+  
+  
+    <a href="#direct-connect" class="anchor-heading" aria-labelledby="direct-connect"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Direct Connect
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El cable privado a AWS</strong>.</p>
+
+<p>Establece una conexión dedicada entre tu infraestructura y AWS.</p>
+
+<blockquote>
+  <p>Quiero conectar mi centro de datos a AWS sin depender únicamente de la red pública.</p>
+</blockquote>
+<h3 id="storage-gateway">
+  
+  
+    <a href="#storage-gateway" class="anchor-heading" aria-labelledby="storage-gateway"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Storage Gateway
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Almacenamiento en la nube de Amazon que se hace pasar por almacenamiento local</strong>.</p>
+
+<p>Hace de puente entre los sistemas locales y el almacenamiento de AWS.</p>
+
+<blockquote>
+  <p>Mis sistemas antiguos esperan encontrar el almacenamiento aquí, pero yo quiero guardar los datos allí.</p>
+</blockquote>
+<h3 id="workspaces">
+  
+  
+    <a href="#workspaces" class="anchor-heading" aria-labelledby="workspaces"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> WorkSpaces
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El escritorio remoto de Amazon</strong>.</p>
+
+<p>Un escritorio virtual alojado en AWS.</p>
+
+<blockquote>
+  <p>Necesito darle a alguien un ordenador de empresa sin entregarle físicamente un ordenador.</p>
+</blockquote>
+<h2 id="seguridad">
+  
+  
+    <a href="#seguridad" class="anchor-heading" aria-labelledby="seguridad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Seguridad
+  
+  
+</h2>
+    
+
+<p>Cuando ya tienes todo esto montado, surge una pequeña pregunta.</p>
+
+<blockquote>
+  <p>¿Es seguro?</p>
+</blockquote>
+
+<p>AWS también vende algunas respuestas.</p>
+<h3 id="waf">
+  
+  
+    <a href="#waf" class="anchor-heading" aria-labelledby="waf"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> WAF
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El portero de las peticiones web de Amazon</strong>.</p>
+
+<p>Examina las peticiones HTTP y puede bloquear patrones de tráfico indeseados, como los de ciertos bots, ataques, intentos repetidos y peticiones sospechosas.</p>
+
+<blockquote>
+  <p>Antes de dejar que esa petición llegue a mi aplicación, mira a ver si te parece una pésima idea.</p>
+</blockquote>
+<h3 id="inspector">
+  
+  
+    <a href="#inspector" class="anchor-heading" aria-labelledby="inspector"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Inspector
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>El inspector de seguridad de Amazon</strong>.</p>
+
+<p>Aquí los encargados de poner nombres casi acertaron. Inspector busca vulnerabilidades y problemas de seguridad en las cargas de trabajo.</p>
+
+<blockquote>
+  <p>Échale un vistazo y dime dónde puedo meterme en líos.</p>
+</blockquote>
+<h3 id="secrets-manager">
+  
+  
+    <a href="#secrets-manager" class="anchor-heading" aria-labelledby="secrets-manager"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Secrets Manager
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, por favor, deja las contraseñas fuera de Git</strong>.</p>
+
+<p>Guarda contraseñas, tokens y otras credenciales.</p>
+
+<blockquote>
+  <p>¿Dónde guardamos aquella contraseña que desde luego no debería estar en el archivo <code class="language-plaintext highlighter-rouge">.env.production</code> que mandamos por Slack?</p>
+</blockquote>
+
+<p>Aquí.</p>
+<h2 id="los-servicios-para-gestionar-los-servicios">
+  
+  
+    <a href="#los-servicios-para-gestionar-los-servicios" class="anchor-heading" aria-labelledby="los-servicios-para-gestionar-los-servicios"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Los servicios para gestionar los servicios
+  
+  
+</h2>
+    
+
+<p>Esta quizá sea mi categoría favorita. AWS fue ganando potencia hasta volverse compleja. Después creó servicios para ayudarte a gestionar la complejidad de los servicios que ella misma había creado.</p>
+
+<p>Ya casi estamos haciendo filosofía.</p>
+<h3 id="cloudwatch">
+  
+  
+    <a href="#cloudwatch" class="anchor-heading" aria-labelledby="cloudwatch"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CloudWatch
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Métricas, registros y alarmas de Amazon</strong>.</p>
+
+<p>Te permite supervisar las aplicaciones y la infraestructura mediante métricas, registros, alarmas y paneles.</p>
+
+<blockquote>
+  <p>Me gustaría enterarme de que algo se ha roto antes de que me llame el cliente.</p>
+</blockquote>
+<h3 id="cloudtrail">
+  
+  
+    <a href="#cloudtrail" class="anchor-heading" aria-labelledby="cloudtrail"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> CloudTrail
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, ¿quién ha sido?</strong></p>
+
+<p>Registra la actividad de tu cuenta de AWS. ¿Quién llamó a esa API? ¿Quién cambió la configuración? ¿Cuándo?</p>
+
+<blockquote>
+  <p>¿Quién ha tocado esto?</p>
+</blockquote>
+
+<p>Quizá el momento en que más se agradece tener CloudTrail sea justo después de oír esta frase.</p>
+
+<blockquote>
+  <p>Yo no he cambiado nada.</p>
+</blockquote>
+<h3 id="aws-config">
+  
+  
+    <a href="#aws-config" class="anchor-heading" aria-labelledby="aws-config"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> AWS Config
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, ¿qué ha cambiado?</strong></p>
+
+<p>Guarda el historial de configuración de los recursos y evalúa esas configuraciones.</p>
+
+<blockquote>
+  <p>Ayer funcionaba. ¿Qué ha cambiado?</p>
+</blockquote>
+<h3 id="trusted-advisor">
+  
+  
+    <a href="#trusted-advisor" class="anchor-heading" aria-labelledby="trusted-advisor"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Trusted Advisor
+  
+  
+</h3>
+    
+
+<p>Lo llamaría <strong>Amazon, por aquí estás tirando el dinero</strong>.</p>
+
+<p>Analiza tu entorno y hace recomendaciones sobre costes, rendimiento, seguridad y otros aspectos.</p>
+
+<blockquote>
+  <p>¿Tenemos algo encendido que nadie usa?</p>
+</blockquote>
+
+<p>Muchas veces, sí.</p>
+<h2 id="por-qué-funciona-la-broma">
+  
+  
+    <a href="#por-qué-funciona-la-broma" class="anchor-heading" aria-labelledby="por-qué-funciona-la-broma"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Por qué funciona la broma
+  
+  
+</h2>
+    
+
+<p>EC2. S3. SQS. SNS. ECS. EKS. SES. RDS. IAM. VPC.</p>
+
+<p>En una reunión de lo más seria se puede decir algo así.</p>
+
+<blockquote>
+  <p>Pon el ALB delante de ECS dentro de la VPC, usa IAM para acceder a S3, envía los eventos por SNS a SQS y supervísalo todo con CloudWatch.</p>
+</blockquote>
+
+<p>Y nadie llama a la policía.</p>
+
+<p>Al cabo de unos años te parece lo más normal del mundo. A mí me interesa más cómo hemos llegado hasta ahí.</p>
+
+<p><strong>La computación en la nube ha creado una abstracción para casi todos los problemas de operaciones que nos hemos encontrado.</strong></p>
+
+<p>El servidor se convirtió en un servicio. También el disco, la cola, el DNS, la base de datos, la caché y el balanceador de carga. Luego los registros, los secretos, los eventos y los permisos. Hasta gestionar los servicios se convirtió en un servicio.</p>
+
+<p>Eso nos da una capacidad extraordinaria. También explica cómo pueden llegar a complicarse tanto las arquitecturas en la nube.</p>
+<h2 id="sigo-empezando-por-la-misma-pregunta">
+  
+  
+    <a href="#sigo-empezando-por-la-misma-pregunta" class="anchor-heading" aria-labelledby="sigo-empezando-por-la-misma-pregunta"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Sigo empezando por la misma pregunta
+  
+  
+</h2>
+    
+
+<p>Cuando evalúo una arquitectura de AWS, intento olvidarme unos minutos de los nombres de los productos. La pregunta «¿Usamos EventBridge, SNS o SQS?» puede esperar.</p>
+
+<blockquote>
+  <p>¿Qué problema intentamos resolver?</p>
+</blockquote>
+
+<p>¿Necesitamos una cola? ¿Queremos publicar un evento? ¿Hay que avisar a varios consumidores? ¿Queremos desacoplar dos sistemas? ¿Hay algo que deba ejecutarse más tarde?</p>
+
+<p>Solo entonces vuelvo al catálogo.</p>
+
+<p>Quizá la versión más útil de <strong>AWS en lenguaje sencillo</strong> sea la corta.</p>
+
+<ul>
+  <li><strong>EC2</strong> es un servidor.</li>
+  <li><strong>S3</strong> guarda archivos.</li>
+  <li><strong>RDS</strong> te da una base de datos relacional.</li>
+  <li><strong>SQS</strong> es una cola.</li>
+  <li><strong>SNS</strong> distribuye mensajes.</li>
+  <li><strong>Lambda</strong> ejecuta funciones.</li>
+  <li><strong>CloudFront</strong> es una CDN.</li>
+  <li><strong>Route 53</strong> es DNS.</li>
+  <li><strong>IAM</strong> controla quién puede hacer qué.</li>
+  <li><strong>CloudWatch</strong> te ayuda a averiguar qué está pasando.</li>
+</ul>
+
+<p>¿Y AWS?</p>
+
+<p>Quizá tendrían que haberla llamado <strong>Amazon Datacenter as an API</strong>.</p>
+
+<p>Aunque probablemente al departamento de marketing le habría parecido demasiado sencillo.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: AWS, Nube, Infraestructura, Arquitectura de software, Computación en nube</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/tecnologia-en-2026-de-un-regreso-a-la-luna-a-los-agentes-de-ia/">Tecnología en 2026, de un regreso a la Luna a los agentes de IA</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/crear-software-es-cada-vez-mas-facil-mantenerlo-sigue-siendo-dificil/">Crear software es cada vez más fácil. Mantenerlo sigue siendo difícil</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/el-coste-de-hacer-que-la-ia-entienda-tu-software/">El coste de hacer que la IA entienda tu software</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/dar-herramientas-a-la-ia-no-equivale-a-autorizar-su-uso/">Dar herramientas a la IA no equivale a autorizar su uso</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/amazon-web-services-in-plain-english/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/aws-in-plain-english-what-ec2-iam-s3-and-other-services-do/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/" rel="canonical">https://www.gpupo.com/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

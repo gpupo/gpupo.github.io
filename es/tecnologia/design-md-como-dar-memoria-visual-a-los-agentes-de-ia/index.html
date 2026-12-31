@@ -1,0 +1,1452 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>DESIGN.md: cómo dar memoria visual a los agentes de IA | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="DESIGN.md: cómo dar memoria visual a los agentes de IA" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Cómo registrar tokens, principios y restricciones visuales en el repositorio para reducir la inconsistencia de las interfaces generadas por los agentes de IA." />
+<meta property="og:description" content="Cómo registrar tokens, principios y restricciones visuales en el repositorio para reducir la inconsistencia de las interfaces generadas por los agentes de IA." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/design-md-memoria-visual-agentes-ia/color-wheel.webp" />
+<meta property="og:image:height" content="670" />
+<meta property="og:image:width" content="670" />
+<meta property="og:image:alt" content="Un círculo continuo de rojo, amarillo, verde, azul y magenta." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-06T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/design-md-memoria-visual-agentes-ia/color-wheel.webp" />
+<meta name="twitter:image:alt" content="Un círculo continuo de rojo, amarillo, verde, azul y magenta." />
+<meta property="twitter:title" content="DESIGN.md: cómo dar memoria visual a los agentes de IA" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-06T00:00:00-03:00","datePublished":"2026-08-06T00:00:00-03:00","description":"Cómo registrar tokens, principios y restricciones visuales en el repositorio para reducir la inconsistencia de las interfaces generadas por los agentes de IA.","headline":"DESIGN.md: cómo dar memoria visual a los agentes de IA","image":{"alt":"Un círculo continuo de rojo, amarillo, verde, azul y magenta.","width":670,"height":670,"url":"https://www.gpupo.com/assets/images/design-md-memoria-visual-agentes-ia/color-wheel.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/"},"url":"https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/design-md-how-to-give-visual-memory-to-ai-agents/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/artigos/design-md-memoria-visual-agentes-ia/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/artigos/design-md-memoria-visual-agentes-ia/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/",
+  "name": "DESIGN.md: cómo dar memoria visual a los agentes de IA",
+  "headline": "DESIGN.md: cómo dar memoria visual a los agentes de IA",
+  "description": "Cómo registrar tokens, principios y restricciones visuales en el repositorio para reducir la inconsistencia de las interfaces generadas por los agentes de IA.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-08-06T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/artigos/design-md-memoria-visual-agentes-ia/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/design-md-how-to-give-visual-memory-to-ai-agents/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    DESIGN.md: cómo dar memoria visual a los agentes de IA
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-06T00:00:00-03:00" itemprop="datePublished">06/08/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/artigos/design-md-memoria-visual-agentes-ia/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/design-md-how-to-give-visual-memory-to-ai-agents/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Cómo registrar tokens, principios y restricciones visuales en el repositorio para reducir la inconsistencia de las interfaces generadas por los agentes de IA.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/design-md-memoria-visual-agentes-ia/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#qué-es-designmd">Qué es Design.md</a></li><li><a href="#definir-colores-no-es-suficiente">Definir colores no es suficiente</a></li><li><a href="#los-tokens-dicen-el-valor-designmd-explica-la-decisión">Los tokens dicen el valor; DESIGN.md explica la decisión</a></li><li><a href="#un-ejemplo-más-completo">Un ejemplo más completo</a></li><li><a href="#un-agentsmd-para-la-capa-visual">Un AGENTS.md para la capa visual</a></li><li><a href="#dónde-entra-el-archivo-en-el-flujo-de-trabajo">Dónde entra el archivo en el flujo de trabajo</a></li><li><a href="#lo-que-designmd-no-reemplaza">Lo que DESIGN.md no reemplaza</a></li><li><a href="#comienza-con-conflictos-recurrentes">Comienza con conflictos recurrentes</a></li><li><a href="#el-riesgo-de-crear-otra-fuente-de-verdad">El riesgo de crear otra fuente de verdad</a></li><li><a href="#la-memoria-debe-ser-verificable">La memoria debe ser verificable</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Las herramientas de IA ya pueden generar interfaces y código front-end a partir de una descripción de lenguaje natural. El problema aparece después de la primera pantalla.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/design-md-memoria-visual-agentes-ia/color-wheel.webp" alt="Un círculo continuo de rojo, amarillo, verde, azul y magenta." width="670" height="670" loading="lazy" decoding="async" />
+  <figcaption>La rueda de color RGB. trébol de 8 hojas / <a href="https://commons.wikimedia.org/wiki/File:Linear_RGB_color_wheel.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Copia WebP sin recortar.</figcaption>
+</figure>
+
+<p>Si lo desea, puede solicitar una página de inicio y un panel de control. A continuación, agregue un formulario, un área administrativa y un nuevo viaje de registro.</p>
+
+<p>Poco a poco, el producto pierde coherencia. El botón principal cambia de color. Las tarjetas obtienen diferentes sombras. El espaciado varía entre páginas. Algunas pantallas se ven minimalistas; otras están llenas de elementos decorativos.</p>
+
+<p>Esto no significa necesariamente que el modelo haya fallado, ya que sin una referencia persistente, el agente vuelve a tomar decisiones visuales con cada interacción.</p>
+
+<p><code class="language-plaintext highlighter-rouge">DESIGN.md</code> es una forma de registrar esta referencia dentro del proyecto.</p>
+<h2 id="qué-es-designmd">
+  
+  
+    <a href="#qué-es-designmd" class="anchor-heading" aria-labelledby="qué-es-designmd"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué es Design.md
+  
+  
+</h2>
+    
+
+<p><code class="language-plaintext highlighter-rouge">DESIGN.md</code> es un archivo Markdown con las reglas visuales y los principios de interfaz de un producto. Funciona como memoria de diseño para agentes de IA, siempre y cuando las instrucciones de diseño dicten que el archivo sea consultado.</p>
+
+<p>En lugar de repetir en cada mensaje qué colores, fuentes, espaciado y componentes se deben usar, el equipo registra estas decisiones en el repositorio.</p>
+
+<p>El archivo puede contener:</p>
+
+<ul>
+  <li>paleta de colores;</li>
+  <li>tipografía;</li>
+  <li>escala de separación;</li>
+  <li>radios de borde;</li>
+  <li>comportamiento del botón;</li>
+  <li>organización de las tarjetas;</li>
+  <li>principios de diseño;</li>
+  <li>reglas de respuesta;</li>
+  <li>estados componentes;</li>
+  <li>prácticas visuales que deben evitarse.</li>
+</ul>
+
+<p>El ecosistema Google Stitch es un ejemplo público de este flujo. Un <a href="https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch?hl=pt_br" title="Diseño para código com Antigravedad e Stitch MCP">oficial Google codelab</a> guía al agente para buscar un proyecto a través del MCP de Stitch, extraer la paleta y la tipografía y generar un <code class="language-plaintext highlighter-rouge">DESIGN.md</code> en la raíz del proyecto. Esto demuestra un posible uso del archivo, no la existencia de una especificación universal para su formato.</p>
+<h2 id="definir-colores-no-es-suficiente">
+  
+  
+    <a href="#definir-colores-no-es-suficiente" class="anchor-heading" aria-labelledby="definir-colores-no-es-suficiente"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Definir colores no es suficiente
+  
+  
+</h2>
+    
+
+<p>Una primera versión de un <code class="language-plaintext highlighter-rouge">DESIGN.md</code> podría ser así:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+</pre></td><td class="rouge-code"><pre><span class="nn">---</span>
+<span class="na">colors</span><span class="pi">:</span>
+  <span class="na">primary</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#F97316"</span>
+  <span class="na">background</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#FFFFFF"</span>
+  <span class="na">surface</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#F8FAFC"</span>
+  <span class="na">text</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#172033"</span>
+
+<span class="na">rounded</span><span class="pi">:</span>
+  <span class="na">sm</span><span class="pi">:</span> <span class="s">4px</span>
+  <span class="na">md</span><span class="pi">:</span> <span class="s">8px</span>
+<span class="nn">---</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Esto ya reduce algunas opciones, pero aún deja una pregunta importante: ¿cuándo se debe usar cada valor?</p>
+
+<p>El agente conoce el color primario, pero puede aplicarlo a botones, títulos, iconos, bordes, gráficos y fondos al mismo tiempo. Técnicamente, respetaba la paleta. Visualmente, puede haber destruido la jerarquía.</p>
+
+<p>Por lo tanto, un <code class="language-plaintext highlighter-rouge">DESIGN.md</code> útil combina valores objetivos con criterios de uso.</p>
+
+<p>La primera capa registra códigos de color, tamaños de fuente, pesos tipográficos, espaciados, anchos, bordes y puntos de interrupción. La segunda explica el significado de estas decisiones:</p>
+
+<blockquote>
+  <p>Utilice el color primario solo en acciones principales, estados activos y elementos que necesitan dirigir la atención.</p>
+</blockquote>
+
+<blockquote>
+  <p>Las tarjetas operativas deben priorizar la densidad y la legibilidad, evitando grandes áreas vacías.</p>
+</blockquote>
+
+<blockquote>
+  <p>No utilice más de una acción primaria por sección.</p>
+</blockquote>
+
+<blockquote>
+  <p>Evita degradados decorativos y sombras exageradas.</p>
+</blockquote>
+
+<p>Esta segunda capa transforma los tokens en guías de diseño.</p>
+<h2 id="los-tokens-dicen-el-valor-designmd-explica-la-decisión">
+  
+  
+    <a href="#los-tokens-dicen-el-valor-designmd-explica-la-decisión" class="anchor-heading" aria-labelledby="los-tokens-dicen-el-valor-designmd-explica-la-decisión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Los tokens dicen el valor; DESIGN.md explica la decisión
+  
+  
+</h2>
+    
+
+<p>Los tokens de diseño mantienen valores consistentes en todo el código:</p>
+
+<div class="language-css highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre><span class="nt">--color-primary</span><span class="o">:</span> <span class="nf">#f97316</span><span class="o">;</span>
+<span class="nt">--space-md</span><span class="o">:</span> <span class="err">16</span><span class="nt">px</span><span class="o">;</span>
+<span class="nt">--radius-md</span><span class="o">:</span> <span class="err">8</span><span class="nt">px</span><span class="o">;</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">DESIGN.md</code> puede registrar que el color primario debe usarse con moderación, que los paneles necesitan más densidad que las páginas institucionales y que la información secundaria debe perder contraste visual sin comprometer la legibilidad.</p>
+
+<p>El código controla lo que se procesará. <code class="language-plaintext highlighter-rouge">DESIGN.md</code> guía algunas de las decisiones tomadas antes de que se escriba el código.</p>
+
+<p>Esta separación también evita colocar la responsabilidad de la implementación en Markdown. El archivo puede decir que un botón necesita enfocarse, cargar y desactivar estados. El componente sigue siendo la fuente del comportamiento real.</p>
+<h2 id="un-ejemplo-más-completo">
+  
+  
+    <a href="#un-ejemplo-más-completo" class="anchor-heading" aria-labelledby="un-ejemplo-más-completo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Un ejemplo más completo
+  
+  
+</h2>
+    
+
+<p>Un archivo de inicio para un producto B2B podría tener esta estructura:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+</pre></td><td class="rouge-code"><pre><span class="nn">---</span>
+<span class="na">name</span><span class="pi">:</span> <span class="s">BP Stack</span>
+
+<span class="na">colors</span><span class="pi">:</span>
+  <span class="na">primary</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#F97316"</span>
+  <span class="na">background</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#FFFFFF"</span>
+  <span class="na">surface</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#F8FAFC"</span>
+  <span class="na">text</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#172033"</span>
+  <span class="na">muted</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#64748B"</span>
+  <span class="na">border</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#E2E8F0"</span>
+
+<span class="na">typography</span><span class="pi">:</span>
+  <span class="na">fontFamily</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Inter,</span><span class="nv"> </span><span class="s">sans-serif"</span>
+
+<span class="na">rounded</span><span class="pi">:</span>
+  <span class="na">sm</span><span class="pi">:</span> <span class="s">4px</span>
+  <span class="na">md</span><span class="pi">:</span> <span class="s">8px</span>
+  <span class="na">lg</span><span class="pi">:</span> <span class="s">12px</span>
+
+<span class="na">spacing</span><span class="pi">:</span>
+  <span class="na">sm</span><span class="pi">:</span> <span class="s">8px</span>
+  <span class="na">md</span><span class="pi">:</span> <span class="s">16px</span>
+  <span class="na">lg</span><span class="pi">:</span> <span class="s">24px</span>
+  <span class="na">xl</span><span class="pi">:</span> <span class="s">32px</span>
+<span class="nn">---</span>
+
+<span class="gh"># Identidade visual</span>
+
+A interface deve parecer técnica, clara e operacional.
+
+O produto deve transmitir confiabilidade sem parecer excessivamente
+corporativo ou burocrático.
+
+<span class="gu">## Cores</span>
+
+Use laranja somente para:
+<span class="p">
+-</span> ações principais;
+<span class="p">-</span> estados ativos;
+<span class="p">-</span> indicadores que exigem atenção.
+
+Não use a cor primária como decoração.
+
+<span class="gu">## Layout</span>
+
+Dashboards devem priorizar leitura rápida e boa densidade de informação.
+
+Evite grandes áreas vazias em telas operacionais. Use largura máxima em
+páginas de conteúdo; dashboards devem aproveitar melhor a área disponível.
+
+<span class="gu">## Cards</span>
+
+Cards devem ter bordas discretas e pouco relevo.
+
+Use sombras somente quando forem necessárias para indicar sobreposição
+ou hierarquia.
+
+<span class="gu">## Botões</span>
+
+Cada seção deve ter no máximo uma ação primária.
+
+Ações secundárias devem usar menor contraste visual.
+
+<span class="gu">## Evitar</span>
+<span class="p">
+-</span> gradientes decorativos;
+<span class="p">-</span> excesso de sombras;
+<span class="p">-</span> múltiplas cores de destaque;
+<span class="p">-</span> textos longos dentro de botões;
+<span class="p">-</span> cards dentro de cards sem necessidade;
+<span class="p">-</span> ícones meramente decorativos.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Este archivo no elimina ambigüedades, reduce el espacio de interpretación y proporciona criterios para revisar el resultado.</p>
+<h2 id="un-agentsmd-para-la-capa-visual">
+  
+  
+    <a href="#un-agentsmd-para-la-capa-visual" class="anchor-heading" aria-labelledby="un-agentsmd-para-la-capa-visual"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Un AGENTS.md para la capa visual
+  
+  
+</h2>
+    
+
+<p>A <a href="/es/tecnologia/como-orienta-agents-md-a-los-agentes-dentro-de-un-repositorio/"> <code class="language-plaintext highlighter-rouge">AGENTS.md</code></a> le dice al agente cómo trabajar en el repositorio: organización de archivos, comandos de validación, patrones de código y límites de cambio.</p>
+
+<p><code class="language-plaintext highlighter-rouge">DESIGN.md</code> cumple un papel similar en la capa visual, informando qué lenguaje seguir, cómo priorizar elementos, qué componentes reutilizar y qué decisiones no deben reinventarse.</p>
+
+<p>La instrucción del repositorio puede dictar que cualquier cambio de interfaz se refiera a <code class="language-plaintext highlighter-rouge">DESIGN.md</code>, reutilice los tokens y componentes existentes y actualice el documento cuando una decisión visual cambie intencionalmente.</p>
+
+<p>Sin esta instrucción, el archivo puede existir y permanecer ignorado por el agente.</p>
+<h2 id="dónde-entra-el-archivo-en-el-flujo-de-trabajo">
+  
+  
+    <a href="#dónde-entra-el-archivo-en-el-flujo-de-trabajo" class="anchor-heading" aria-labelledby="dónde-entra-el-archivo-en-el-flujo-de-trabajo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Dónde entra el archivo en el flujo de trabajo
+  
+  
+</h2>
+    
+
+<p>Un simple flujo podría seguir esta secuencia:</p>
+
+<ol>
+  <li>El equipo identifica o extrae patrones visuales ya utilizados en el producto.</li>
+  <li>Registrar los principios, restricciones y fuentes técnicas en <code class="language-plaintext highlighter-rouge">DESIGN.md</code>.</li>
+  <li>Verifica el archivo junto con el código.</li>
+  <li>Indica a los agentes que lo consulten antes de cambiar de interfaz.</li>
+  <li>Revisa los cambios en el lenguaje visual junto con la implementación.</li>
+  <li>Actualiza el documento cuando una nueva decisión entra en vigencia para el producto.</li>
+</ol>
+
+<p>La ganancia operativa es tomar estas decisiones desde indicaciones aisladas y el conocimiento informal del equipo. Un cambio visual aparece en el historial del repositorio y se puede discutir en la misma solicitud de extracción que cambia la interfaz.</p>
+
+<p>Este flujo, sin embargo, solo funciona cuando el documento describe el estado real del producto. Una regla obsoleta puede guiar al agente con la misma confianza que una regla correcta.</p>
+<h2 id="lo-que-designmd-no-reemplaza">
+  
+  
+    <a href="#lo-que-designmd-no-reemplaza" class="anchor-heading" aria-labelledby="lo-que-designmd-no-reemplaza"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lo que DESIGN.md no reemplaza
+  
+  
+</h2>
+    
+
+<p><code class="language-plaintext highlighter-rouge">DESIGN.md</code> no sustituye a un sistema de diseño implementado. Tampoco sustituye a:</p>
+
+<ul>
+  <li>componentes;</li>
+  <li>variables CSS;</li>
+  <li>Configuración de viento de cola;</li>
+  <li>bibliotecas de interfaz;</li>
+  <li>Libro de cuentos;</li>
+  <li>Archivos Figma;</li>
+  <li>pruebas de regresión visual;</li>
+  <li>revisión de diseño;</li>
+  <li>validación con usuarios.</li>
+</ul>
+
+<p>Un botón documentado en Markdown no garantiza que todos los botones renderizados sean idénticos. La consistencia aún depende de la implementación y validación.</p>
+
+<p>El papel del archivo es guiar al agente para encontrar y reutilizar las decisiones existentes antes de proponer otra solución.</p>
+<h2 id="comienza-con-conflictos-recurrentes">
+  
+  
+    <a href="#comienza-con-conflictos-recurrentes" class="anchor-heading" aria-labelledby="comienza-con-conflictos-recurrentes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Comienza con conflictos recurrentes
+  
+  
+</h2>
+    
+
+<p>Intentar documentar todo el sistema de diseño antes de usar el archivo tiende a producir un documento largo y difícil de mantener. Comenzaría con los puntos que causan la mayor inconsistencia:</p>
+
+<ul>
+  <li>paleta y uso semántico de colores;</li>
+  <li>tipografía;</li>
+  <li>espaciamiento;</li>
+  <li>botones y jerarquía de acciones;
+*tarjetas;</li>
+  <li>diseño de página;</li>
+  <li>estados de respuesta e interacción;</li>
+  <li>componentes que ya deberían reutilizarse;</li>
+  <li>prácticas prohibidas.</li>
+</ul>
+
+<p>Después, el documento puede evolucionar en función de los problemas observados. Si el agente crea demasiadas sombras, registre los criterios para usar sombras. Si cada panel aparece con una densidad diferente, documente el principio de densidad. Si varias acciones compiten por atención, haga explícita la jerarquía.</p>
+
+<p>“La interfaz moderna y limpia” acepta demasiadas interpretaciones. “No usar gradientes, no crear un componente cuando ya existe un equivalente y no colocar más de una acción primaria en el mismo bloque” elimina las decisiones que son incompatibles con el producto.</p>
+<h2 id="el-riesgo-de-crear-otra-fuente-de-verdad">
+  
+  
+    <a href="#el-riesgo-de-crear-otra-fuente-de-verdad" class="anchor-heading" aria-labelledby="el-riesgo-de-crear-otra-fuente-de-verdad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El riesgo de crear otra fuente de verdad
+  
+  
+</h2>
+    
+
+<p>El proyecto puede terminar con diferentes versiones de la misma decisión en Figma, <code class="language-plaintext highlighter-rouge">DESIGN.md</code>, tokens, Tailwind, componentes y solicitudes de agentes.</p>
+
+<p>En este escenario, el archivo no logra reducir la inconsistencia y crea otra capa de divergencia.</p>
+
+<p>Una posible división es:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Artefacto</th>
+      <th>Responsabilidad</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Figma</td>
+      <td>Exploración y referencia visual</td>
+    </tr>
+    <tr>
+      <td>Fichas</td>
+      <td>Valores reutilizables</td>
+    </tr>
+    <tr>
+      <td>Componentes</td>
+      <td>Apariencia y comportamiento implementados</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DESIGN.md</code></td>
+      <td>Principios, criterios e instrucciones para los agentes</td>
+    </tr>
+    <tr>
+      <td>Pruebas visuales</td>
+      <td>Comprobación del resultado renderizado</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Esta división no tiene por qué ser universal, lo importante es definir qué artefacto prevalece en caso de conflicto y hacer que <code class="language-plaintext highlighter-rouge">DESIGN.md</code> apunte a las fuentes técnicas existentes, en lugar de copiarlas innecesariamente.</p>
+<h2 id="la-memoria-debe-ser-verificable">
+  
+  
+    <a href="#la-memoria-debe-ser-verificable" class="anchor-heading" aria-labelledby="la-memoria-debe-ser-verificable"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La memoria debe ser verificable
+  
+  
+</h2>
+    
+
+<p>A medida que los agentes participan más en la construcción de interfaces, generar el código correcto ya no es el único criterio, sino que también necesitan reconocer el producto en el que están trabajando.</p>
+
+<p>Archivos como <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, ADRs y <code class="language-plaintext highlighter-rouge">DESIGN.md</code> hacen que parte de este contexto sea legible dentro del repositorio. El efecto práctico no es dar al modelo memoria permanente, sino proporcionar una referencia que pueda ser consultada y revisada para cada tarea.</p>
+
+<p>Comenzaría con un archivo corto, vinculado a los tokens y componentes reales, y una instrucción explícita para que el agente lo lea antes de modificar la interfaz. La primera revisión debería buscar contradicciones entre el documento y el código.</p>
+
+<p>Sin este mantenimiento, <code class="language-plaintext highlighter-rouge">DESIGN.md</code> envejece como cualquier documentación. Con responsabilidades claras, se convierte en un contrato versable entre diseño, producto, ingeniería y los agentes que cambian la interfaz.</p>
+
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Documentación para agentes, Diseño, Sistemas de diseño, Agentes de IA, Interfaces, Inteligencia artificial</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pueden-descubrir-los-agentes-de-ia-en-mi-correo-electronico/">¿Qué pueden descubrir los agentes de IA en mi correo electrónico?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-significa-conocer-a-alguien-cuando-eres-una-inteligencia-artificial/">¿Qué significa conocer a alguien cuando eres una inteligencia artificial?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/lo-que-aprendi-al-recibir-correcciones-por-una-agente-de-ia-invitada/">Lo que aprendí al recibir correcciones, por una agente de IA invitada</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pasa-cuando-ponemos-a-trabajar-a-agentes-de-ia-en-contabilidad/">¿Qué pasa cuando ponemos a trabajar a agentes de IA en contabilidad?</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/artigos/design-md-memoria-visual-agentes-ia/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/design-md-how-to-give-visual-memory-to-ai-agents/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/" rel="canonical">https://www.gpupo.com/es/tecnologia/design-md-como-dar-memoria-visual-a-los-agentes-de-ia/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

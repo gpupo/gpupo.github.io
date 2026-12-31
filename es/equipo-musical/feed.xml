@@ -1,0 +1,1979 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Gilmar Pupo — Equipo musical</title>
+    <link>https://www.gpupo.com/es/equipo-musical/</link>
+    <description>Equipo musical: Textos personales sobre tecnología, arquitectura de software, inteligencia artificial, música, equipo musical y escritura.</description>
+    <language>es-ES</language>
+    <atom:link href="https://www.gpupo.com/es/equipo-musical/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    
+    <item>
+      <title>Cuando el usuario programa el firmware de su sintetizador</title>
+      <link>https://www.gpupo.com/es/equipo-musical/cuando-el-usuario-programa-el-firmware-de-su-sintetizador/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/cuando-el-usuario-programa-el-firmware-de-su-sintetizador/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Cómo los usuarios de M-VAVE FM-1 y SMK-37 construyeron un piano eléctrico, un selector de sintetizador y un programa para superponer sonidos en vivo.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-19T00:00:00-03:00">2026-12-19</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/" hreflang="pt-BR">Original en portugués</a>.</p><p>Con <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a> instalado, puedo cambiar los sintetizadores desde el panel frontal del M-VAVE FM-1. En el SMK-37 Pro, <a href="https://github.com/williamteclado/stage37/tree/v1.0">William Teclado Stage 37</a> utiliza los pads para superponer sonidos como piano y cuerdas. En otro proyecto, un programa que tocaba una sola onda sinusoidal se convirtió en el punto de partida para un piano eléctrico.</p>
+
+<p>Las personas detrás de estos proyectos son los usuarios que reemplazaron el <em>firmware</em>, el programa almacenado en la memoria del dispositivo que se ejecuta cuando se enciende. En el FM-1, este programa lee las teclas y botones, genera sonido y controla la pantalla. Seleccionar un parche significa elegir un sonido que ofrece el programa. Instalar diferentes firmware puede cambiar incluso lo que hace un botón.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/fm-1.webp" alt="Mi M-VAVE FM-1 rosa y púrpura sobre una mesa, con la pantalla apagada, ocho perillas y dos filas de teclas a lo largo de la parte inferior." width="1360" height="1020" loading="eager" decoding="async" />
+  <figcaption>Mi primer FM-1, fotografiado el 11 de noviembre de 2026. Foto de mi colección, rotada para hacer el panel más fácil de leer, reducido y convertido a WebP sin recortar.</figcaption>
+</figure>
+
+<h2 id="cambiar-los-sintetizadores-desde-el-panel-frontal">Cambiar los sintetizadores desde el panel frontal</h2>
+
+<p>Con <a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a>, extendí <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/">dieciocho módulos en dos FM-1s</a>. Cada módulo funciona como un instrumento que puedo seleccionar del panel. En mis pruebas con la versión 1.1.2, cada unidad tocaba un módulo a la vez, y al cambiar cortaba cualquier nota que aún sonara. <a href="https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.3">Versión 1.1.3</a> también permite que los módulos usen los indicadores de ritmo en los pads SMK-37.</p>
+
+<p>En <a href="https://github.com/williamteclado/stage37/tree/v1.0">Etapa 37</a>, William Teclado dio a las almohadillas SMK-37 Pro un trabajo diferente. Los ocho primeros seleccionan el sonido principal. La fila inferior añade una segunda capa. Imagine un coro donde el piano sigue tocando y las cuerdas entran. Según la documentación de la versión 1.0, colocar capas de un órgano con un efecto Leslie y un piano puede causar clics a medida que las notas se amontonan con el pedal de sustain. Yo mismo probé el fm1-dock. La limitación de la etapa 37 proviene de la cuenta del autor.</p>
+
+<h2 id="de-una-onda-sinusoidal-a-un-piano-eléctrico">De una onda sinusoidal a un piano eléctrico</h2>
+
+<p>Un proyecto que ayuda a poner los números en perspectiva es <a href="https://github.com/zvenson/dinghy">Dinghy</a>. Presione una tecla y se produce una onda sinusoidal, un sonido simple que sirve como punto de partida para otros instrumentos.</p>
+
+<p>Dinghy ya sabe cómo leer teclas y controles, dibujar en la pantalla, intercambiar mensajes MIDI, enviar audio a través de USB y guardar datos en la memoria. Alguien que construye un piano eléctrico puede comenzar con una pregunta mucho más cercana a la música. ¿Cómo debe cambiar el sonido de una nota cuando el reproductor toca la tecla con más fuerza?</p>
+
+<p>En mi búsqueda del SMK-37, <strong>41 de 176 entradas</strong> el piano de mi teclado tiene a Dinghy en su árbol genealógico.</p>
+
+<p>Dinghy utiliza el código de hardware de Felucca con adaptaciones de <a href="https://github.com/isod89/sloop-fm1">SLOOP</a>. Leonardo Mirabal utilizó Dinghy para <a href="https://github.com/leonardoMirabal/frodhes">Frodhes</a>. Aaron Reichow construyó <a href="https://github.com/areichow/bark-ep">Bark EP</a>, anteriormente Frodhes-Bark, encima de Frodhes.</p>
+
+<p>Todavía se llamaba Frodhes-Bark cuando lo instalé en mi SMK-37 Pro en noviembre. Al día siguiente intenté editar el <em>Cálido 77</em> piano eléctrico. Los cuatro controles deslizantes controlados <em>Tono</em>, <em>Corteza</em>, <em>Bell</em> y <em>Martillo</em>. Elegir <em>Cálido 77</em> Decidir que un deslizador cambiará la forma en que responde el martillo significa diseñar parte del instrumento.</p>
+
+<h2 id="cuántas-alternativas-hay-hoy-en-día">¿Cuántas alternativas hay hoy en día?</h2>
+
+<p>El <a href="https://www.gpupo.com/es/equipo-musical/156-firmwares-para-el-smk-37-y-una-guia-de-escucha/">10 de diciembre</a>, encontré 156 entradas con archivos descargables para el teclado SMK-37 en mutant.cloud. El 19 de diciembre de 2026, volví a ejecutar la búsqueda y agregué el FM-1. Usé los <a href="https://github.com/konsumer/mutantcloud#links">filtros de catálogo</a> para seleccionar entradas clasificadas como firmware con un archivo para el dispositivo en cuestión.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Buscar</th>
+      <th style="text-align: right">Entradas</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=fm1&amp;kind=firmware&amp;file=yes">FM-1</a></td>
+      <td style="text-align: right">951</td>
+    </tr>
+    <tr>
+      <td><a href="https://mutant.cloud/firmware.json?device=smk37&amp;kind=firmware&amp;file=yes">SMK-37</a></td>
+      <td style="text-align: right">176</td>
+    </tr>
+    <tr>
+      <td>En ambas búsquedas</td>
+      <td style="text-align: right">86</td>
+    </tr>
+    <tr>
+      <td>Identificadores distintos</td>
+      <td style="text-align: right"><strong>1,041</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Un aumento neto de 20 entradas SMK-37 en nueve días da una idea del trabajo involucrado en mantenerse al día con el catálogo. Llamar a esos 20 nuevos instrumentos sería una exageración. Un proyecto más antiguo puede obtener soporte para otro teclado. Incluso el <a href="https://mutant.cloud/stock">firmware de stock</a> aparece en ambos conjuntos de resultados.</p>
+
+<p>He guardado <a href="https://www.gpupo.com/assets/dados/firmwares-m-vave-2026-12-19.csv">los resultados de ambas búsquedas como un</a> CSV. Cada fila representa un ID de catálogo. En las columnas <code class="language-plaintext highlighter-rouge">fm1</code> y <code class="language-plaintext highlighter-rouge">smk37</code>, 1 significa presente y 0 significa ausente. La columna <code class="language-plaintext highlighter-rouge">base</code> reproduce la entrada del catálogo cuando está disponible. Esta instantánea le permite verificar los recuentos. Nos dice poco sobre cuántos músicos usan cada programa o en qué revisiones de hardware lo probaron.</p>
+
+<h2 id="lo-que-felucca-dio-a-los-desarrolladores-que-vinieron-después">Lo que Felucca dio a los desarrolladores que vinieron después</h2>
+
+<p>Leo Kuroshita publicó el <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Código fuente Felucca</a> con pruebas de interfaz. escribió Joakim Eriksson <a href="https://github.com/joakimeriksson/fm1-emu/tree/5c6ed85df0b0bf6f0a400ce0887750707c7509ed">fm1-emu</a>, un <em>emulador</em> que reproduce el comportamiento de la FM-1 en un ordenador. Juntos hacen posible probar una variación en Felucca sin el dispositivo en su escritorio.</p>
+
+<p>En mi experimento, cambiar el tempo predeterminado de 120 a 100 BPM causó que cinco grupos de prueba fallaran. Felucca usó el mismo valor para restaurar los ajustes iniciales y en <a href="https://github.com/hugelton/Felucca/blob/a4f007c9211ea5b37298c01ff6d73430fe2cb96a/tests/ui_test.c#L2212-L2229">una prueba que pasó de 120 a 121 BPM</a>. La versión corregida usó 100 BPM solo al inicio y mantuvo 120 como el predeterminado en otros lugares. Todos los 119 grupos de prueba pasaron en el ordenador, y la pantalla simulada leyó 100 BPM.</p>
+
+<figure class="editorial-photo">
+  <div class="fm1-module-gallery">
+    <a href="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp"><img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-120.webp" width="240" height="240" loading="lazy" decoding="async" alt="La pantalla de ÁCIDO ANALOGO de Felucca muestra 120 al lado del metrónomo." /><span>Felucca 1.8.1 · 120 BPM</span></a>
+    <a href="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp"><img src="https://www.gpupo.com/assets/images/quando-o-usuario-final-escreve-o-firmware-do-sintetizador/felucca-100.webp" width="240" height="240" loading="lazy" decoding="async" alt="La misma pantalla en la versión local con 100 junto al metrónomo." /><span>tempo100 · 100 BPM</span></a>
+  </div>
+  <figcaption>Capturas de pantalla de mi prueba en <a href="https://github.com/joakimeriksson/fm1-emu/tree/5c6ed85df0b0bf6f0a400ce0887750707c7509ed">El fm1-emu de Joakim Eriksson</a>, 2,5 segundos en cada ejecución. Interfaz desde <a href="https://github.com/hugelton/Felucca/tree/a4f007c9211ea5b37298c01ff6d73430fe2cb96a">Felucca de Leo Kuroshita</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL 3.0</a>. Conversión sin pérdidas de WebP.</figcaption>
+</figure>
+
+<h2 id="donde-entran-los-agentes">Donde entran los agentes</h2>
+
+<p><a href="https://github.com/ruppert/fmini-1#3-credits">Guilherme Ruppert acredita a Claude en FMini-1</a>, un sintetizador inspirado en Minimoog que <a href="https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/">instalé cuando llegó mi FM-1</a>. <a href="https://github.com/hugelton/Felucca">Felucca</a> documenta el uso de agentes para programación, pruebas, documentación, traducción y mantenimiento. El catálogo no dice cuántos otros autores hicieron lo mismo.</p>
+
+<h2 id="qué-pasa-con-las-canciones-guardadas">Qué pasa con las canciones guardadas</h2>
+
+<p>A partir de diciembre de 2026, Felucca 1.x está en modo de mantenimiento. El equipo presenta <a href="https://github.com/hugelton/Fune">Fune</a> como su sucesor y <a href="https://github.com/hugelton/Felucca">advierte que las canciones, los parches guardados y los complementos de Felucca aún no se pueden transferir a</a>.</p>
+
+<p>Si estás trabajando en un arreglo, vale la pena mantener la versión del firmware con el proyecto y comprobar que puedes volver a abrirlo antes de cambiar de programa. La comunidad ha encontrado muchas maneras de hacer que el mismo teclado reproduzca algo diferente. Para terminar una canción, también importa que puedas volver al sonido de ayer.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Convertí una Raspberry Pi 3B+ en un concentrador MIDI USB para mis sintetizadores</title>
+      <link>https://www.gpupo.com/es/equipo-musical/converti-una-raspberry-pi-3b-en-un-concentrador-midi-usb-para-mis-sintetizadores/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/converti-una-raspberry-pi-3b-en-un-concentrador-midi-usb-para-mis-sintetizadores/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>El MicroLab ahora reproduce el FM1 a través de la Raspberry Pi. Confirmé el sonido y la recuperación de la primera ruta después de un reinicio, luego habilitamos las conexiones automáticas y probamos los dispositivos de intercambio.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/raspberry-pi-3b-hub-usb-midi-sintetizadores/" hreflang="pt-BR">Original en portugués</a>.</p><p>Quería conectar mis controladores a mis sintetizadores y reproducir sin dejar un ordenador en el medio. Después de <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/">instalando fm1-dock en mis dos unidades M-VAVE FM1</a>, era hora de construir la pieza que conectaría la configuración: una Raspberry Pi dedicada a MIDI.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/raspberry-pi-3b-hub-usb-midi-sintetizadores/raspberry-pi-3b.webp" alt="Una placa de circuito verde vista desde arriba, con puertos USB y Ethernet a la derecha." width="1500" height="974" loading="lazy" decoding="async" />
+  <figcaption>Un Raspberry Pi 3 B+ como el que usé para este hub. Gareth Halfacree / <a href="https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_B%2B_(39906369025).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en">CC BY-SA 2.0</a>. Copia WebP sin recortar.</figcaption>
+</figure>
+
+<p>El 12 de diciembre de 2026, establecí una <strong>Raspberry Pi 3 Modelo B+</strong> con <strong>RaspiMIDIHub</strong>. Comencé con una conexión definida entre un MicroLab de Arturia y FM1 #1, confirmé el sonido, reinicié el Pi y lo probé de nuevo. Luego cambié la configuración a la forma en que realmente quería usarlo: conecté los dispositivos y elegí cuál reproduce por canal MIDI, sin registrar una nueva ruta para cada intercambio.</p>
+
+<p>Intercambiamos el FM1 y el controlador durante las pruebas, y seguí funcionando. Consideré que la configuración estaba completa.</p>
+
+<p>Esto complementa la <a href="https://www.gpupo.com/es/equipo-musical/preparando-un-concentrador-midi-de-raspberry-pi-para-conectar-el-beatstep-al-fm-1/">cuenta de preparación del concentrador MIDI</a>. El plan requería un Pi 4, el BeatStep y rutas explícitas. La construcción tomó un camino diferente.</p>
+
+<h2 id="yo-ya-tenía-la-raspberry-pi">Yo ya tenía la Raspberry Pi</h2>
+
+<p>El plan original requería un Pi 4, pero yo tenía un <strong>Pi 3B+</strong> disponible y una tarjeta microSD de aproximadamente <strong>32 GB</strong>. Decidí comenzar con él y validar mi configuración antes de considerar otro hardware.</p>
+
+<p>El papel del Pi era claro: recibir y reenviar mensajes MIDI. Las unidades FM1 continúan generando su propio sonido. La salida de audio de cada instrumento va al sistema de escucha; esta compilación no mezcla ni transporta audio del sintetizador a través del enrutador MIDI.</p>
+
+<p>Lo preparé con la ayuda de Codex en una máquina Linux, manteniendo un registro de los Pi y los registros de las operaciones. <strong>Raspberry Pi 3 Modelo B Plus Rev 1.3</strong>.</p>
+
+<h2 id="preparar-y-revisar-la-tarjeta">Preparar y revisar la tarjeta</h2>
+
+<p>Cuando conecté el microSD al ordenador, descubrimos que ya tenía particiones del sistema Raspberry Pi, a pesar de ser la nueva tarjeta que había dejado de lado. Autoricé el borrado de su contenido antes de escribir.</p>
+
+<p>Elegimos el <a href="https://github.com/wamdam/raspimidihub/tree/main/image">Imagen de arranque RaspiMIDIHub</a>, que prepara el primer arranque para instalar la aplicación a través de Internet. El manifiesto de imagen declaró el soporte para el Pi 3 de 64 bits.</p>
+
+<p>Comprobamos los hashes SHA-256 tanto del archivo comprimido como de la imagen extraída. Luego preparamos una copia con Ethernet a través de DHCP, acceso SSH usando la clave pública de mi ordenador y la zona horaria America/SaoPaulPaulo. El primer arranque usaría un cable de red, sin ingresar credenciales Wi-Fi en esa etapa.</p>
+
+<p>La escritura requiere la autenticación del administrador de Linux. Al finalizar, el <strong>3.23 GB escritos</strong> se leyeron de nuevo, y el hash coincidía con la imagen personalizada.</p>
+
+<p>Al final había un detalle: el escritorio volvía a montar automáticamente una partición y la actualización de la tabla de particiones informaba de un dispositivo ocupado. La verificación del contenido ya había pasado. Desmontamos la partición y apagamos el lector a través del sistema antes de retirar la tarjeta.</p>
+
+<h2 id="el-primer-arranque-instalado-raspimidihub">El primer arranque instalado RaspiMIDIHub</h2>
+
+<p>Inserté la tarjeta con el Pi apagado, conecté Ethernet al router y conecté la alimentación. Dejé los instrumentos MIDI desconectados mientras el sistema terminaba de prepararse.</p>
+
+<p>El Pi apareció en la red, y pudimos iniciar sesión a través de SSH. El arranque se descargó e instaló <strong>RaspiMIDIHub 6.0.1</strong> y <strong>rosetón 1.0.2</strong>, El servicio se volvió activo, y la interfaz web respondió en el navegador.</p>
+
+<p>Una diferencia con el plan anterior era la versión: ya tenía un estudio con paquetes 6.0.0 construidos en el equipo, pero para esta implementación utilicé la imagen bootstrap, que obtuvo la versión disponible en el primer arranque. La versión realmente instalada se registró en la documentación de la unidad.</p>
+
+<p>El instalador también adoptó el nombre <strong>raspimidihub-33CC</strong>. Comencé a administrar la matriz a través del navegador, sin conectar un monitor o teclado al Pi. El sistema de archivos raíz se dejó solo de lectura, según lo preparado por rosetup.</p>
+
+<h2 id="ordenar-la-configuración-inicial-antes-de-conectar-los-instrumentos">Ordenar la configuración inicial antes de conectar los instrumentos</h2>
+
+<p>La primera pantalla mostraba cero dispositivos y una advertencia sobre una configuración ilegible, con enrutamiento todo-a-todo como reserva hasta que se guardaba una configuración.</p>
+
+<p>Investigamos los registros. Todavía no había una configuración guardada válida; no demostramos un defecto en la tarjeta. Iniciamos una configuración con rutas explícitas y sin conexiones automáticas, la guardamos y comprobamos la exportación. La advertencia ya no era una condición activa: la API confirmó una configuración válida sin cambios pendientes.</p>
+
+<p>Ese comienzo nos dio una prueba simple en la que sabíamos exactamente qué fuente estaba conectada a qué destino.</p>
+
+<h2 id="la-primera-ruta-fue-microlab--pi--fm1-1">La primera ruta fue MicroLab → Pi → FM1 #1</h2>
+
+<p>El plan anterior comenzó con el BeatStep, pero el controlador que conecté para esta primera prueba fue el <strong>Arturia MicroLab</strong>. El otro dispositivo era <strong>FM1 #1</strong>, ya corriendo fm1-dock con sus ocho módulos.</p>
+
+<p>El hub reconoció el MicroLab por su nombre. El FM1 apareció como <strong>Felucca</strong>, Confirmé qué unidad estaba conectada para evitar confundir mis dos dispositivos.</p>
+
+<p>Hemos creado una ruta de ida:</p>
+
+<p><strong>Arturia MicroLab → Raspberry Pi → FM1 #1</strong></p>
+
+<p>Para esa prueba, usamos el canal 1 y configuramos el filtro para permitir notas, inclinación y presión. CC, cambios de programa, SysEx y reloj permanecieron bloqueados. Guardamos la configuración, tocamos el teclado y confirmamos que llegaron los mensajes, había sonido y las notas terminaron cuando solté las teclas.</p>
+
+<p>La siguiente prueba fue reiniciar la Raspberry Pi a través del sistema. Después del arranque, los números de puerto internos de ALSA habían cambiado, pero el concentrador reconoció los dispositivos y recuperó la ruta guardada sin intervención. Volví a tocar y lo confirmé: <strong>funcionó</strong>.</p>
+
+<h2 id="he-cambiado-a-una-configuración-más-general">He cambiado a una configuración más general</h2>
+
+<p>Con la primera ruta validada, me di cuenta de que no quería administrar una conexión específica cada vez que cambiaba un controlador o conectaba otro sintetizador. Prefería la distribución general: el concentrador reenvía mensajes y elijo los canales en los dispositivos.</p>
+
+<p>Hemos habilitado dos opciones complementarias: <strong>todo-a-todo para los dispositivos actuales</strong> y <strong>conexiones automáticas para nuevos dispositivos</strong>. Guardamos y comprobamos la configuración, conservando una exportación de la ruta anterior para poder volver.</p>
+
+<p>En este modo, las conexiones son directas y se conservan los canales MIDI. Los mensajes de un controlador que transmite por el canal 2 pueden llegar a todos los destinos; entre los instrumentos configurados para recibir en un canal específico, el configurado para ese canal se reproduce. Dos instrumentos en el mismo canal pueden reproducirse juntos.</p>
+
+<p>Lo que cambia es dónde organizo el rendimiento. En lugar de depender de una ruta individual en el Pi para cada dispositivo, ajusto la transmisión y la recepción en el equipo. Para reproducir destinos por separado, necesitan recibir en canales específicos, evitando TODO / OMNI cuando eso no se desea.</p>
+
+<p>También he registrado que la amplia distribución permite otros mensajes a través, incluyendo CC, Cambio de Programa, SysEx, y el reloj. Reloj y transporte son <a href="https://midi.org/summary-of-midi-1-0-messages">mensajes del sistema sin un canal</a>, por lo que la fuente de sincronización debe ser elegido. MIDI a través y la configuración de eco en los dispositivos también necesitan atención para evitar la retroalimentación no deseada.</p>
+
+<p>Después de ese cambio, <strong>Intercambiaba el FM1 y el controlador, y todo seguía funcionando</strong>. Los modelos exactos en la segunda combinación no se grabaron por separado, pero el intercambio con la respuesta audible se confirmó en uso. Esa era la flexibilidad que buscaba.</p>
+
+<h2 id="movimos-la-administración-a-wi-fi">Movimos la administración a Wi-Fi</h2>
+
+<p>Empecé con Ethernet para simplificar el primer arranque y la descarga. Luego configuré Wi-Fi y confirmé que la interfaz seguía siendo accesible, con la ruta MIDI conservada.</p>
+
+<p>El navegador es para administrar la caja. En mi prueba, las notas todavía viajaban por cables USB entre el controlador, Pi y el sintetizador. Esto no era MIDI a través de Wi-Fi.</p>
+
+<p>El nombre local se hizo disponible como <strong>raspimidihub-33CC.local</strong>. Las direcciones IP observadas se mantuvieron en el registro de la unidad porque pueden cambiar con la red.</p>
+
+<h2 id="los-plugins-se-dejaron-para-otra-sesión">Los plugins se dejaron para otra sesión</h2>
+
+<p>RaspiMIDIHub también ofrece procesadores MIDI y superficies de control. Miré a través de los disponibles y guardé algunas ideas:</p>
+
+<ul>
+  <li><strong>Esperar</strong>, para sostener acordes y almohadillas sin mantener pulsadas las teclas.</li>
+  <li><strong>Divisor de Notas</strong>, para dividir el teclado entre canales e instrumentos.</li>
+  <li><strong>Curva de velocidad</strong>, para ajustar la dinámica de los pianos de la corteza y de las teclas.</li>
+  <li><strong>Selector de canales</strong>, para elegir canales usando botones que envían CC.</li>
+  <li><strong>Arpegiador, generador de acordes y retardo MIDI</strong>, para explorar patrones y repeticiones de notas.</li>
+  <li><strong>Controles CC LFO y en pantalla</strong>, para mover parámetros de instrumento compatibles.</li>
+  <li><strong>Reloj maestro</strong>, para la planificación de la sincronización futura.</li>
+</ul>
+
+<p>No he activado estas características en esta etapa, ya que requieren trayectorias deliberadas a través de la matriz: si pongo un procesador entre el teclado y el sintetizador, necesito evitar que la misma interpretación llegue también a través de una trayectoria directa, duplicando notas o mezclando versiones procesadas y no procesadas.</p>
+
+<p>Decidí terminar la construcción básica primero, ya que ya hacía lo que quería, y dejar esa exploración musical para más adelante. Las funciones se describen en la <a href="https://github.com/wamdam/raspimidihub">Documentación</a> de RaspiMIDIHub.</p>
+
+<h2 id="el-resultado">El resultado</h2>
+
+<p>Terminé con un <strong>Raspberry Pi 3B+ dedicado a USB MIDI</strong>, una interfaz web accesible, configuración guardada y modo automático todo-a-todo. Validé la primera ruta con sonido, su recuperación después de reiniciar el Pi y operación después de intercambiar el FM1 y el controlador.</p>
+
+<p>El reinicio se probó con la ruta explícita inicial. No ejecutamos otra verificación de reinicio después de cambiar a todo para todos, o una sesión larga con cada dispositivo a la vez. Todavía no he realizado la prueba específica de desconectar un controlador durante una nota sostenida tampoco.</p>
+
+<p>Los diagnósticos iniciales mostraron registros históricos de subtensión y estrangulamiento del rendimiento, sin indicaciones activas de esos problemas en el momento de la consulta, así como dos servicios auxiliares fallidos. Esos detalles fueron registrados; no asignamos una causa ni tratamos la prueba de sonido como una solución a esos diagnósticos.</p>
+
+<p>Para el propósito de esta primera compilación, consideré que la configuración estaba completa. Puedo usar el Pi como el puente entre el controlador y el sintetizador y los dispositivos de intercambio sin rediseñar cada ruta. El registro mantiene la imagen utilizada, las versiones, la configuración y los resultados; Los complementos pueden esperar a la próxima sesión.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Dos pequeños sintetizadores, dieciocho instrumentos: mi laboratorio fm1-dock</title>
+      <link>https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Ensamble dos instrumentos seleccionados en mis unidades M-VAVE FM-1: un mapa de familias de sonido, dieciocho módulos ilustrados y el cuidado que tomé durante la migración.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-11T00:00:00-03:00">2026-12-11</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/dois-fm1-dezoito-instrumentos-fm1-dock/" hreflang="pt-BR">Original en portugués</a>.</p><p>Tengo dos pequeños sintetizadores M-VAVE FM-1. Juntos, ahora tienen dieciocho módulos que van desde el órgano de la rueda tonal hasta la síntesis FM, con referencias que incluyen Minimoog, Prophet-5, Yamaha DX7 y Roland JP-8000. Ofrecen diferentes formas de producir y organizar sonidos dentro de los mismos dos dispositivos.</p>
+
+<p>He reunido esta selección con <strong><a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock, de Joakim Eriksson</a></strong>. Acepta instrumentos como módulos, los almacena en la memoria del FM-1, y me permite elegir cuál reproducir desde el panel, sin reinstalar firmware para cada cambio. En cada dispositivo, selecciono un módulo a la vez; las pistas internas y las capas dependen del instrumento elegido.</p>
+
+<p>La experiencia comenzó con el segundo FM-1, que llegó el 11 de diciembre de 2026, y recibió diez módulos. Más tarde ese día, volví al primero, donde ya había <a href="https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/">instalado el FMini-1</a> inspirado en Minimoog, y ensamblado una selección complementaria de ocho.</p>
+
+<p>Después de la instalación el 11 de diciembre, pasé varios minutos explorando y disfrutando de los instrumentos. Mi reacción al cambiar del panel fue: <strong>“Resultó realmente bien”</strong></p>
+
+<nav class="post-toc" aria-label="Contenido del artículo">
+  <h2 id="en-este-artculo">En este artículo</h2>
+
+  <ul>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#musical-map">Un mapa musical de los dieciocho módulos</a></li>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#gallery">Galería: una pantalla por cada instrumento</a></li>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#migration">Cómo migré mientras mantenía un camino de regreso</a></li>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#los-diez-m%C3%B3dulos-del-segundo-fm-1">Los diez módulos</a> del segundo FM-1</li>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#los-ocho-m%C3%B3dulos-del-primer-fm-1">Los ocho módulos</a> del primer FM-1</li>
+    <li><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#playing">Elegir un instrumento y empezar a tocar</a></li>
+  </ul>
+</nav>
+
+<h2 id="musical-map">Un mapa musical de los dieciocho módulos</h2>
+
+<p>La selección amplía las <a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/">seis familias de instrumentos electrónicos</a> que había estado organizando. Los enfoques híbridos, analógicos virtuales y generativos se unen a la imagen aquí.</p>
+
+<p>Este es un mapa para mis estudios, agrupados por las referencias de los módulos y los roles musicales. <strong>Todos son motores de software que funcionan con el FM-1</strong>: “analógico” y “electromecánico” describen sus referencias, no la construcción física de estos dispositivos. Las categorías pueden superponerse, y un módulo puede ofrecer más de un modo de voz.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Familia o enfoque</th>
+      <th>Módulos disponibles</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Referencias electromecánicas y modelado físico</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#b3-organ">B3 ORGAN</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#keys">KEYS</a></td>
+    </tr>
+    <tr>
+      <td>Referencias analógicas monofónicas</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fmini-1">FMINI-1</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#flat-20">FLAT-20</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#arp-2600">ARP 2600</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#atek303">ATEK303</a></td>
+    </tr>
+    <tr>
+      <td>Referencias análogas polifónicas</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#obervave">OBERVAVE</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fm-106">FM-106</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#prophet">PROPHET</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#scintilla">SCINTILLA</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#cs-1">CS-1</a></td>
+    </tr>
+    <tr>
+      <td>Síntesis FM digital</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fm6">FM6</a></td>
+    </tr>
+    <tr>
+      <td>Síntesis híbrida</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#esq-1">ESQ-1</a></td>
+    </tr>
+    <tr>
+      <td>Analógico virtual</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#jt-80x0">JT-80X0</a></td>
+    </tr>
+    <tr>
+      <td>Máquinas de cuerdas y almohadillas</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#eminent">EMINENT</a>, <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#ensemble">ENSEMBLE</a></td>
+    </tr>
+    <tr>
+      <td>Máquinas de tambor</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#minipops">MINIPOPS</a></td>
+    </tr>
+    <tr>
+      <td>Música generativa</td>
+      <td><a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#amb-1">AMB-1</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>En la segunda FM-1, comencé con OBERVAVE y añadí otras familias de sonido. Para la primera, quería mantener un instrumento al estilo Moog y dejar espacio para Super Saw, síntesis híbrida, bajo ácido, pianos y sonidos ambientales. El orden del módulo en las descripciones a continuación sigue mi selección para cada unidad.</p>
+
+<h2 id="gallery">Galería: una pantalla para cada instrumento</h2>
+
+<p>Cada miniatura enlaza con la descripción del módulo y la imagen más grande. Estos son <strong>pantallas de referencia publicadas en el catálogo de fm1-dock</strong>, con créditos en las figuras individuales. Las descripciones provienen de los proyectos.</p>
+
+<div class="fm1-module-gallery">
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#obervave">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-obervave.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>OBERVAVE</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fm-106">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fm106.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>FM-106</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fm6">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fm6.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>FM6</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#prophet">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-prophet.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>PROPHET</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#b3-organ">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-b3.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>B3 ORGAN</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#scintilla">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-scintilla.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>SCINTILLA</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#cs-1">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-cs1.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>CS-1</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#eminent">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-eminent.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>EMINENT</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#arp-2600">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-arp2600.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>ARP 2600</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#minipops">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-minipops.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>MINIPOPS</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#fmini-1">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fmini.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>FMINI-1</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#jt-80x0">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-jt80x0.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>JT-80X0</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#esq-1">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-esq1.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>ESQ-1</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#flat-20">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-flat20.webp" alt="" width="240" height="240" loading="lazy" decoding="async" />
+    <span>FLAT-20</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#atek303">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-atek303.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>ATEK303</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#amb-1">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-amb.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>AMB-1</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#keys">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-keys.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>KEYS</span>
+  </a>
+  <a href="https://www.gpupo.com/es/equipo-musical/dos-pequenos-sintetizadores-dieciocho-instrumentos-mi-laboratorio-fm1-dock/#ensemble">
+    <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-ensemble.webp" alt="" width="480" height="480" loading="lazy" decoding="async" />
+    <span>ENSEMBLE</span>
+  </a>
+</div>
+
+<h2 id="migration">Cómo migré mientras mantenía un camino de regreso</h2>
+
+<p>Yo usé <strong><a href="https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.2">fm1-dock 1.1.2</a></strong>, En el <strong>Paquete vacío para FM-1</strong>. Incluye el instrumento básico SINE y deja espacio para elegir módulos. Preferí el paquete publicado por el proyecto, sin modificar su código o configurar un entorno de compilación.</p>
+
+<h3 id="los-dispositivos-tenían-diferentes-puntos-de-partida">Los dispositivos tenían diferentes puntos de partida</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Unidad</th>
+      <th>Chip de memoria</th>
+      <th>Estado preservado antes del muelle</th>
+      <th>Configuración final</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Segunda FM-1</td>
+      <td><code class="language-plaintext highlighter-rouge">0x856014</code>, 1 MiB</td>
+      <td>Memoria original, con firmware 015 y datos de fábrica</td>
+      <td>Diez módulos, seleccionados OBERVAVE, 172 KiB gratis</td>
+    </tr>
+    <tr>
+      <td>Primer FM-1</td>
+      <td><code class="language-plaintext highlighter-rouge">0xB36014</code>, 1 MiB</td>
+      <td>Estado con FMini-1 2.5.0; luego V15 reinstalado e inicializado</td>
+      <td>Ocho módulos, ENSEMBLE seleccionados, 88 KiB gratis</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>En el segundo dispositivo, pude preservar la memoria tal como venía de fábrica. En el primero, antes de instalar FMini-1, solo había guardado una grabación de su sonido original. La copia de seguridad completa hecha ahora conserva el estado ya modificado. <strong>Reinstalar el firmware oficial y hacer otra copia no recrea el estado de fábrica desde antes de mis cambios.</strong></p>
+
+<p>Para cada copia de seguridad, utilizamos <strong><a href="https://github.com/jvitkauskas/m-flasher">M-Flasher 0.12.1</a></strong> e hizo dos lecturas independientes de toda la memoria de 1 MiB. La herramienta comprobó CRC32 contra el chip; luego comparamos los archivos byte por byte y sus hashes SHA-256 contra los metadatos. Cada BIN se mantuvo junto a su JSON, separado por unidad, fecha y estado de firmware.</p>
+
+<p>No se ha probado la restauración física de esas copias de seguridad. Las copias grabadas permanecen en el mismo equipo; aún debe hacerse una copia en medios independientes. Un paquete de firmware oficial no reemplaza una copia de seguridad completa de la unidad.</p>
+
+<h3 id="en-el-primer-fm-1-pasé-por-el-oficial-v15">En el primer FM-1, pasé por el oficial V15</h3>
+
+<p>Antes de reemplazar FMini-1 con el dock, pedí que se investigara la recomendación de pasar el firmware oficial. <a href="https://joakimeriksson.github.io/fm1-dock/midi.html">documentación de resolución de problemas de dock</a> describe un caso específico: cuando faltan datos de calibración de radio y <strong>SIN CAL</strong> parece, aconseja instalar el firmware oficial, lo que le permite iniciar y luego reinstalar el dock.</p>
+
+<p>Elegí dar ese paso como preparación, sin haber confirmado que NO había CAL en mi dispositivo o un requisito para seguir ese camino para cada cambio. <strong>V15</strong>, que coincide con la identidad original registrada de la unidad, con el paquete verificado contra una revisión fijada del repositorio oficial de M-VAVE. Después del inicio, un ciclo de energía y la confirmación de <strong>FM-101015</strong>, hicimos otra copia de seguridad completa. No decodificamos los datos de calibración ni probamos Bluetooth.</p>
+
+<h3 id="escritura-verificada-y-módulos-instalados-en-etapas">Escritura verificada y módulos instalados en etapas</h3>
+
+<p>Antes de escribir el dock, revisamos de nuevo la unidad, su estado y los archivos. La suma de comprobación del paquete vacío coincidía con el valor publicado del autor. Para los módulos, mantuvimos hashes, URL, tamaños, versiones y catálogo calculados localmente en ese momento.</p>
+
+<p>Se instaló vacío a través de M-Flasher, preservando el gestor de arranque original. La herramienta verificó la escritura usando CRC32, y una lectura completa confirmó que el gestor de arranque y los bytes fuera de la región escrita permanecieron idénticos a los respaldos anteriores. Ambos dispositivos respondieron como <strong>fm1-dock 1.1.2, compilación 04d94f9</strong>. Enviamos módulos a través de USB MIDI usando <code class="language-plaintext highlighter-rouge">dock.py</code>.</p>
+
+<p>En el segundo FM-1, los diez módulos encajan en el orden elegido. En el primero, me fui <strong>CLAVES y ENSEMBLE hasta el final</strong>, porque el catálogo los marcó sin probar. Instalé los otros seis, confirmado <strong>“Todo funciona”</strong> y realizó otra copia de seguridad de la configuración antes de continuar. CLAVES se agregó y se probó por separado, <strong>“probado bien”,</strong> después de reiniciar, los ocho seguían presentes y estaban bien.</p>
+
+<p>En ambas unidades, la primera consulta después de la instalación mostró <strong>1CPU</strong>, con el segundo núcleo bloqueado hasta un ciclo de energía. Después de ese ciclo, confirmamos <strong>2CPU activo</strong> No determinamos la causa de la indicación inicial. Las consultas finales mostraron cero sobrecostes de audio y cero tiempos de espera de segundo núcleo; estas fueron comprobaciones en ese momento, no mediciones de rendimiento prolongadas. En el primer FM-1, de los 88 KiB libres, el área contigua más grande fue de 72 KiB.</p>
+
+<h3 id="codex-también-ayudó-a-cuidar-los-dispositivos">Codex también ayudó a cuidar los dispositivos</h3>
+
+<p>Llevé a cabo el proceso con la ayuda de Codex en Linux. Ayudé con la identificación del hardware, la lectura y escritura de comandos, la comprobación de archivos, la organización de artefactos y la grabación de cada intervención en los registros individuales de los dispositivos. El primer intento de preparar la dependencia de Python falló porque faltaban las bibliotecas de desarrollo de ALSA; usamos Python 3.12 con un paquete binario preconstruido para continuar.</p>
+
+<p>Las pruebas físicas y las impresiones de escucha vinieron de mí. Los registros guardan comandos, tiempos, salidas y resultados, incluyendo lo que permanece sin verificar: guardar y retener presets, pruebas prolongadas de cada módulo y un relato detallado de los sonidos de ENSEMBLE. Los minutos que pasé explorando sonidos no reemplazan esos controles.</p>
+
+<h2 id="los-diez-módulos-del-segundo-fm-1">Los diez módulos del segundo FM-1</h2>
+
+<h3 id="obervave">OBERVAVE</h3>
+
+<p><a href="https://github.com/zvenson/obervave">OBERVAVE</a>, de zvenson, ofrece ocho voces compartidas entre cuatro pistas, con un arpegiador, secuenciador y efectos. Su enfoque es la síntesis polifónica con un carácter analógico. Las cuatro pistas pertenecen al módulo en sí: no significan otros cuatro instrumentos de dock cargados juntos.</p>
+
+<p>En la página de ejecución, la pantalla reúne el corte del filtro, la resonancia, la cantidad de envolvente y la liberación. Este fue el módulo que dejé seleccionado en el segundo FM-1 para comenzar las pruebas.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-obervave.webp" alt="Pantalla OBERVAVE en un ARP OSCURO, con cuatro filtros circulares y controles de envolvente, una forma de onda e indicadores de paso." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_obervave.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/zvenson/obervave">zvenson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="fm-106">FM-106</h3>
+
+<p><a href="https://github.com/PatttF/fm-106">FM-106</a>, de PatttF, toma el Roland Juno-106 como referencia. El catálogo enumera seis voces, 128 preajustes de fábrica, coro estilo BBD, un arpegiador y un secuenciador.</p>
+
+<p>La interfaz combina controles estilo fader con un osciloscopio, que organiza la edición de forma diferente a los cuatro controles circulares de OBERVAVE, aunque ambos pertenecen al grupo de estilo analógico.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fm106.webp" alt="FM-106 pantalla en A85 Rocket Men, que muestra seis voces, cuatro faders VCF, y un osciloscopio azul." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_fm106.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/PatttF/fm-106">PatttF</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="fm6">FM6</h3>
+
+<p><a href="https://github.com/keremimo/melodee">FM6</a>, de Kerem Kilic, utiliza el motor de Melodee para ofrecer síntesis FM de seis operadores al estilo DX7. Hay 32 algoritmos de operador, con retroalimentación, sobres y escalado de teclado. El catálogo enumera hasta dieciséis voces utilizando ambos núcleos.</p>
+
+<p>Incluye 24 sonidos originales y acepta voces DX7 enviadas a través de SysEx. Esto distingue la compatibilidad de importación del banco instalado: el proyecto no incluye voces Yamaha.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fm6.webp" alt="Pantalla FM6 en TINE EP, con control de algoritmo, retroalimentación, brillo y envolvente de modulación." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_fm6.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/keremimo/melodee">Kerem Kilic (Melodee)</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="prophet">PROPHET</h3>
+
+<p><a href="https://github.com/keremimo/melodee">PROPHET</a> también proviene de Kerem Kilic’s Melodee, pero sigue el enfoque Prophet-5 Rev 4. El catálogo describe ocho voces, Poly-Mod, dos caracteres de filtro, deslizamiento, al unísono y un control Vintage.</p>
+
+<p>El módulo incluye INIT y ocho parches originales y permite enviar un banco compatible sobre SysEx. Los programas de fábrica de Sequential no forman parte de esta selección; los sonidos incluidos pertenecen al proyecto.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-prophet.webp" alt="Pantalla de PROFETA en STRINGS, con barras para corte, resonancia, cantidad de sobre y liberación." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_prophet.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/keremimo/melodee">Kerem Kilic (Melodee)</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="b3-organ">B3 ORGAN</h3>
+
+<p><a href="https://github.com/R-Jeb/setBfree-fm1">B3 ORGAN</a>, de R-Jeb, cambia de familia: es un órgano de rueda de tono derivado de setBfree. El catálogo describe tres manuales, barras de dibujo, percusión, vibrato y coro, así como overdrive, reverb, EQ y un efecto Leslie.</p>
+
+<p>Las barras de dibujo son las paradas que combinan los componentes del sonido del órgano. La pantalla muestra estas barras y separa la información para los manuales superior, inferior y de pedal, en lugar de presentar la edición como osciladores y filtro de un sintetizador.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-b3.webp" alt="B3 ORGAN 0.7.4 pantalla con nueve barras de dibujo superiores, LOWER y PEDAL información, y percusión, Leslie, unidad, y los controles de reverberación." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_b3.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/R-Jeb/setBfree-fm1">R-Jeb</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="scintilla">SCINTILLA</h3>
+
+<p><a href="https://github.com/joakimeriksson/scintilla-fm1">SCINTILLA</a>, de Joakim Eriksson, toma como referencia el Elka Synthex. La descripción del catálogo enumera ocho voces y ochenta parches de fábrica, incluido el sonido identificado como arpa láser.</p>
+
+<p>La imagen muestra el RING MOD., con controles de filtro y envolvente y un teclado dibujado en la parte inferior. Esa es la presentación del proyecto; mi instalación confirmó la presencia del módulo, sin comparar sus parches con un Synthex físico.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-scintilla.webp" alt="Pantalla SCINTILLA en ANILLO MOD., con corte, resonancia, sobre y barras de liberación sobre un teclado." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_scintilla.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/scintilla-fm1">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="cs-1">CS-1</h3>
+
+<p><a href="https://github.com/twochannels/CS-1">CS-1</a>, por doscanales, parte del concepto Yamaha CS-80: un sintetizador polifónico con dos capas por voz. El catálogo enumera ocho voces, efectos, ajustes preestablecidos de usuario y respuesta a la velocidad y presión clave.</p>
+
+<p>En la pantalla, dos filas de selectores de tono hacen visible la organización en capas. BLADE BRASS aparece junto a los controles de brillo, resonancia y mezcla.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-cs1.webp" alt="Pantalla CS-1 con dos filas de colores de selectores TONES, BRASS 1 y BRASS 2, y el BLADE BRASS preset." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_cs1.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/twochannels/CS-1">doscanales</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="eminent">EMINENT</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/eminent">EMINENT</a>, de Joakim Eriksson, se centra en las cuerdas de estilo Eminent 310, con coros y un phaser inspirado en Small Stone. El catálogo describe cuatro registros y dieciséis voces.</p>
+
+<p>Los controles principales ajustan el ataque, la liberación, el coro y el phaser. El alcance está más enfocado que un sintetizador con muchas páginas: dando forma al crecimiento, la duración y el movimiento de ese sonido de cuerda.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-eminent.webp" alt="EMINENTE 310 pantalla en STRINGS 8 pies más 4 pies, con valores y barras para ataque, liberación, coro y phaser." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_eminent.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/eminent">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="arp-2600">ARP 2600</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/arp2600">ARP 2600</a>, de Joakim Eriksson, combina una voz monofónica con un secuenciador inspirado en 1601. El motor descrito en el catálogo incluye dos osciladores, ruido, un modulador de anillo y un filtro de 24 dB, además de envolventes y modulación.</p>
+
+<p>El secuenciador tiene dieciséis pasos, y las teclas pueden transponer la secuencia. La pantalla elegida del proyecto muestra exactamente esa parte, con el parche WARM BASS y dos filas de notas.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-arp2600.webp" alt="ARP 2600 pantalla en WARM BASS, con el 1601 secuenciador en dos filas de ocho pasos y tempo 128." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_arp2600.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/arp2600">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="minipops">MINIPOPS</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/minipops">MINIPOPS</a>, de Joakim Eriksson, es la caja de ritmos de esta selección, inspirada en el Korg Mini Pops 7. El catálogo describe diez teclas de ritmo que se pueden combinar, selección A/B, y catorce sonidos de percusión que también se pueden activar manualmente.</p>
+
+<p>Toma el lugar del instrumento seleccionado en el dock. Tener MINIPOPS instalado junto a sintetizadores no proporciona por sí mismo acompañamiento para otro módulo.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-minipops.webp" alt="Pantalla MINIPOS en ROCK 1 a 120 BPM, con selección A/B, diez barras rítmicas y etiquetas de pandereta, guiro y quijada." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_minipops.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/minipops">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h2 id="los-ocho-módulos-del-primer-fm-1">Los ocho módulos del primer FM-1</h2>
+
+<h3 id="fmini-1">FMINI-1</h3>
+
+<p><a href="https://github.com/ruppert/fmini-1">FMINI-1</a>, de Guilherme Ruppert, mantiene un instrumento de tres osciladores al estilo Moog en esta selección, con ruido, un filtro de escalera de 24 dB y doscientos parches. El catálogo también describe los efectos de drive, chorus, delay y reverb.</p>
+
+<p>El módulo utiliza el motor, los parches y los efectos de FMini-1 2.5.13, con la interfaz y el arpegiador del dock. <strong>El secuenciador del firmware independiente no está incluido.</strong> Continúa el instrumento que ya estaba usando, con esa diferencia en características.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-fmini.webp" alt="Pantalla de FMINI-1 en PAD SWELL, FILTER page, con corte, énfasis, contorno y seguimiento de teclado." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_fmini.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/ruppert/fmini-1">Ruppert</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="jt-80x0">JT-80X0</h3>
+
+<p><a href="https://github.com/bk40-home/M-vance">JT-80X0</a>, de bk40-home, anteriormente llamado M-Vance, es un sintetizador analógico virtual inspirado en el Roland JP-8000/8080. Su enfoque incluye Super Saw, un filtro estilo JP, un arpegiador, un secuenciador de dos pistas y sesenta y cuatro programas.</p>
+
+<p>El catálogo enumera ocho voces, polifónicas, mono y modos al unísono, además de capa y división. Incluye efectos e importación de parches SysEx compatibles. Esta fue la opción Super Saw que quería agregar al primer FM-1.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-jt80x0.webp" alt="Pantalla JT-80X0 en Pluck 04, con cuatro controles de corte circular, resonancia, retardo y reverberación." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_jt80x0.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/bk40-home/M-vance">bk40-home</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="esq-1">ESQ-1</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-esq">ESQ-1</a>, de Joakim Eriksson, sigue el enfoque híbrido del Ensoniq ESQ-1: ocho voces, cada una con tres osciladores de tabla de ondas que pasan a través de un filtro de cuatro polos. También ofrece un secuenciador y ocho pistas sobre MIDI.</p>
+
+<p><strong>El paquete del catálogo utiliza ondas de reemplazo y una canción original.</strong> Las ROMs y programas originales de Ensoniq no están incluidos; la página del proyecto permite a los usuarios enviar sus propias copias compatibles.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-esq1.webp" alt="Pantalla ESQ-1 con caracteres segmentados, SECUENCIAR, EPIANO, indicadores de paso y barra, y tempo 84." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_esq1.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-esq">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="flat-20">FLAT-20</h3>
+
+<p><a href="https://github.com/thenewwazoo/FLAT-20">FLAT-20</a>, de Brandon Matthews, toma como referencia el Korg MS-20, que describe una voz monofónica, dos osciladores, filtros de paso alto y paso bajo KORG35 y un panel de conexiones con ocho cables virtuales.</p>
+
+<p>También hay un generador de modulación, dos envolventes y veintiséis presets. La imagen resalta la modulación y los controles y gráficos de envolvente; es la captura de pantalla más pequeña de este conjunto, mantenida en su tamaño original para preservar la nitidez.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-flat20.webp" alt="Pantalla FLAT-20 con controles del GENERADOR DE MODULACIÓN y GENERADOR DE ENVELOPE 1 y gráficos de modulación y envolvente amarillos." width="240" height="240" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_flat20.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/thenewwazoo/FLAT-20">Brandon Matthews (el nuevowazoo)</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="atek303">ATEK303</h3>
+
+<p><a href="https://animatek.github.io/FM1-Animatek/">ATEK303</a>, de Animatek, es una máquina de bajo ácido estilo TB-303 con su propio generador de patrones. El catálogo describe la creación, mutación y edición de secuencias de hasta sesenta y cuatro pasos.</p>
+
+<p>La línea puede comenzar con PLAY y ser modificada a través de controles de filtro y envolvente. Drive, chorus, delay sincronizado y reverb completan las características anunciadas. Al guardar, el patrón se almacena con el sonido, de acuerdo con el procedimiento documentado del proyecto.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-atek303.webp" alt="Pantalla ATEK303 con COSMIC TRAX en controles de reproducción, corte azul, resonancia, envolvente y decaimiento, y una fila de pasos." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_atek303.png">catálogo fm1-dock</a>. Módulo: <a href="https://animatek.github.io/FM1-Animatek/">Animatek</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="amb-1">AMB-1</h3>
+
+<p><a href="https://charlesvestal.github.io/fm1-amb/">AMB-1</a>, de Charles Vestal, ofrece música ambiental generativa. El catálogo lo presenta como una máquina inspirada en Music for Airports: pads, campanas y un bajo deslizante que se reproducen mientras se ajustan sus parámetros.</p>
+
+<p>La interfaz reemplaza las páginas oscuras de la mayoría de los módulos con un campo de luz de puntos y controles para la evolución y el movimiento. Invita a seguir e intervenir en una actuación que se despliega, junto con tocar notas directamente.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-amb.webp" alt="Pantalla AMB-1 ligera en el modo Jardín, con D Dorian, Dm7, puntos de colores, cuatro barras y controles Tempo, Evolve, Motion y Drift." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_amb.png">catálogo fm1-dock</a>. Módulo: <a href="https://charlesvestal.github.io/fm1-amb/">Charles Vestal</a> · <a href="https://www.mozilla.org/en-US/MPL/2.0/">MPL-2.0</a>.</figcaption>
+</figure>
+
+<h3 id="keys">KEYS</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/keys">KEYS</a>, de Joakim Eriksson, combina clavinet, piano eléctrico y piano acústico a través de modelos físicos. En lugar de simplemente seleccionar una grabación, genera sonido a partir de modelos de cuerdas, púas y tablas de sonido. El catálogo describe diez preajustes y respuesta de velocidad en las tres familias.</p>
+
+<p>La pantalla EP BARK muestra los controles de tono, decaimiento y captación. Este fue el módulo que probé por separado y confirmé con <strong>“probado OK”</strong> antes de añadir ENSEMBLE.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-keys.webp" alt="Teclas de pantalla en EP BARK, E.PIANO familia seleccionada, con tono, Decay, pastilla y barras de volumen." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_keys.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/keys">Joakim Eriksson</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h3 id="ensemble">ENSEMBLE</h3>
+
+<p><a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/ensemble">Ensemble</a>, de Joakim Eriksson, basado en Ensemble de Caravel de bonszaimusic, reúne catorce cuerdas, coro y pads más oscuros. El catálogo describe seis voces y un efecto de conjunto estéreo con tres líneas de retardo.</p>
+
+<p>Los controles permiten moverse entre estas familias y ajustar el tono, profundidad, velocidad de efecto, envolvente y registros. Fue el último módulo instalado y permaneció seleccionado después de reiniciar; No grabé una descripción detallada de su sonido.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/dois-fm1-dezoito-instrumentos-fm1-dock/fm1-dock-ensemble.webp" alt="Pantalla ENSEMBLE en GLASS CHOIR, con barras de ataque, de liberación, de registro y de respiración y texto ENVELOPE AND VOICE." width="480" height="480" loading="lazy" decoding="async" />
+  <figcaption>Pantalla de referencia desde el <a href="https://raw.githubusercontent.com/joakimeriksson/fm1-dock/1371252c22c198268bf64125edeb636020ee69b7/docs/media/screen_ensemble.png">catálogo fm1-dock</a>. Módulo: <a href="https://github.com/joakimeriksson/fm1-dock/tree/main/modules/ensemble">Joakim Eriksson, después de la Carabela de Bonszaimusic</a> · <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</figcaption>
+</figure>
+
+<h2 id="playing">Elige un instrumento y empieza a tocar</h2>
+
+<p>La parte más satisfactoria fue el cambio de la pantalla. <a href="https://joakimeriksson.github.io/fm1-dock/guide.html">guía de fm1-dock</a>:</p>
+
+<ol>
+  <li>Yo sostengo <strong>Solo en casa durante aproximadamente 1,5 segundos</strong>.</li>
+  <li>Me vuelvo <strong>SELECT</strong> o <strong>PRESETS</strong> para elegir el instrumento.</li>
+  <li>Presiono <strong>SEL</strong> para cargarlo.</li>
+</ol>
+
+<p>Lo probé y funcionó. El cambio corta las notas del instrumento anterior, por lo que cualquier edición que quiera conservar debe guardarse primero. Cada dispositivo reproduce el módulo seleccionado: la instalación de MINIPOPS junto con OBERVAVE no hace que la batería acompañe automáticamente al sintetizador.</p>
+
+<p>Ahora tengo una manera accesible de explorar diferentes enfoques de síntesis y teclados. Puedo explorar el filtro de FMINI-1, comenzar a entender los operadores de FM6, ajustar las barras de dibujo de B3 ORGAN y probar la Super Saw de JT-80X0. Estas adaptaciones de software me dan un punto de partida para estudiar sus referencias.</p>
+
+<p>La instalación ha terminado, y ya he tenido tiempo de disfrutar de los instrumentos. El estudio musical está comenzando.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>156 firmwares para el SMK-37 y una guía de escucha</title>
+      <link>https://www.gpupo.com/es/equipo-musical/156-firmwares-para-el-smk-37-y-una-guia-de-escucha/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/156-firmwares-para-el-smk-37-y-una-guia-de-escucha/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Desde el órgano de la rueda tonal hasta la caja de ritmos: una selección de firmware M-VAVE SMK-37 organizado en torno a las seis familias de instrumentos electrónicos que estoy estudiando.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-10T00:00:00-03:00">2026-12-10</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/inventario-firmwares-smk37-seis-familias/" hreflang="pt-BR">Original en portugués</a>.</p><p>El M-VAVE SMK-37 puede convertirse en un órgano, piano eléctrico, sintetizador o caja de ritmos con un cambio de firmware. Cuando busqué lo que estaba disponible para el teclado, encontré 156 opciones en mutant.cloud. Quería decidir por dónde empezar a escuchar.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/inventario-firmwares-smk37-seis-familias.webp" alt="Teclado inspirado en SMK-37 en primer plano bajo un arco de seis instrumentos, desde órgano hasta batería." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>Ilustración editorial generada por IA.</figcaption>
+</figure>
+
+<p>Utilicé las mismas <a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/">seis familias del artículo anterior</a> para organizar la selección. Ayudan a comparar cosas que el catálogo coloca al lado del otro, como un órgano inspirado en Hammond B3 y un piano eléctrico inspirado en Rhodes. Todavía no he instalado el firmware de esta encuesta en el SMK-37. Las descripciones provienen de los proyectos, y las comparaciones de sonido esperan escuchar.</p>
+
+<h2 id="lo-que-entró-en-el-conteo">Lo que entró en el conteo</h2>
+
+<p>El 10 de diciembre de 2026, mutant.cloud enumeró 1.198 proyectos y herramientas de firmware para varios dispositivos. <strong>156 entradas</strong>, incluyendo versiones estables y de prueba. De estos, 77 también llevaban la etiqueta FM-1, y 75 ofrecían un archivo FM-1 en esta selección. Una entrada puede tener diferentes archivos para el SMK-37 Pro y Elite. <em>Prueba</em> se puede escuchar en el emulador del navegador. <a href="https://mutant.cloud/?device=smk37&amp;file=yes">Catálogo filtrado</a> · <a href="https://mutant.cloud/firmware.json?device=smk37&amp;kind=firmware&amp;file=yes">Datos JSON</a></p>
+
+<h2 id="1-instrumentos-electromecánicos">1. Instrumentos electromecánicos</h2>
+
+<p>El emulador de órgano de código abierto setBfree es la base de los proyectos de cuatro ruedas tonales.</p>
+
+<ul>
+  <li>Los órganos inspirados en Hammond de Ruppert, con barras de extracción y un altavoz giratorio. <a href="https://mutant.cloud/?device=smk37#/p/organvave">OrganVave</a> · <a href="https://mutant.cloud/?device=smk37#/p/organvave-1">OrganVave-1</a></li>
+  <li>Otras dos versiones derivadas de setBfree, por R-Jeb y ograndebe. <a href="https://mutant.cloud/?device=smk37#/p/setbfree-fm1">setBfree-fm1</a> · <a href="https://mutant.cloud/?device=smk37#/p/fm1wheel">fm1wheel</a></li>
+  <li>El proyecto de Orgelbobo también se describe a sí mismo como un órgano. <a href="https://mutant.cloud/?device=smk37#/p/orgigs">orgías</a></li>
+</ul>
+
+<p>Los pianos eléctricos utilizan modelado físico. Frodhes, de Leonardo Mirabal, también modelos vibráfono y marimba. Bark EP, de Aaron Reichow, es un derivado previamente llamado Frodhes-Bark, con modelos Rhodes y Wurlitzer. <a href="https://mutant.cloud/?device=smk37#/p/frodhes">Frodhes</a> · <a href="https://mutant.cloud/?device=smk37#/p/bark-ep">Corteza EP</a></p>
+
+<p>fm1-dock también ofrece B3 ORGAN y KEYS. El primero proviene del setBfree-fm1 de R-Jeb. Este último combina piano modelado, piano eléctrico y clavinet. <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<h2 id="2-sintetizadores-análogos-monofónicos">2. sintetizadores análogos monofónicos</h2>
+
+<p>Son recreaciones digitales de instrumentos analógicos que sirven como referencias para líneas de bajo y melodías tocadas una nota a la vez.</p>
+
+<ul>
+  <li>Tres osciladores y un filtro de escalera de 24 dB por octava en el firmware inspirado en Minimoog de Ruppert. Este es el que yo <a href="https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/">ya instalado en mi FM-1</a>. <a href="https://mutant.cloud/?device=smk37#/p/fmini">FMini-1</a></li>
+  <li>Un monosinto analógico virtual inspirado en Arturia MiniBrute, con sierra ultrasierra y una onda cuadrada PWM. <a href="https://mutant.cloud/?device=smk37#/p/mb1">MB-1</a></li>
+  <li>Un suboscilador y filtro resonante en el proyecto de Andrew GG inspirado en el Roland S-1 y SH-101. Tiene un modo mono y también toca acordes. <a href="https://mutant.cloud/?device=smk37#/p/s1vave">S1Vave</a></li>
+  <li>Un TB-303 modelado en circuito y un sintetizador inspirado en Polivoks, ambos de HanzVolt y listados con un archivo Elite. <a href="https://mutant.cloud/?device=smk37#/p/hv-303">HV-303</a> · <a href="https://mutant.cloud/?device=smk37#/p/p-vox">P-Vox</a></li>
+  <li>Un monosynth con retardo espacial y un sintetizador de matriz pin inspirado en EMS Synthi AKS, ambos con archivos Pro. <a href="https://mutant.cloud/?device=smk37#/p/yanki-smk37-pro">YANKI</a> · <a href="https://mutant.cloud/?device=smk37#/p/zivisynthi-aks">ziviSynthi-AKS</a></li>
+</ul>
+
+<p>Nano Freak también comienza desde FMini-1, con el MicroFreak como referencia. Lo mantengo cerca de esta familia debido a los orígenes del código. El catálogo de fm1-dock también enumera un módulo ARP 2600 dedicado. <a href="https://mutant.cloud/?device=smk37#/p/nano-freak-fm1">Nano Freak</a> · <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<h2 id="3-sintetizadores-análogos-polifónicos">3. sintetizadores análogos polifónicos</h2>
+
+<p>Aquí es donde encontré la mayor cantidad de referencias del artículo anterior como proyectos de firmware separados. La idea aquí es tocar acordes y escuchar cómo cada motor maneja sus voces.</p>
+
+<ul>
+  <li>Ocho voces en el proyecto de zvenson inspiradas en los polisintos americanos de finales de los años 70 y principios de los 80. Hay una variante MPE de RainViert. <a href="https://mutant.cloud/?device=smk37#/p/obervave">OberVave</a> · <a href="https://mutant.cloud/?device=smk37#/p/obervavempe-rain">ObervaveMPE_RAIN</a></li>
+  <li>Dos adaptaciones de andrewrasta, una inspirada en la serie Yamaha CS y otra en la Juno-106. Jr-106 también está en el catálogo, con una descripción genérica que deja abierta su referencia Juno. <a href="https://mutant.cloud/?device=smk37#/p/cs-1-andrewrasta">CS-1</a> · <a href="https://mutant.cloud/?device=smk37#/p/fm-106-andrewrasta">FM-106</a> · <a href="https://mutant.cloud/?device=smk37#/p/jr-106">Jr-106</a></li>
+  <li>Una recreación inspirada en OB-6 y firmware que combina OberVave con tambores JIANT DRUM-X. <a href="https://mutant.cloud/?device=smk37#/p/knobi-six">knobi-seis</a> · <a href="https://mutant.cloud/?device=smk37#/p/smksynth">SMKSYNTH</a></li>
+  <li>Un polisinto basado en Felucca con un arpegiador, una adaptación de ocho voces de la recreación Synth1 y una variante S1Vave con bancos de patrones. <a href="https://mutant.cloud/?device=smk37#/p/golana-andrewrasta">Golana</a> · <a href="https://mutant.cloud/?device=smk37#/p/mvsynth2">M-Vsynth2</a> · <a href="https://mutant.cloud/?device=smk37#/p/s1vave-banks">S1Vave-Banks</a></li>
+</ul>
+
+<p>Duell pone dos sonidos en un firmware, permite cambiar entre dos versiones de cada sonido e incluye motores digitales como wavetable. Para las referencias de Elka Synthex y Prophet-5, fm1-dock enumera Scintilla y PROPHET. Saadet también ofrece un motor Prophet y un motor inspirado en Juno-106. <a href="https://mutant.cloud/?device=smk37#/p/duell">DUELL</a> · <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a> · <a href="https://mutant.cloud/?device=smk37#/p/saadet">Saadet</a></p>
+
+<h2 id="4-sintetizadores-digitales-de-fm">4. Sintetizadores digitales de FM</h2>
+
+<p>Encontré rutas para sonidos DX7 en diferentes entornos. dxsloop trae bancos DX7 en el flujo de trabajo SLOOP. Melodee incluye el motor Dexed, y Saadet le permite reproducir FM6 como uno de sus motores. fm1-dock ofrece FM6 como módulo. <a href="https://mutant.cloud/?device=smk37#/p/dxsloop-andrewrasta">dxsloop</a> · <a href="https://mutant.cloud/?device=smk37#/p/melodee">Melodee</a> · <a href="https://mutant.cloud/?device=smk37#/p/saadet">Saadet</a> · <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<ul>
+  <li>FM de cuatro operadores inspirado en el Sega Genesis YM2612, y FM polifónico de ocho voces también adecuado para drones. <a href="https://mutant.cloud/?device=smk37#/p/opn-1-andrewrasta">OPN-1</a> · <a href="https://mutant.cloud/?device=smk37#/p/artihive">ARTIHIVE KHAV</a></li>
+  <li>Una modificación del firmware de fábrica para cargar una voz de tambor DX7 por pad. <a href="https://mutant.cloud/?device=smk37#/p/smk-37-pro-acidsound-mod">SMK-37 Pro Acidsound Mod</a></li>
+  <li>Un controlador para el plugin VIBE FM, que produce sonido en el equipo. learning-fm-smk apareció en la búsqueda del nombre, con un archivo Elite y sin descripción que aclare lo que hace. <a href="https://mutant.cloud/?device=smk37#/p/vibe-link">Enlace de FM VIBE</a> · <a href="https://mutant.cloud/?device=smk37#/p/learning-fm-smk">learning-fm-smk</a></li>
+</ul>
+
+<h2 id="5-máquinas-de-cuerdas">5. Máquinas de cuerdas</h2>
+
+<p>Shine On, de zvenson, parte de OberVave y simula el enfoque de división de las máquinas de cuerdas de los años 70. FMEL-1 y SMKTRON alcanzan cuerdas, flautas y coros a través del Mellotron y sus cintas como referencia. El FMEL-1 de Antonio Altea tiene archivos SMK-37 y también recibió una adaptación de genkigenki. <a href="https://mutant.cloud/?device=smk37#/p/shineon">Brillando</a> · <a href="https://mutant.cloud/?device=smk37#/p/fmel">FMEL-1</a> · <a href="https://mutant.cloud/?device=smk37#/p/fmel-1-smk-37">Adaptación de FMEL-1</a> · <a href="https://mutant.cloud/?device=smk37#/p/smktron">SMKTRON</a></p>
+
+<p>Dentro de fm1-dock, EMINENT sigue la referencia Eminent 310 con un phaser. ENSEMBLE combina cuerdas, coros y almohadillas. <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<h2 id="6-máquinas-de-tambor">6. Máquinas de tambor</h2>
+
+<p>Rooster BB-1, de Baarar şnder, es el más cercano a la batería que quería estudiar. Se inicia desde el Booster BRX-12 y ofrece 27 ritmos que se pueden combinar. fm1-dock también enumera MINIPOPS, inspirado en el Korg Mini Pops 7. <a href="https://mutant.cloud/?device=smk37#/p/roosterbb1">Gallo BB-1</a> · <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<p>Entre las máquinas programables, Hortator tiene ocho pistas. Las adaptaciones X0X combinan 808 y 909 baterías con 303 bajos. Clepsydra parte de la idea de un reloj de agua, y noiz_demons explora la percusión a través de la aleatorización. <a href="https://mutant.cloud/?device=smk37#/p/hortator-andrewrasta">Hortador</a> · <a href="https://mutant.cloud/?device=smk37#/p/fm1-x0x-rmx-andrewrasta">X0X-RMX</a> · <a href="https://mutant.cloud/?device=smk37#/p/x0x-smk-37">X0X SMK-37</a> · <a href="https://mutant.cloud/?device=smk37#/p/x0x37">X0X37</a> · <a href="https://mutant.cloud/?device=smk37#/p/clepsydra">Clepsidra</a> · <a href="https://mutant.cloud/?device=smk37#/p/noiz-demons">noiz_demons</a></p>
+
+<h2 id="lo-que-viene-con-fm1-dock">Lo que viene con fm1-dock</h2>
+
+<p>fm1-dock, de Joakim Eriksson, te permite cambiar los sintetizadores manteniendo HOME, sin reescribir el firmware para cada cambio. Su entrada mutant.cloud destaca CS-1, Scintilla, OberVave y algunos módulos adicionales como FM-1 SID, AMB-1 y FoMni. Esa lista más corta me hizo revisar los nombres en el catálogo oficial. También enumera B3 ORGAN, KEYS, PROMINI-1, ARP600, <a href="https://mutant.cloud/?device=smk37#/p/fm1-dock">entrada de mutant.cloud</a> · <a href="https://github.com/joakimeriksson/fm1-dock/blob/main/docs/modules/modules.json">Catálogo de módulos oficiales</a></p>
+
+<p>La edición estándar ya incluye CS-1, Scintilla y OberVave. Digital para SMK-37 incluye FM6, ARTIHIVE y KEYS. Para saber qué queda disponible para agregar, consulte el catálogo del módulo después de elegir una edición. <a href="https://joakimeriksson.github.io/fm1-dock/">fm1-dock página</a> · <a href="https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.2">Versión 1.1.2</a></p>
+
+<h2 id="más-allá-de-las-seis-familias">Más allá de las seis familias</h2>
+
+<p>Gran parte del catálogo sirve para otros propósitos, como instrumentos diseñados para construir pistas completas, experimentos generativos, herramientas MIDI e incluso juegos.</p>
+
+<ul>
+  <li><strong>Grooveboxes y secuenciadores.</strong> SLOOP tiene varias adaptaciones, Felucca y Skiff son también rutas para tocar y programar en el teclado. <a href="https://mutant.cloud/?device=smk37#/p/sloop-pro">SLOOP Pro</a> · <a href="https://mutant.cloud/?device=smk37#/p/snoop37">Snoop37</a> · <a href="https://mutant.cloud/?device=smk37#/p/sloop-smk37">sloop-smk37</a> · <a href="https://mutant.cloud/?device=smk37#/p/felucca-smk-37">Felucca SMK-37</a> · <a href="https://mutant.cloud/?device=smk37#/p/skiff">Esquife</a> · <a href="https://mutant.cloud/?device=smk37#/p/clipper-pro">Clipper Pro</a> · <a href="https://mutant.cloud/?device=smk37#/p/jamesos">JamesOS</a></li>
+  <li><strong>Experimental y generativo.</strong> jaak-stjaaques combina la síntesis KarplusSStrong y una máquina de Turing en Beachcomber, cuatro bucles de cinta en LOOPHEADS y una colonia de hormigas simuladas en Anthem. <a href="https://mutant.cloud/?device=smk37#/p/beachcomber">Beachcomber</a> · <a href="https://mutant.cloud/?device=smk37#/p/knots">Nudos</a> · <a href="https://mutant.cloud/?device=smk37#/p/loopheads">LOOPHEADS</a> · <a href="https://mutant.cloud/?device=smk37#/p/anthem">Himno</a> · <a href="https://mutant.cloud/?device=smk37#/p/frasil">FRASIL</a> · <a href="https://mutant.cloud/?device=smk37#/p/amb-1-smk-37">AMB-1 SMK-37</a> · <a href="https://mutant.cloud/?device=smk37#/p/fm-1-impressionism">Impresionismo</a></li>
+  <li><strong>Acordes y arreglos.</strong> FoMni utiliza las almohadillas como una superficie de rasgueo estilo Omnichord. Polly proporciona acompañamiento siguiendo los acordes. <a href="https://mutant.cloud/?device=smk37#/p/fm1-chord-andrewrasta">fm1-cuerda</a> · <a href="https://mutant.cloud/?device=smk37#/p/fomni-smk-37">FoMni SMK-37</a> · <a href="https://mutant.cloud/?device=smk37#/p/polly-smk-37">Polly SMK-37</a></li>
+  <li><strong>Juegos.</strong> Una consola PICO-8, una colección de arcade y un juego de lectura de notas. <a href="https://mutant.cloud/?device=smk37#/p/picovave">picovave</a> · <a href="https://mutant.cloud/?device=smk37#/p/cozyfm1games">cosy-fm1-games</a> · <a href="https://mutant.cloud/?device=smk37#/p/note-rush-37">NOTA RUSH 37</a></li>
+</ul>
+
+<p>También aparecen otros motores de síntesis, como SQ-80, SID y Kayak, junto con herramientas como el controlador DUMBMIDI y las bases de desarrollo Dinghy y smk37. El catálogo también incluye archivos de fábrica por modelo. <a href="https://mutant.cloud/?device=smk37#/p/sq-80">SQ-80</a> · <a href="https://mutant.cloud/?device=smk37#/p/sid-1-andrewrasta">SID-1</a> · <a href="https://mutant.cloud/?device=smk37#/p/kayak">Kayak</a> · <a href="https://mutant.cloud/?device=smk37#/p/dumbmidi">DUMBMIDI</a> · <a href="https://mutant.cloud/?device=smk37#/p/dinghy">Dinghy</a> · <a href="https://mutant.cloud/?device=smk37#/p/smk37-base">smk37-base</a> · <a href="https://mutant.cloud/?device=smk37#/p/stock">Firmware de fábrica</a></p>
+
+<h2 id="donde-encaja-firmware-hub">Donde encaja Firmware Hub</h2>
+
+<p>Firmware Hub es otro punto de entrada para el FM-1. Refleja proyectos de código abierto y ofrece instalación de navegadores. Varios proyectos tienen adaptaciones SMK-37 en mutant.cloud, incluyendo Felucca, SLOOP, X0X, Melodee, FM-106, y Skiff. Para zp12, ChoralRoot, FuMi-1, MYCELIUM y GHOULBOX, el filtro consultado no mostró ningún archivo de teclado. <a href="https://thefirmwarehub.com/">Hub de firmware</a> · <a href="https://mutant.cloud/?device=smk37&amp;file=yes">Catálogo filtrado</a></p>
+
+<p>FM-1+VA, de Madeline, es de código cerrado, y el Hub dirige a los usuarios al instalador del autor. Para el firmware FM-1 de fábrica, el Hub ofrece restauración V15 y apunta al área de descargas de M-VAVE para V16. <a href="https://baudgirl.com/work/FM-1+VA/install">Chica Baud</a> · <a href="https://thefirmwarehub.com/">Hub de firmware</a> · <a href="https://www.m-vave.com/download">M-VAVE descargas</a></p>
+
+<h2 id="donde-empezaré">Donde empezaré</h2>
+
+<ol>
+  <li><strong>Electromecánica.</strong> Toca el mismo acorde en OrganVave y Frodhes para comparar las barras de extracción con la respuesta de Rhodes a la fuerza clave.</li>
+  <li><strong>Mono analógico.</strong> Utiliza FMini-1, que ya conozco de la FM-1, como referencia para líneas de bajo y melodías.</li>
+  <li><strong>Polianalógico.</strong> Toca acordes en OberVave y escucha cómo se sostienen las ocho voces.</li>
+  <li><strong>FM digital.</strong> Explore los bancos DX7 de dxsloop en el flujo de trabajo de SLOOP que ya uso.</li>
+  <li><strong>Cuerdas.</strong> Escucha cómo los registros y el efecto de conjunto de Shine On cambian un acorde sostenido.</li>
+  <li><strong>Ritmo.</strong> Combina ritmos ya hechos en Rooster BB-1 como punto de partida para escuchar lo que me interesa en las máquinas estilo Mini Pops 7.</li>
+</ol>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Seis familias de instrumentos electrónicos: desde el Hammond B3 hasta el Yamaha DX7</title>
+      <link>https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Instrumentos electromecánicos, sintetizadores mono y poli analógicos, FM digital, máquinas de cuerdas y cajas de ritmos: una guía de estudio y escucha a partir de fm1-dock.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/familias-de-instrumentos-eletronicos/" hreflang="pt-BR">Original en portugués</a>.</p><p>Mientras investigaba los sintetizadores disponibles en <strong><a href="https://github.com/joakimeriksson/fm1-dock">fm1-dock</a></strong>, encontré la oportunidad de estudiar instrumentos electrónicos y entender mejor cómo producen sonido. El proyecto de Joakim Eriksson reúne motores de diferentes autores para los teclados M-VAVE FM-1 y SMK-37.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/capa-seis-familias.webp" alt="Seis instrumentos en un banco: un órgano de dos manos con pedales, cuatro teclados con paneles diferentes y una caja de ritmos." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>Ilustración editorial generada por IA para este artículo.</figcaption>
+</figure>
+
+<p>Inicialmente, organicé los instrumentos cronológicamente. Luego me di cuenta de que agruparlos por cómo producen sonido sería más útil para mi aprendizaje. Aunque muchos tienen teclados similares, lo que sucede después de presionar una tecla puede ser bastante diferente.</p>
+
+<p>Ya he descrito cómo <a href="https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/">instalé FMini-1 en mi FM-1</a>. Esta es mi guía para conocer sus referencias antes de probarlas.</p>
+
+<p>Organicé la selección en seis familias, usando como criterio de estudio la generación de sonido, el conteo de voz y la función musical. Las familias pueden superponerse. Una máquina de cuerdas también puede ser analógica y polifónica.</p>
+
+<p>Las muestras disponibles identifican grabaciones de instrumentos, ejemplos de familias de sonido y preajustes recreados en otros equipos. No son grabaciones de módulos fm1-dock. Las sugerencias musicales forman una guía de escucha; no atribuyo cada capa de una grabación a un dispositivo simplemente porque suene similar.</p>
+
+<ul>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#electromechanical">Instrumentos electromecánicos</a></li>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#analog-monosynths">Sintetizadores analógicos monofónicos</a></li>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#analog-polysynths">Sintetizadores análogos polifónicos</a></li>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#digital-fm">Sintetizadores FM digitales</a></li>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#string-machines">Máquinas de cuerdas</a></li>
+  <li><a href="https://www.gpupo.com/es/equipo-musical/seis-familias-de-instrumentos-electronicos-desde-el-hammond-b3-hasta-el-yamaha-dx7/#drum-machines">Máquinas de tambor</a></li>
+</ul>
+
+<h2 id="electromechanical">1. Instrumentos electromecánicos</h2>
+
+<p>Aquí, el movimiento de las partes físicas contribuye a generar una señal eléctrica. En el Hammond, las ruedas tonales giran frente a las pastillas; en el Rhodes y Clavinet, las pastillas responden a las puntas o cuerdas vibrantes. No son tres variantes del mismo sintetizador.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Tecnología</th>
+      <th>Lo que quiero observar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hammond B3</td>
+      <td>Ruedas</td>
+      <td>Combinación de armónicos</td>
+    </tr>
+    <tr>
+      <td>Fender Rhodes</td>
+      <td>Púas metálicas</td>
+      <td>Dinámica y Sustentabilidad</td>
+    </tr>
+    <tr>
+      <td>Hohner Clavinet</td>
+      <td>Cuerdas de metal</td>
+      <td>Ataque y articulación rítmica</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Quiero usar esta familia para estudiar cómo la armonía, la articulación y la dinámica cambian entre los teclados. <strong>Módulos relacionados:</strong> B3 Organismo y teclas.</p>
+
+<h3 id="hammond-b3--armónicos-al-alcance-de-tu-mano">Hammond B3 — Armónicos al alcance de tu mano</h3>
+
+<p><strong>Estados Unidos · Años 50</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/hammond-b3.webp" alt="Hammond B3 de madera con dos manuales, un soporte de música y pedales, exhibidos en un museo." width="1440" height="1080" loading="lazy" decoding="async" />
+  <figcaption>Crédito: doryfour; derivado por Clusternote. <a href="https://commons.wikimedia.org/wiki/File:Hammond_B3,_Museum_of_Making_Music_(without_warning_board).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-audio">
+  <figcaption id="audio-orgao-drawbars"><strong>Muestra de audio: acorde de C en un órgano de tiradores.</strong> Ejemplo de órgano de tiradores; la fuente no identifica el modelo como Hammond B3. Crédito: Shadowcelibi. <a href="https://commons.wikimedia.org/wiki/File:Drawbar_C_Chord.ogg">Wikimedia Commons</a>, dominio público. Completa la conversión a MP3.</figcaption>
+  <audio controls="" preload="none" aria-labelledby="audio-orgao-drawbars">
+    <source src="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/orgao-drawbars.mp3" type="audio/mpeg" />
+    Su navegador no soporta la reproducción de audio en este reproductor.
+  </audio>
+  <p><a href="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/orgao-drawbars.mp3">Abrir o descargar el audio MP3</a>.</p>
+</figure>
+
+<p>El Hammond B3 es un instrumento electromecánico. Las ruedas de tono giran cerca de las pastillas; las barras de tracción permiten combinar componentes del sonido. La documentación de Hammond explica el origen de este <a href="https://hammondorganco.com/wp-content/uploads/2026/02/XK-4-USA-RefGuide-c.pdf">sistema de rueda de tono</a>.</p>
+
+<p>Es como construir un tono eligiendo cuánto de cada componente entra en la mezcla. La caja Leslie añade el movimiento característico de sus elementos giratorios.</p>
+
+<p>Para estudiar la armonía y el acompañamiento, quiero observar cómo cambiar esa combinación altera la presencia de un acorde. También quiero escuchar diferencias en la articulación de órganos entre el jazz y el rock, sin asumir que cada Hammond en esas grabaciones es necesariamente un B3.</p>
+
+<p><strong>Escucha:</strong> Jimmy Smith — <em>¡El Sermón!</em>; Booker T. &amp; the M.G.’s — <em>Cebollas verdes</em>; Deep Purple — <em>Perezoso</em>. Estas son referencias de órganos Hammond, con diferentes modelos y configuraciones.</p>
+
+<p><strong>módulo fm1-dock:</strong> B3 ORGAN.</p>
+
+<h3 id="fender-rhodes-between-entre-piano-y-campana">Fender Rhodes Between Entre piano y campana</h3>
+
+<p><strong>Estados Unidos · Años 60 y 70</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/fender-rhodes.webp" alt="Rhodes Mark I Etapa 88 con una tapa gris, cuerpo negro y patas de metal, visto diagonalmente sobre un fondo claro." width="557" height="600" loading="lazy" decoding="async" />
+  <figcaption>Fender Rhodes Mark I Stage 88. Crédito: Docrobbie. <a href="https://commons.wikimedia.org/wiki/File:Rhodes_MkI_Stage_88_1970.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-audio">
+  <figcaption id="audio-rhodes-mark-i"><strong>Muestra de audio: Rhodes Mark I a través de un amplificador de tubo.</strong> El amplificador está sobrecargado; la grabación incluye ese cambio de tono. Crédito: Fetz. <a href="https://commons.wikimedia.org/wiki/File:Rhodes_Mark_I_Tubeamp.ogg">Wikimedia Commons</a>, dominio público. Completa la conversión a MP3.</figcaption>
+  <audio controls="" preload="none" aria-labelledby="audio-rhodes-mark-i">
+    <source src="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/rhodes-mark-i.mp3" type="audio/mpeg" />
+    Su navegador no soporta la reproducción de audio en este reproductor.
+  </audio>
+  <p><a href="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/rhodes-mark-i.mp3">Abrir o descargar el audio MP3</a>.</p>
+</figure>
+
+<p>En un Rhodes, los martillos golpean las púas de metal, y las pastillas convierten sus vibraciones en una señal eléctrica. Rhodes conserva una <a href="https://rhodesmusic.com/once-upon-a-tine-herbie-hancock-demonstrates-the-rhodes-piano/">Herbie Hancock de demostración</a> que ayuda a introducir esta respuesta sónica.</p>
+
+<p>Su tono me interesa por la mezcla de ataque, sustain y cambios de carácter con la intensidad con la que toco. Quiero probar acordes con séptimos y novenos y escuchar lo que sucede cuando toco la misma combinación suavemente o con más fuerza.</p>
+
+<p><strong>Escucha:</strong> Las puertas — <em>Riders en la tormenta</em>; Herbie Hancock — <em>Mariposa</em>; Chick Corea — <em>España</em>. Esta es una guía para prestar atención al piano eléctrico, no una promesa de reproducir esos arreglos con un preset.</p>
+
+<p><strong>Módulo de acoplamiento fm1 relacionado:</strong> KEYS, cuyo piano eléctrico modela físicamente las púas de metal. Esa descripción no equivale a reproducir un modelo de Rhodes en particular.</p>
+
+<h3 id="hohner-clavinet--el-teclado-como-instrumento-rítmico">Hohner Clavinet — El teclado como instrumento rítmico</h3>
+
+<p><strong>Alemania · 1964</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/hohner-clavinet.webp" alt="Clavinet negro D6 en cuatro patas, fotografiado desde el frente en una habitación con paredes amarillas." width="320" height="360" loading="lazy" decoding="async" />
+  <figcaption>Hohner Clavinet D6. Crédito: Docrobbie. <a href="https://commons.wikimedia.org/wiki/File:Hohner_Clavinet_D6.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-audio">
+  <figcaption id="audio-clavinet-d6"><strong>Ejemplo de audio: Hohner Clavinet D6.</strong> Demostración con distintas configuraciones de pastillas. Crédito: Markus Ruffing. <a href="https://commons.wikimedia.org/wiki/File:Hohner_Clavinet_D6.ogg">Wikimedia Commons</a>, uso libre autorizado por el titular de los derechos. Conversión completa a MP3.</figcaption>
+  <audio controls="" preload="none" aria-labelledby="audio-clavinet-d6">
+    <source src="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/clavinet-d6.mp3" type="audio/mpeg" />
+    Su navegador no soporta la reproducción de audio en este reproductor.
+  </audio>
+  <p><a href="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/clavinet-d6.mp3">Abrir o descargar el audio MP3</a>.</p>
+</figure>
+
+<p>Desarrollado por Ernst Zacharias, el Clavinet cuenta con cuerdas y pastillas electromagnéticas. El <a href="https://nmc.emuseum.com/objects/248/hohner-clavinet-i">Centro Nacional de Música</a> documenta su construcción y su introducción en 1964.</p>
+
+<p>El ataque corto y percusivo me hace asociarlo con la guitarra eléctrica. Mientras que con los Rhodes quiero explorar acordes que siguen sonando, aquí mi interés radica en la síncopa y frases cortas repetidas.</p>
+
+<p>Como guitarrista, quiero observar qué hábitos de acompañamiento rítmico puedo aportar al teclado.</p>
+
+<p><strong>Escucha:</strong> Stevie Wonder — <em>Superstición</em> y <em>Terreno más alto</em>; Herbie Hancock — <em>Camaleón</em>, prestando atención a los diferentes roles de los teclados en el arreglo.</p>
+
+<p><strong>módulo fm1-dock:</strong> KEYS.</p>
+
+<h2 id="analog-monosynths">2. sintetizadores análogos monofónicos</h2>
+
+<p>Los osciladores generan señales electrónicas, los filtros modifican su contenido armónico y los sobres controlan la evolución del sonido, el foco es tocar una nota a la vez, lo que me hace pensar en líneas de bajo, frases y melodías.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Año</th>
+      <th>Característica</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Modelo D de Minimoog</td>
+      <td>1970</td>
+      <td>Tres osciladores y un filtro de paso bajo</td>
+    </tr>
+    <tr>
+      <td>ARP 2600</td>
+      <td>1971</td>
+      <td>Arquitectura semi-modular</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Agrupé aquí el ARP 2600 para su uso monofónico inicial. Un teclado posterior, el 3620, ofrecía control duofónico. <a href="https://www.arpsynth.com/es/sobre-mi/">Historia ARP</a>. <strong>Módulos relacionados:</strong> MIN1 y ARP 2600.</p>
+
+<h3 id="modelo-d-de-minimoog-one-una-nota-a-la-vez">Modelo D de Minimoog One Una nota a la vez</h3>
+
+<p><strong>Estados Unidos · 1970</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/minimoog-model-d.webp" alt="Minimoog Modelo D en caja de madera, con teclado y panel de control en ángulo, visto diagonalmente." width="596" height="344" loading="lazy" decoding="async" />
+  <figcaption>Minimoog Model D. Autoría: Krash. <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Minimoog.JPG#Licensing">dominio público</a>. Copia optimizada en WebP, sin recortar.</figcaption>
+</figure>
+
+<p><strong>Muestras del modelo D de Minimoog:</strong> En el vídeo de abajo, RetroSound demuestra un instrumento que su autor identifica como un Modelo D de 1978, no una reedición. Es una referencia para el instrumento físico, no una grabación de FMINI-1.</p>
+
+<div class="music-playlist-player">
+  <iframe src="https://www.youtube-nocookie.com/embed/AS-hHQIc4CM?playsinline=1" title="1978 Minimoog Modelo D demostración de sonido — RetroSound" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+  <p class="text-small">RetroSound — <a href="https://www.youtube.com/watch?v=AS-hHQIc4CM">Moog Minimoog Modelo D Vintage Sintetizador analógico (1978): sonidos famosos</a>. Reproducción a través del reproductor de YouTube.</p>
+</div>
+
+<p>Para escuchar el instrumento en un contexto musical, también hay <a href="https://www.youtube.com/watch?v=utMG0XWw0xc"><em>Sintetizador analógico MOOG MINIMOOG (1970) One Número uno</em></a>, Según la descripción del autor, los sonidos del sintetizador y de la batería se hicieron con un Minimoog en una grabación multipista.</p>
+
+<p>El Minimoog reunió osciladores, filtros y sobres en un instrumento de teclado con conexiones internas fijas. La <a href="https://artsandculture.google.com/story/BwWxC5g1sP9LAA">historia de su desarrollo, conservada por la Fundación Bob Moog</a>, muestra la transición de los experimentos de módulo a este formato portátil.</p>
+
+<p>El modelo D original es monofónico: toca una nota a la vez. Sus tres osciladores y filtro de paso bajo se describen en el <a href="https://api.moogmusic.com/sites/default/files/2022-11/Minimoog_Model_D_Manual.pdf">instrumento manual</a>. Esa limitación cambia lo que pretendo hacer con él: líneas de bajo y melodías en lugar de acordes completos.</p>
+
+<p>También quiero usarlo para comenzar a entender la síntesis sustractiva: comenzando con una señal armónicamente rica y modificando su contenido con el filtro.</p>
+
+<p><strong>Escucha:</strong> Herbie Hancock — <em>Camaleón</em>, como punto de partida para la investigación de sintetizados bajo. Emerson, Lake &amp; Palmer’s <em>Hombre afortunado</em> también pertenece a la guía, con una distinción importante: el solo es una referencia modular de Moog, según lo registrado por el <a href="https://moogfoundation.org/moog-a-history-in-recordings-dick-hyman-master-stylist-of-the-moog-modular/">Fundación Bob Moog</a>, En lugar de un ejemplo de Minimoog.</p>
+
+<p><strong>módulo fm1-dock:</strong> F  F  F  F Una implementación actual puede ofrecer características más allá de la monofonía del original.</p>
+
+<h3 id="arp-2600--el-sintetizador-como-laboratorio">ARP 2600 — El sintetizador como laboratorio</h3>
+
+<p><strong>Estados Unidos · 1971</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/arp-2600.webp" alt="ARP 2600 con un panel negro vertical, cables de conexión y un teclado separado en la parte delantera." width="1440" height="1080" loading="lazy" decoding="async" />
+  <figcaption>ARP 2600. Crédito: Daniel Spils. <a href="https://commons.wikimedia.org/wiki/File:ARP_2600,_PNW_SynthFest_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p>La ARP 2600 tiene conexiones internas que permiten empezar a tocar sin cables, pero también acepta otras conexiones entre sus componentes. Ese es el significado de semimodular: hay una ruta ya hecha y la opción de cambiarla.</p>
+
+<p>Los <a href="https://www.arpsynth.com/es/sobre-mi/">historia oficial de ARP</a> la primera versión de R2-D2 fue lanzada en 1971 y su papel en la creación de la voz de R2-D2 en el mundo. <em>Star Wars en Español</em>. Me siento atraído por esa reunión de música y diseño de sonido.</p>
+
+<p><strong>Escucha e investiga:</strong> Edgar Winter Group — <em>Frankenstein</em>; R2-D2’s sonidos en <em>Star Wars en Español</em>. Quiero prestar atención a las frases musicales, así como a los ruidos, ataques y cambios de tono.</p>
+
+<p><strong>módulo fm1-dock:</strong> ARP 2600.</p>
+
+<h2 id="analog-polysynths">3. sintetizadores análogos polifónicos</h2>
+
+<p>Con varias voces de síntesis, puedo tocar acordes y notas superpuestas. Quiero observar cómo los instrumentos de esta familia logran diferentes resultados a pesar de compartir osciladores, filtros y sobres.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Año</th>
+      <th>Polifonía original</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Yamaha CS-80</td>
+      <td>1977</td>
+      <td>8 voces</td>
+    </tr>
+    <tr>
+      <td>Sequential Prophet-5</td>
+      <td>1978</td>
+      <td>5 voces</td>
+    </tr>
+    <tr>
+      <td>Oberheim OB-X</td>
+      <td>1979</td>
+      <td>4, 6 u 8 voces</td>
+    </tr>
+    <tr>
+      <td>Oberheim OB-8</td>
+      <td>1983</td>
+      <td>8 voces</td>
+    </tr>
+    <tr>
+      <td>Elka Synthex</td>
+      <td>1981</td>
+      <td>8 voces</td>
+    </tr>
+    <tr>
+      <td>Roland JUNO-106</td>
+      <td>1984</td>
+      <td>6 voces</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>El control digital de osciladores en el Synthex y JUNO no los convierte en instrumentos de síntesis digital como el DX7.El Profeta también combina la generación analógica con el control digital y la memoria. <strong>Módulos relacionados:</strong> CS-1, PROPHET, OberVave, Scintilla, y FM-106.</p>
+
+<h3 id="yamaha-cs-80--el-sonido-después-del-ataque">Yamaha CS-80 — El sonido después del ataque</h3>
+
+<p><strong>Japón · 1977</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/yamaha-cs-80.webp" alt="Yamaha CS-80 en pantalla, con un amplio panel de controles de colores sobre el teclado." width="1440" height="960" loading="lazy" decoding="async" />
+  <figcaption>Yamaha CS-80. Crédito: Pete Brown. <a href="https://commons.wikimedia.org/wiki/File:Yamaha_CS-80_(1977)_8-voices_dual-layered_analog_polyphonic_synthesizer,_with_22_preset_sounds_%26_6_user_patches_-_VINTAGE_SYNTH_@_YAMAHA_BOOTH_-_2015_NAMM_Show.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p>El CS-80 combina ocho voces, dos capas de sonido y controles expresivos como el aftertouch polifónico y un controlador de cinta. <a href="https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20170525/">Yamaha historia de la serie CS</a> ayuda a poner esas características en contexto.</p>
+
+<p>Aftertouch permite que la presión aplicada después de que una nota comienza a alterar su sonido. Con aftertouch polifónico, esa información puede variar según la tecla. Esto me interesa porque cambia la atención de la nota seleccionada a cómo continúa sonando.</p>
+
+<p><strong>Escucha:</strong> Vangelis — <em>Blade Runner: El regreso</em>, <em>Tema de amor</em> desde <em>Blade Runner</em>, y <em>Carros de fuego</em>. Quiero seguir el desarrollo de las notas sin asumir que toda la banda sonora proviene de un solo sintetizador.</p>
+
+<p><strong>módulo fm1-dock:</strong> CS-1.</p>
+
+<h3 id="sequential-prophet-5--guardar-un-sonido">Sequential Prophet-5 — Guardar un sonido</h3>
+
+<p><strong>Estados Unidos · 1978</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/sequential-prophet-5.webp" alt="Prophet-5 en una caja de madera, vista desde arriba, con dos grupos de controles y un teclado debajo." width="386" height="163" loading="lazy" decoding="async" />
+  <figcaption>Sequential Circuits Prophet-5. Autoría: CPRdave. <a href="https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg#Licensing">dominio público</a>. Copia optimizada en WebP, sin recortar.</figcaption>
+</figure>
+
+<p>Los <a href="https://sequential.com/50-years-of-sequential/">historia de la secuencia</a> La generación de sonido era analógica, con un microprocesador que manejaba el control y la memoria de ajustes.</p>
+
+<p>Guardar un sonido y recordarlo después parece algo ordinario hoy en día. Para mis estudios, esa es la diferencia que quiero observar: construir un sonido, dejarlo y regresar sin recrear cada entorno.</p>
+
+<p><strong>Escucha e investiga:</strong> Michael Jackson — <em>Suspense</em>; a-ha — <em>Encárgate de mí</em>; Peter Gabriel — <em>Así que</em>. Estos son puntos de partida para la investigación de teclados en los arreglos, no créditos exclusivos de Prophet-5.</p>
+
+<p><strong>módulo fm1-dock:</strong> PROFETA, cuya referencia es el Profeta-5 Rev 4, una revisión contemporánea, no debe confundirse con la versión de 1978.</p>
+
+<h3 id="oberheim-ob-x-y-ob-8--acordes-que-llenan-el-espacio">Oberheim OB-X y OB-8 — Acordes que llenan el espacio</h3>
+
+<p><strong>Estados Unidos · 1979–1983</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/oberheim-ob-x.webp" alt="Negro y gris Oberheim OB-X, visto desde arriba, con controles de panel sobre el teclado." width="864" height="409" loading="lazy" decoding="async" />
+  <figcaption>Oberheim OB-X. Autoría: CPRdave. <a href="https://commons.wikimedia.org/wiki/File:Oberheim_OB-X.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Oberheim_OB-X.jpg#Licensing">dominio público</a>. Copia optimizada en WebP, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/oberheim-ob-8.webp" alt="Oberheim OB-8 azul oscuro con lados de madera, visto desde arriba dentro de una caja de vuelo." width="1440" height="910" loading="lazy" decoding="async" />
+  <figcaption>Oberheim OB-8. Crédito: Alison. <a href="https://commons.wikimedia.org/wiki/File:Oberheim_OB-8.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p><a href="https://www.tomoberheim.com/historical-products">El archivo histórico</a> de Tom Oberheim distingue el OB-X de 1979, el OB-Xa y el OB-8. Pertenecen al mismo linaje, pero no son nombres intercambiables para un solo circuito.</p>
+
+<p>Mi asociación inicial es con sintetizadores, acordes anchos y pads. Quiero escuchar cómo un sonido como ese comparte espacio con la guitarra, el bajo y la voz, y cuando se mueve al centro del arreglo.</p>
+
+<p><strong>Escucha e investiga:</strong> Van Halen — <em>Salto</em>; Rush — <em>Subdivisiones</em>; Príncipe — <em>1999</em>. El enfoque es la familia de sonido de los polisintios de Oberheim; identificar el modelo en cada grabación requiere verificar sus créditos y cuentas de producción.</p>
+
+<p><strong>Módulo de acoplamiento fm1 relacionado:</strong> OberVave, con un enfoque analógico polifónico. La relación aquí es de lenguaje sano, sin identidad prometedora con cada modelo histórico.</p>
+
+<h3 id="elka-synthex--separación-de-sonido-y-gesto">Elka Synthex — Separación de sonido y gesto</h3>
+
+<p><strong>Italia · 1981</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/elka-synthex.webp" alt="Elka Synthex vista desde arriba, con un panel negro dividido en grupos de control y lados de madera." width="450" height="202" loading="lazy" decoding="async" />
+  <figcaption>Crédito: Matt Friedman. <a href="https://commons.wikimedia.org/wiki/File:Elkasynthex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p>El Synthex fue desarrollado por Mario Maggi. El <a href="https://www.synthex.it/mario-maggi/">propio proyecto del creador</a> Es un sintetizador analógico con osciladores controlados digitalmente, filtros analógicos y funciones de modulación, que se puede utilizar para la producción de discos duros.</p>
+
+<p>La referencia que quiero investigar es el arpa láser de Jean-Michel Jarre: los haces de luz como interfaz de rendimiento y sintetizador que produce el sonido. Esta separación entre gesto, controlador y motor de sonido se conecta directamente con lo que estoy buscando en firmware alternativo.</p>
+
+<p><strong>Escucha:</strong> Jean-Michel Jarre — <em>Segundo Rendez-Vous</em>, En el contexto del álbum <em>Rendez-Vous</em>.</p>
+
+<p><strong>módulo fm1-dock:</strong> Scintilla.</p>
+
+<h3 id="roland-juno-106-few-pocos-controles-muchas-combinaciones">Roland JUNO-106 Few Pocos controles, muchas combinaciones</h3>
+
+<p><strong>Japón · 1984</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/roland-juno-106.webp" alt="Roland JUNO-106 visto desde arriba, con un panel gris, rayas de colores y controles sobre el teclado." width="1252" height="400" loading="lazy" decoding="async" />
+  <figcaption>Roland JUNO-106. Autoría: Iainf. <a href="https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg#Licensing">dominio público</a>. Copia optimizada en WebP, sin recortar.</figcaption>
+</figure>
+
+<p>El JUNO-106 tiene seis voces, un oscilador controlado digitalmente, un suboscilador, filtros, un sobre y un coro. <a href="https://support.roland.com/hc/en-us/articles/201966419-JUNO-106-Technical-Specifications">Las especificaciones de Roland</a> muestran una arquitectura relativamente simplificada.</p>
+
+<p>“Controlado digitalmente” no significa que todo el instrumento genera sonido digitalmente. Aquí, DCO describe el control del oscilador dentro de una arquitectura analógica.</p>
+
+<p>Quiero explorar la relación directa entre los controles y el sonido, especialmente la diferencia que el coro hace en un acorde sostenido.</p>
+
+<p><strong>Escucha e investiga:</strong> Los repertorios de Underworld, Vince Clarke, Frankie Goes to Hollywood y CHVRCHES siguen siendo líderes de investigación sobre JUNO y synthpop. Todavía quiero elegir grabaciones con suficiente documentación para distinguir a los 106 de otros modelos de la familia.</p>
+
+<p><strong>módulo fm1-dock:</strong> FM-106.</p>
+
+<h2 id="digital-fm">4. Sintetizadores digitales de FM</h2>
+
+<p>Esta familia cambia el punto de partida para la programación. La interacción entre operadores digitales genera componentes armónicos; las relaciones de frecuencia, los algoritmos y la intensidad de modulación contribuyen a construir el sonido.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Año</th>
+      <th>Característica</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Yamaha DX7</td>
+      <td>1983</td>
+      <td>Seis operadores, 32 algoritmos y 16 voces</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Quiero comparar sus pianos eléctricos con los Rhodes: roles similares en un arreglo pueden surgir de diferentes tecnologías. <strong>Módulo relacionado:</strong> FM6.</p>
+
+<h3 id="yamaha-dx7-another-otra-forma-de-construir-un-sonido">Yamaha DX7 Another Otra forma de construir un sonido</h3>
+
+<p><strong>Japón · 1983</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/yamaha-dx7.webp" alt="Compuesto de dos vistas Yamaha DX7, diagonales y aéreas, que muestran el teclado y el panel de botones." width="1348" height="1440" loading="lazy" decoding="async" />
+  <figcaption>Yamaha DX7. Crédito: Leo-setä, iixorbiusii e Georgfotoart; compuesto por Pittigrilli. <a href="https://commons.wikimedia.org/wiki/File:Yamaha_DX7_synthesizer_-_combined_image_with_diagonal_and_top_views.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-audio">
+  <figcaption id="audio-dx7-presets-volca-fm2"><strong>Muestra de audio: preajustes DX7 reproducidos en un Korg Volca FM2.</strong> Recreación en diferentes equipos, con una pequeña reverberación. Secuencia: E.PIANO 1 (0:00), KOTO (0:19), TUB BELLS (0:39) y BASS 1 (1:39). Crédito: Attosaur. <a href="https://commons.wikimedia.org/wiki/File:Korg_Volca_fm_2_-_Demo_using_Yamaha_DX7_presets.flac">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Completa la conversión a MP3.</figcaption>
+  <audio controls="" preload="none" aria-labelledby="audio-dx7-presets-volca-fm2">
+    <source src="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/dx7-presets-volca-fm2.mp3" type="audio/mpeg" />
+    Su navegador no soporta la reproducción de audio en este reproductor.
+  </audio>
+  <p><a href="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/dx7-presets-volca-fm2.mp3">Abrir o descargar el audio MP3</a>.</p>
+</figure>
+
+<p>Yamaha desarrolló sus instrumentos de FM a partir de la investigación de John Chowning en Stanford. <a href="https://www.yamaha.com/en/about/history/innovation/episode-15/">la historia de esta colaboración</a> explica la transición de la investigación a los instrumentos comerciales.</p>
+
+<p>El DX7 tiene seis operadores, 32 algoritmos y 16 notas polifónicas. En la síntesis de FM, la interacción entre operadores puede generar contenido armónico complejo. <a href="https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/history/chapter002.html">La retrospectiva de Yamaha</a> la arquitectura y su presencia en la música de los años 80 en contexto.</p>
+
+<p>Quiero comparar su piano eléctrico con el Rhodes, pueden ocupar papeles similares en el acompañamiento, aunque alcanzan su sonido a través de procesos muy diferentes.</p>
+
+<p><strong>Escucha e investiga:</strong> Whitney Houston <em>El amor más grande de todos</em>; Berlín — <em>Quítame el aliento</em>; a-ha — <em>Encárgate de mí</em>. Mi enfoque será encontrar pianos eléctricos y sonidos de bajo digitales, sin depender únicamente de la similitud sonora para reclamar qué dispositivo grabó cada parte.</p>
+
+<p><strong>módulo fm1-dock:</strong> FM6.</p>
+
+<h2 id="string-machines">5. Máquinas de cuerdas</h2>
+
+<p>La división de frecuencias proporciona varios tonos de generadores compartidos. Los efectos de conjunto y la modulación ayudan a construir las texturas sostenidas que me atraen a estos instrumentos, cuya historia se describe en el <a href="https://downloads.arturia.net/products/solina-v/manual/Solina_V_Manual_2_0_0_EN.pdf">Manual de Solina V</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Período</th>
+      <th>Característica</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Eminent 310 Unique</td>
+      <td>1972</td>
+      <td>Órgano electrónico con sección de cuerda</td>
+    </tr>
+    <tr>
+      <td>Conjunto de cuerdas Solina</td>
+      <td>1970s</td>
+      <td>Teclado dedicado a las cuerdas electrónicas</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>El Eminente completo es un órgano, esta familia se centra en su sección de cuerdas. Quiero escuchar estas máquinas por la identidad que desarrollaron, sin exigir que reproduzcan una orquesta. <strong>Módulos relacionados:</strong> EMINENTE y ENSEMBLE; el segundo es una referencia de familia de sonido, no una reproducción específica de Solina.</p>
+
+<h3 id="eminent-310-unique--cuerdas-en-movimiento">Eminent 310 Unique — Cuerdas en movimiento</h3>
+
+<p><strong>Países Bajos · 1972</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/eminent-310.webp" alt="Detalle de un Eminent 310 Unique de madera, con dos manuales y filas de controles coloreados." width="1080" height="810" loading="lazy" decoding="async" />
+  <figcaption>Eminent 310 Unique. Crédito: Dan Wilson (Hideaway Studio). <a href="https://commons.wikimedia.org/wiki/File:Eminent_310U_Overview_Upper.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p>El Eminent 310 Unique fue un órgano electrónico con sección de cuerdas. La historia de esa sección y su relación con la Solina se recoge en <a href="https://downloads.arturia.net/products/solina-v/manual/Solina_V_Manual_2_0_0_EN.pdf">Arturia Solina V manual</a>.</p>
+
+<p>Jean-Michel Jarre incluye el Eminent 310U entre los instrumentos utilizados en la <a href="https://jeanmicheljarre.com/music/oxygene"><em>Oxigèno</em></a>. Ahí es donde quiero empezar a buscar la textura sostenida de las cuerdas electrónicas.</p>
+
+<p>También estoy interesado en escuchar el procesamiento: el módulo EMINENT se describe a sí mismo como una combinación de esa sección de cuerda y un phaser de piedra pequeña. Esto abre otra pregunta de estudio: ¿cuánto del sonido que reconozco proviene de la fuente y cuánto de los efectos?</p>
+
+<p><strong>Escucha:</strong> Jean-Michel Jarre — <em>Oxigène, Parte II</em> y <em>Oxigène, Parte IV</em>.</p>
+
+<p><strong>módulo fm1-dock:</strong> EMINENT.</p>
+
+<h3 id="solina-string-ensemble--una-masa-de-sonido">Solina String Ensemble — Una masa de sonido</h3>
+
+<p><strong>Países Bajos · Años 70</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/solina-string-ensemble.webp" alt="Conjunto de cuerdas ARP Solina en una caja de madera, con un solo teclado y controles sobre las teclas." width="490" height="189" loading="lazy" decoding="async" />
+  <figcaption>ARP Solina String Ensemble. Imagen de Vintage Synth Explorer, subida por Kimi95. <a href="https://commons.wikimedia.org/wiki/File:ARP_Solina_String_Ensemble.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>. Copia optimizada en WebP, sin recortar.</figcaption>
+</figure>
+
+<figure class="editorial-audio">
+  <figcaption id="audio-solina-violin"><strong>Muestra de audio: Solina: Registro de violín con modulación.</strong> Acordes con modulación y sustain en un instrumento de 1976. Crédito: MFbay. <a href="https://commons.wikimedia.org/wiki/File:ARP-Solina_Violin_modulated_Akkord.ogg">Wikimedia Commons</a>, dominio público. Completa la conversión a MP3.</figcaption>
+  <audio controls="" preload="none" aria-labelledby="audio-solina-violin">
+    <source src="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/solina-violin.mp3" type="audio/mpeg" />
+    Su navegador no soporta la reproducción de audio en este reproductor.
+  </audio>
+  <p><a href="https://www.gpupo.com/assets/audio/familias-de-instrumentos-eletronicos/solina-violin.mp3">Abrir o descargar el audio MP3</a>.</p>
+</figure>
+
+<p>La Solina deriva de la tecnología de cuerdas de Eminent y también fue comercializada por ARP. Su generación electrónica y efecto de conjunto se describen en <a href="https://downloads.arturia.net/products/solina-v/manual/Solina_V_Manual_2_0_0_EN.pdf">Documentación histórica</a> de Arturia.</p>
+
+<p>En lugar de buscar violines individuales, quiero escuchar la textura que produce el conjunto: notas sostenidas, modulación y una sensación de movimiento incluso cuando la armonía tarda en cambiar.</p>
+
+<p><strong>Escucha e investiga:</strong> Pink Floyd — <em>Brilla en ti Crazy Diamond</em>Gary Wright — <em>Tejedor de sueños</em>; Tangerine Dream — <em>Rubycon</em>. Utilizo esta selección como una guía para texturas sostenidas, sin atribuir cada capa de esos registros a la Solina.</p>
+
+<p><strong>Módulo de acoplamiento fm1 relacionado:</strong> Ensemble. Se trata de una aproximación de familia de sonido; el proyecto no lo presenta como una reproducción específica de Solina.</p>
+
+<h2 id="drum-machines">6. Máquinas de tambor</h2>
+
+<p>Aquí la agrupación es por función: produciendo percusión y organizando patrones rítmicos. Las máquinas de batería utilizan diferentes tecnologías; el Mini Pops 7 representa la generación de sonido analógico y acompañamientos preestablecidos.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Instrumento</th>
+      <th>Período</th>
+      <th>Característica</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Korg Mini Pops 7</td>
+      <td>1970s</td>
+      <td>Percusión analógica y patrones combinables</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Quiero observar cómo elegir y combinar ritmos listos para usar cambia la experiencia en comparación con la programación de cada ritmo. <strong>Módulo relacionado:</strong> MINIPOPS.</p>
+
+<h3 id="korg-mini-pops-7--elegir-y-combinar-ritmos">Korg Mini Pops 7 — Elegir y combinar ritmos</h3>
+
+<p><strong>Japón · Años 70</strong></p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/familias-de-instrumentos-eletronicos/korg-mini-pops-7.webp" alt="Korg Mini Pops 7 con tapa negra y panel dorado selector de ritmo, visto diagonalmente desde arriba." width="1440" height="1080" loading="lazy" decoding="async" />
+  <figcaption>Crédito: Alison Cassidy. <a href="https://commons.wikimedia.org/wiki/File:Korg_Mini-Pops_7.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Copia WebP optimizada, sin recortar.</figcaption>
+</figure>
+
+<p>En el Mini Pops 7, el músico selecciona y combina patrones ya hechos en lugar de escribir cada ritmo. El <a href="https://cdn.korg.com/us/support/download/files/79a55f273067083b4566e177c9e75c7b.pdf">manual original de Korg</a> documenta esta operación.</p>
+
+<p>Me interesa esa limitación. Quiero comparar la elección de un acompañamiento con la programación de tambores paso a paso. Son gestos diferentes, incluso cuando ambos producen un patrón repetitivo.</p>
+
+<p><strong>Escucha:</strong> Jean-Michel Jarre — <em>Oxigène, Parte IV</em> y <em>Oxigène, Parte VI</em>, como una guía para investigar la caja de ritmos y sus combinaciones con las otras capas del álbum.</p>
+
+<p><strong>módulo fm1-dock:</strong> MINIPOPS.</p>
+
+<h2 id="una-visión-general-de-las-seis-familias">Una visión general de las seis familias</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Familia</th>
+      <th>Enfoque de esta guía</th>
+      <th>Modelos estudiados</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Electromecánica</td>
+      <td>Movimiento físico y pastillas electromagnéticas</td>
+      <td>Hammond, Rodas, Francia</td>
+    </tr>
+    <tr>
+      <td>Análogo monofónico</td>
+      <td>Osciladores y filtros, enfocados en una nota a la vez</td>
+      <td>Minimoog, ARP 2600</td>
+    </tr>
+    <tr>
+      <td>Análogo polifónico</td>
+      <td>Varias voces de síntesis analógica</td>
+      <td>CS-80, Prophet-5, Oberheim, Synthex, JUNO-106</td>
+    </tr>
+    <tr>
+      <td>FM digital</td>
+      <td>Interacción entre operadores digitales</td>
+      <td>DX7</td>
+    </tr>
+    <tr>
+      <td>Máquinas de cuerdas</td>
+      <td>División y modulación de frecuencias</td>
+      <td>Sección de cuerdas eminente, Solina</td>
+    </tr>
+    <tr>
+      <td>Máquinas de tambor</td>
+      <td>Percusión electrónica y patrones rítmicos</td>
+      <td>Mini Pops 7</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Las correspondencias de los módulos se verificaron en el <a href="https://joakimeriksson.github.io/fm1-dock/#modules">fm1-dock catalog</a>. Son referencias declaradas por los proyectos, no el resultado de compararlos con instrumentos originales.</p>
+
+<h2 id="redescubriendo-los-sintetizadores-que-ya-tengo">Redescubriendo los sintetizadores que ya tengo</h2>
+
+<p>Durante esta investigación, decidí volver a visitar mi historial de compras en la App Store. Descubrí que entre 2020 y 2021 ya había adquirido una pequeña colección de aplicaciones de Moog Music, todas grabadas como gratuitas en ese momento.</p>
+
+<p>En aquel entonces, no estaba estudiando sintetizadores con la perspectiva que tengo hoy en día. Esas aplicaciones pueden permitirme explorar algunas tecnologías en este artículo sin comprar más equipos o modificar el firmware de los instrumentos que tengo.</p>
+
+<p>Las fechas que aparecen a continuación provienen de mi historial de compras, no indican los precios actuales ni confirman que las aplicaciones estén instaladas o funcionando en mis dispositivos.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>App</th>
+      <th>Adquirido</th>
+      <th>Tecnología o propósito</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Modelo D de Minimoog</td>
+      <td>Marzo 2020</td>
+      <td>Emulación de síntesis analógica sustractiva</td>
+    </tr>
+    <tr>
+      <td>Animoog</td>
+      <td>mayo 2021</td>
+      <td>Síntesis anisotrópica y exploración sonora</td>
+    </tr>
+    <tr>
+      <td>Animoog para iPhone</td>
+      <td>mayo 2021</td>
+      <td>Síntesis anisotrópica en una interfaz portátil</td>
+    </tr>
+    <tr>
+      <td>Sintetizador modular modelo 15</td>
+      <td>mayo 2021</td>
+      <td>Emulación de síntesis modular</td>
+    </tr>
+    <tr>
+      <td>Filtatrón</td>
+      <td>mayo 2021</td>
+      <td>Procesamiento de audio, filtros y modulación</td>
+    </tr>
+    <tr>
+      <td>Theremini Editor de software avanzado</td>
+      <td>mayo 2021</td>
+      <td>Editar un instrumento físico</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="modelo-d-conocer-la-síntesis-sustractiva">Modelo D: conocer la síntesis sustractiva</h3>
+
+<p>La aplicación recrea la arquitectura Minimoog Modelo D y añade características ausentes del original, como polifonía de hasta cuatro notas, un arpegiador, retardo y un looper. <a href="https://apps.apple.com/br/app/minimoog-model-d-synthesizer/id1339418001">descripción oficial de la App Store</a> también muestra el soporte de AUv3 para su uso en aplicaciones host compatibles.</p>
+
+<p>Probablemente sea mi mejor punto de partida para entender la relación entre osciladores, filtros y sobres, así como para probar líneas de bajo y solos sintetizados.</p>
+
+<h3 id="modelo-15-entrar-en-el-mundo-modular">Modelo 15: Entrar en el mundo modular</h3>
+
+<p><a href="https://apps.apple.com/us/app/model-15-modular-synthesizer/id1041465860">Modelo 15</a> recrea un sistema modular Moog en software. Su interfaz permite conectar virtualmente los componentes que generan y transforman el sonido, probando diferentes rutas de señal.</p>
+
+<p>Tengo la intención de usarlo para entender osciladores controlados por voltaje (VCO), filtros (VCF), amplificadores (VCA), generadores de envolvente, osciladores de baja frecuencia (LFO) y enrutamiento entre esos módulos. Estos nombres se heredan de la arquitectura física que emula la aplicación.</p>
+
+<p>También puede complementar mi estudio ARP 2600: comparar un sistema modular con uno semimodular puede ayudarme a entender qué ofrecen las conexiones internas ya hechas y qué cambia cuando creo otro camino.</p>
+
+<h3 id="animoog-explorando-otras-formas-de-síntesis">Animoog: explorando otras formas de síntesis</h3>
+
+<p>Animoog hace más que recrear un sintetizador analógico histórico. Su <em>Motor de sintetizador anisotrópico</em> (ASE) organiza los timbres en un espacio bidimensional; los caminos a través de ese espacio contribuyen a la transformación continua del sonido. <a href="https://api.moogmusic.com/sites/default/files/2018-10/AnimoogManual.pdf">original Moog manual</a> explica este enfoque.</p>
+
+<p>Quiero probar pads, paisajes sonoros y melodías expresivas. Tengo discos de compra tanto para el Animoog original como para su variante de iPhone, anterior a Animoog Z.</p>
+
+<p>Moog dice que el <a href="https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840620-the-original-animoog-app-is-unavailable-in-the-app-store">original Animoog fue retirado de la venta</a> y dirige a los compradores anteriores a su historial de cuenta. Todavía tengo que probar la recuperación y operación en mi dispositivo.</p>
+
+<h3 id="filtatron-transformando-sonidos-existentes">Filtatron: transformando sonidos existentes</h3>
+
+<p>Como guitarrista, encuentro una posibilidad particularmente interesante en Filtatron: transformar sonidos grabados o sonidos recibidos de una fuente externa con filtros y modulación.</p>
+
+<p>Quiero intentar grabar una frase de guitarra y cambiar el corte, la resonancia y la modulación. Con una interfaz de audio compatible, también tengo la intención de investigar el procesamiento en tiempo real, si puedo ejecutar la aplicación. Ese experimento acerca los estudios de síntesis a lo que ya exploro con los pedales.</p>
+
+<p>Filtatron es una aplicación antigua. En una <a href="https://apps.apple.com/us/app/animoog-z-synthesizer/id1586841361?platform=iphone&amp;see-all=reviews">App Store respuesta</a>, Moog dice que fue retirado de la venta para nuevos clientes y todavía puede ser descargado por compradores anteriores. Eso no garantiza la compatibilidad con mis dispositivos actuales.</p>
+
+<h3 id="theremini-editor-de-software-avanzado">Theremini Editor de software avanzado</h3>
+
+<p>Esta aplicación tiene otro propósito: editar sonidos y configuraciones en el Moog Theremini. La <a href="https://support.inmusicstore.com/en/support/solutions/articles/69000840731-moog-theremini-how-do-i-download-the-theremini-editor-librarian-">documentación del editor</a> lo presenta como una herramienta asociada con el instrumento físico, no como un sintetizador independiente.</p>
+
+<p>Por ahora, es una referencia para futuros estudios, no una herramienta inmediata para la experimentación musical. Su registro en mi cuenta no significa que tenga un Theremini.</p>
+
+<h3 id="uso-de-mis-instrumentos-como-controladores-midi">Uso de mis instrumentos como controladores MIDI</h3>
+
+<p>Quiero probar los teclados y controladores que ya tengo para reproducir sintetizadores en un iPhone o iPad. En esa configuración, el controlador envía notas, velocidad y otros comandos; la aplicación genera audio.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Equipo</th>
+      <th>Experimento previsto</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Casio CTK-3200</td>
+      <td>Usa sus 61 teclas para reproducir sintetizadores virtuales</td>
+    </tr>
+    <tr>
+      <td>M-VAVE SMK-37 Pro</td>
+      <td>Reproducir y asignar los controles físicos disponibles a los parámetros de la aplicación</td>
+    </tr>
+    <tr>
+      <td>Arturia BeatStep</td>
+      <td>Explora la secuenciación, las almohadillas y el control de parámetros</td>
+    </tr>
+    <tr>
+      <td>iPhone o iPad</td>
+      <td>Ejecutar motores de síntesis y generar audio</td>
+    </tr>
+    <tr>
+      <td>GarageBand</td>
+      <td>Grabar y combinar instrumentos que ofrecen una integración compatible</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Los <a href="https://www.casio-intl.com/asia/en/emi/products/ctk3200/spec/">CTK-3200 especificaciones</a> lista sus 61 teclas y conexión USB. Arturia documenta el <a href="https://www.arturia.com/products/hybrid-synths/beatstep/details">BeatStep como controlador y secuenciador con USB compatible con iPad</a>. La compatibilidad de la cadena completa con mis dispositivos todavía necesita pruebas.</p>
+
+<p>La arquitectura básica sería:</p>
+
+<p><strong>Controlador MIDI → iPhone o iPad ejecutando el sintetizador virtual → Sistema de audio</strong></p>
+
+<p>MIDI lleva comandos; el sonido proviene del dispositivo que ejecuta la aplicación. La conexión puede usar USB MIDI o, cuando se admite en ambos extremos, Bluetooth MIDI. Cables, adaptadores, alimentación y selección de entrada MIDI dependen del equipo. <a href="https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840655-how-do-i-connect-a-midi-keyboard-to-a-moog-ios-app-">La guía de Moog</a> describe la conexión USB y recomienda alimentación externa o un concentrador alimentado cuando un controlador requiere más energía que el dispositivo suministra. <a href="https://casiosupport.zendesk.com/hc/en-us/articles/360004424352-How-can-I-connect-my-keyboard-to-a-personal-computer-Ipad">Casio también documenta conexiones MIDI y USB</a>.</p>
+
+<p>Para grabar en GarageBand, comprobaré el soporte de cada aplicación. <a href="https://support.apple.com/en-ca/guide/garageband-ipad/chse67d3af5f/ipados">La guía</a> de Apple explica el uso de instrumentos y efectos externos compatibles; no debo asumir que cada aplicación antigua en la tabla ofrece AUv3.</p>
+
+<p>El Casio me da una interesante gama de teclados para estudiar la armonía. Quiero explorar los controles del SMK-37 Pro para dar forma a los sonidos y usar el BeatStep para mantener una secuencia mientras los modifico. Eso me permite centrarme en osciladores, filtros y sobres sin reproducir la frase repetidamente.</p>
+
+<h3 id="dos-entornos-complementarios-para-la-experimentación">Dos entornos complementarios para la experimentación</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Característica</th>
+      <th>Aplicaciones Moog</th>
+      <th>fm1-dock</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tratamiento</td>
+      <td>iPhone o iPad, en este estudio</td>
+      <td>Hardware M-VAVE compatible</td>
+    </tr>
+    <tr>
+      <td>Interfaz</td>
+      <td>Controladores de pantalla táctil y MIDI</td>
+      <td>Controles de dispositivos y MIDI</td>
+    </tr>
+    <tr>
+      <td>Generación de sonido</td>
+      <td>Software en el dispositivo Apple</td>
+      <td>Firmware integrado</td>
+    </tr>
+    <tr>
+      <td>Integración para investigar</td>
+      <td>Aplicaciones MIDI y host compatibles</td>
+      <td>Equipos MIDI y externos</td>
+    </tr>
+    <tr>
+      <td>Mi interés</td>
+      <td>Estudio visual y exploración de síntesis</td>
+      <td>Portabilidad y funcionamiento autónomo</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Puedo estudiar la arquitectura de un Minimoog en la aplicación de Moog y luego probar una implementación inspirada en el mismo instrumento en fm1-dock. Quiero observar qué cambia con la interfaz y la implementación, sin tratar ninguna de las dos como una copia perfecta de la otra.</p>
+
+<h3 id="redescubre-antes-de-adquirir">Redescubre antes de adquirir</h3>
+
+<p>Hacía más de cinco años que tenía algunas de las herramientas que necesitaba para empezar este estudio. Filtré el inventario completo de mi cuenta por versión de iOS. Conté lo que descubrí en <a href="https://www.gpupo.com/es/tecnologia/mi-primer-dia-usando-muse/#la-ma%C3%B1ana-comenz%C3%B3-con-una-hoja-de-c%C3%A1lculo-de-1588-aplicaciones">Mi primer día usando Muse</a>.</p>
+
+<p>Ahora necesito comprobar qué aplicaciones puedo descargar a través de mi cuenta, probarlas y verificar si responden a mis controladores MIDI.</p>
+
+<h2 id="un-laboratorio-para-la-experimentación-musical">Un laboratorio para la experimentación musical</h2>
+
+<p>Tengo la intención de utilizar fm1-dock para estudiar estas familias tocando el mismo material en diferentes motores:</p>
+
+<p><strong>Cmaj7 — Am7 — Dm7 — G7</strong></p>
+
+<p>En el piano eléctrico, quiero explorar dinámicas y extensiones armónicas. En el órgano, la mezcla de armónicos y articulaciones que asocio con el gospel. En JUNO, acordes sostenidos y coros. En el motor de FM, diferencias entre ataques y el desarrollo de sonidos digitales.</p>
+
+<p>Con una configuración monofónica, la progresión puede guiar una línea de bajo o melodía. Las cuerdas electrónicas permiten texturas largas; la caja de ritmos cambia el contexto en el que toco la misma armonía.</p>
+
+<p>La idea es mantener el material musical relativamente constante y observar cómo cada tecnología influye en mi forma de tocar. El timbre solo no determina el género. Mi hipótesis es que me llevará a elegir diferentes articulaciones, duraciones y registros de teclado.</p>
+
+<h2 id="el-instrumento-como-participante-en-la-creación">El instrumento como participante en la creación</h2>
+
+<p>Un Clavinet me sugiere un acompañamiento diferente al de una máquina de cuerdas, un sintetizador monofónico me hace pensar en frases, un órgano me permite sostener notas mientras cambia la mezcla de armónicos.</p>
+
+<p>Esa diferencia es lo que quiero experimentar en fm1-dock. La misma interfaz física da acceso a diferentes arquitecturas de sonido, aunque los motores digitales no necesariamente reproducen los circuitos, controles y respuesta de los instrumentos históricos.</p>
+
+<p>Antes de añadir más sonidos al teclado, quiero reconocer qué diferencias en la articulación y la dinámica puedo escuchar y tocar.</p>
+
+<h2 id="posible-continuación-anatomía-de-instrumentos-electrónicos">Posible continuación: anatomía de instrumentos electrónicos</h2>
+
+<p>Esta guía también puede servir como un índice para futuros estudios. Por ahora, estas son posibilidades de artículos, aún no publicados o programados:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Episodio propuesto</th>
+      <th>Artículo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>00</td>
+      <td>Seis familias de instrumentos electrónicos — esta guía</td>
+    </tr>
+    <tr>
+      <td>01</td>
+      <td>Hammond, Rhodes y Clavinet: instrumentos electromecánicos</td>
+    </tr>
+    <tr>
+      <td>02</td>
+      <td>Minimoog y ARP 2600: una nota a la vez</td>
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>Sintetizadores analógicos polifónicos: acordes, memoria y expresión</td>
+    </tr>
+    <tr>
+      <td>04</td>
+      <td>Yamaha DX7: seis operadores y otra forma de crear sonidos</td>
+    </tr>
+    <tr>
+      <td>05</td>
+      <td>Máquinas de cuerdas: atmósferas de construcción</td>
+    </tr>
+    <tr>
+      <td>06</td>
+      <td>Máquinas de tambor: patrones y experimentación listos para usar</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Cada estudio puede reunir historia, arquitectura sonora, fotografías, referencias auditivas e intentos prácticos con fm1-dock. Los ejercicios y observaciones dependen de que realice esos experimentos.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Cómo preparar una Raspberry Pi como concentrador MIDI para conectar el BeatStep al FM-1</title>
+      <link>https://www.gpupo.com/es/equipo-musical/preparando-un-concentrador-midi-de-raspberry-pi-para-conectar-el-beatstep-al-fm-1/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/preparando-un-concentrador-midi-de-raspberry-pi-para-conectar-el-beatstep-al-fm-1/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Después de instalar FMini-1, comencé a preparar una caja para conectar el controlador y el sintetizador sin el ordenador. Las pruebas tuvieron lugar en Linux; la construcción de Raspberry Pi todavía estaba por delante.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-11-14T00:00:00-03:00">2026-11-14</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/criando-hub-midi-raspberry-pi-beatstep-fm1/" hreflang="pt-BR">Original en portugués</a>.</p><p><strong>Actualización, 12 de diciembre de 2026:</strong> la construcción es completa, usando un Pi 3B+, un MicroLab para la primera prueba, y el encaminamiento automático en la configuración final. <a href="https://www.gpupo.com/es/equipo-musical/converti-una-raspberry-pi-3b-en-un-concentrador-midi-usb-para-mis-sintetizadores/">Convertí una Raspberry Pi 3B+ en un concentrador MIDI USB para mis sintetizadores</a>. El texto que figura a continuación conserva la preparación de noviembre.</p>
+
+<p>Después <a href="https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/">instalación de FMini-1 en mi M-Vave FM-1</a>, quería que otro dispositivo hablara con él: el Arturia BeatStep. La idea era usar sus pads, potenciómetros y una secuencia de notas sin dejar un ordenador funcionando entre medias.</p>
+
+<p>Quería conectar los dispositivos, presionar Reproducir y hacer música. Luego vino el deseo de expandir el escritorio con más controladores y sintetizadores. Así es como comencé a preparar una Raspberry Pi 4 para actuar como un host USB y reenviar mensajes MIDI entre ellos.</p>
+
+<p>Por ahora, las pruebas han tenido lugar en el equipo. He elegido el software y preparado los paquetes de instalación, pero <strong>la caja Raspberry Pi aún no ha sido ensamblada o validada</strong>.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/criando-hub-midi-raspberry-pi-beatstep-fm1.webp" alt="Dibujo de punto de bola azul de un controlador de almohadilla y sintetizador compacto conectado por cables a una pequeña caja central, con auriculares al lado del sintetizador." width="1200" height="800" loading="eager" decoding="async" />
+  <figcaption>Ilustración conceptual generada por IA de la configuración planificada, con dispositivos estilizados; no es un diagrama de cableado o una instalación completa.</figcaption>
+</figure>
+
+<h2 id="primero-averiguando-a-dónde-fueron-las-notas">Primero, averiguando a dónde fueron las notas</h2>
+
+<p>Mi primer intento fue con un cable mono de 3,5 mm. No funcionó. Para la conexión MIDI entre estos dispositivos, un enchufe que se ajuste no es suficiente: el cable debe coincidir con el pinout en ambos extremos. Un cable estéreo de 3,5 mm tampoco resuelve esa cuestión.</p>
+
+<p>Para eliminar ese cable de la investigación, conecté ambos dispositivos al ordenador a través de USB. Cada uno apareció como un dispositivo MIDI separado. El ordenador podía recibir mensajes de uno y reenviarlos al otro, siempre que creáramos esa conexión en el sistema.</p>
+
+<p>Empecé con el destino. Con la ayuda de Codex, envié una frase corta en do mayor al FM-1 desde el terminal, en el canal MIDI 1. El dispositivo se reprodujo. Repetimos la misma frase en el canal 2 y escuchamos silencio.</p>
+
+<p>Eso me dio una referencia para continuar: en esa configuración, la frase reproducida en el canal 1.El silencio en el canal 2 no fue suficiente para afirmar que no había mensajes en el dispositivo; lo que había confirmado era la ausencia de sonido en esa prueba.</p>
+
+<p>Luego monitoreamos el BeatStep. Envió mensajes de Nota Activada y Nota Desactivada en el canal 1. En el pasaje observado, repitió la nota MIDI 60 a velocidad 64. También apareció el reloj MIDI, utilizado para sincronizar el tempo.</p>
+
+<p>Con ambos dispositivos disponibles en Linux, conectamos sus puertos a través de ALSA, la infraestructura de audio y MIDI del sistema:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>BeatStep → USB → computer → USB → FM-1 → audio
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>La ruta fue creada y verificada en el sistema. La confirmación audible que grabé, sin embargo, fue para la frase enviada directamente al FM-1. Escuchar a todo el puente responder al BeatStep permaneció en la lista de verificación.</p>
+
+<h2 id="la-raspberry-pi-reenviará-midi-la-fm-1-aún-hace-el-sonido">La Raspberry Pi reenviará MIDI; la FM-1 aún hace el sonido</h2>
+
+<p>Esa distinción me ayudó a entender la caja que quería construir. La Raspberry Pi recibiría notas y controles y los enviaría al sintetizador. La FM-1 seguiría generando sonido, con auriculares o un altavoz conectado a ella.</p>
+
+<p>Para el reenvío MIDI, no necesito agregar una interfaz de audio al Pi. Si luego quiero combinar el audio de varios instrumentos o grabarlos, otras opciones entran en juego: un mezclador, una interfaz y conexiones de audio.</p>
+
+<p>Al imaginar más dispositivos, mi primera idea fue reservar un canal para cada uno. Fue entonces cuando tuve que separar dos cosas que había estado mezclando: <strong>Puerto MIDI y canal MIDI</strong>.</p>
+
+<p>En MIDI 1.0, los mensajes de canal pueden usar <a href="https://midi.org/summary-of-midi-1-0-messages" title="Resumen oficial del mensaje MIDI 1.0">16 canales</a>. Dado que dos sintetizadores USB aparecen en puertos separados, ambos pueden recibir en el canal 1. El host debe enviar al puerto correcto. También puedo configurar una ruta que recibe en el canal 2 y entrega en el canal 1.</p>
+
+<p>Eso abre posibilidades que quiero probar: la misma interpretación que reproduce dos sonidos, o controla el ir a un instrumento mientras la secuencia va a otro, dentro de las capacidades del controlador. Elegir canales no crea secuencias independientes adicionales en el BeatStep.</p>
+
+<p>El reloj y el transporte requieren otra decisión. El reloj MIDI, Inicio y Parada son <a href="https://midi.org/summary-of-midi-1-0-messages" title="Resumen oficial del mensaje MIDI 1.0">mensajes del sistema, sin un canal</a>. Quiero elegir quién suministra el reloj y qué instrumentos lo siguen. El BeatStep es mi candidato inicial, pero la sincronización con FMini-1 todavía necesita verificación.</p>
+
+<h2 id="he-encontrado-un-proyecto-que-ya-ha-hecho-mucho-de-esto">He encontrado un proyecto que ya ha hecho mucho de esto</h2>
+
+<p>Consideré escribir un servicio para administrar las conexiones. Primero, busqué lo que ya existía y encontré <a href="https://github.com/wamdam/raspimidihub" title="RaspiMIDIHub, proyecto original">RaspiMIDIHub</a>. El proyecto ofrece enrutamiento entre dispositivos, filtros y asignaciones por conexión, y una interfaz web accesible desde un teléfono. También proporciona recuperación de conexión y configuraciones guardadas.</p>
+
+<p>Creé un fork para seguir el código y preparar mi instalación. En lugar de iniciar un router desde cero, comencé a elegir una revisión, generar paquetes e identificar lo que necesitaría verificar con mis dispositivos.</p>
+
+<p>De esa lectura surgieron dos detalles. El README describía conexiones automáticas entre todos los dispositivos, mientras que el código y el manual de la revisión analizados indicaban que los nuevos pares estaban desconectados por defecto. Para mi compilación, quiero definir las rutas explícitamente.</p>
+
+<p>También vi que los scripts de instalación y actualización todavía apuntaban al repositorio original. La clonación de mi bifurcación no haría que el instalador usara automáticamente ese código. Para controlar la versión que se estaba preparando, construí los paquetes desde la caja local.</p>
+
+<p>Durante esta preparación, la suite terminó con <strong>937 pruebas aprobadas y una deseleccionada</strong>. <code class="language-plaintext highlighter-rouge">make all</code> raspiMIDIHub 6.0.0 y <code class="language-plaintext highlighter-rouge">rosetup</code> 1.0.2 paquetes, este último opcional, para preparar la operación con un sistema de archivos de solo lectura. Comprobamos el contenido esencial del paquete y guardamos sus hashes.</p>
+
+<p>Eso fue un progreso en la preparación del software. La potencia, la estabilidad y la recuperación USB con los instrumentos conectados aún dependen de la construcción física.</p>
+
+<h2 id="lo-que-quiero-comprobar-una-vez-que-la-caja-esté-ensamblada">Lo que quiero comprobar una vez que la caja esté ensamblada</h2>
+
+<p>Voy a utilizar una tarjeta dedicada en la Raspberry Pi 4 porque la instalación cambia los servicios del sistema y la configuración. También necesito para dimensionar la fuente de alimentación de los periféricos; a medida que la configuración crece, planeo utilizar un concentrador USB alimentado.</p>
+
+<p>El primer intento será pequeño: encender el Pi con el BeatStep y FM-1 conectados y escuchar notas en el canal 1, sin abrir el terminal. Luego desenchufe y vuelva a conectar los cables, reinicie y compruebe que la ruta regrese por sí sola.</p>
+
+<p>Cuando agrego otro FM-1, quiero observar cómo cada unidad se identifica a través de USB. Si no tienen números de serie distintos, tendré que usar los puertos físicos del concentrador como parte de la organización. El cambio de orden de conexión no debe enviar notas al instrumento equivocado.</p>
+
+<p>También quedan algunas pruebas menos glamorosas: desenchufar el controlador durante una nota larga, interrumpir una actuación con el compromiso sostenido y usar el control remoto. <em>pánico</em> Quiero saber cómo reacciona la configuración antes de confiar en ella para tocar.</p>
+
+<p>Por ahora, el ordenador ha ayudado a separar las preguntas: el FM-1 respondió a las notas, el BeatStep envió mensajes y la ruta apareció en Linux. Lo que espero a continuación es encender esa pequeña caja, presionar Reproducir y dejar el ordenador fuera del escritorio.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Cómo convertí mi FM-1 en un sintetizador inspirado en el Minimoog</title>
+      <link>https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/como-converti-mi-fm-1-en-un-sintetizador-inspirado-en-el-minimoog/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Instalé FMini-1 en mi M-Vave FM-1 para explorar diferentes sonidos. Antes de poder jugar, tuve que averiguar por qué el dispositivo seguía desapareciendo del instalador.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-11-11T00:00:00-03:00">2026-11-11</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/transformando-meu-fm1-num-synth-inspirado-no-minimoog/" hreflang="pt-BR">Original en portugués</a>.</p><figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/transformando-meu-fm1-num-synth-inspirado-no-minimoog.webp" alt="M-Vave FM-1 rosa con teclas púrpuras, perillas negras y una pantalla sin encender, fotografiada diagonalmente en una mesa de madera." width="1200" height="1600" loading="eager" decoding="async" />
+  <figcaption>Mi M-Vave FM-1.</figcaption>
+</figure>
+
+<p>Cuando llegó mi M-Vave FM-1, ya tenía una lista de proyectos de firmware para probar. Quería descubrir cuántos instrumentos diferentes podrían caber en el mismo dispositivo, utilizando proyectos desarrollados por su comunidad.</p>
+
+<p>Después de investigar y probar algunas opciones en el emulador, elegí <strong>FMini-1 v2.5.0</strong>, por Guilherme Ruppert. El <a href="https://github.com/ruppert/fmini-1/tree/v2.5.0" title="Guilherme Ruppert FMini-1, versión 2.5.0">el proyecto se describe a sí mismo</a> como una emulación Minimoog Modelo D para el FM-1, con efectos, un arpegiador y un secuenciador. Eso fue lo que me atrajo: explorar otra forma de síntesis en el hardware que ya poseía.</p>
+
+<p>Antes de poder tocar, pasé por una investigación que involucraba USB, permisos de navegador y nombres de dispositivos MIDI. Trabajé en el proceso con Codex, usando una máquina Linux para consultar el dispositivo, registrar los resultados y, finalmente, enviar el firmware desde el terminal.</p>
+
+<h2 id="un-recordatorio-del-sonido-de-fábrica">Un recordatorio del sonido de fábrica</h2>
+
+<p>Comencé comprobando su funcionamiento original. El dispositivo produjo sonido, pero no mostró una versión de firmware al inicio, y no pude encontrar un número de identificación en la etiqueta. Sobre USB, Linux lo reconoció como un dispositivo de audio y MIDI. Una consulta de identidad MIDI devolvió <code class="language-plaintext highlighter-rouge">FM-1_015</code>, indicando la versión 15.</p>
+
+<p>Antes de reemplazar el firmware, grabé quince segundos de reproducción preestablecidos <strong>099 BLOQUE</strong>, capturado directamente a través de USB en estéreo a 44,1 kHz y 24 bits. Escuché el archivo y confirmé que era lo que había reproducido. Mantuve el WAV crudo y los detalles de grabación.</p>
+
+<p>Esta era una referencia de audio del instrumento original. No hice una copia de seguridad de memoria completa ni exporté sus presets, por lo que la grabación no me permitiría restaurar el estado anterior.</p>
+
+<h2 id="el-instalador-encontró-el-dispositivo-luego-lo-perdió">El instalador encontró el dispositivo, luego lo perdió</h2>
+
+<p>Mi primer intento fue a través del navegador, en Firmware Hub. El sitio se quejó de que el acceso MIDI con SysEx no estaba permitido, incluso después de que otorgué permiso. El instalador necesitaba ese tipo de mensaje MIDI para comunicarse con el dispositivo y transferir el firmware.</p>
+
+<p>En Linux, confirmamos que existía el puerto MIDI y que el permiso estaba registrado en el perfil principal de Chromium. Aun así, la página rechazó el acceso. El navegador instalado era la versión Snap, pero no demostramos que esto causó el problema.</p>
+
+<p>También lo probé en Windows. Allí, el instalador encontró el FM-1 en el primer paso, pero cuando llegó el momento de enviar el firmware, dijo que ya no podía encontrar el dispositivo. El cambio de ordenadores no lo resolvió, y la causa de ese fallo permaneció sin confirmar.</p>
+
+<p>Volvimos a Linux para probar el instalador de línea de comandos de <a href="https://github.com/hugelton/Felucca" title="Proyecto de Florencia">Felucca</a>, el proyecto en el que se basa FMini-1. Esto permitió la comunicación MIDI sin depender de la autorización del navegador.</p>
+
+<p>Descargamos <code class="language-plaintext highlighter-rouge">FMini-1-v2.5.0.fwsc</code> de la <a href="https://github.com/ruppert/fmini-1/releases/tag/v2.5.0" title="Release oficial de FMini-1 v2.5.0">versión oficial</a> y comprobamos su SHA-256 en el resumen publicado en GitHub. La herramienta aceptó el paquete sin forzar la validación. La versión declara soporte para el chip de memoria UC25HQ80 utilizado en unidades más nuevas, pero el chip específico en mi dispositivo no fue identificado.</p>
+
+<h2 id="estaba-allí-bajo-otro-nombre">Estaba allí, bajo otro nombre</h2>
+
+<p>Con el FM-1 conectado directamente al ordenador, la consulta del terminal encontró <code class="language-plaintext highlighter-rouge">FM-1_015</code>. Iniciamos la actualización: el dispositivo respondió, verificó el paquete e ingresó al modo de instalación.</p>
+
+<p>En ese momento, su nombre MIDI cambió a <strong><code class="language-plaintext highlighter-rouge">FMini-1 Update</code></strong>.</p>
+
+<p>El dispositivo todavía estaba presente en Linux. Pero la herramienta buscaba puertos con nombres particulares, y su filtro no incluía <code class="language-plaintext highlighter-rouge">FMini-1</code>. Después de esperar, se detuvo e informó que no podía encontrar el cargador, el pequeño programa responsable de recibir y escribir la actualización.</p>
+
+<p>Agregamos <code class="language-plaintext highlighter-rouge">fmini-1</code> al filtro de descubrimiento de puertos MIDI, preservando la lógica de validación y transferencia de paquetes de la herramienta original. Con ese ajuste, el instalador encontró el dispositivo ya en modo de actualización, identificado como <code class="language-plaintext highlighter-rouge">ota-FM-1_900</code>, y reanudó el envío.</p>
+
+<p>El FM-1 se reinició y respondió con la identidad esperada, pero no se pudo confirmar. <strong><code class="language-plaintext highlighter-rouge">FM-1_900</code></strong>. Lo volvimos a preguntar para confirmar su regreso. Probé el dispositivo y finalmente pude decir: ¡funciona!</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/transformando-meu-fm1-fmini-1.gif" alt="Video en bucle de la M-Vave FM-1 rosa sobre una mesa de madera, con la cámara moviéndose hacia una pantalla que muestra una cuadrícula de bloques de colores." width="288" height="384" loading="lazy" decoding="async" />
+  <figcaption>Mi FM-1 en ejecución. GIF convertido desde el vídeo original, sin audio.</figcaption>
+</figure>
+
+<p>El cambio de nombre explica el fallo que observamos en el terminal. No verificamos si también estaba relacionado con el problema de Windows. La negativa de Chromium a SysEx ocurrió antes de esa etapa y siguió siendo un problema separado.</p>
+
+<p>Lo que más me llamó la atención fue descubrir que “dispositivo no encontrado” podría significar que estaba conectado, justo bajo un nombre que la herramienta no esperaba.</p>
+
+<p>Esta primera confirmación cubrió la operación general; evaluar los controles, los sonidos y la persistencia preestablecida después de apagar se dejó para otra sesión.</p>
+
+<p>Ahora viene la parte que motivó todo este trabajo: explorar los preajustes, ajustar los osciladores y el filtro, y crear mis propios sonidos en FMini-1.</p>
+
+<p>Continué el experimento en <a href="https://www.gpupo.com/es/equipo-musical/preparando-un-concentrador-midi-de-raspberry-pi-para-conectar-el-beatstep-al-fm-1/">Preparando un concentrador MIDI de Raspberry Pi para conectar el BeatStep al FM-1</a>.</p>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Tocar por línea con la Ampero One. ¿Cuándo uso AMP y CAB/IR?</title>
+      <link>https://www.gpupo.com/es/equipo-musical/tocar-en-linea-con-la-ampero-one-cuando-uso-amp-y-cab-ir/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/tocar-en-linea-con-la-ampero-one-cuando-uso-amp-y-cab-ir/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Al tocar en la iglesia, ¿cuándo activo AMP y CAB/IR para el bajo y la guitarra? Qué aporta la simulación de pantalla al conectar la pedalera directamente a la mesa de mezclas.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-10-21T00:00:00-03:00">2026-10-21</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/tocando-em-linha-amp-cab-ir-ou-modelagem-pura/" hreflang="pt-BR">Original en portugués</a>.</p><p>Cuando empecé a tocar en la iglesia con mi Hotone Ampero One, me surgió una duda. Para ir directo a la mesa de mezclas, ¿necesito simular un amplificador y una pantalla o me basta con la compresión, la ecualización y los demás efectos?</p>
+
+<p>Depende del instrumento y del sonido que busque. Para aclararme, primero tuve que entender qué aporta el amplificador y qué aporta la pantalla.</p>
+
+<h2 id="qué-cambia-cuando-desactivo-la-simulación-de-pantalla">¿Qué cambia cuando desactivo la simulación de pantalla?</h2>
+
+<p><strong>AMP y CAB también forman parte del modelado</strong>. La pregunta que me ayuda a decidir es si quiero simular la pantalla. Al desactivar CAB quito una etapa que da color al sonido. Puedo mantener la simulación del amplificador y los efectos.</p>
+
+<p>Las dos posibilidades se ven así:</p>
+
+<ul>
+  <li><strong>Con simulación de pantalla</strong>. Efectos, modelo de amplificador y CAB/IR.</li>
+  <li><strong>Sin simulación de pantalla</strong>. Efectos y, si me interesa, un modelo de ampli o de previo, con CAB desactivado.</li>
+</ul>
+
+<p>Puedo usar compresión, ecualización, chorus y reducción de ruido en ambas cadenas.</p>
+
+<p>AMP simula el amplificador o el previo. CAB simula la pantalla y sus altavoces, normalmente con el color que aporta la posición del micrófono. Una respuesta a impulsos (IR) también puede recoger el carácter de la pantalla y del micrófono. Por sí sola, no reproduce la saturación del amplificador.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/equipamento-musical/tocando-em-linha/ampero-editor.webp" alt="Ampero Editor con la cadena de efectos en la parte superior y los controles del compresor a continuación." width="591" height="338" loading="lazy" />
+  <figcaption>Ampero Editor 1.2.9: AMP, IR y CAB aparecen como bloques separados en la cadena de efectos.</figcaption>
+</figure>
+
+<h2 id="con-el-bajo-puedo-empezar-con-el-sonido-directo">Con el bajo, puedo empezar con el sonido directo</h2>
+
+<p>Con el bajo puedo mandar la señal directamente a la mesa de mezclas, sin simular una pantalla. Puedo ajustar la dinámica y la ecualización sin intentar reproducir el sonido de un altavoz captado por un micrófono. <a href="https://www.radialeng.com/product/prodi">Radial</a> explica cómo utilizar una caja de inyección directa (DI) para enviar la señal del bajo al equipo de sonido.</p>
+
+<p>Activo la simulación de pantalla cuando quiero cambiar el carácter de los medios, la textura del ataque o la respuesta en graves y agudos. Así puedo acercarme al sonido de un amplificador, incluso si uso drive.</p>
+
+<p><a href="https://origineffects.com/2023/06/15/tech-tips-three-pedals-two-approaches-one-very-compact-bass-board/">Origin Effects</a> muestra las dos opciones en la misma pedalera. Una suena a bajo conectado directamente a la mesa. La otra recrea el sonido de un Ampeg SVT con una pantalla de 8 × 10 pulgadas.</p>
+
+<p>Me llamó la atención un detalle. <strong>Puedo usar una DI y seguir teniendo simulación de pantalla</strong>. En el <a href="https://www.tech21nyc.com/products/sansamp-2/bass-driver-30/">SansAmp Bass Driver DI</a>, por ejemplo, la simulación de altavoz forma parte del circuito analógico. No hace falta cargar una IR para conseguir ese color.</p>
+
+<p>Para tocar el bajo en la iglesia, empecé con compresión, ecualización y un previo o un modelo de amplificador con poca ganancia. Dejé CAB desactivado.</p>
+
+<h2 id="con-la-guitarra-la-pantalla-pesa-más-en-la-decisión">Con la guitarra, la pantalla pesa más en la decisión</h2>
+
+<p>En la guitarra eléctrica, gran parte del sonido que asocio a un amplificador viene de la pantalla. Da color a los medios y recorta los agudos. También influye dónde se coloca el micrófono.</p>
+
+<p>Si envío solo la señal de AMP al equipo de sonorización (PA), puedo perder ese filtrado. Con distorsión, los agudos pueden resultar especialmente ásperos. Incluso en limpio, la pantalla da carácter al sonido.</p>
+
+<p>Para conseguir un sonido de ampli al conectar la guitarra directamente a la mesa, empezaría con <strong>AMP + CAB/IR</strong>. <a href="https://articles.boss.info/five-ways-to-connect-the-boss-me-90/">BOSS documenta esta combinación al conectar la ME-90 a un equipo de PA</a>. También puedo probar sin pantalla si busco otro sonido.</p>
+
+<p>En la Ampero, comenzaría con una cadena simple:</p>
+
+<p><strong>Guitarra → compresor/drive → AMP → CAB/IR → delay/reverb → mesa de mezclas.</strong></p>
+
+<p>Si la señal acaba en una pantalla de guitarra real, los altavoces ya se encargan de filtrar el sonido. En ese caso normalmente desactivaría CAB/IR. Si uso la entrada habitual de un amplificador, tengo que tener en cuenta su previo antes de decidir si dejo AMP activado en la pedalera.</p>
+
+<h2 id="y-las-capturas">¿Y las capturas?</h2>
+
+<p>La <a href="https://www.hotone.jp/announcements/ampero-sound-clone-release">actualización 3.1 de la Ampero One</a> permite importar archivos Sound Clone. Por ahora, he preferido dejar las capturas a un lado y centrarme en los modelos de amplificador y los efectos que ya uso.</p>
+
+<p>Para seguir explorando el tema, recomiendo este vídeo:</p>
+
+<iframe src="https://www.youtube-nocookie.com/embed/F1FilUC5i4w" title="Vídeo recomendado para una mayor exploración de modelado y capturas" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<p><a href="https://www.youtube.com/watch?v=F1FilUC5i4w">Abre el vídeo en YouTube</a>.</p>
+
+<h2 id="referencias">Referencias</h2>
+
+<ul>
+  <li><a href="https://www.hotone.com/products/multi-effects/ampero-one">Hotone Ampero One, modelado y compatibilidad con IR</a>.</li>
+  <li><a href="https://www.hotone.jp/announcements/ampero-sound-clone-release">Hotone Japón, actualización de Sound Clone para la Ampero One 3.1 y otros modelos</a>.</li>
+  <li><a href="https://www.radialeng.com/product/prodi">Radial ProDI y conexión del bajo al equipo de PA</a>.</li>
+  <li><a href="https://origineffects.com/2023/06/15/tech-tips-three-pedals-two-approaches-one-very-compact-bass-board/">Origin Effects — dos formas de conseguir un sonido de bajo por línea</a>.</li>
+  <li><a href="https://www.tech21nyc.com/products/sansamp-2/bass-driver-30/">Tech 21 Bass Driver DI y su simulación de altavoces</a>.</li>
+  <li><a href="https://articles.boss.info/five-ways-to-connect-the-boss-me-90/">BOSS, conexión de una pedalera con simulación de amplificador y pantalla al equipo de PA</a>.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>El ajuste de la guitarra también depende de quién la toca</title>
+      <link>https://www.gpupo.com/es/equipo-musical/el-instrumento-no-se-acaba-en-el-ajuste/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/el-instrumento-no-se-acaba-en-el-ajuste/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>La presión de los dedos, el ataque de la púa y la técnica cambian la respuesta de la guitarra. Una clase y la guitarra de Bo Diddley me ayudaron a entender por qué no hay un ajuste universal.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-10-04T00:00:00-03:00">2026-10-04</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/o-instrumento-nao-termina-na-regulagem/" hreflang="pt-BR">Original en portugués</a>.</p><p>Durante una lección, mi maestro mencionó algo que al principio parece extraño: una guitarra puede sonar perfectamente afinada en las manos de una persona y ligeramente desafinada en las de otra.</p>
+
+<p>La afinación no ha cambiado misteriosamente. <strong>El músico es parte del sistema.</strong></p>
+
+<p>La fuerza con la que apretamos una cuerda contra un traste influye en la afinación. Si apretamos demasiado, podemos <a href="https://doi.org/10.1371/journal.pone.0184803">aumentar la tensión de la cuerda</a>. La púa también influye. Un ataque más fuerte desplaza más la cuerda y puede hacer que la nota suene algo más aguda al principio. Es el <a href="https://www.dafx.de/paper-archive/details/hCfsdc26bZYdrYYFI2CHnw"><em>pitch glide</em> que describen los estudios sobre cuerdas pulsadas</a>. A eso se suman la forma de apoyar la mano y de sujetar el mástil, el calibre y la altura de las cuerdas y la manera de hacer <em>bends</em> y vibratos.</p>
+
+<p>Dos personas pueden coger la misma guitarra con unos segundos de diferencia y percibir de forma distinta la afinación, la dinámica y la comodidad al tocar.</p>
+
+<h2 id="la-guitarra-de-bo-diddley">La guitarra de Bo Diddley</h2>
+
+<p>Esto me recordó un pasaje de la autobiografía de Ronnie Wood.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/equipamento-musical/o-instrumento-nao-termina-na-regulagem/ronnie-the-autobiography-capa.webp" alt="La portada de Ronnie: La autobiografía, con Ronnie Wood sosteniendo el cuello del abrigo sobre un fondo oscuro." width="363" height="550" loading="lazy" decoding="async" />
+  <figcaption>Portada de la edición en inglés de <em>Ronnie: La autobiografía</em> utilizada como referencia.</figcaption>
+</figure>
+
+<p>En el capítulo «Gunslingers», Wood cuenta cómo fue tocar con Bo Diddley. Su guitarra era rectangular, pesada, hecha a mano y llena de componentes electrónicos. Lo que más me llamó la atención fue el ajuste. Según Wood, Bo usaba cuerdas muy gruesas, tan altas sobre el diapasón que costaba hacer un <em>bend</em>. Además, tocaba con una afinación abierta.</p>
+
+<p>La conclusión de Wood es breve:</p>
+
+<blockquote>
+  <p>“No es una hazaña fácil, créeme.”</p>
+</blockquote>
+
+<p>El pasaje está en <em> <a data-component="UI-001" class="streaming-track" href="https://books.google.es/books?q=Ronnie%3A+The+Autobiography+Ronnie+Wood" data-book-link="" data-title="Ronnie: The Autobiography" data-author="Ronnie Wood" data-query="Ronnie: The Autobiography Ronnie Wood">Ronnie: The Autobiography</a> </em>, capítulo “Gunslingers”, página 258 de la edición en inglés. Wood <a href="https://ronniewood.com/about/">ya había tocado con el Jeff Beck Group y Faces y se unió a los Rolling Stones en 1975</a>. Aun así, miró ese instrumento y reconoció un desafío muy particular.</p>
+
+<p>Esto ayuda a desestabilizar otra idea común: que hay una configuración universalmente “buena”.</p>
+
+<p>Podemos medir la altura de las cuerdas, la octavación, el radio del diapasón, la curvatura del mástil, la altura de las pastillas y muchas cosas más. Hay parámetros técnicos y márgenes razonables. A partir de ahí, entra en juego quien toca.</p>
+
+<p>Una acción muy baja puede resultar comodísima para quien toca con suavidad e insoportable para quien ataca con fuerza. A uno las cuerdas gruesas le parecen demasiado rígidas. Otro encuentra en ellas justo la resistencia que busca.</p>
+
+<p>Incluso lo que llamamos comodidad se aprende.</p>
+
+<p>Bo Diddley no estaba tratando de convertir su guitarra en algo cómodo para Ronnie Wood. <strong>Era la guitarra de Bo Diddley.</strong> Instrumento, configuración y técnica habían crecido juntos.</p>
+
+<h2 id="para-quién-se-ajusta-la-guitarra">¿Para quién se ajusta la guitarra?</h2>
+
+<p>Aquí es donde la observación sobre la afinación se vuelve aún más interesante.</p>
+
+<p>Cuando llevamos una guitarra a un luthier y le decimos: «Quiero que quede perfectamente ajustada», falta un dato importante. <strong>¿Para quién?</strong></p>
+
+<p>Para ajustar la guitarra también hay que saber cómo toca el músico, con qué fuerza pisa las cuerdas y las ataca, en qué zona suele tocar, qué calibres prefiere y cómo espera que responda el instrumento.</p>
+
+<p>Quizás esto también explica por qué a veces cogemos la guitarra de alguien que admiramos y pensamos:</p>
+
+<p>«¿Cómo puede tocar con esto?»</p>
+
+<p>Si esa persona coge la nuestra, quizá piense lo mismo.</p>
+
+<p>Un buen instrumento no es necesariamente el más cercano a algún ajuste ideal.</p>
+
+<p>Para mí, es aquel en el que <strong>el instrumento, el ajuste y el músico han aprendido a trabajar juntos</strong>.</p>
+
+<h2 id="referencias">Referencias</h2>
+
+<ul>
+  <li>WOOD, Ronnie. <a href="https://books.google.com/books/about/Ronnie.html?id=w1uevnxwnTMC"><em>Ronnie: La autobiografía</em></a>. Londres: Macmillan, 2007. Capítulo “Gunslingers”, p. 258.</li>
+  <li>GRIMES, David Robert. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0102088"><em>Teoría de cuerdas: la física de la flexión de cuerdas y otras técnicas de guitarra eléctrica</em></a>. PLOS ONE, vol. 9, no. 7, 2014.</li>
+  <li>KEMP, Jonathan A. <a href="https://journals.plos.org/plosone/doi?id=10.1371/journal.pone.0184803"><em>La física de cuerdas desenrolladas y enrolladas en la guitarra eléctrica aplicada a los intervalos de tono producidos por los sistemas de brazo de trémolo / vibrato</em></a>. PLOS ONE, vol. 12, no. 9, 2017.</li>
+  <li>LEE, Nelson; SMITH III, Julius O.; ABEL, Jonathan; BERNERS, David. <a href="https://www.dafx.de/paper-archive/details/hCfsdc26bZYdrYYFI2CHnw"><em>Análisis de deslizamiento de tono y síntesis a partir de tonos grabados</em></a>. Procedimientos de DAFx-09, Como, 2009.</li>
+</ul>
+
+<p>La edición brasileña fue publicada como <em>Ron Wood: Una autobiografia de um Rolling Stone</em>, por Évora en 2013, traducido por Guy CorrÉa.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Una nueva sección para el equipo musical</title>
+      <link>https://www.gpupo.com/es/equipo-musical/una-nueva-seccion-para-el-equipo-musical/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/es/equipo-musical/una-nueva-seccion-para-el-equipo-musical/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Equipo musical</category>
+      <description>Gear también tiene historias. Esta sección trata sobre instrumentos, opciones, ofertas, modificaciones y recuerdos musicales.</description>
+      <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-10-03T00:00:00-03:00">2026-10-03</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/equipamento-musical/abri-uma-editoria-para-falar-de-equipamento-musical/" hreflang="pt-BR">Original en portugués</a>.</p><p>Decidí abrir una nueva sección aquí en el sitio: <strong>Equipo musical</strong>.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/abri-uma-editoria-para-falar-de-equipamento-musical/guitar-amplifier.webp" alt="Amplificadores de guitarra de diferentes tamaños y colores se unen en una alfombra." width="1280" height="854" loading="lazy" decoding="async" />
+  <figcaption>Una colección de amplificadores de guitarra. Salvador Calyso / <a href="https://commons.wikimedia.org/wiki/File:JesseNabers-6_crop.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+</figure>
+
+<p>La idea es simple: con el paso de los años, guitarras, bajos, pedales, amplificadores, sintetizadores, mezcladores, accesorios y un buen número de cables, piezas, fuentes de alimentación, pastillas y pequeñas soluciones improvisadas han pasado por mis manos.</p>
+
+<p>Algunos equipos se quedaron. Algunos se vendieron. Algunos me hubiera gustado haber guardado. Con otras piezas, apenas puedo recordar por qué decidí comprarlos.</p>
+
+<p>También hay historias que no encajan en una hoja de especificaciones: un trato que funcionó, un instrumento comprado en una etapa particular de la vida, una modificación que se veía muy bien en el papel, un viejo pedal que ahora trato de identificar de memoria, o simplemente algo que aprendí después de usar un equipo durante mucho tiempo.</p>
+
+<p>Quiero mantener esas historias.</p>
+
+<p>Esta sección no pretende ser un catálogo de revisión o una guía técnica. No soy un luthier, un ingeniero de audio o un especialista en equipos musicales. Soy un músico aficionado, y me gustan estas cosas.</p>
+
+<p>Me gusta investigar un instrumento antes de comprarlo. Comparar versiones. Averiguar dónde se hizo. Comprender su electrónica. Reemplazar una camioneta. Pensar si una modificación debería ser reversible. Buscar el precio de los equipos usados. Tratar de entender por qué algo que funcionó bien hace veinte años sigue siendo interesante hoy.</p>
+
+<p>También quiero grabar las ofertas: cuánto pagué, cuánto valía el equipo en ese momento, por qué lo compré, por qué lo vendí y, sobre todo, qué haría de manera diferente mirando hacia atrás algún tiempo después.</p>
+
+<p>También hay un elemento de memoria en todo esto.</p>
+
+<p>Los instrumentos y equipos terminan marcando períodos de nuestras vidas. A veces recuerdo una banda por un bajo; una casa por un amplificador; una fase entera por una guitarra inclinada en un rincón del dormitorio.</p>
+
+<p>Tal vez esa mezcla es exactamente lo que me interesa: <strong>el equipo como objeto técnico, herramienta musical y objeto de memoria.</strong>.</p>
+
+<p>También tengo previsto grabar experiencias más cercanas al mundo de la tecnología de la guitarra: electrónica, pastillas, potenciómetros, hardware, mantenimiento, pequeñas modificaciones e intentos de resolver problemas sin convertir cada instrumento en un proyecto sin fin.</p>
+
+<p>Siempre que llegue a una conclusión técnica, trataré de dejar clara su base, lo mismo ocurre con la experiencia personal, la memoria o la opinión de un músico aficionado.</p>
+
+<p>Así es como <strong>Equipo musical</strong> comienza: como un archivo de las cosas que he usado, comprado, vendido, modificado, investigado y todavía quiero entender, con menos énfasis en declarar qué equipo es el mejor.</p>
+]]></content:encoded>
+    </item>
+    
+  </channel>
+</rss>

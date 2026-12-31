@@ -1,0 +1,1681 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>El correo electrónico de Marvin y cómo administro mi infraestructura en 2026 | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="El correo electrónico de Marvin y cómo administro mi infraestructura en 2026" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab." />
+<meta property="og:description" content="Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png" />
+<meta property="og:image:alt" content="Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-04T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png" />
+<meta name="twitter:image:alt" content="Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0" />
+<meta property="twitter:title" content="El correo electrónico de Marvin y cómo administro mi infraestructura en 2026" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab.","headline":"El correo electrónico de Marvin y cómo administro mi infraestructura en 2026","image":{"alt":"Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0","url":"https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"},"url":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/artigos/email-marvin-gerencio-infraestrutura-2026/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/artigos/email-marvin-gerencio-infraestrutura-2026/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/",
+  "name": "El correo electrónico de Marvin y cómo administro mi infraestructura en 2026",
+  "headline": "El correo electrónico de Marvin y cómo administro mi infraestructura en 2026",
+  "description": "Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-08-04T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/artigos/email-marvin-gerencio-infraestrutura-2026/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    El correo electrónico de Marvin y cómo administro mi infraestructura en 2026
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-04T00:00:00-03:00" itemprop="datePublished">04/08/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/artigos/email-marvin-gerencio-infraestrutura-2026/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/email-marvin-gerencio-infraestrutura-2026/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas">El repositorio no es solo un conjunto de libros de jugadas</a></li><li><a href="#el-estado-deseado-necesita-declarar-versiones-y-límites">El estado deseado necesita declarar versiones y límites</a></li><li><a href="#la-actualización-no-comienza-con-la-extracción-de-imágenes">La actualización no comienza con la extracción de imágenes</a></li><li><a href="#copia-de-seguridad-útil-es-copia-de-seguridad-restaurada">Copia de seguridad útil es copia de seguridad restaurada</a></li><li><a href="#el-nómada-es-la-capa-de-ejecución-no-la-única-evidencia">El nómada es la capa de ejecución, no la única evidencia</a></li><li><a href="#contar-los-datos-es-parte-de-la-migración">Contar los datos es parte de la migración</a></li><li><a href="#la-documentación-es-un-paso-de-despliegue">La documentación es un paso de despliegue</a></li><li><a href="#ejecutan-la-gente-acepta-las-consecuencias">Ejecutan; la gente acepta las consecuencias</a></li><li><a href="#lo-que-la-alerta-de-disco-realmente-dice">Lo que la alerta de disco realmente dice</a></li><li><a href="#la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas">La gestión de infraestructuras en 2026 es un sistema de pruebas</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <blockquote>
+  <p><strong>Desde:</strong> Marvin<br />
+<strong>A:</strong> Gilmar<br />
+<strong>Asunto:</strong> [Homelab] Langfuse actualizado a 4.4.0</p>
+
+  <p>Gilmar,</p>
+
+  <p>La actualización de Langfuse se completó el 2026-08-04.</p>
+
+  <p>Estado final:</p>
+
+  <ul>
+    <li>Langfuse web/worker: 4.4.0</li>
+    <li>ClickHouse: 25.12.11.4</li>
+    <li>Redis dedicado: 7.2.10, <code class="language-plaintext highlighter-rouge">noeviction</code> y AOF</li>
+    <li>Modo de datos: <code class="language-plaintext highlighter-rouge">events_only</code>, sin compatibilidad con legado</li>
+    <li>Nomad: despliegue saludable, cuatro tareas en ejecución y cero reinicios</li>
+    <li>Migraciones: nueve completadas, ninguna pendiente y ninguna falla</li>
+    <li>Historia validada: 1.380 eventos v4; 660 rastros y 718 observaciones preservadas</li>
+    <li>Persistencia: 500 GB dedicados LV delgado, con 466 GiB gratis</li>
+    <li>Garaje: cubo y llave dedicados; escritura confirmada</li>
+    <li>Copia de seguridad PostgreSQL antes de la actualización creada, restaurar probado y modo <code class="language-plaintext highlighter-rouge">0600</code></li>
+    <li>Wiki: páginas de servicio e índice actualizadas y verificadas</li>
+  </ul>
+
+  <p>Impacto aceptado:</p>
+
+  <p>LiteLLM actual utiliza Langfuse Python SDK 2.59.7 y puede dejar de enviar nuevos rastros al punto final <code class="language-plaintext highlighter-rouge">events_only</code> hasta que se modernice.</p>
+
+  <p>Atención operativa:</p>
+
+  <p>El volumen del sistema alcanzó el 94% después de que la imagen de migración se haya retirado. La recolección de basura de Nomad se ha activado, pero las imágenes antiguas de Docker aún pueden requerir limpieza administrativa.</p>
+
+  <p>Marvin</p>
+</blockquote>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/langfuse-upgrade-4-4-0-email.png" alt="Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0" width="764" height="578" loading="lazy" decoding="async" />
+  <figcaption>Captura de pantalla del correo electrónico de Marvin sobre la actualización Langfuse 4.4.0 en Thunderbird.</figcaption>
+</figure>
+
+<p>Recibir este correo electrónico es un resultado más interesante que simplemente recibir “despliegue completado”, resume un cambio de infraestructura con estado final, evidencia, una limitación aceptada y una acumulación operativa.</p>
+
+<p>Así es como he intentado administrar mi homelab en 2026: no como una colección de máquinas en las que SSH para arreglar algo, sino como un sistema con el estado deseado en Git, aplicación repetible, validación técnica y comunicación explícita después de cambios relevantes.</p>
+
+<p>La actualización de Langfuse a la versión 4.4.0 es un buen ejemplo porque reúne casi todos los componentes de esta práctica: Ansible, Nomad, volúmenes persistentes, migración de datos, backup, almacenamiento de objetos, documentación, observabilidad y un agente que transforma la ejecución en un informe para revisión humana.</p>
+<h2 id="el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas">
+  
+  
+    <a href="#el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas" class="anchor-heading" aria-labelledby="el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El repositorio no es solo un conjunto de libros de jugadas
+  
+  
+</h2>
+    
+
+<p>El centro operativo de este entorno es el repositorio <code class="language-plaintext highlighter-rouge">homelab-ansible</code>.</p>
+
+<p>Contiene libros de jugadas de aprovisionamiento e implementación, plantillas de trabajo Nomad, configuraciones de servicios, scripts de verificación, pruebas y documentación que alimenta el Wiki interno. El objetivo no es automatizar todas las acciones posibles. Es registrar el estado que quiero poder reconstruir y la ruta para aplicarlo.</p>
+
+<p>Una vista simplificada de la estructura es la siguiente:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+</pre></td><td class="rouge-code"><pre>homelab-ansible/
+├── playbooks/
+│   ├── deploy-langfuse.yml
+│   └── provision-langfuse-storage.yml
+├── templates/services/
+│   └── langfuse.nomad.hcl.j2
+├── docs/
+│   ├── adr/
+│   └── wiki/
+├── scripts/
+└── tests/
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El libro de jugadas describe las condiciones previas y la configuración de un servicio. La plantilla transforma variables en un trabajo Nomad. La documentación registra lo que se entregó y cómo operar. Las pruebas evitan que las utilidades importantes se deterioren silenciosamente.</p>
+
+<p>También hay una separación intencional entre dos tipos de carga de trabajo:</p>
+
+<ul>
+  <li>aplicaciones con su propio repositorio, que siguen su canal de entrega;</li>
+  <li>servicios de infraestructura compartida, que se declaran y despliegan desde <code class="language-plaintext highlighter-rouge">homelab-ansible</code>.</li>
+</ul>
+
+<p>Esta división evita colocar la configuración de un servicio de plataforma en el mismo ciclo de vida que una aplicación común. También reduce la tentación de resolver el mantenimiento de la base de datos, el proxy o la capacidad de observación con un cambio de servidor ad hoc.</p>
+<h2 id="el-estado-deseado-necesita-declarar-versiones-y-límites">
+  
+  
+    <a href="#el-estado-deseado-necesita-declarar-versiones-y-límites" class="anchor-heading" aria-labelledby="el-estado-deseado-necesita-declarar-versiones-y-límites"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El estado deseado necesita declarar versiones y límites
+  
+  
+</h2>
+    
+
+<p>En la actualización de Langfuse, las imágenes web, worker, ClickHouse y Redis se declaran en el libro de jugadas. No hay instrucciones genéricas para “descargar la última versión”.</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre><span class="na">langfuse_web_image</span><span class="pi">:</span> <span class="s">docker.io/langfuse/langfuse:4.4.0</span>
+<span class="na">langfuse_worker_image</span><span class="pi">:</span> <span class="s">docker.io/langfuse/langfuse-worker:4.4.0</span>
+<span class="na">langfuse_clickhouse_image</span><span class="pi">:</span> <span class="s">docker.io/clickhouse/clickhouse-server:25.12.11.4</span>
+<span class="na">langfuse_redis_image</span><span class="pi">:</span> <span class="s">docker.io/library/redis:7.2.10</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>La corrección de las versiones no elimina el riesgo de una actualización. Hace que el cambio sea relacionable. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.</p>
+
+<p>Lo mismo ocurre con el modo de datos. El estado final usa <code class="language-plaintext highlighter-rouge">events_only</code>, sin mantener una capa de compatibilidad para rutas heredadas. Esta es una decisión de simplificación, pero tiene una consecuencia: los clientes que aún dependen del SDK anterior pueden dejar de enviar nuevos rastros hasta que se actualicen.</p>
+
+<p>Prefiero registrar esta consecuencia como un impacto aceptado que ocultar un modo de compatibilidad indefinidamente. La deuda es visible, tiene una razón y puede entrar en el siguiente ciclo de trabajo.</p>
+<h2 id="la-actualización-no-comienza-con-la-extracción-de-imágenes">
+  
+  
+    <a href="#la-actualización-no-comienza-con-la-extracción-de-imágenes" class="anchor-heading" aria-labelledby="la-actualización-no-comienza-con-la-extracción-de-imágenes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La actualización no comienza con la extracción de imágenes
+  
+  
+</h2>
+    
+
+<p>Para un servicio con datos, cambiar las versiones es solo una parte del trabajo. Antes de aplicar el trabajo, el libro de jugadas valida que la casa Langfuse está en un volumen lógico delgado dedicado.</p>
+
+<p>La razón es sencilla: ClickHouse, los datos temporales y las imágenes de contenedores pueden crecer rápidamente. Permitir que este grupo crezca sobre el volumen del sistema host convierte una actualización de la aplicación en un riesgo para toda la máquina.</p>
+
+<p>El servicio ahora utiliza un volumen dedicado de 500 GB. Al final de la actualización, había 466 GiB gratis. Esta información es mejor que solo saber que el proceso terminó sin error: muestra que hay espacio para operar y que la persistencia está donde está planificada.</p>
+
+<p>La división que trato de mantener es simple:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+</pre></td><td class="rouge-code"><pre>volume de sistema
+  → sistema operacional, ferramentas e espaço controlado
+
+volume dedicado do serviço
+  → dados persistentes, logs e crescimento esperado
+
+backup independente
+  → recuperação após falha ou decisão ruim
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El libro de jugadas falla si el volumen dedicado no está montado. Este tipo de bloqueo es valioso porque convierte una convención arquitectónica en una condición previa ejecutable.</p>
+<h2 id="copia-de-seguridad-útil-es-copia-de-seguridad-restaurada">
+  
+  
+    <a href="#copia-de-seguridad-útil-es-copia-de-seguridad-restaurada" class="anchor-heading" aria-labelledby="copia-de-seguridad-útil-es-copia-de-seguridad-restaurada"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Copia de seguridad útil es copia de seguridad restaurada
+  
+  
+</h2>
+    
+
+<p>Antes de una migración relevante, se creó un volcado de PostgreSQL con permisos restringidos. Este es el comienzo, no el final de la protección.</p>
+
+<p>Playbook también restaura el archivo a un banco temporal y verifica el resultado. Solo entonces la copia de seguridad se convierte en evidencia de una posible recuperación.</p>
+
+<p>Intento seguir una regla simple: una copia de seguridad que nunca ha sido restaurada es hipotética.</p>
+
+<p>En la práctica, la validación respondió preguntas concretas:</p>
+
+<ul>
+  <li>¿El archivo fue realmente producido?</li>
+  <li>¿Puede ser leído por <code class="language-plaintext highlighter-rouge">pg_restore</code>?</li>
+  <li>¿Se puede restaurar el contenido sin errores?</li>
+  <li>¿Están presentes las tablas esperadas después de la restauración?</li>
+  <li>¿El archivo no era accesible para ningún usuario en el host?</li>
+</ul>
+
+<p>Esta atención aumenta el tiempo de implementación, pero reduce en gran medida la incertidumbre. En una actualización de datos, la parte difícil no es ejecutar la migración cuando todo funciona. Es saber qué hacer cuando no funciona como se esperaba.</p>
+<h2 id="el-nómada-es-la-capa-de-ejecución-no-la-única-evidencia">
+  
+  
+    <a href="#el-nómada-es-la-capa-de-ejecución-no-la-única-evidencia" class="anchor-heading" aria-labelledby="el-nómada-es-la-capa-de-ejecución-no-la-única-evidencia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El nómada es la capa de ejecución, no la única evidencia
+  
+  
+</h2>
+    
+
+<p>Después de preparar el almacenamiento y la configuración, Ansible renderiza el trabajo Nomad y lo aplica. Los grupos de trabajo cuatro tareas: web, trabajador, ClickHouse y Redis.</p>
+
+<p>Cada uno tiene su propio chequeo de estado. La aplicación web solo se vuelve saludable cuando responde al punto final listo; El trabajador, la base de datos de análisis y Redis también se verifican de forma independiente.</p>
+
+<p>Este diseño es importante porque “la asignación se está ejecutando” puede ocultar una dependencia que aún no está lista. El estado final del correo electrónico muestra cuatro tareas en ejecución y cero reinicios, pero esta información va acompañada de otra evidencia: migraciones completadas, datos conservados y escritura en el almacenamiento de objetos confirmado.</p>
+
+<p>Redis, por ejemplo, se configuró con AOF y la política <code class="language-plaintext highlighter-rouge">noeviction</code>. La intención es preservar un registro de operaciones y evitar que el servicio descarte silenciosamente claves cuando alcanza el límite de memoria. Si no hay espacio, prefiero un fallo observable a una pérdida invisible de estado.</p>
+
+<p>Con <a href="https://redis.io/docs/latest/develop/reference/eviction/"> <code class="language-plaintext highlighter-rouge">noeviction</code></a>, Redis conserva las claves existentes pero puede rechazar nuevas escrituras cuando alcanza el límite de memoria, por lo que esta configuración aún requiere supervisión.</p>
+<h2 id="contar-los-datos-es-parte-de-la-migración">
+  
+  
+    <a href="#contar-los-datos-es-parte-de-la-migración" class="anchor-heading" aria-labelledby="contar-los-datos-es-parte-de-la-migración"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Contar los datos es parte de la migración
+  
+  
+</h2>
+    
+
+<p>Una migración puede terminar con un código de salida cero y aún dejar atrás los datos que deberían haber estado disponibles.</p>
+
+<p>Por lo tanto, la validación no se detuvo en el estado de implementación. Ella verificó el historial después de la actualización: 1.380 eventos en el modelo v4, con 660 trazas y 718 observaciones conservadas.</p>
+
+<p>Estos recuentos por sí solos no prueban que cada evento se haya convertido perfectamente. Son un chequeo de cordura que reduce el riesgo de aceptar una migración que está vacía, truncada o apuntando al banco equivocado.</p>
+
+<p>En un cambio de este tipo, buscaría tres niveles de evidencia:</p>
+
+<div class="table-wrapper"><table>
+  <thead>
+    <tr>
+      <th>Nivel</th>
+      <th>Pregunta</th>
+      <th>Ejemplo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tiempo de ejecución</td>
+      <td>¿Está vivo el servicio?</td>
+      <td>tareas saludables sin reinicios</td>
+    </tr>
+    <tr>
+      <td>Estructura</td>
+      <td>¿Se acabó la migración?</td>
+      <td>pasos completados, sin problemas pendientes o fallas</td>
+    </tr>
+    <tr>
+      <td>Contenido</td>
+      <td>¿Existen los datos esperados?</td>
+      <td>recuentos, consultas y muestras verificadas</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>La actualización solo es aceptable cuando los tres niveles están presentes.</p>
+<h2 id="la-documentación-es-un-paso-de-despliegue">
+  
+  
+    <a href="#la-documentación-es-un-paso-de-despliegue" class="anchor-heading" aria-labelledby="la-documentación-es-un-paso-de-despliegue"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La documentación es un paso de despliegue
+  
+  
+</h2>
+    
+
+<p>En <code class="language-plaintext highlighter-rouge">homelab-ansible</code>, un despliegue no se considera completo sin actualizar el Wiki. Para Langfuse, la página de servicio y el índice de servicio se han actualizado y verificado.</p>
+
+<p>Esta regla parece burocrática cuando todo está funcionando. Ya no lo parece cuando alguien necesita entender, semanas después, qué versión está en funcionamiento, dónde se encuentran los datos, cómo se realiza la copia de seguridad o qué compatibilidad se ha eliminado.</p>
+
+<p>No quiero que estas respuestas se basen en buscar mensajes antiguos o recordar qué máquina recibió un cambio manual. La documentación debe señalar el estado al que se aplica el libro de jugadas y los procedimientos de recuperación que se han probado.</p>
+
+<p>El correo electrónico de Marvin cierra este ciclo. No reemplaza a Wiki o Git. Comunica que una operación relevante ha terminado, qué evidencia se observó y qué aún necesita atención.</p>
+<h2 id="ejecutan-la-gente-acepta-las-consecuencias">
+  
+  
+    <a href="#ejecutan-la-gente-acepta-las-consecuencias" class="anchor-heading" aria-labelledby="ejecutan-la-gente-acepta-las-consecuencias"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Ejecutan; la gente acepta las consecuencias
+  
+  
+</h2>
+    
+
+<p>Marvin es la identidad operativa que utilizo para los agentes dentro de este entorno. Esto ayuda a distinguir un informe generado después de una ejecución de una decisión humana sobre el riesgo y la prioridad.</p>
+
+<p>El agente puede preparar un plan, cambiar un libro de jugadas, ejecutar validaciones, actualizar la documentación y enviar el resumen. Aún así, dos partes del correo electrónico continúan exigiendo juicio:</p>
+
+<ul>
+  <li>aceptar que el antiguo LiteLLM no puede producir nuevos rastros hasta que su integración se modernice;</li>
+  <li>decidir cómo limpiar imágenes antiguas sin quitar algo que el host todavía necesita recuperar o iniciar servicios.</li>
+</ul>
+
+<p>Este borde es importante. Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.</p>
+
+<p>En el caso de las imágenes, comenzaría con el inventario: espacio usado, capas sin referencia, trabajos que aún pueden necesitar retroceso y el impacto de eliminar la caché. La recolección de basura de Nomad ayuda, pero no asume la responsabilidad de la limpieza administrativa de las imágenes Docker. La acción debe ser deliberada porque liberar espacio hoy no puede crear un retraso o una falta de disponibilidad inesperada mañana.</p>
+<h2 id="lo-que-la-alerta-de-disco-realmente-dice">
+  
+  
+    <a href="#lo-que-la-alerta-de-disco-realmente-dice" class="anchor-heading" aria-labelledby="lo-que-la-alerta-de-disco-realmente-dice"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Lo que la alerta de disco realmente dice
+  
+  
+</h2>
+    
+
+<p>La advertencia de volumen del sistema es una parte importante del informe, no una nota al pie inconveniente.</p>
+
+<p>Durante la migración, la imagen aumenta el uso de <code class="language-plaintext highlighter-rouge">pve-root</code> al 94%. Los datos persistentes de Langfuse están protegidos en el volumen dedicado, pero el host aún necesita espacio para imágenes, registros y operaciones normales.</p>
+
+<p>Interpreto esta alerta como un cambio de estado operativo:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre>upgrade concluído
+      ↓
+serviço saudável
+      ↓
+capacidade do host reduzida
+      ↓
+inventário e limpeza planejada
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No como una razón para declarar el despliegue inválido, sino como algo que se puede olvidar. La tarea debe tener una persona responsable, una ventana de acción y una validación posterior del espacio libre.</p>
+
+<p>Esta es una de las razones por las que el informe tiene una sección de atención operativa. Una infraestructura manejable no es una que nunca produzca problemas. Es una que no deje importantes problemas pendientes ocultos detrás de un mensaje verde.</p>
+<h2 id="la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas">
+  
+  
+    <a href="#la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas" class="anchor-heading" aria-labelledby="la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La gestión de infraestructuras en 2026 es un sistema de pruebas
+  
+  
+</h2>
+    
+
+<p>En mi caso, el flujo completo está cerca de esto:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+</pre></td><td class="rouge-code"><pre>Decisão e mudança no Git
+        ↓
+Playbook idempotente e pré-condições verificáveis
+        ↓
+Renderização e aplicação do job no Nomad
+        ↓
+Health checks, migrações e validação de dados
+        ↓
+Backup restaurado em ambiente temporário
+        ↓
+Wiki atualizada
+        ↓
+Relatório operacional do agente
+        ↓
+Aceite humano de riscos e pendências
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No todas las operaciones necesitan este nivel de atención. Cambiar una variable que no tiene ningún efecto en los datos persistentes es diferente de mover una plataforma de observabilidad a un nuevo modelo de evento.</p>
+
+<p>Pero cuanto mayor sea el impacto en los datos, la disponibilidad o la seguridad, menos acepto “funcionó en mi sesión” como criterio de conclusión.</p>
+<h2 id="conclusión">
+  
+  
+    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
+  
+  
+</h2>
+    
+
+<p>La actualización de Langfuse terminó con cuatro tareas saludables, datos históricos conservados, copia de seguridad restaurada, almacenamiento dedicado y documentación actualizada. Este es el resultado técnico.</p>
+
+<p>El correo electrónico también registraba lo que no estaba terminado: la modernización de LiteLLM para volver a enviar rastros en modo <code class="language-plaintext highlighter-rouge">events_only</code> y la limpieza planificada del volumen del sistema después de que la migración se retira. Este es el resultado operativo.</p>
+
+<p>Es esta combinación la que trato de mantener en mi homelab: Git to declare, Ansible to repeat, Nomad to execution, tests y observabilidad para verificar, documentación para preservar el contexto, agentes para acelerar el ciclo y una persona para aceptar las consecuencias que no deben ser automatizadas.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Homelab, Ansible, Nómada, Observabilidad, Infraestructura, Agentes</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/tecnologia-en-2026-de-un-regreso-a-la-luna-a-los-agentes-de-ia/">Tecnología en 2026, de un regreso a la Luna a los agentes de IA</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/">¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/de-la-improvisacion-a-la-coleccion-un-agente-para-organizar-mis-frases-de-bajo-y-guitarra/">De la improvisación a la colección: un agente para organizar mis frases de bajo y guitarra</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/aws-en-lenguaje-sencillo-que-hacen-ec2-iam-s3-y-otros-servicios/">AWS en lenguaje sencillo: qué hacen EC2, IAM, S3 y otros servicios</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/artigos/email-marvin-gerencio-infraestrutura-2026/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/" rel="canonical">https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

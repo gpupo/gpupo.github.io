@@ -1,0 +1,1566 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="¿Puede un cliente ver la factura de otro? ¿Puedo restaurar la base de datos? Por ahí empezaría a comprobar la seguridad de una aplicación que ya guarda datos reales." />
+<meta property="og:description" content="¿Puede un cliente ver la factura de otro? ¿Puedo restaurar la base de datos? Por ahí empezaría a comprobar la seguridad de una aplicación que ya guarda datos reales." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/vibe-coding-confiabilidade-camadas.jpg" />
+<meta property="og:image:alt" content="Edificio en sección con los cimientos y las instalaciones a la vista. Varios iconos representan las comprobaciones de seguridad, rendimiento y datos." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-27T16:04:47-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/vibe-coding-confiabilidade-camadas.jpg" />
+<meta name="twitter:image:alt" content="Edificio en sección con los cimientos y las instalaciones a la vista. Varios iconos representan las comprobaciones de seguridad, rendimiento y datos." />
+<meta property="twitter:title" content="Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-27T16:04:47-03:00","datePublished":"2026-08-27T16:04:47-03:00","description":"¿Puede un cliente ver la factura de otro? ¿Puedo restaurar la base de datos? Por ahí empezaría a comprobar la seguridad de una aplicación que ya guarda datos reales.","headline":"Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding","image":{"alt":"Edificio en sección con los cimientos y las instalaciones a la vista. Varios iconos representan las comprobaciones de seguridad, rendimiento y datos.","url":"https://www.gpupo.com/assets/images/vibe-coding-confiabilidade-camadas.jpg","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/"},"url":"https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/vibe-coding-minimum-security-before-treating-a-prototype-as-a-product/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/vibe-coding-seguranca-minima-prototipo-produto/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/vibe-coding-seguranca-minima-prototipo-produto/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/",
+  "name": "Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding",
+  "headline": "Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding",
+  "description": "¿Puede un cliente ver la factura de otro? ¿Puedo restaurar la base de datos? Por ahí empezaría a comprobar la seguridad de una aplicación que ya guarda datos reales.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-08-27T16:04:47-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/vibe-coding-seguranca-minima-prototipo-produto/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/vibe-coding-minimum-security-before-treating-a-prototype-as-a-product/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Comprobaciones básicas de seguridad para un prototipo hecho con vibe coding
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-27T16:04:47-03:00" itemprop="datePublished">27/08/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/vibe-coding-seguranca-minima-prototipo-produto/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/vibe-coding-minimum-security-before-treating-a-prototype-as-a-product/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">¿Puede un cliente ver la factura de otro? ¿Puedo restaurar la base de datos? Por ahí empezaría a comprobar la seguridad de una aplicación que ya guarda datos reales.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/vibe-coding-seguranca-minima-prototipo-produto/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#puedes-explicar-lo-que-has-construido">¿Puedes explicar lo que has construido?</a></li><li><a href="#qué-necesitas-proteger">¿Qué necesitas proteger?</a></li><li><a href="#reduce-la-superficie-de-ataque">Reduce la superficie de ataque</a></li><li><a href="#las-credenciales-se-quedan-fuera-del-código">Las credenciales se quedan fuera del código</a></li><li><a href="#cuánto-código-ejecutas-en-realidad">¿Cuánto código ejecutas en realidad?</a></li><li><a href="#incorpora-el-análisis-estático">Incorpora el análisis estático</a></li><li><a href="#qué-puede-hacer-alguien-que-ya-ha-iniciado-sesión">¿Qué puede hacer alguien que ya ha iniciado sesión?</a></li><li><a href="#comprueba-todo-lo-que-entra">Comprueba todo lo que entra</a></li><li><a href="#prueba-a-usar-la-aplicación-de-formas-que-no-habías-previsto">Prueba a usar la aplicación de formas que no habías previsto</a></li><li><a href="#qué-revelan-los-errores">¿Qué revelan los errores?</a></li><li><a href="#si-pasara-algo-raro-te-enterarías">Si pasara algo raro, ¿te enterarías?</a></li><li><a href="#puedes-restaurar-la-copia-de-seguridad">¿Puedes restaurar la copia de seguridad?</a></li><li><a href="#qué-pasa-después-del-lanzamiento">¿Qué pasa después del lanzamiento?</a></li><li><a href="#automatiza-las-comprobaciones-que-dependan-de-tu-memoria">Automatiza las comprobaciones que dependan de tu memoria</a></li><li><a href="#pide-a-la-ia-que-revise-el-código-que-ha-generado">Pide a la IA que revise el código que ha generado</a></li><li><a href="#con-un-poco-de-ingeniería-ya-cambia-mucho">Con un poco de ingeniería ya cambia mucho</a></li><li><a href="#qué-podemos-afirmar-con-cierta-confianza">¿Qué podemos afirmar con cierta confianza?</a></li><li><a href="#puedes-seguir-haciendo-vibe-coding">Puedes seguir haciendo vibe coding</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body post-body--editorial-code" itemprop="articleBody">
+    <p>En <a href="/es/tecnologia/el-vibe-coding-no-elimina-la-ingenieria/">la entrada anterior</a> comparé el vibe coding con la ingeniería civil.</p>
+
+<p>Aunque sepas poco de construcción, puedes hacerte una idea de si una tienda de campaña va a aguantar. La montas, tiras de aquí, empujas por allá, le echas agua por encima y al cabo de un rato decides si te atreves a dormir dentro.</p>
+
+<p>Un edificio de veinte plantas ya es otra historia.</p>
+
+<p>Lo curioso del software es <strong>lo rápido que una tienda de campaña puede convertirse en un edificio</strong>. Empiezas por pedir algo sencillo.</p>
+
+<blockquote>
+  <p>Quiero una página donde pueda dar de alta a mis clientes.</p>
+</blockquote>
+
+<p>Luego añades el inicio de sesión. Hacen falta cuentas para distintos usuarios. Quieres que puedan subir documentos. Añades los cobros, una API y la integración con un servicio externo.</p>
+
+<p>Cuando te das cuenta, aquella aplicación que montaste en una tarde de vibe coding está en internet y guarda datos reales de otras personas.</p>
+
+<p><strong>¿Por dónde empezarías a convertir esa pequeña aplicación en un producto fiable?</strong></p>
+
+<p>Dudo que cada proyecto pequeño necesite los mismos recursos de seguridad que un banco. Tampoco daría el asunto por zanjado porque un escáner me devolviera una pantalla con todo en verde.</p>
+
+<p>Yo empezaría por aquí.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/vibe-coding-confiabilidade-camadas.jpg" alt="Edificio en sección con los cimientos y las instalaciones a la vista. Varios iconos representan las comprobaciones de seguridad, rendimiento y datos." width="1536" height="1024" loading="lazy" decoding="async" />
+  <figcaption>La fiabilidad depende de cómo diseñamos, protegemos, probamos, operamos y supervisamos la aplicación. Ningún sello por sí solo cubre todo el sistema.</figcaption>
+</figure>
+<h2 id="puedes-explicar-lo-que-has-construido">
+  
+  
+    <a href="#puedes-explicar-lo-que-has-construido" class="anchor-heading" aria-labelledby="puedes-explicar-lo-que-has-construido"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Puedes explicar lo que has construido?
+  
+  
+</h2>
+    
+
+<p>Parece obvio y quizá sea el paso más importante. Antes de evaluar la seguridad de la aplicación, intenta dibujar cómo funciona.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="rouge-code"><pre>Browser
+   |
+   v
+Aplicação
+   |
+   +--&gt; Banco de dados
+   |
+   +--&gt; Serviço de e-mail
+   |
+   +--&gt; API externa
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>En este esquema, el navegador se comunica con la aplicación y esta, a su vez, con una base de datos, un servicio de correo y una API externa. Ahora faltan algunos detalles.</p>
+
+<ul>
+  <li>¿Qué datos guardas y dónde?</li>
+  <li>¿Quién tiene acceso a ellos?</li>
+  <li>¿Cómo compruebas la identidad de cada usuario? ¿Compruebas también qué permisos tiene?</li>
+  <li>¿Qué servicios externos reciben información?</li>
+  <li>¿Dónde guardas las credenciales?</li>
+  <li>¿A qué se puede acceder directamente desde internet?</li>
+</ul>
+
+<p>Si te cuesta dibujar ese mapa, probablemente también te cueste evaluar el riesgo. Para empezar, un dibujo con seis recuadros ya ayuda mucho. Las cincuenta páginas de documentación sobre la arquitectura pueden esperar.</p>
+<h2 id="qué-necesitas-proteger">
+  
+  
+    <a href="#qué-necesitas-proteger" class="anchor-heading" aria-labelledby="qué-necesitas-proteger"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué necesitas proteger?
+  
+  
+</h2>
+    
+
+<p>Una calculadora de gastos de envío que cualquiera puede usar sin iniciar sesión y una aplicación que guarda documentos personales entrañan riesgos distintos. Hay una pregunta que ayuda a concretarlos.</p>
+
+<blockquote>
+  <p>Si mañana alguien aprovechara un fallo del sistema, ¿qué sería lo peor que podría pasar dentro de lo razonable?</p>
+</blockquote>
+
+<p>Podría borrar o alterar datos, leer los de otros usuarios, hacerse con el control de una cuenta o conseguir una clave de API. También podría disparar la factura de un servicio externo, enviar correo basura desde tu infraestructura o dejar el servicio fuera de línea.</p>
+
+<p>Con esa pequeña lista ya tienes un <strong>modelo de amenazas</strong> rudimentario. Intentas adelantarte a quien podría atacar el sistema.</p>
+
+<p>Cuando quieras convertir ese mapa en criterios que puedas comprobar, el <a href="https://owasp.org/www-project-application-security-verification-standard/">Application Security Verification Standard (ASVS) de OWASP</a> ofrece una lista pública de requisitos para desarrollar aplicaciones web y verificar su seguridad. Sirve para decidir qué revisar. Seguir la lista no te da automáticamente una certificación.</p>
+<h2 id="reduce-la-superficie-de-ataque">
+  
+  
+    <a href="#reduce-la-superficie-de-ataque" class="anchor-heading" aria-labelledby="reduce-la-superficie-de-ataque"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Reduce la superficie de ataque
+  
+  
+</h2>
+    
+
+<p>Una de las mejores herramientas de seguridad tiene poco glamour. Consiste en <strong>hacer menos cosas</strong>.</p>
+
+<p>Si la aplicación no necesita que nadie suba archivos, ahórrate esa función. Si nadie va a iniciar sesión con una cuenta de una red social, ¿para qué añadir cinco proveedores de OAuth? Mantén la API en privado si puedes. A una clave que solo sirve para leer datos dale únicamente permisos de lectura. Si la base de datos puede quedar fuera del alcance de internet, mantenla en una red privada.</p>
+
+<p>Cada función añade código, configuración, dependencias y posibles vías de ataque. En un proyecto pequeño, una arquitectura sencilla es una buena defensa.</p>
+<h2 id="las-credenciales-se-quedan-fuera-del-código">
+  
+  
+    <a href="#las-credenciales-se-quedan-fuera-del-código" class="anchor-heading" aria-labelledby="las-credenciales-se-quedan-fuera-del-código"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Las credenciales se quedan fuera del código
+  
+  
+</h2>
+    
+
+<p>Una de mis primeras comprobaciones sería buscar cadenas como estas.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>API_KEY=
+SECRET=
+PASSWORD=
+TOKEN=
+PRIVATE_KEY=
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Deja fuera del código y de Git las claves de API, las contraseñas, los tokens y las demás credenciales. Usa variables de entorno o un gestor de secretos adecuado.</p>
+
+<p>Si has publicado una credencial, da por hecho que está comprometida. <strong>No basta con borrarla del archivo.</strong> Puede quedar una copia en el historial de Git, en los registros, en los artefactos de compilación o en la caché. Revoca la credencial expuesta y sustitúyela por otra.</p>
+
+<p>La <a href="https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html">guía de OWASP sobre gestión de secretos</a> también recomienda revocar o rotar las credenciales expuestas. Mientras siga funcionando alguna copia, el incidente sigue abierto.</p>
+<h2 id="cuánto-código-ejecutas-en-realidad">
+  
+  
+    <a href="#cuánto-código-ejecutas-en-realidad" class="anchor-heading" aria-labelledby="cuánto-código-ejecutas-en-realidad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Cuánto código ejecutas en realidad?
+  
+  
+</h2>
+    
+
+<p>Cuando un agente de IA genera una aplicación moderna, a menudo instala decenas de dependencias, a veces cientos. Puede que hayas escrito mil líneas. Estás ejecutando muchas más.</p>
+
+<p>Comprueba qué dependencias hay instaladas, qué versiones has fijado y cuáles tienen vulnerabilidades conocidas. ¿Cuáles se han quedado sin mantenimiento? ¿De cuáles podrías prescindir?</p>
+
+<p>Las herramientas automáticas detectan problemas conocidos a muy bajo coste. No garantizan la seguridad de la aplicación, pero este es justo el tipo de trabajo que merece la pena automatizar.</p>
+<h2 id="incorpora-el-análisis-estático">
+  
+  
+    <a href="#incorpora-el-análisis-estático" class="anchor-heading" aria-labelledby="incorpora-el-análisis-estático"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Incorpora el análisis estático
+  
+  
+</h2>
+    
+
+<p>Otra comprobación relativamente barata es el análisis estático. Puede detectar usos inseguros de funciones, consultas mal construidas, ejecución de código arbitrario, credenciales expuestas, falta de validación y bibliotecas vulnerables.</p>
+
+<p>En un proyecto pequeño puedes ejecutarlo antes de integrar cada cambio o de desplegar la aplicación, incluso si no tienes un equipo de seguridad que revise cada commit.</p>
+
+<p>Me gusta pensar en estas herramientas como detectores de humo. Una casa con detector también puede incendiarse. Aun así, yo prefiero la casa con detector.</p>
+<h2 id="qué-puede-hacer-alguien-que-ya-ha-iniciado-sesión">
+  
+  
+    <a href="#qué-puede-hacer-alguien-que-ya-ha-iniciado-sesión" class="anchor-heading" aria-labelledby="qué-puede-hacer-alguien-que-ya-ha-iniciado-sesión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué puede hacer alguien que ya ha iniciado sesión?
+  
+  
+</h2>
+    
+
+<p>La autenticación responde a «¿quién eres?». La autorización responde a «¿qué puedes hacer?».</p>
+
+<p>La segunda pregunta suele parecerme bastante más interesante. Supongamos que he iniciado sesión y estoy viendo mi factura.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>/invoices/123
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>¿Qué pasa si cambio la dirección por esta otra?</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>/invoices/124
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>¿Puedo ver la factura de otro cliente?</p>
+
+<p>Escribe pruebas para lo que tus reglas deberían impedir. Comprueba si un usuario puede leer o editar registros ajenos, abrir pantallas de administración o realizar una acción sin el permiso correspondiente. Incluye las llamadas directas a los endpoints y los cambios en los identificadores que envía el navegador.</p>
+
+<p>Es fácil dar por terminada la prueba cuando el cliente consigue entrar. Falta saber qué pasa cuando pide una factura que no es suya.</p>
+<h2 id="comprueba-todo-lo-que-entra">
+  
+  
+    <a href="#comprueba-todo-lo-que-entra" class="anchor-heading" aria-labelledby="comprueba-todo-lo-que-entra"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Comprueba todo lo que entra
+  
+  
+</h2>
+    
+
+<p>Los campos de un formulario, los parámetros de una URL, las cabeceras, los archivos que suben los usuarios, el JSON que recibe una API, los webhooks y las propias URL son datos de entrada en los que no puedes confiar de antemano.</p>
+
+<p>En un proyecto pequeño empezaría con una regla. <strong>Valida los datos en el punto de entrada al sistema.</strong> Comprueba el tipo, el formato, el tamaño y los valores permitidos. Solo con eso te ahorras una cantidad sorprendente de problemas.</p>
+
+<p>Siempre que puedas, recurre a bibliotecas y frameworks que ya resuelvan familias enteras de vulnerabilidades conocidas. Yo tendría especial reparo en improvisar una solución propia para la autenticación, la criptografía o la gestión de sesiones.</p>
+<h2 id="prueba-a-usar-la-aplicación-de-formas-que-no-habías-previsto">
+  
+  
+    <a href="#prueba-a-usar-la-aplicación-de-formas-que-no-habías-previsto" class="anchor-heading" aria-labelledby="prueba-a-usar-la-aplicación-de-formas-que-no-habías-previsto"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Prueba a usar la aplicación de formas que no habías previsto
+  
+  
+</h2>
+    
+
+<p>Cuando ya funcione, haz un pequeño ejercicio en tu entorno de pruebas.</p>
+
+<ol>
+  <li>Crea dos cuentas.</li>
+  <li>Guarda datos distintos en cada una.</li>
+  <li>Comprueba si desde la cuenta B puedes acceder a los datos de la A.</li>
+  <li>Cambia los parámetros de las peticiones.</li>
+  <li>Envía campos que la aplicación no espera.</li>
+  <li>Prueba con entradas de gran tamaño.</li>
+  <li>Comprueba qué hacen los endpoints si no has iniciado sesión.</li>
+  <li>Fíjate en la información que revelan los errores.</li>
+</ol>
+
+<p>Es casi una prueba de intrusión casera. Si el riesgo justifica una prueba profesional, seguirá haciendo falta. Incluso en una aplicación pequeña, este ejercicio te dice mucho más que «he pulsado el botón y ha funcionado».</p>
+<h2 id="qué-revelan-los-errores">
+  
+  
+    <a href="#qué-revelan-los-errores" class="anchor-heading" aria-labelledby="qué-revelan-los-errores"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué revelan los errores?
+  
+  
+</h2>
+    
+
+<p>Durante el desarrollo agradezco tener a la vista la traza de la pila, las consultas SQL, las rutas internas, las variables, los nombres de los servicios y todos los detalles de la infraestructura.</p>
+
+<p>En producción, a quien usa la aplicación suele bastarle un mensaje como «No se ha podido completar la operación».</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>Não foi possível concluir a operação.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Guarda los detalles en los registros. Cada mensaje tiene su destinatario.</p>
+<h2 id="si-pasara-algo-raro-te-enterarías">
+  
+  
+    <a href="#si-pasara-algo-raro-te-enterarías" class="anchor-heading" aria-labelledby="si-pasara-algo-raro-te-enterarías"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Si pasara algo raro, ¿te enterarías?
+  
+  
+</h2>
+    
+
+<p>Puedes empezar mucho antes de tener un centro de operaciones de seguridad atendido las 24 horas del día. Registra los sucesos que te ayudarían a reconstruir lo ocurrido.</p>
+
+<ul>
+  <li>Intentos reiterados de inicio de sesión y fallos de autenticación</li>
+  <li>Cambios de permisos y acciones de administración</li>
+  <li>Errores inesperados y fallos de integración</li>
+  <li>Creación o eliminación de recursos importantes</li>
+</ul>
+
+<p>Elige bien qué registrar. Deja fuera las contraseñas, los tokens y los datos sensibles.</p>
+<h2 id="puedes-restaurar-la-copia-de-seguridad">
+  
+  
+    <a href="#puedes-restaurar-la-copia-de-seguridad" class="anchor-heading" aria-labelledby="puedes-restaurar-la-copia-de-seguridad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Puedes restaurar la copia de seguridad?
+  
+  
+</h2>
+    
+
+<p>«Tengo una copia de seguridad» deja en el aire la parte que más me interesa.</p>
+
+<p>Haz una copia. Borra un <strong>entorno de pruebas</strong>. Restaura la base de datos. Arranca la aplicación y comprueba si funciona.</p>
+
+<p>Una copia que nunca has probado es solo esperanza guardada en otro disco.</p>
+<h2 id="qué-pasa-después-del-lanzamiento">
+  
+  
+    <a href="#qué-pasa-después-del-lanzamiento" class="anchor-heading" aria-labelledby="qué-pasa-después-del-lanzamiento"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué pasa después del lanzamiento?
+  
+  
+</h2>
+    
+
+<p>Las dependencias envejecen, aparecen vulnerabilidades, las API externas cambian y los frameworks dejan de recibir soporte.</p>
+
+<p>Yo establecería una rutina sencilla. Cada cierto tiempo, revisaría las dependencias en busca de vulnerabilidades conocidas, aplicaría las actualizaciones, ejecutaría las pruebas y desplegaría la aplicación.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+</pre></td><td class="rouge-code"><pre>periodicamente:
+
+dependências
+    ↓
+vulnerabilidades conhecidas
+    ↓
+atualizações
+    ↓
+testes
+    ↓
+deploy
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>No hace falta instalar cada versión nueva el día que sale. Lo importante es tener una rutina. El software que se queda en internet sin que nadie lo mantenga suele envejecer mal.</p>
+<h2 id="automatiza-las-comprobaciones-que-dependan-de-tu-memoria">
+  
+  
+    <a href="#automatiza-las-comprobaciones-que-dependan-de-tu-memoria" class="anchor-heading" aria-labelledby="automatiza-las-comprobaciones-que-dependan-de-tu-memoria"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Automatiza las comprobaciones que dependan de tu memoria
+  
+  
+</h2>
+    
+
+<p>Si hoy fuera a convertir una aplicación hecha con vibe coding en un producto pequeño, intentaría llegar pronto a algo así.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+</pre></td><td class="rouge-code"><pre>commit
+   ↓
+testes
+   ↓
+lint
+   ↓
+análise estática
+   ↓
+scan de dependências
+   ↓
+scan de secrets
+   ↓
+build
+   ↓
+deploy
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Entre el commit y el despliegue ejecutaría las pruebas, el <em>linter</em> y el análisis estático. Comprobaría las dependencias y buscaría secretos expuestos antes de compilar.</p>
+
+<p>Ese proceso por sí solo no garantiza la seguridad del producto. Lo que me gusta es que todas esas comprobaciones se hacen incluso el día que se me olvidan.</p>
+
+<p><strong>Si cada vez tienes que acordarte de una regla, busca la forma de incorporarla al proceso.</strong></p>
+<h2 id="pide-a-la-ia-que-revise-el-código-que-ha-generado">
+  
+  
+    <a href="#pide-a-la-ia-que-revise-el-código-que-ha-generado" class="anchor-heading" aria-labelledby="pide-a-la-ia-que-revise-el-código-que-ha-generado"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Pide a la IA que revise el código que ha generado
+  
+  
+</h2>
+    
+
+<p>Si usamos IA para escribir software, también podemos pedirle una segunda lectura. Yo probaría con peticiones como estas.</p>
+
+<blockquote>
+  <p>Revisa cómo impide la aplicación que un usuario acceda a los datos de otro.</p>
+</blockquote>
+
+<blockquote>
+  <p>Identifica todos los puntos por los que entran datos externos en el sistema.</p>
+</blockquote>
+
+<blockquote>
+  <p>Prepara un modelo de amenazas para esta arquitectura.</p>
+</blockquote>
+
+<blockquote>
+  <p>Comprueba si hay alguna vía por la que un usuario corriente pueda realizar tareas de administración.</p>
+</blockquote>
+
+<p>Incluso haría las revisiones en sesiones distintas, con contextos y enfoques diferentes.</p>
+
+<p>Para mí, esa revisión sería <strong>un detector más</strong>. Me costaría darle la última palabra sobre la seguridad del código al mismo tipo de sistema que lo generó.</p>
+<h2 id="con-un-poco-de-ingeniería-ya-cambia-mucho">
+  
+  
+    <a href="#con-un-poco-de-ingeniería-ya-cambia-mucho" class="anchor-heading" aria-labelledby="con-un-poco-de-ingeniería-ya-cambia-mucho"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Con un poco de ingeniería ya cambia mucho
+  
+  
+</h2>
+    
+
+<p>Dudo que un pequeño SaaS necesite arrancar con los procedimientos de una gran empresa. Pero fíjate en lo poco que hay entre la petición al agente y el despliegue en esta primera versión.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>prompt
+↓
+código
+↓
+deploy
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Ahora compárala con esta otra.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+</pre></td><td class="rouge-code"><pre>prompt
+↓
+código
+↓
+entendimento da arquitetura
+↓
+revisão
+↓
+testes
+↓
+security checks
+↓
+deploy
+↓
+observabilidade
+↓
+manutenção
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>En la segunda, alguien entiende la arquitectura, revisa el código, ejecuta pruebas y comprueba la seguridad. Tras el despliegue, alguien puede observar el sistema y mantenerlo. Con IA, todo ese proceso puede seguir siendo rapidísimo.</p>
+<h2 id="qué-podemos-afirmar-con-cierta-confianza">
+  
+  
+    <a href="#qué-podemos-afirmar-con-cierta-confianza" class="anchor-heading" aria-labelledby="qué-podemos-afirmar-con-cierta-confianza"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué podemos afirmar con cierta confianza?
+  
+  
+</h2>
+    
+
+<p>Decir que un sistema <strong>es seguro</strong> suele parecerme mucho decir. Prefiero preguntas más pequeñas.</p>
+
+<ul>
+  <li>¿Sabemos qué datos tenemos y dónde están los límites del sistema?</li>
+  <li>¿Hemos comprobado el aislamiento entre usuarios?</li>
+  <li>¿Revisamos las dependencias y protegemos las credenciales?</li>
+  <li>¿Podemos restaurar el sistema?</li>
+  <li>¿Detectaríamos un comportamiento extraño?</li>
+  <li>¿Hay alguien capaz de explicar la arquitectura?</li>
+</ul>
+
+<p>Cada sí despeja una parte de la incertidumbre.</p>
+
+<p>Me recuerda a las zapatas de los silos que mencioné en la entrada anterior. Nadie esperaba que la estructura se quedara inmóvil por arte de magia. Tenía que soportar las cargas previstas, trabajar dentro de ciertos límites y conservar un margen de seguridad.</p>
+<h2 id="puedes-seguir-haciendo-vibe-coding">
+  
+  
+    <a href="#puedes-seguir-haciendo-vibe-coding" class="anchor-heading" aria-labelledby="puedes-seguir-haciendo-vibe-coding"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Puedes seguir haciendo vibe coding
+  
+  
+</h2>
+    
+
+<p>La parte divertida sigue ahí. Sigue hablando con el agente.</p>
+
+<blockquote>
+  <p>Haz esta pantalla.</p>
+</blockquote>
+
+<blockquote>
+  <p>Implementa este endpoint.</p>
+</blockquote>
+
+<blockquote>
+  <p>Escribe estas pruebas.</p>
+</blockquote>
+
+<blockquote>
+  <p>Configura este pipeline.</p>
+</blockquote>
+
+<blockquote>
+  <p>Analiza esta dependencia.</p>
+</blockquote>
+
+<blockquote>
+  <p>Intenta poner a prueba la seguridad de esta API.</p>
+</blockquote>
+
+<blockquote>
+  <p>Explícame por qué esta comprobación de permisos es correcta.</p>
+</blockquote>
+
+<p>Probablemente encarguemos cada vez más tareas de este tipo a los agentes. A mí me interesa <strong>quién se hace responsable del sistema</strong>, escriba quien escriba el código.</p>
+
+<p>Quizá sea la evolución natural del vibe coding. La conversación empieza con «Haz que funcione». Luego se pone interesante.</p>
+
+<blockquote>
+  <p>Ayúdame a entender qué hemos construido.</p>
+</blockquote>
+
+<blockquote>
+  <p>Vamos a intentar romperlo.</p>
+</blockquote>
+
+<blockquote>
+  <p>Vamos a poner controles para evitar que algunos de esos fallos se repitan.</p>
+</blockquote>
+
+<p>Y aún queda una pregunta.</p>
+
+<blockquote>
+  <p>¿Qué riesgos seguimos dispuestos a aceptar?</p>
+</blockquote>
+
+<p>A esas alturas ya estamos haciendo ingeniería. Con herramientas mucho mejores.</p>
+
+<p>La siguiente entrada trata de <a href="/es/tecnologia/despues-del-despliegue-el-minimo-de-devops-para-mantener-una-aplicacion-en-marcha/">qué hace falta para mantener la aplicación en marcha después del despliegue</a>.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: Vibe coding, Seguridad, Ingeniería de software, Inteligencia artificial, Calidad</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/que-pasa-cuando-ponemos-a-trabajar-a-agentes-de-ia-en-contabilidad/">¿Qué pasa cuando ponemos a trabajar a agentes de IA en contabilidad?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/de-los-textos-a-los-juegos-y-las-aplicaciones-en-una-semana-de-programacion-con-muse/">De los textos a los juegos y las aplicaciones en una semana de programación con Muse</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/cuando-un-agente-de-ia-instala-su-propio-atacante/">Cuando un agente de IA instala su propio atacante</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/compre-un-libro-sobre-el-futuro-del-trabajo-luego-vino-la-ia-generativa/">Compré un libro sobre el futuro del trabajo. Luego vino la IA generativa</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/vibe-coding-seguranca-minima-prototipo-produto/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/vibe-coding-minimum-security-before-treating-a-prototype-as-a-product/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/" rel="canonical">https://www.gpupo.com/es/tecnologia/seguridad-basica-en-el-vibe-coding-antes-de-pasar-de-prototipo-a-producto/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

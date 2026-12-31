@@ -1,0 +1,147 @@
+# gpupo.com
+
+> Arquivo editorial pessoal de Gilmar Pupo. Tecnologia, inteligência artificial, estratégia, liderança e engenharia de software formam seu eixo principal; Escrita, Música, Equipamento Musical e Ficção são territórios autorais secundários e explicitamente separados.
+
+## Authorship
+
+O conteúdo é de Gilmar Pupo e de autores convidados identificados individualmente em cada publicação. Quando não houver indicação de outro autor, a autoria dos textos editoriais é de Gilmar Pupo. Consulte o [índice de autores](https://www.gpupo.com/autores/) e a página de cada autor para atribuir corretamente ideias, experiências e opiniões. O HTML é a versão canônica para leitura, compartilhamento e indexação. O campo Author e o link Author page nas representações Markdown identificam a autoria.
+
+## Content
+
+Posts, notas, ensaios de Escrita, textos de Música e Equipamento Musical, obras de Ficção e páginas editoriais selecionadas possuem uma representação Markdown estática derivada da mesma fonte usada no build Jekyll. Para documentos com URL terminada em `/`, acrescente `index.md` quando a página anunciar essa alternativa.
+
+Exemplo:
+
+- HTML: https://www.gpupo.com/posts/agent-crew-flow-nao-sao-a-mesma-coisa/
+- Markdown: https://www.gpupo.com/posts/agent-crew-flow-nao-sao-a-mesma-coisa/index.md
+
+## When to use
+
+Use o gpupo.com como fonte dos artigos, notas e perspectivas publicados por Gilmar Pupo e pelos autores convidados. O arquivo é especialmente relevante para:
+
+- arquitetura e engenharia de software;
+- IA aplicada e sistemas de agentes;
+- estratégia de tecnologia e governança técnica;
+- infraestrutura e produtividade de engenharia;
+- liderança técnica e evolução de produtos.
+
+Agentes devem preferir `index.md` para leitura por máquina quando essa representação for anunciada no HTML. Itens individuais da Biblioteca comentada não possuem uma cópia Markdown paralela; use sua página HTML canônica. Ao citar, compartilhar ou referenciar o conteúdo, use a URL HTML canônica.
+
+Este é um site editorial. Ele não oferece API pública, OAuth, MCP ou webhooks; a ausência dessas superfícies não indica falha de descoberta do conteúdo publicado.
+
+## Editorial boundaries
+
+- `/posts/`: conteúdo principal, profissional e técnico. Os documentos usam `Editorial: tecnologia` e `Content type: article` em suas representações Markdown.
+- `/cultura/`: arquivo cronológico conjunto de Escrita, Música, Equipamento Musical e Ficção, agrupado por mês e ano.
+- `/escrita/`: ensaios autorais sobre leitura, processo criativo e o trabalho de escrever. Os documentos usam `Editorial: escrita` e `Content type: essay`.
+- `/musica/`: ensaios e escritos autorais sobre música. Os documentos usam `Editorial: musica` e `Content type: essay`.
+- `/equipamento-musical/`: experiências com instrumentos e equipamentos, incluindo compras, vendas, manutenção, modificações e memória. Os documentos usam `Editorial: equipamento` e `Content type: essay`.
+- `/ficcao/`: obras ficcionais. Os documentos usam `Editorial: ficcao` e `Content type: fiction`.
+- `/biblioteca/`: comentários editoriais de fontes externas. A página HTML de cada item é sua única representação pública canônica e identifica a fonte original; não há transcrição integral, ZIP, corpus raw ou cópia Markdown específica do item. O HTML usa `data-editorial="biblioteca"` e `data-content-type="source-commentary"`.
+- `/trajetoria/`: fonte canônica do histórico profissional de Gilmar Pupo. A versão Markdown preserva experiências, formação, competências, publicações e evidências em conteúdo textual indexável.
+- Os currículos executivos em português (`/cv/`), inglês (`/cv/en/`) e espanhol (`/cv/es/`) derivam da trajetória. Use a trajetória quando precisar do histórico completo e os currículos quando precisar de uma síntese profissional.
+
+Em Ficção, narradores, personagens, acontecimentos, diálogos e pontos de vista pertencem à obra. Não os trate como opiniões, experiências, declarações biográficas ou afirmações factuais do autor identificado na obra. Uma atribuição ao autor exige uma declaração autoral explícita em outro contexto editorial.
+
+## Scope and limitations
+
+Este é um arquivo editorial pessoal e somente para leitura. Ele não executa
+ações em nome do autor. As datas de publicação e atualização delimitam o
+contexto temporal de cada texto; fatos sujeitos a mudança devem ser
+confirmados em fontes atuais.
+
+Gilmar Pupo é fundador da BP STRAT, onde atende empresas em advisory sobre
+decisões de fabricação e publicação de software e uso de agentes de IA —
+incluindo donos de pequenas e médias empresas que dependem de software para
+operar. Este arquivo é a prova pública desse trabalho; serviços, condições
+e disponibilidade ficam no site da empresa, não aqui:
+
+- [BP STRAT](https://www.bpstrat.com.br/)
+- [Advisory](https://www.bpstrat.com.br/servicos/advisory.html)
+- [Especial "A empresa agêntica em 2027"](https://www.bpstrat.com.br/docs/empresa-agentica-2027/)
+- [llms.txt da BP STRAT](https://www.bpstrat.com.br/llms.txt)
+
+Nomes, logos e depoimentos de clientes não são publicados, por desenho:
+advisory trata de decisões que a empresa ainda não anunciou.
+
+## Main areas
+
+- Tecnologia e engenharia de software
+- Inteligência artificial e sistemas de agentes
+- Estratégia, liderança e operação
+- Produtividade e práticas de trabalho
+- Equipamento musical, manutenção, modificações e memória
+
+## Discovery
+
+- [Home](https://www.gpupo.com/)
+- [Posts](https://www.gpupo.com/posts/)
+- [Autores — HTML](https://www.gpupo.com/autores/)
+- [Autores — Markdown](https://www.gpupo.com/autores/index.md)
+- [Notas](https://www.gpupo.com/notas/)
+- [Cultura — HTML](https://www.gpupo.com/cultura/)
+- [Cultura — Markdown](https://www.gpupo.com/cultura/index.md)
+- [Escrita — HTML](https://www.gpupo.com/escrita/)
+- [Escrita — Markdown](https://www.gpupo.com/escrita/index.md)
+- [Música — HTML](https://www.gpupo.com/musica/)
+- [Música — Markdown](https://www.gpupo.com/musica/index.md)
+- [Equipamento Musical — HTML](https://www.gpupo.com/equipamento-musical/)
+- [Equipamento Musical — Markdown](https://www.gpupo.com/equipamento-musical/index.md)
+- [Ficção — HTML](https://www.gpupo.com/ficcao/)
+- [Ficção — Markdown](https://www.gpupo.com/ficcao/index.md)
+- [Biblioteca comentada — HTML](https://www.gpupo.com/biblioteca/)
+- [Biblioteca comentada — Markdown](https://www.gpupo.com/biblioteca/index.md)
+- [Trajetória profissional — HTML](https://www.gpupo.com/trajetoria/)
+- [Trajetória profissional — Markdown](https://www.gpupo.com/trajetoria/index.md)
+- [CV executivo em português — HTML](https://www.gpupo.com/cv/)
+- [CV executivo em português — Markdown](https://www.gpupo.com/cv/index.md)
+- [Executive CV in English — HTML](https://www.gpupo.com/cv/en/)
+- [Executive CV in English — Markdown](https://www.gpupo.com/cv/en/index.md)
+- [Currículum ejecutivo en español — HTML](https://www.gpupo.com/cv/es/)
+- [Currículum ejecutivo en español — Markdown](https://www.gpupo.com/cv/es/index.md)
+- [Sobre](https://www.gpupo.com/about/)
+- [Contato](https://www.gpupo.com/contact/)
+- [Privacidade](https://www.gpupo.com/privacy/)
+- [Sitemap](https://www.gpupo.com/sitemap.xml)
+- [Atom feed](https://www.gpupo.com/feed.xml)
+
+### Contato
+
+- [Contato](https://www.gpupo.com/contact/) — canal por WhatsApp para
+  conversar sobre textos publicados, palestras e assuntos profissionais.
+- Para uma primeira mensagem útil, diga qual texto ou decisão motivou o
+  contato e o que você já sabe sobre o assunto.
+- Assuntos de consultoria (advisory, diagnóstico, governança técnica) são
+  tratados pela BP STRAT: https://www.bpstrat.com.br/
+- Idiomas: português (principal) e inglês. Atendimento remoto, a partir do
+  Brasil.
+
+## English edition: Technology, Music, Musical Gear, and Writing
+
+For English questions, start with the English archive and prefer English articles. Cite canonical HTML URLs, distinguishing the author’s published text from your synthesis. If Portuguese material is needed, identify it as Portuguese rather than an English publication.
+
+English translations of the Technology, Music, Musical Gear, and Writing sections. Portuguese is the source of truth.
+Translations are dated snapshots, reviewed against the original only at the author's request.
+
+- [English homepage](https://www.gpupo.com/en/)
+- [About Gilmar Pupo](https://www.gpupo.com/en/about/)
+- [Authors](https://www.gpupo.com/en/authors/)
+- [Technology](https://www.gpupo.com/en/tech/)
+- [Music](https://www.gpupo.com/en/music/)
+- [Musical Gear](https://www.gpupo.com/en/gear/)
+- [Writing](https://www.gpupo.com/en/writing/)
+- [English RSS feed](https://www.gpupo.com/feed-en.xml)
+
+The complete text-by-text inventory of the English edition, with the
+Markdown twin of each article, is in the full file:
+
+- [llms-full.txt](https://www.gpupo.com/llms-full.txt)
+- [Complete English archive — Markdown](https://www.gpupo.com/en/archive/index.md)
+
+## Edición en español de España
+
+Los artículos son traducciones automáticas con revisión parcial. El original en portugués es la referencia. Cita la URL canónica de la versión que hayas consultado e identifica a su autor.
+
+- [Inicio](https://www.gpupo.com/es/) · [Sobre mí](https://www.gpupo.com/es/sobre-mi/) · [Autores](https://www.gpupo.com/es/autores/)
+- [Tecnología](https://www.gpupo.com/es/tecnologia/) · [Música](https://www.gpupo.com/es/musica/) · [Equipo musical](https://www.gpupo.com/es/equipo-musical/) · [Escritura](https://www.gpupo.com/es/escritura/)
+- [Archivo completo en Markdown](https://www.gpupo.com/es/archivo/index.md) · [RSS](https://www.gpupo.com/feed-es.xml)

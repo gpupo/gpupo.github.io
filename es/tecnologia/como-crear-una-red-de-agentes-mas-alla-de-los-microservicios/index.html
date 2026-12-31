@@ -1,0 +1,2244 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Cómo crear una red de agentes más allá de los microservicios | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Cómo crear una red de agentes más allá de los microservicios" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Cómo crear versiones de agentes, contratos, comportamientos y el gráfico completo de un chatbot y una plataforma de automatización." />
+<meta property="og:description" content="Cómo crear versiones de agentes, contratos, comportamientos y el gráfico completo de un chatbot y una plataforma de automatización." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png" />
+<meta property="og:image:alt" content="Diagrama de una canalización de agentes organizada como una red con capas de entrada, interpretación, contexto, decisión, ejecución y salida" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-08-04T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png" />
+<meta name="twitter:image:alt" content="Diagrama de una canalización de agentes organizada como una red con capas de entrada, interpretación, contexto, decisión, ejecución y salida" />
+<meta property="twitter:title" content="Cómo crear una red de agentes más allá de los microservicios" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"Cómo crear versiones de agentes, contratos, comportamientos y el gráfico completo de un chatbot y una plataforma de automatización.","headline":"Cómo crear una red de agentes más allá de los microservicios","image":{"alt":"Diagrama de una canalización de agentes organizada como una red con capas de entrada, interpretación, contexto, decisión, ejecución y salida","url":"https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/"},"url":"https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/pipeline-de-agentes-rede-versionada/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/pipeline-de-agentes-rede-versionada/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/",
+  "name": "Cómo crear una red de agentes más allá de los microservicios",
+  "headline": "Cómo crear una red de agentes más allá de los microservicios",
+  "description": "Cómo crear versiones de agentes, contratos, comportamientos y el gráfico completo de un chatbot y una plataforma de automatización.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-08-04T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/pipeline-de-agentes-rede-versionada/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/how-to-version-an-agent-network-beyond-microservices/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    Cómo crear una red de agentes más allá de los microservicios
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-08-04T00:00:00-03:00" itemprop="datePublished">04/08/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/pipeline-de-agentes-rede-versionada/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/how-to-version-an-agent-network-beyond-microservices/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Cómo crear versiones de agentes, contratos, comportamientos y el gráfico completo de un chatbot y una plataforma de automatización.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/pipeline-de-agentes-rede-versionada/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#desde-el-transportador-lineal-hasta-la-red-de-procesamiento">Desde el transportador lineal hasta la red de procesamiento</a></li><li><a href="#cada-agente-funciona-como-un-nodo-en-la-red">Cada agente funciona como un nodo en la red</a></li><li><a href="#una-capa-representa-una-responsabilidad">Una capa representa una responsabilidad</a><ul><li><a href="#capa-de-entrada">Capa de entrada</a></li><li><a href="#capa-de-interpretación">Capa de interpretación</a></li><li><a href="#capa-de-contexto">Capa de contexto</a></li><li><a href="#capa-de-decisión">Capa de decisión</a></li><li><a href="#capa-de-ejecución">Capa de ejecución</a></li><li><a href="#capa-de-salida">Capa de salida</a></li></ul></li><li><a href="#reemplazar-un-nodo-sin-reemplazar-la-red">Reemplazar un nodo sin reemplazar la red</a></li><li><a href="#el-nodo-tiene-una-versión-la-red-también-necesita-tener">El nodo tiene una versión. La red también necesita tener</a></li><li><a href="#el-manifiesto-de-red">El manifiesto de red</a></li><li><a href="#el-comportamiento-de-un-agente-no-está-solo-en-el-código">El comportamiento de un agente no está solo en el código</a></li><li><a href="#el-control-de-versiones-semántico-sigue-siendo-útil">El control de versiones semántico sigue siendo útil</a></li><li><a href="#los-contratos-conectan-nodos-de-red">Los contratos conectan nodos de red</a></li><li><a href="#no-todos-los-nodos-deben-ser-un-microservicio">No todos los nodos deben ser un microservicio</a></li><li><a href="#la-eliminación-de-un-nodo-también-debe-planificarse">La eliminación de un nodo también debe planificarse</a></li><li><a href="#reversión-de-nodos-o-de-redes">¿Reversión de nodos o de redes?</a></li><li><a href="#la-observabilidad-debe-seguir-la-topología">La observabilidad debe seguir la topología</a></li><li><a href="#probar-la-red-no-solo-los-nodos">Probar la red, no solo los nodos</a></li><li><a href="#la-versión-de-red-es-una-decisión-de-producto">La versión de red es una decisión de producto</a></li><li><a href="#una-estrategia-práctica-de-control-de-versiones">Una estrategia práctica de control de versiones</a></li><li><a href="#el-error-de-versionar-todo-como-un-monolito">El error de versionar todo como un monolito</a></li><li><a href="#evolucionar-por-sustitución-no-por-reconstrucción">Evolucionar por sustitución, no por reconstrucción</a></li><li><a href="#comience-con-la-versión-gráfica">Comience con la versión gráfica</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Recientemente, un cliente me preguntó cómo crear una versión de los microservicios de una plataforma de chatbots, agentes y automatización.</p>
+
+<p>El sistema no era un conjunto tradicional de API independientes, cada microservicio representaba un paso de procesamiento: uno recibía la entrada, otro clasificaba la intención, otro buscaba el contexto, otro realizaba una acción y, al final, algún componente consolidaba la respuesta.</p>
+
+<p>La primera reacción sería aplicar el control de versiones semántico a cada servicio y seguir adelante:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>intent-classifier: 1.4.0
+context-retriever: 2.1.3
+response-generator: 3.0.1
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Esto solo resuelve parte del problema.</p>
+
+<p>Cuando estos servicios trabajan juntos para producir un solo resultado, no es suficiente saber qué versión de cada componente está desplegada, sino que también es necesario saber qué combinación de componentes formó el flujo, cómo se conectaron y qué ajustes determinaron el comportamiento de esa ejecución.</p>
+
+<p>Fue en este punto que empecé a representar el sistema como una red versionada. Esta representación ayuda a ver cada agente o automatización como un nodo dentro de un gráfico organizado en capas.</p>
+<h2 id="desde-el-transportador-lineal-hasta-la-red-de-procesamiento">
+  
+  
+    <a href="#desde-el-transportador-lineal-hasta-la-red-de-procesamiento" class="anchor-heading" aria-labelledby="desde-el-transportador-lineal-hasta-la-red-de-procesamiento"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Desde el transportador lineal hasta la red de procesamiento
+  
+  
+</h2>
+    
+
+<p>Es común representar una automatización como una línea:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>Entrada → Classificação → Consulta → Processamento → Resposta
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Esta representación funciona siempre y cuando el flujo sea simple.</p>
+
+<p>En la práctica, los sistemas basados en agentes dejan de ser lineales rápidamente.</p>
+
+<p>Se puede enviar un mensaje simultáneamente a:</p>
+
+<ul>
+  <li>un clasificador de intención;</li>
+  <li>un detector de riesgos;</li>
+  <li>un mecanismo de recuperación de contexto;</li>
+  <li>un agente responsable de identificar al cliente;</li>
+  <li>una política de seguridad;</li>
+  <li>un mecanismo de decisión.</li>
+</ul>
+
+<p>Los resultados pueden ser enviados a diferentes agentes especializados, que posteriormente alimentan otro componente responsable de consolidar la salida.</p>
+
+<p>El flujo comienza a parecerse más a esto:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+</pre></td><td class="rouge-code"><pre>Entradas
+   ↓
+Camada de preparação
+   ↓
+Camada de entendimento
+   ↓
+Camada de decisão
+   ↓
+Camada de execução
+   ↓
+Camada de consolidação
+   ↓
+Saída
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Dentro de cada capa puede haber varios nodos.</p>
+
+<p>Algunos se ejecutan en paralelo. Otros solo se activan cuando se cumple una determinada condición. Algunos pueden fallar sin detener todo el procesamiento. Otros son críticos para la respuesta final.</p>
+
+<p>Esta vista cambia la discusión sobre el control de versiones.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/pipeline-agentes-rede-versionada.png" alt="Diagrama de una tubería tradicional en comparación con una red de agentes organizados en capas." width="1536" height="1024" loading="lazy" decoding="async" />
+  <figcaption>Diagrama editorial que compara una tubería tradicional con la red de agentes versionada en este artículo.</figcaption>
+</figure>
+<h2 id="cada-agente-funciona-como-un-nodo-en-la-red">
+  
+  
+    <a href="#cada-agente-funciona-como-un-nodo-en-la-red" class="anchor-heading" aria-labelledby="cada-agente-funciona-como-un-nodo-en-la-red"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cada agente funciona como un nodo en la red
+  
+  
+</h2>
+    
+
+<p>Cada agente, servicio o automatización puede ser tratado como un nodo.</p>
+
+<p>Toma ciertas entradas, realiza una transformación y produce una salida.</p>
+
+<p>Por ejemplo, un nodo podría recibir:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre><span class="p">{</span><span class="w">
+  </span><span class="nl">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Quero cancelar minha assinatura"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"customer_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"12345"</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Y producir:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre><span class="p">{</span><span class="w">
+  </span><span class="nl">"intent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"subscription_cancellation"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"confidence"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.94</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Otro nodo puede recibir esta intención y decidir qué política se debe aplicar. Un tercero puede consultar el historial del cliente. Un cuarto puede verificar si hay algún pendiente financiero.</p>
+
+<p>El resultado final no es producido por un solo servicio, sino que surge de la combinación de nodos que participaron en la ejecución.</p>
+
+<p>Esta es la parte más importante de la representación: el comportamiento pertenece a la red, no solo a cada nodo individual.</p>
+
+<p>Un clasificador puede seguir funcionando perfectamente cuando se prueba solo y aún así cambiar el comportamiento general del sistema al cambiar la forma en que clasifica ciertos mensajes.</p>
+
+<p>Un cambio aparentemente pequeño a un nodo puede dirigir miles de ejecuciones a diferentes rutas.</p>
+<h2 id="una-capa-representa-una-responsabilidad">
+  
+  
+    <a href="#una-capa-representa-una-responsabilidad" class="anchor-heading" aria-labelledby="una-capa-representa-una-responsabilidad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una capa representa una responsabilidad
+  
+  
+</h2>
+    
+
+<p>La capa no tiene que ser solo una división visual, sino que puede representar una responsabilidad arquitectónica.</p>
+
+<p>En una plataforma de agentes, podría organizar el flujo de esta manera.</p>
+<h3 id="capa-de-entrada">
+  
+  
+    <a href="#capa-de-entrada" class="anchor-heading" aria-labelledby="capa-de-entrada"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de entrada
+  
+  
+</h3>
+    
+
+<p>Recibe mensajes, eventos, archivos, llamadas a la API o comandos.</p>
+
+<p>También puede normalizar formatos, eliminar contenido no válido y agregar metadatos iniciales.</p>
+<h3 id="capa-de-interpretación">
+  
+  
+    <a href="#capa-de-interpretación" class="anchor-heading" aria-labelledby="capa-de-interpretación"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de interpretación
+  
+  
+</h3>
+    
+
+<p>Identifica la intención, el idioma, el tema, la prioridad, el riesgo y el contexto probable.</p>
+
+<p>Aquí es donde suelen aparecer clasificadores, extractores y pequeños modelos especializados.</p>
+<h3 id="capa-de-contexto">
+  
+  
+    <a href="#capa-de-contexto" class="anchor-heading" aria-labelledby="capa-de-contexto"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de contexto
+  
+  
+</h3>
+    
+
+<p>Consulta documentos, bases de datos, memoria de conversación, sistemas internos y servicios externos.</p>
+
+<p>Estos podrían ser motores de búsqueda, RAG, API corporativas y herramientas de enriquecimiento.</p>
+<h3 id="capa-de-decisión">
+  
+  
+    <a href="#capa-de-decisión" class="anchor-heading" aria-labelledby="capa-de-decisión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de decisión
+  
+  
+</h3>
+    
+
+<p>Elija la ruta de procesamiento.</p>
+
+<p>Puede decidir qué agente debe ejecutarse, qué herramientas están permitidas, si la operación requiere la aprobación humana o si la solicitud debe bloquearse.</p>
+<h3 id="capa-de-ejecución">
+  
+  
+    <a href="#capa-de-ejecución" class="anchor-heading" aria-labelledby="capa-de-ejecución"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de ejecución
+  
+  
+</h3>
+    
+
+<p>Realizar acciones concretas.</p>
+
+<p>Puede abrir un ticket, actualizar un registro, emitir un documento, generar un análisis o activar otra automatización.</p>
+<h3 id="capa-de-salida">
+  
+  
+    <a href="#capa-de-salida" class="anchor-heading" aria-labelledby="capa-de-salida"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Capa de salida
+  
+  
+</h3>
+    
+
+<p>Consolide resultados, aplique políticas de respuesta, formatee contenido y entregue resultados al usuario o al próximo sistema.</p>
+
+<p>Esta organización permite reemplazar un nodo sin rediseñar toda la red, siempre y cuando los contratos de entrada y salida sigan siendo compatibles.</p>
+<h2 id="reemplazar-un-nodo-sin-reemplazar-la-red">
+  
+  
+    <a href="#reemplazar-un-nodo-sin-reemplazar-la-red" class="anchor-heading" aria-labelledby="reemplazar-un-nodo-sin-reemplazar-la-red"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Reemplazar un nodo sin reemplazar la red
+  
+  
+</h2>
+    
+
+<p>Imagine que la capa de interpretación tiene un servicio llamado <code class="language-plaintext highlighter-rouge">intent-classifier</code>.</p>
+
+<p>La versión actual utiliza un modelo más grande y relativamente caro:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>intent-classifier: 2.3.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El equipo desarrolla una versión más rápida:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>intent-classifier: 2.4.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>La nueva versión mantiene el mismo contrato de entrada y salida, pero utiliza una plantilla diferente y un aviso revisado.</p>
+
+<p>En la arquitectura tradicional, simplemente podríamos reemplazar la imagen del contenedor.</p>
+
+<p>En la vista de red, tratamos esto como un reemplazo de un nodo.</p>
+
+<p>La nueva versión puede recibir un porcentaje de tráfico, operar en modo sombra o ser utilizada solo para ciertos clientes. El resto de la red sigue siendo la misma.</p>
+
+<p>Esto le permite realizar:</p>
+
+<ul>
+  <li>Pruebas A/B;</li>
+  <li><em>canario Liberaciones</em>;</li>
+  <li>tráfico de sombra (<em>tráfico de sombra</em>);</li>
+  <li>comparación de costos;</li>
+  <li>comparación de latencia;</li>
+  <li>evaluación de la calidad;</li>
+  <li><em>retroceder</em> aislado.</li>
+</ul>
+
+<p>La ventaja no es solo técnica. La organización comienza a evolucionar el sistema en partes, sin transformar cada cambio en una nueva versión completa de la plataforma.</p>
+<h2 id="el-nodo-tiene-una-versión-la-red-también-necesita-tener">
+  
+  
+    <a href="#el-nodo-tiene-una-versión-la-red-también-necesita-tener" class="anchor-heading" aria-labelledby="el-nodo-tiene-una-versión-la-red-también-necesita-tener"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El nodo tiene una versión. La red también necesita tener
+  
+  
+</h2>
+    
+
+<p>Verificar solo los microservicios es insuficiente.</p>
+
+<p><a href="https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/">GitOps Service Versioning habilidad</a> aborda una parte operativa de este problema mediante la auditoría de etiquetas, deriva de aguas arriba, y los registros en vivo de las versiones de servicio.</p>
+
+<p>Supongamos que se utiliza una ejecución:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>input-normalizer: 1.2.0
+intent-classifier: 2.4.0
+customer-context: 3.1.2
+policy-engine: 1.8.0
+response-generator: 4.0.3
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Esta lista no informa aún:</p>
+
+<ul>
+  <li>qué conexiones se habilitaron;</li>
+  <li>qué nodos fueron ignorados;</li>
+  <li>qué reglas de enrutamiento estaban activas;</li>
+  <li>qué mensajes se usaron;</li>
+  <li>el modelo utilizado por cada agente;</li>
+  <li>qué herramientas estaban disponibles;</li>
+  <li>qué política determinó la salida;</li>
+  <li>que parámetros de inferencia fueron configurados.</li>
+</ul>
+
+<p>Por lo tanto, además de la versión de cada nodo, recomiendo mantener un <strong>versión del gráfico</strong>.</p>
+
+<p>Representa una configuración inmutable de la red de procesamiento.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>customer-support-graph: 7.3.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>La versión <code class="language-plaintext highlighter-rouge">7.3.0</code> no necesita contener el código de servicios, sino que apunta a una composición específica de componentes, contratos y configuraciones.</p>
+<h2 id="el-manifiesto-de-red">
+  
+  
+    <a href="#el-manifiesto-de-red" class="anchor-heading" aria-labelledby="el-manifiesto-de-red"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El manifiesto de red
+  
+  
+</h2>
+    
+
+<p>Una forma práctica de hacerlo es mantener un manifiesto versionado.</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+</pre></td><td class="rouge-code"><pre><span class="na">graph</span><span class="pi">:</span>
+  <span class="na">name</span><span class="pi">:</span> <span class="s">customer-support</span>
+  <span class="na">version</span><span class="pi">:</span> <span class="s">7.3.0</span>
+
+<span class="na">nodes</span><span class="pi">:</span>
+  <span class="na">input-normalizer</span><span class="pi">:</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s">1.2.0</span>
+    <span class="na">output-contract</span><span class="pi">:</span> <span class="s">normalized-message.v2</span>
+
+  <span class="na">intent-classifier</span><span class="pi">:</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s">2.4.0</span>
+    <span class="na">input-contract</span><span class="pi">:</span> <span class="s">normalized-message.v2</span>
+    <span class="na">output-contract</span><span class="pi">:</span> <span class="s">classified-intent.v3</span>
+    <span class="na">model</span><span class="pi">:</span> <span class="s">qwen3.5-9b</span>
+    <span class="na">prompt-version</span><span class="pi">:</span> <span class="s">intent-classifier.14</span>
+
+  <span class="na">customer-context</span><span class="pi">:</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s">3.1.2</span>
+    <span class="na">output-contract</span><span class="pi">:</span> <span class="s">customer-context.v4</span>
+
+  <span class="na">policy-engine</span><span class="pi">:</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s">1.8.0</span>
+    <span class="na">policy-version</span><span class="pi">:</span> <span class="s">support-policy.23</span>
+
+  <span class="na">response-generator</span><span class="pi">:</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s">4.0.3</span>
+    <span class="na">prompt-version</span><span class="pi">:</span> <span class="s">response-generator.31</span>
+    <span class="na">model</span><span class="pi">:</span> <span class="s">internal-chat-model-2026-07</span>
+
+<span class="na">routing</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="na">from</span><span class="pi">:</span> <span class="s">input-normalizer</span>
+    <span class="na">to</span><span class="pi">:</span>
+      <span class="pi">-</span> <span class="s">intent-classifier</span>
+      <span class="pi">-</span> <span class="s">customer-context</span>
+
+  <span class="pi">-</span> <span class="na">from</span><span class="pi">:</span> <span class="s">intent-classifier</span>
+    <span class="na">to</span><span class="pi">:</span> <span class="s">policy-engine</span>
+
+  <span class="pi">-</span> <span class="na">from</span><span class="pi">:</span> <span class="s">customer-context</span>
+    <span class="na">to</span><span class="pi">:</span> <span class="s">policy-engine</span>
+
+  <span class="pi">-</span> <span class="na">from</span><span class="pi">:</span> <span class="s">policy-engine</span>
+    <span class="na">to</span><span class="pi">:</span> <span class="s">response-generator</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Este manifiesto responde a una pregunta esencial:</p>
+
+<blockquote>
+  <p>¿Qué red produjo esta respuesta?</p>
+</blockquote>
+
+<p>Sin esto, una investigación de incidentes puede terminar en una colección de versiones de contenedores sin una representación confiable del comportamiento completo.</p>
+<h2 id="el-comportamiento-de-un-agente-no-está-solo-en-el-código">
+  
+  
+    <a href="#el-comportamiento-de-un-agente-no-está-solo-en-el-código" class="anchor-heading" aria-labelledby="el-comportamiento-de-un-agente-no-está-solo-en-el-código"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El comportamiento de un agente no está solo en el código
+  
+  
+</h2>
+    
+
+<p>En un microservicio tradicional, el comportamiento se centra típicamente en el código y la configuración.</p>
+
+<p>En los sistemas de agentes, esto se fragmenta.</p>
+
+<p>Un nodo puede cambiar de comportamiento debido a un cambio en:</p>
+
+<ul>
+  <li>código;</li>
+  <li>prompt;</li>
+  <li>modelo;</li>
+  <li>cuantificación;</li>
+  <li>temperatura;</li>
+  <li>herramientas disponibles;</li>
+  <li>base de conocimientos;</li>
+  <li>política de seguridad;</li>
+  <li>parámetros de recuperación;</li>
+  <li>esquema de mensajes;</li>
+  <li>configuración orquestal.</li>
+</ul>
+
+<p>Por lo tanto, decir que un agente está en la versión <code class="language-plaintext highlighter-rouge">2.4.0</code> puede no ser suficiente.</p>
+
+<p>La misma imagen de contenedor, usando el mismo punto final, puede producir respuestas diferentes si cambia la solicitud o la plantilla.</p>
+
+<p>Una identificación más completa podría ser:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>node_version: 2.4.0
+prompt_version: intent-classifier.14
+model_version: qwen3.5-9b-q4_k_m
+toolset_version: classifier-tools.3
+policy_version: support-policy.23
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Para garantizar la reproducibilidad, es ideal registrar también una revisión inmutable de la configuración:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>runtime_revision: sha256:93f2c1...
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El punto no es crear complejidad documental, es ser capaz de responder por qué una ejecución se comportó de cierta manera.</p>
+<h2 id="el-control-de-versiones-semántico-sigue-siendo-útil">
+  
+  
+    <a href="#el-control-de-versiones-semántico-sigue-siendo-útil" class="anchor-heading" aria-labelledby="el-control-de-versiones-semántico-sigue-siendo-útil"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El control de versiones semántico sigue siendo útil
+  
+  
+</h2>
+    
+
+<p>Seguiría usando versiones semánticas en los nodos:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>MAJOR.MINOR.PATCH
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Una posible interpretación:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">PATCH</code>: corrección interna sin cambios esperados en el contrato o comportamiento relevante;</li>
+  <li><code class="language-plaintext highlighter-rouge">MINOR</code>: nueva capacidad compatible con el contrato actual;</li>
+  <li><code class="language-plaintext highlighter-rouge">MAJOR</code>: cambio incompatible de contrato o comportamiento.</li>
+</ul>
+
+<p>El cuidado está en la expresión “comportamiento relevante”.</p>
+
+<p>En las aplicaciones tradicionales, un cambio que cumple con la API a menudo se considera seguro. En un agente, la respuesta puede cambiar incluso si el JSON sigue siendo idéntico.</p>
+
+<p>Por ejemplo, un clasificador sigue regresando:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre><span class="p">{</span><span class="w">
+  </span><span class="nl">"intent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"confidence"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.91</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El contrato no ha cambiado. Sin embargo, una revisión del prompt podría cambiar la clasificación del 12% de las entradas.</p>
+
+<p>Desde la perspectiva de la API, el cambio es compatible. Desde la perspectiva del producto, podría ser un cambio significativo.</p>
+
+<p>Por lo tanto, SemVer debe ir acompañado de evaluaciones de comportamiento.</p>
+<h2 id="los-contratos-conectan-nodos-de-red">
+  
+  
+    <a href="#los-contratos-conectan-nodos-de-red" class="anchor-heading" aria-labelledby="los-contratos-conectan-nodos-de-red"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Los contratos conectan nodos de red
+  
+  
+</h2>
+    
+
+<p>Los contratos definen cómo fluye la información entre nodos.</p>
+
+<p>Cada conexión debe dejar claro:</p>
+
+<ul>
+  <li>el formato del mensaje;</li>
+  <li>campos obligatorios;</li>
+  <li>campos opcionales;</li>
+  <li>la semántica de cada valor;</li>
+  <li>códigos de error;</li>
+  <li>normas de compatibilidad;</li>
+  <li>límites de tiempo;</li>
+  <li>comportamiento en caso de fracaso.</li>
+</ul>
+
+<p>Un problema frecuente es tratar a JSON como un contrato suficiente.</p>
+
+<p>No lo es.</p>
+
+<p>Considere este campo:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre><span class="p">{</span><span class="w">
+  </span><span class="nl">"confidence"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.82</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El número puede representar una probabilidad calibrada, una puntuación relativa, una heurística de modelo o una estimación sin garantía estadística.</p>
+
+<p>El formato es el mismo, pero la semántica puede cambiar.</p>
+
+<p>Verificación de contratos también significa la versión del significado de los datos.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>classified-intent.v3
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Se debe crear una nueva versión cuando un consumidor no puede interpretar la salida de la misma manera.</p>
+<h2 id="no-todos-los-nodos-deben-ser-un-microservicio">
+  
+  
+    <a href="#no-todos-los-nodos-deben-ser-un-microservicio" class="anchor-heading" aria-labelledby="no-todos-los-nodos-deben-ser-un-microservicio"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> No todos los nodos deben ser un microservicio
+  
+  
+</h2>
+    
+
+<p>La representación de la red no debe convertirse en una justificación para crear docenas de servicios independientes.</p>
+
+<p>Un nodo es una unidad de procesamiento lógico. Se puede implementar como:</p>
+
+<ul>
+  <li>una función dentro de un servicio;</li>
+  <li>un trabajador;</li>
+  <li>una llamada a un modelo;</li>
+  <li>una etapa de flujo de trabajo;</li>
+  <li>un trabajo;</li>
+  <li>una API externa;</li>
+  <li>un microservicio;</li>
+  <li>intervención humana.</li>
+</ul>
+
+<p>La topología lógica y la topología de implementación son decisiones diferentes.</p>
+
+<p>Puedo tener veinte nodos lógicos ejecutando tres servicios. También puedo separar un nodo crítico en un servicio independiente porque requiere una escala específica, aislamiento o gobierno.</p>
+
+<p>La red describe el procesamiento. Los microservicios describen una posible forma de implementación.</p>
+
+<p>Confundir las dos cosas a menudo produce una arquitectura distribuida que es más costosa de lo que el problema requiere.</p>
+<h2 id="la-eliminación-de-un-nodo-también-debe-planificarse">
+  
+  
+    <a href="#la-eliminación-de-un-nodo-también-debe-planificarse" class="anchor-heading" aria-labelledby="la-eliminación-de-un-nodo-también-debe-planificarse"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La eliminación de un nodo también debe planificarse
+  
+  
+</h2>
+    
+
+<p>La eliminación de un nodo en una red de agentes puede ocurrir cuando:</p>
+
+<ul>
+  <li>dos agentes se consolidan;</li>
+  <li>la validación ya no es necesaria;</li>
+  <li>un modelo comienza a realizar múltiples tareas;</li>
+  <li>se interrumpe la integración;</li>
+  <li>se sustituye una política</li>
+  <li>un paso no demuestra suficiente valor.</li>
+</ul>
+
+<p>La eliminación no debe comenzar por eliminar el servicio.</p>
+
+<p>Primero, el nodo puede ser eliminado de la ruta principal. Luego, continúa recibiendo tráfico en modo de sombra para comparar. Luego, los consumidores y los contratos antiguos son desactivados. Solo entonces se elimina el componente.</p>
+
+<p>Este enfoque evita que aparezca una dependencia apenas visible solo después del apagado.</p>
+<h2 id="reversión-de-nodos-o-de-redes">
+  
+  
+    <a href="#reversión-de-nodos-o-de-redes" class="anchor-heading" aria-labelledby="reversión-de-nodos-o-de-redes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Reversión de nodos o de redes?
+  
+  
+</h2>
+    
+
+<p>Es una decisión que debe ser explícita.</p>
+
+<p>Cuando el contrato sigue siendo compatible, puede ser posible revertir solo un nodo:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>intent-classifier 2.4.0 → 2.3.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Pero una nueva versión del nodo puede haber sido desplegada junto con:</p>
+
+<ul>
+  <li>un nuevo contrato;</li>
+  <li>una nueva regla de enrutamiento;</li>
+  <li>una nueva política;</li>
+  <li>una nueva versión del siguiente agente.</li>
+</ul>
+
+<p>En este caso, el retroceso solo puede producir una combinación que nunca se ha probado.</p>
+
+<p>La alternativa más segura es reactivar una versión anterior del gráfico:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>customer-support-graph 7.3.0 → 7.2.1
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Por lo tanto, cada versión del gráfico debe ser inmutable. Un manifiesto publicado no debe cambiarse silenciosamente. Un cambio debe generar una nueva versión.</p>
+<h2 id="la-observabilidad-debe-seguir-la-topología">
+  
+  
+    <a href="#la-observabilidad-debe-seguir-la-topología" class="anchor-heading" aria-labelledby="la-observabilidad-debe-seguir-la-topología"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La observabilidad debe seguir la topología
+  
+  
+</h2>
+    
+
+<p>En una red de agentes, los registros aislados de microservicios no son suficientes.</p>
+
+<p>Cada ejecución debe llevar un identificador de correlación de principio a fin. Idealmente, el seguimiento debería mostrar:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+</pre></td><td class="rouge-code"><pre>Entrada
+  → Normalização
+  → Classificação
+  → Busca de contexto
+  → Decisão
+  → Execução
+  → Consolidação
+  → Saída
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Cada nodo debe registrar al menos:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+</pre></td><td class="rouge-code"><pre>trace_id
+graph_version
+node_name
+node_version
+contract_version
+prompt_version
+model_version
+runtime_revision
+duration
+status
+token_usage
+estimated_cost
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>De esta manera, cuando se informa de una respuesta incorrecta, será posible reconstruir la ejecución.</p>
+
+<p>Sin esto, la investigación tiende a terminar con preguntas vagas:</p>
+
+<blockquote>
+  <p>¿Qué modelo estaba funcionando en ese momento?</p>
+</blockquote>
+
+<blockquote>
+  <p>¿Se había actualizado ya el aviso?</p>
+</blockquote>
+
+<blockquote>
+  <p>¿El nuevo clasificador recibió todo el tráfico?</p>
+</blockquote>
+
+<blockquote>
+  <p>¿El cliente siguió la regla anterior o la nueva?</p>
+</blockquote>
+
+<p>Una arquitectura versionada sin telemetría sigue siendo difícil de operar.</p>
+<h2 id="probar-la-red-no-solo-los-nodos">
+  
+  
+    <a href="#probar-la-red-no-solo-los-nodos" class="anchor-heading" aria-labelledby="probar-la-red-no-solo-los-nodos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Probar la red, no solo los nodos
+  
+  
+</h2>
+    
+
+<p>Las pruebas unitarias y las pruebas por contrato siguen siendo importantes, pero no validan por sí mismas el comportamiento emergente de la red.</p>
+
+<p>Incluiría al menos tres niveles de evaluación.</p>
+
+<p>El primero valida el nodo de forma aislada. ¿El clasificador reconoce las intenciones esperadas? ¿El agente devuelve JSON válido? ¿La herramienta funciona correctamente?</p>
+
+<p>El segundo valida las conexiones. ¿La salida de un nodo es interpretada correctamente por el siguiente? ¿Son compatibles los contratos? ¿Se manejan errores?</p>
+
+<p>El tercero valida el gráfico completo. Dada una entrada conocida, ¿llega el sistema al resultado esperado? ¿Era la ruta elegida apropiada? ¿Estaba el coste y la latencia dentro del límite?</p>
+
+<p>En los sistemas de agentes, este tercer nivel es el equivalente más cercano a una prueba de producto.</p>
+<h2 id="la-versión-de-red-es-una-decisión-de-producto">
+  
+  
+    <a href="#la-versión-de-red-es-una-decisión-de-producto" class="anchor-heading" aria-labelledby="la-versión-de-red-es-una-decisión-de-producto"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La versión de red es una decisión de producto
+  
+  
+</h2>
+    
+
+<p>No es necesario crear una nueva versión del gráfico solo cuando hay un cambio técnico.</p>
+
+<p>Puede representar una decisión de producto:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>support-graph 7.4.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Versión <code class="language-plaintext highlighter-rouge">7.4.0</code> los síntomas pueden incluir:</p>
+
+<ul>
+  <li>un nuevo agente de retención;</li>
+  <li>una política más restrictiva para las cancelaciones;</li>
+  <li>recuperación de contexto mejorada;</li>
+  <li>aprobación humana para ciertos casos;</li>
+  <li>un modelo más barato para solicitudes simples.</li>
+</ul>
+
+<p>Esto significa que la versión de red se puede vincular directamente a las métricas de negocio:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+</pre></td><td class="rouge-code"><pre>taxa de resolução
+tempo médio de resposta
+custo por conversa
+taxa de transferência humana
+taxa de erro
+satisfação do cliente
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>El CTO ya no solo observa la disponibilidad y latencia, sino que comienza a relacionar cada composición de la red con el resultado producido.</p>
+<h2 id="una-estrategia-práctica-de-control-de-versiones">
+  
+  
+    <a href="#una-estrategia-práctica-de-control-de-versiones" class="anchor-heading" aria-labelledby="una-estrategia-práctica-de-control-de-versiones"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una estrategia práctica de control de versiones
+  
+  
+</h2>
+    
+
+<p>Para implementar este enfoque, separaría el versionado en cuatro dimensiones.</p>
+
+<p><strong>Versión de nodo</strong> identifica la implementación de un agente o etapa.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>intent-classifier: 2.4.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p><strong>Versión del contrato</strong> identifica el formato y la semántica de la comunicación.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>classified-intent.v3
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p><strong>Versión de comportamiento</strong> identifica mensajes, plantillas, políticas y herramientas.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>intent-classifier-runtime.14
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p><strong>Versión gráfica</strong> identifica la composición completa de la red.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>customer-support-graph: 7.3.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>La ejecución debe registrar los cuatro.</p>
+
+<p>Con esto, la organización es capaz de cambiar un componente de forma aislada sin perder la capacidad de identificar qué sistema estaba realmente en producción.</p>
+<h2 id="el-error-de-versionar-todo-como-un-monolito">
+  
+  
+    <a href="#el-error-de-versionar-todo-como-un-monolito" class="anchor-heading" aria-labelledby="el-error-de-versionar-todo-como-un-monolito"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El error de versionar todo como un monolito
+  
+  
+</h2>
+    
+
+<p>Una alternativa sería publicar una única versión para toda la plataforma:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>chatbot-platform: 12.7.0
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Esto simplifica la comunicación pero crea acoplamiento operativo.</p>
+
+<p>Una pequeña solución a un agente puede requerir una nueva versión global. Diferentes equipos ahora dependen de la misma ventana de lanzamiento. Girar hacia atrás un componente puede obligar a todos los demás a ser revertidos.</p>
+
+<p>En el extremo opuesto, solo los servicios de control de versiones individualmente también fallan. La compañía conoce las piezas, pero no puede reconstruir la composición.</p>
+
+<p>La solución está en el medio:</p>
+
+<ul>
+  <li>nodos con ciclos independientes;</li>
+  <li>contratos explícitos;</li>
+  <li>comportamiento inalterable;</li>
+  <li>gráficos versionados;</li>
+  <li>liberaciones reproducibles.</li>
+</ul>
+<h2 id="evolucionar-por-sustitución-no-por-reconstrucción">
+  
+  
+    <a href="#evolucionar-por-sustitución-no-por-reconstrucción" class="anchor-heading" aria-labelledby="evolucionar-por-sustitución-no-por-reconstrucción"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Evolucionar por sustitución, no por reconstrucción
+  
+  
+</h2>
+    
+
+<p>La principal ventaja de representar el sistema como una red es mostrar que puede evolucionar reemplazando gradualmente los nodos.</p>
+
+<p>Un agente antiguo puede permanecer activo mientras se evalúa el nuevo. Un nodo más caro solo se puede usar en casos difíciles. Un componente especializado se puede agregar a una capa sin cambiar los consumidores finales.</p>
+
+<p>La plataforma deja de ser una cinta rígida y se convierte en una red evolutiva.</p>
+
+<p>Pero esta flexibilidad solo funciona cuando sabemos exactamente:</p>
+
+<ul>
+  <li>cual nodo estaba activo;</li>
+  <li>qué versión se utilizó;</li>
+  <li>qué contrato conecta los componentes;</li>
+  <li>qué configuración determinó el comportamiento;</li>
+  <li>que la topología produjo la salida.</li>
+</ul>
+
+<p>Sin esto, la flexibilidad se convierte en indeterminación.</p>
+<h2 id="comience-con-la-versión-gráfica">
+  
+  
+    <a href="#comience-con-la-versión-gráfica" class="anchor-heading" aria-labelledby="comience-con-la-versión-gráfica"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Comience con la versión gráfica
+  
+  
+</h2>
+    
+
+<p>Verificación de solo los microservicios no le permite reconstruir el sistema que produjo una respuesta. La investigación debe comenzar con otra pregunta:</p>
+
+<blockquote>
+  <p>¿Qué versión de la red produjo esta decisión?</p>
+</blockquote>
+
+<p>Si estuviera implementando este flujo, comenzaría registrando la versión del gráfico junto con el rastro de cada ejecución. Luego agregaría las versiones de contrato, las indicaciones, las plantillas y las herramientas. Este primer paso ya transforma una investigación basada en suposiciones en una investigación basada en evidencia.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: AI, Agentes, Arquitectura, Microservicios, Versiones, Observabilidad</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/">¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/de-la-improvisacion-a-la-coleccion-un-agente-para-organizar-mis-frases-de-bajo-y-guitarra/">De la improvisación a la colección: un agente para organizar mis frases de bajo y guitarra</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/versionar-es-crear-puntos-de-control/">Versionar es crear puntos de control</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/como-usar-langfuse-v4-para-transformar-trazas-en-pruebas-para-la-proxima-version/">Cómo usar Langfuse v4 para transformar trazas en pruebas para la próxima versión</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/pipeline-de-agentes-rede-versionada/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/how-to-version-an-agent-network-beyond-microservices/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/" rel="canonical">https://www.gpupo.com/es/tecnologia/como-crear-una-red-de-agentes-mas-alla-de-los-microservicios/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+

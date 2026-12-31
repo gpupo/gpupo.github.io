@@ -1,0 +1,1085 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Gilmar Pupo — Writing</title>
+    <link>https://www.gpupo.com/en/writing/</link>
+    <description>Writing: Personal writing on technology, software architecture, artificial intelligence, music, musical gear, and creative exploration.</description>
+    <language>en</language>
+    <atom:link href="https://www.gpupo.com/en/writing/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    
+    <item>
+      <title>The extraordinary value of ordinary things</title>
+      <link>https://www.gpupo.com/en/writing/the-extraordinary-value-of-ordinary-things/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/the-extraordinary-value-of-ordinary-things/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>Fifteen years on, the most interesting part of a photo may be the very bit I’d have cropped out before posting it.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. English translation: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/escrita/o-extraordinario-valor-das-coisas-banais/" hreflang="pt-BR">Portuguese original</a>.</p><p>“But who’s going to care what you had for lunch?”</p>
+
+<p>I am. It took me about fifteen years to get interested.</p>
+
+<p>I remembered that old joke about Twitter while I was using Codex to dig through the archive I’d downloaded from my account. That’s how I discovered <a href="https://www.gpupo.com/en/writing/the-diary-i-didnt-know-i-was-keeping/">the diary I didn’t know I was keeping</a>.</p>
+
+<p>Among the 15,717 posts were links to a blog I used to keep on Tumblr. Following them, I managed to recover 38 images.</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/o-extraordinario-valor-das-coisas-banais/quer-sagu.webp">
+    <img src="https://www.gpupo.com/assets/images/o-extraordinario-valor-das-coisas-banais/quer-sagu.webp" alt="A ladle of sago pearls in red syrup over a pot on the stove. A spoon with a floral handle rests in the pot." width="612" height="612" loading="eager" decoding="async" />
+  </a>
+  <figcaption>“Want some sago pudding?” Photo by Gilmar Pupo, posted <a href="https://www.tumblr.com/g1mar/7270569597">on Tumblr on July 5, 2011</a>. Converted to WebP without cropping.</figcaption>
+</figure>
+
+<p>I got to thinking about how I’d photograph a dish I’d just made today. I’d probably clear the clutter off the table, move in a little closer and crop the photo to hide the mess in the kitchen.</p>
+
+<p>Fifteen years from now, I may well want to see the kitchen.</p>
+
+<p>What color were the cabinets? What was hanging on the fridge? Whose handwriting was that on the scrap of paper held up by a magnet?</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/o-extraordinario-valor-das-coisas-banais/desenho-na-geladeira.webp">
+    <img src="https://www.gpupo.com/assets/images/o-extraordinario-valor-das-coisas-banais/desenho-na-geladeira.webp" alt="A red magnet holds a drawing of a purple bird with a beak and yellow feet to the refrigerator." width="612" height="612" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>“Meanwhile, on my fridge…” Photo by Gilmar Pupo, posted <a href="https://www.tumblr.com/g1mar/9458274136">on Tumblr on August 27, 2011</a>. Converted to WebP without cropping.</figcaption>
+</figure>
+
+<p>When we tell an old story, every now and then we’ll let slip a “that’s how it always was at our house.”</p>
+
+<p>How long did <em>always</em> last?</p>
+
+<p>Imagine a family whose <em>always</em> lasted two or three years. Everybody met in the kitchen at lunchtime. Then someone changed jobs and started getting home later, someone else started eating out and little by little the table got too big.</p>
+
+<p>Someone writing that family’s history might remember to mention the change of jobs. But who would think to record how many places were set at the table on a Tuesday?</p>
+
+<p>That’s when I realized how hard a task I’d given Codex. Out of thousands of entries, how do you decide <a href="https://www.gpupo.com/en/tech/how-to-use-a-harness-as-a-note-taking-assistant/#annotating-is-no-longer-managing-files">what deserves a note in Obsidian</a>? Left to my own devices, I’d have framed the shot to leave out precisely what I’d like to see today.</p>
+
+<p>Next time I photograph lunch, I think I’ll take two steps back.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The diary I didn’t know I was keeping</title>
+      <link>https://www.gpupo.com/en/writing/the-diary-i-didnt-know-i-was-keeping/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/the-diary-i-didnt-know-i-was-keeping/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>I asked Codex to help me look through my Twitter archive for things missing from my Obsidian notes. We even found a treasure hunt with the kids.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. English translation: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/escrita/o-diario-que-eu-nao-sabia-que-estava-escrevendo/" hreflang="pt-BR">Portuguese original</a>.</p><p>If you asked me whether I kept a diary in 2010, I’d say no.</p>
+
+<p>That year I posted 7,507 times on <a href="https://pt.wikipedia.org/wiki/Twitter">Twitter</a>. I missed just two days.</p>
+
+<p>I found that out when I unzipped the archive I’d downloaded from Twitter. It contained 15,717 posts.</p>
+
+<p>What on earth did I have to say on Twitter?</p>
+
+<p>One day in July 2009, for instance, I wrote about how I’d impressed a group of kids with <a href="https://twitter.com/gpupo/status/2714066271">a lightsaber app on my phone</a>. I used <a href="https://twitter.com/gpupo/status/2714088290">the phone’s GPS</a> to show them where a treasure was buried and <a href="https://twitter.com/gpupo/status/2714098457">a clip from a podcast</a> to make it sound as though we’d just received a message from aliens.</p>
+
+<p>The <a href="https://twitter.com/gpupo/status/2714101208">fourth tweet</a> was four words long.</p>
+
+<blockquote>
+  <p>Being a dad rocks</p>
+</blockquote>
+
+<p>In the first three, I explained how I’d set up the game. It’s in the fourth that I recognize the diary.</p>
+
+<p>I gave Codex access to my posting history and <a href="https://www.gpupo.com/en/tech/obsidian-bases-for-organizing-notes-and-working-with-ai-agents/">my Obsidian vault</a>. We worked our way through it one subject at a time. What books was I reading? What projects was I working on? What was I learning?</p>
+
+<p>Reading a book, for instance, can leave a trail that stretches over months. First I ask someone for a recommendation. Then I comment on a chapter. Years later I find <a href="https://www.gpupo.com/en/tech/how-i-manage-my-personal-notes-in-2026-q3-the-basics-of-taking-notes-and-keeping-records/#capture-record-and-elaborate">my note on that book in Obsidian</a> with the title and author. The comment I made halfway through the book might be just what’s missing from the note.</p>
+
+<figure class="editorial-photo">
+  <a href="https://www.gpupo.com/assets/images/o-diario-que-eu-nao-sabia-que-estava-escrevendo/esboco-twitter-jack-dorsey.webp">
+    <img src="https://www.gpupo.com/assets/images/o-diario-que-eu-nao-sabia-que-estava-escrevendo/esboco-twitter-jack-dorsey.webp" alt="Twitter sketched in blue ink on lined paper, with “reading” in the status field and a “set” button on the right." width="1280" height="1439" loading="eager" decoding="async" />
+  </a>
+  <figcaption>In Jack Dorsey’s 2006 sketch of Twitter, the example status is <em>reading</em>. Image by <a href="https://commons.wikimedia.org/wiki/File:Twttr_sketch-Dorsey-2006.jpg">Jack Dorsey via Wikimedia Commons</a>, licensed under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized and converted to WebP.</figcaption>
+</figure>
+
+<p>Codex looked for those connections and I checked what it found. Sometimes all it took was an extra line in an existing note. Other times a string of posts told a whole story. We kept the dates and links so I could go back to what I’d written at the time.</p>
+
+<p>Little by little we also gathered accounts of trips, music, movies and experiments with technology.</p>
+
+<p>So far, 781 tweets have made it into my notes. Some of the links still worked. Following those leads, we managed to <a href="https://www.gpupo.com/en/writing/the-extraordinary-value-of-ordinary-things/">recover 38 images from an old Tumblr blog of mine</a>.</p>
+
+<p>My favorite part was tracing the genealogy of my own ideas.</p>
+
+<p>A few months after the treasure hunt, <a href="https://twitter.com/gpupo/status/5977572402">I recorded a math lesson</a>.</p>
+
+<blockquote>
+  <p>Teaching the kids fractions with Bis chocolate wafers = quick lesson</p>
+</blockquote>
+
+<p>The other day <a href="https://www.gpupo.com/en/music/hearing-chord-functions-from-whatsapp-to-the-keyboard/">I asked Mira to turn something my music teacher had explained into a game</a>. The music stops on a chord and I have to tell by ear whether it’s at rest, moving along or asking for resolution.</p>
+
+<p>Apparently, I’m still making up games to teach someone something.</p>
+
+<p>Some of the things I think of as recent interests were already on my mind back then. There are also ideas I dropped, forgot about and apparently had all over again.</p>
+
+<p>Now, whenever I have what feels like an original idea, I can open Obsidian and run a search. Who knows? I might already have disagreed with it in 2010.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The creative act begins long before we sit down to create</title>
+      <link>https://www.gpupo.com/en/writing/the-creative-act-begins-long-before-we-sit-down-to-create/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/the-creative-act-begins-long-before-we-sit-down-to-create/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>Reading Rick Rubin’s The Creative Act brought me back to listening, the books I read and the experiences that find their way into my writing and music.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-24T00:00:00-03:00">2026-12-24</time>. English translation: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/escrita/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/" hreflang="pt-BR">Portuguese original</a>.</p><p>On November 14, 2026, all four members of the Red Hot Chili Peppers took the stage at the Rock &amp; Roll Hall of Fame dressed as Rick Rubin. They played <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Red%20Hot%20Chili%20Peppers%20Give%20It%20Away" data-streaming-track="" data-artist="Red Hot Chili Peppers" data-title="Give It Away">Give It Away</a></em> from <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Red%20Hot%20Chili%20Peppers%20Blood%20Sugar%20Sex%20Magik" data-streaming-track="" data-artist="Red Hot Chili Peppers" data-title="Blood Sugar Sex Magik" data-kind="album">Blood Sugar Sex Magik</a></em>, the album Rubin produced in 1991. Neil Young introduced him at the ceremony honoring him for musical excellence.</p>
+
+<p>The Rock &amp; Roll Hall of Fame shared the moment on social media in December. It strikes me as a good place to start talking about a book I picked up this week, Rick Rubin’s <em><a data-component="UI-001" class="streaming-track" href="https://sextante.com.br/products/o-ato-criativo" data-book-link="" data-title="O ato criativo" data-author="Rick Rubin" data-query="O ato criativo Rick Rubin">O ato criativo: Uma forma de ser</a></em>.</p>
+
+<p>It is interesting that a producer associated with such a large number of important works has written a book whose central concern does not seem to be production.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/rick-rubin.webp" alt="Rick Rubin in white t-shirt, with long hair and gray beard, in front of a dark background." width="631" height="802" loading="lazy" />
+  <figcaption>Rick Rubin. Photo by <a href="https://commons.wikimedia.org/wiki/File:RickRubinSept09.jpg">jasontheexploder via Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>) Converted to WebP, without cropping.</figcaption>
+</figure>
+
+<h2 id="the-producer-who-talks-about-a-way-of-life">The producer who talks about a way of life</h2>
+
+<p>Rick Rubin helped found Def Jam, participated in the rapprochement between hip-hop and rock audiences, worked with Beastie Boys, Slayer, Johnny Cash, Red Hot Chili Peppers, Adele and The Strokes, among other artists, and received nine Grammys.</p>
+
+<p>It is difficult to find an aesthetic unit in such different works. The aspect that interests me in your trajectory is precisely your ability to work with artists without forcing them to assume a single musical identity.</p>
+
+<p>Rock &amp; Roll Hall of Fame himself describes his method as a search for the essence of the work, removing excesses and valuing interpretation and emotion.</p>
+
+<p>Instead of building a signature that needs to appear in all the songs, your work can be understood as creating conditions for different artists to find their own expression.</p>
+
+<p>Reading the book offered me a way to think about this willingness to listen that goes beyond the studio.</p>
+
+<h2 id="creativity-as-a-disposition">Creativity as a disposition</h2>
+
+<p>I started reading on December 23rd, and in the first chapter, I wrote down a note in my notebook:</p>
+
+<blockquote>
+  <p>When Rick Rubin describes human creativity, I get the impression that I’m reading J. R. R. Tolkien describing the hobbits.</p>
+</blockquote>
+
+<p>Not because I have identified a relationship between the works of the two authors. It is a personal association, emerged at that time of reading.</p>
+
+<p>In Tolkien, hobbits give importance to meals, garden, stories, friendships and shared life. There are beauty in these things that, seen from a strictly productive logic, could be considered irrelevant.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-ato-criativo-nao-comeca-quando-nos-sentamos-para-criar/hobbiton.webp" alt="Round door houses on the green slope of Hobbiton, with trees and clouds reflected in the water." width="1320" height="880" />
+  <figcaption>The Hobbiton film set in New Zealand. Photo by <a href="https://commons.wikimedia.org/wiki/File:Hobbit_holes_reflected_in_water.jpg">Jackie.lck via Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>) Resized and converted to WebP without cropping.</figcaption>
+</figure>
+
+<p>The world doesn’t have to be extraordinary all the time to awaken our interest.</p>
+
+<p>A conversation with a friend, a walk, the attention to the sound of a wind-driven tree or the discovery of an ancient song can affect us in ways that we cannot always explain immediately.</p>
+
+<p>Perhaps creativity is also related to the willingness to understand these experiences, without having to decide in advance what we will do with them.</p>
+
+<h2 id="the-source-and-the-spiritual-dimension">The Source and the Spiritual Dimension</h2>
+
+<p>Rubin uses the concept of <em>Source</em>, a Source that would not be limited to individual consciousness. His conception of creativity involves receiving possibilities from the world, from our experiences, from memory and from inner processes of which we do not always have full consciousness.</p>
+
+<p>In <a href="https://www.complex.com/music/a/eric-skelton/rick-rubin-interview-the-creative-act">an interview with Complex</a>, Rubin says the Source can mean different things, including energy, universal intelligence, nature or God. He leaves room for more than one religious interpretation.</p>
+
+<p>This perspective introduces a spiritual dimension in the discussion of the creative act. The image of the artist exclusively as the one who produces something is replaced by that of someone who also receives, perceives and transforms.</p>
+
+<p>As a Christian, I do not need to identify Rubin’s Source with the God I know in the Scriptures to find value in this reflection.</p>
+
+<p>There is an important distinction for me between creation and the Creator. But there is also a relationship between contemplating what exists and recognizing that not everything begins in our own capacity to produce.</p>
+
+<p>Psalm 19, for example, presents the contemplation of the heavens in relation to the glory of God. This reading of nature belongs to a tradition different from the open spiritual conception described by Rubin, but allows for an interesting dialogue about attention, gratitude and astonishment before existence.</p>
+
+<p>Silence, prayer and contemplation do not need to be instruments to increase our productivity. They are dimensions of a life that has value in itself.</p>
+
+<p>And this life can also feed art.</p>
+
+<h2 id="listen-to-what-happens-inside-and-outside-of-us">Listen to what happens inside and outside of us</h2>
+
+<p>One of Rubin’s formulations that interests me most appears in the discussion about perception. He describes two possible movements: calming down what happens inside to better understand the outside and reducing the external noise to understand what happens inside us.</p>
+
+<p>There are times when I need to pay more attention to the world.</p>
+
+<p>There are others where I need to interrupt the flow of stimuli to realize the effect the world has produced on me.</p>
+
+<p>It’s not just about looking for great experiences. An important part of the creative raw material is what we feel, remember and observe in everyday life.</p>
+
+<p>Rubin also distinguishes the act of realizing the analysis of what we perceive. An experience can be lived before we try to explain it or classify it.</p>
+
+<p>This distinction seems particularly interesting to me in a time when we have developed tools that can transform almost any experience into organized information.</p>
+
+<p>I can catalogue a musical collection, transcribe a conversation, organize the notes of a book and retrieve hundreds of references with the help of artificial intelligence agents. All these activities can enrich my work.</p>
+
+<p>But there is a difference between organizing an experiment and paying attention to it.</p>
+
+<h2 id="a-musician-needs-repertoire-and-a-life-to-draw-on">A musician needs repertoire and a life to draw on</h2>
+
+<p>In recent days, I have devoted part of my time to organizing a music inventory and studying the creative processes of composers. I am also experiencing a way of using artificial intelligence to prepare the raw material of a Christian song I wish to write.</p>
+
+<p>I wrote about that process in <a href="https://www.gpupo.com/en/music/i-dont-want-ai-to-write-my-music/"><em>I don’t want AI to write my music</em></a>. It eventually led to a game called O Sabiá e a Canção que Ainda Não Existe.</p>
+
+<p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/o-sabia-e-a-cancao-que-ainda-d25c8a47-or6x0xb1xbwxbh0/y1G5ABExGAsnFVh5kwgRpec398VnfhzVY_wPvRh54mw" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Play O Sabiá e a Canção que Ainda Não Existe</span><span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+
+<p>One setting in the game is the Garden of Little Things. Its purpose is to invite the player to look, listen and discover possibilities in the surroundings. A chord progression or another music theory exercise would be beside the point there.</p>
+
+<p>The garden may be the part of the project that best represents the idea I found in Rubin’s reading.</p>
+
+<p>Of course, studying music is still necessary. I want to learn about harmony, rhythm, intervals and composition. I do not see contemplation and technical discipline as competing activities.</p>
+
+<p>But the domain of technique does not answer the question about what I want to express.</p>
+
+<p>I can learn to build a musical phrase. What leads me to want to build it may have happened during a walk, in a conversation, in reading a book or in a moment of prayer.</p>
+
+<h2 id="not-every-experience-needs-to-turn-into-a-work">Not every experience needs to turn into a work</h2>
+
+<p>There is a temptation to transform even contemplation into another technique of productivity: to walk to have ideas, to read to produce texts, to listen to music to expand the repertoire, to rest to work better afterwards.</p>
+
+<p>There is not necessarily a problem with these consequences. The problem arises when they become the only justification for each activity.</p>
+
+<p>The hobbits that came to my memory during the reading did not need to transform the pleasure of cultivating a garden into a personal development project.</p>
+
+<p>I believe that we can recover something from that disposition to live without turning everything into a means to achieve another goal.</p>
+
+<p>A song can be born from these experiences, a text too, but that’s not an obligation.</p>
+
+<p>Perhaps it is precisely there that creativity as a way of being is distinguished from the creativity understood only as the ability to produce works.</p>
+
+<h2 id="what-artificial-intelligence-cant-live-for-me">What artificial intelligence can’t live for me</h2>
+
+<p>Then I turn to the question of the delegation I have been investigating.</p>
+
+<p>Artificial intelligence can help me find a repertoire, compare text versions, prepare musical exercises and record observations. I can even use these tools to develop a game about creativity.</p>
+
+<p>But they do not replace the experience of listening to a song, living with people, contemplating nature, praying or letting me transform for what I am living.</p>
+
+<p>It is not a dispute over who produces the largest volume of works. It is a reflection on the experiences I want to preserve as part of my formation.</p>
+
+<p>I’ve only just started reading Rick Rubin. I may revise some of these impressions as I go. For now, his ideas and the memory of the hobbits help me put into words something I want to keep exploring.</p>
+
+<p><strong>The creative act doesn’t necessarily begin when we sit down to create. It begins with the way we approach life.</strong></p>
+
+<hr />
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>Rick Rubin. <em><a data-component="UI-001" class="streaming-track" href="https://sextante.com.br/products/o-ato-criativo" data-book-link="" data-title="O ato criativo" data-author="Rick Rubin" data-query="O ato criativo Rick Rubin">O ato criativo: Uma forma de ser</a></em>. Translated by Beatriz Medina. <a href="https://sextante.com.br/products/o-ato-criativo">Sextante, 2023</a>.</li>
+  <li>Penguin Random House. <a href="https://penguinrandomhousehighereducation.com/book/?isbn=9780593652886">The Creative Act — Excerpt from the original edition</a>, especially the reflections on perception, Source and experience filters.</li>
+  <li>Complex. <a href="https://www.complex.com/music/a/eric-skelton/rick-rubin-interview-the-creative-act">Creative, According to Rick Rubin</a>.</li>
+  <li>Rock &amp; Roll Hall of Fame. <a href="https://rockhall.com/inductees/rick-rubin/">Rick Rubin — Musical Excellence, 2026</a>.</li>
+  <li>Rock &amp; Roll Hall of Fame. <a href="https://www.prnewswire.com/news-releases/rock--roll-hall-of-fame-celebrates-the-2026-inductee-class-at-41st-annual-induction-ceremony-302940849.html">Communiqué on the ceremony of November 14, 2026</a>.</li>
+  <li>Recording Academy. <a href="https://www.grammy.com/artists/rick-rubin/13812/">Rick Rubin — Grammy Awards and Nominations</a>.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Why is writing simple lyrics so hard?</title>
+      <link>https://www.gpupo.com/en/writing/why-is-writing-simple-lyrics-so-hard/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/why-is-writing-simple-lyrics-so-hard/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>Trying to turn a sentence into two lines showed me how much I still need to learn about choosing words, hearing melody, and leaving space in a song.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/por-que-e-tao-dificil-escrever-uma-letra-simples/" hreflang="pt-BR">Portuguese original</a>.</p><p>I can spend several paragraphs developing an idea. If a sentence is ambiguous, I can add an example, qualify it, or return to the subject later. In a conversation with my friend Eduardo Hayashi about songwriting and artificial intelligence, I admitted that this ease gets in my way when I try to write lyrics. I want to communicate a feeling in four lines and end up trying to explain it entirely.</p>
+
+<p>I understood the difficulty better when I looked at a sentence I had written. I wanted to offer someone company, but before extending the invitation, I felt a need to explain why and even measure the little I thought I could offer.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/por-que-e-tao-dificil-escrever-uma-letra-simples.webp" alt="Crossed-out draft beside a sheet with two lines represented by blue strokes, a pen, and part of an acoustic guitar." width="1600" height="900" loading="eager" decoding="async" />
+  <figcaption>AI-generated editorial illustration for this article.</figcaption>
+</figure>
+
+<h2 id="a-sentence-as-a-seed">A sentence as a seed</h2>
+
+<blockquote>
+  <p>The days are difficult and, although I feel I do little, I want to be part of your journey, making it a little lighter.</p>
+</blockquote>
+
+<p>I tried imagining what might become a lyric. One possibility on paper was:</p>
+
+<blockquote>
+  <p>Quando o dia pesar,&gt; Deixa eu andar com você.</p>
+</blockquote>
+
+<p>In English: “When the day weighs heavy, let me walk with you.”</p>
+
+<p>Gone were the qualification about how little I do and the explanation that I wanted to make the journey lighter. In came the weight of the day and the gesture of walking together. “Deixa eu,” or “let me,” also changed the invitation. The other person can imagine what kind of day weighed heavily and what company in it might mean.</p>
+
+<p>A phrase such as “I want to help you face the difficulties you are experiencing” states the intention. “I want to be by your side” comes closer to a declaration. “If the road grows heavy, share the journey with me” places an image between the intention and the listener. All three make sense on paper. I still want to hear how much space each leaves when sung.</p>
+
+<h2 id="the-time-of-a-sung-phrase">The time of a sung phrase</h2>
+
+<p>An article’s reader can stop, go back, or linger over a passage. When I write to sing, the phrase must find its place in musical time. Syllables fall at different points in the pulse, some vowels can stretch, and at some point you need to breathe.</p>
+
+<p>In the two Portuguese lines, “pesar” and “você” end on stressed syllables. I want to hear what happens if the melody gives those syllables time and how much of the phrase fits before the next breath. Pat Pattison uses prosody to consider how lyric, melody, rhythm, and harmony can work together in a song’s expression. <a href="https://online.berklee.edu/takenote/prosody-in-music-and-songwriting/">Pat Pattison — Prosody in Music and Songwriting</a>.</p>
+
+<h2 id="between-legião-urbana-and-jota-quest">Between Legião Urbana and Jota Quest</h2>
+
+<p>Talking with Eduardo, I used an informal comparison to locate my difficulty. I can imagine beginning with something I associate with part of Legião Urbana’s repertoire, using narrative or reflective phrases. That is close to the way I already write.</p>
+
+<p>In many Jota Quest songs, what catches my attention is how a short phrase works with melody, repetition, and the band’s pulse. That relationship is what I would struggle to write. With my habit of explaining, it is easy to fill with words a stretch of time where music could do part of the work.</p>
+
+<h2 id="what-changes-when-a-phrase-returns">What changes when a phrase returns</h2>
+
+<p>When reviewing an article, I generally cut a sentence that merely repeats an idea. In a song, the same phrase can return over another chord or with a different vocal attack. It can return after an instrument enters the arrangement. Even with the same words, our listening now carries what happened between occurrences.</p>
+
+<p>I associate this with a passage I played on bass. I held the note while the harmony changed around it and began hearing a different role for that sound. If I repeat “Deixa eu andar com você,” I want to discover what changes when I give the line a different accompaniment. <a href="https://www.gpupo.com/en/music/the-same-note-is-not-always-the-same-note/">The same note is not always the same note</a>.</p>
+
+<p>I have a few references to guide that listening. With Jorge Ben Jor, I want to notice where words sit in the pulse. With Gilberto Gil, the sounds of words within phrases. With Djavan, how an image coexists with melody and harmony. With Nando Reis, everyday elements that carry a feeling. I also want to hear how Paul McCartney distributes a few words through a melody, how Bill Withers uses repetition, and what vocal interpretation adds to the message when I hear Paulo César Baruk.</p>
+
+<h2 id="what-to-do-with-the-variations">What to do with the variations</h2>
+
+<p>I used ChatGPT to explore ways to express the initial sentence. I requested reformulations, tried literary references, and explored lyric structures. Talking with Eduardo left the question of what I learn by receiving alternatives I might take a long time to imagine. <a href="https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/">Artificial intelligence, art, and the value of the journey</a>.</p>
+
+<p>I can read the variations and ask which word changed the intention, which image eliminated the need for explanation, and where a line became difficult to sing. What I still want to discover is whether comparing those choices helps me make them when I return to writing alone.</p>
+
+<h2 id="taking-the-two-lines-to-the-instrument">Taking the two lines to the instrument</h2>
+
+<p>One experiment I want to try is starting with a free paragraph, reducing it to a sentence, and imposing a ten-word limit on one version. Then trying two lines, replacing an explanation with an image, and singing the result over two chords. I can hear where I run out of breath, repeat a line, and remove a word to see what happens.</p>
+
+<p>On guitar, I have been learning to notice the space between phrases. A pause can let the previous note ring or give me time to hear what comes next. I imagine that in lyrics, too, I can leave an interval where I would once have added another explanation.</p>
+
+<p>For now, I have two lines on paper. I want to sing “Quando o dia pesar,” pause, and hear whether “Deixa eu andar com você” still needs anything else.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Artificial intelligence, art, and the value of the journey</title>
+      <link>https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>A conversation with Eduardo Hayashi made me reconsider the place of artificial intelligence in my lyric drafts and in what I still want to learn at the piano.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-09T00:00:00-03:00">2026-12-09</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/inteligencia-artificial-arte-e-o-valor-da-caminhada/" hreflang="pt-BR">Portuguese original</a>.</p><p>I had set myself a rule: write music without help from artificial intelligence. This week, I reconsidered that rule after asking ChatGPT for five ways to say something I had already written. I could imagine lyrics with elaborate sentences. What I struggled with was expressing the same idea in a few words.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/inteligencia-artificial-arte-e-o-valor-da-caminhada/trilha-na-mata.webp" alt="A person walks away along a narrow trail surrounded by dense green foliage." width="1500" height="1000" loading="lazy" decoding="async" />
+  <figcaption>A walk through the woods. Deishini Mariam / <a href="https://commons.wikimedia.org/wiki/File:A_person_walking_on_a_path_through_a_dense_forest.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
+</figure>
+
+<p>My friend Eduardo Hayashi and I have been talking about music, music theory, and technology. In one conversation, we began with asymmetric meters and conducting, moved through Auto-Tune, and arrived at AI-generated music. I brought up the question left by that exercise. If a tool makes a work easier to produce, which part of the work do I still want to learn to do?</p>
+
+<h2 id="when-the-tool-becomes-a-language">When the tool becomes a language</h2>
+
+<p>For a long time, I associated Auto-Tune with a performance that needed correction. Watching <em>Watch the Sound with Mark Ronson</em> made me notice what happens when a musician composes with the processed sound already in mind. In that case, the abrupt transition between notes can be as deliberate as choosing an instrument. <a href="https://tv.apple.com/us/episode/auto-tune/umc.cmc.4nweb4l9c5pec75va165ot8wv?showId=umc.cmc.56ka6i8ccv7tsatj6nd1uo808">“Auto-Tune” episode, Apple TV</a>.</p>
+
+<p>I began imagining a singer who grew up hearing processed voices and tries to reproduce something of that effect with their own voice. The idea reminded me of Questlove trying to drum with a machine’s regularity. A sound produced through electronic processing can become a reference for someone learning to play. <a href="https://www.gpupo.com/en/music/when-the-musician-learns-from-the-machine/">When the musician learns from the machine</a>.</p>
+
+<h2 id="music-and-its-listeners">Music and its listeners</h2>
+
+<p>Eduardo showed me a song he presented as produced with artificial intelligence. We listened together. Neither of us knew the genre particularly well, but to our ears the vocal performance, simple lyrics, and repetition worked together.</p>
+
+<p>What caught my attention most came afterward. In the comments, some people associated the song with experiences from their own lives. I wondered what I would have heard if I had learned only afterward how it was made. What effect would that information have on my judgment?</p>
+
+<p>I imagined playing the same track for others and hearing what they said before and after knowing the production process. I wanted to understand how much judgment came from listening and how much from each person’s idea of authorship.</p>
+
+<p>We also touched on consent, copyright, and payment. If producing a track becomes easier, I still wonder how these songs compete for attention and how composers will be paid. Some listeners’ reactions left another question open. What can someone find in music even when its production process makes them uncomfortable?</p>
+
+<h2 id="instant-music-and-home-cooking">Instant music and home cooking</h2>
+
+<p>Eduardo compared AI-generated music to ready-made food. We can order a meal and still want to cook for someone. One day I want to sort out dinner. Another day I want to try a recipe and follow every stage. The same person may want both.</p>
+
+<p>Then he imagined a device capable of taking someone instantly to the top of Everest. After years of training, would I use it? If I merely wanted to be at the top, it would do exactly what I needed. If I had prepared to climb, the experience that interested me would be in the ascent.</p>
+
+<p>I thought about the discomfort of calling every effort a delay. There is effort I accept precisely because I want to learn to do something. In other situations, shortening the path lets me complete work I would otherwise leave aside. I needed to understand which case applied to that sentence.</p>
+
+<h2 id="five-ways-of-saying-the-same-thing">Five ways of saying the same thing</h2>
+
+<p>The exercise began with a single sentence of mine. I asked for five reformulations, then explored variations based on what I associated with the language of Fyodor Dostoevsky and C. S. Lewis. Finally, I tried organizing those ideas into lyric structures.</p>
+
+<p>Some responses interested me. Others sounded predictable or artificial. The exercise opened expressive possibilities I probably would not have considered alone. I was still unsure what to do with the material.</p>
+
+<p>Was I learning or cheating?</p>
+
+<p>Eduardo suggested looking at my intention and what I did with the result. I could use the responses as drafts to examine. Where did a version lose the original idea? What did another manage to say with fewer words? After comparing them, I would still have to choose what I wanted to say and try writing it.</p>
+
+<p>That possibility interests me. I still want to discover whether this kind of exercise helps when I return to facing a lyric on my own.</p>
+
+<h2 id="producing-more-does-not-mean-learning-more">Producing more does not mean learning more</h2>
+
+<p>On the day of that conversation, I used transcripts from two professional meetings to develop six drafts for this blog. The ideas and arguments came from hours of discussion. AI helped organize the material, and the texts would still need my review.</p>
+
+<p>At the keyboard, I am trying to achieve something else. I change the third and fifth of triads to hear how each alteration affects the chord. A program can give me all the chords at once. I want to learn to recognize each one’s sound as I play.</p>
+
+<p>Putting those two moments together helps me understand my hesitation about writing lyrics. In an article draft, I wanted to recover and organize something I had already discussed. In the lyric, finding the words was part of the exercise. If I move too quickly through the versions I received, I may get a finished line and still have the same difficulty writing the next one.</p>
+
+<h2 id="the-right-to-take-the-longer-path">The right to take the longer path</h2>
+
+<p>At the end of the conversation, Eduardo told me about a difficulty at the piano. He was trying to play four notes with one hand in the same interval in which the other played three. I asked how he practiced it.</p>
+
+<p>Slowly.</p>
+
+<p>Very slowly.</p>
+
+<p>After discussing songs generated in seconds and a shortcut to the top of Everest, we ended up talking about the time needed for two hands to learn to play together. That is the part of the conversation I keep remembering when I look at the versions of my sentence. I still want to sit at the keyboard and hear what I can do with it.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>How would you publish a book without handing the experience over to someone else?</title>
+      <link>https://www.gpupo.com/en/writing/publishing-a-book-without-handing-over-the-experience/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/publishing-a-book-without-handing-over-the-experience/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>Returning to Jeff mais leve que o ar, I am trying to decide what it means to publish a book without handing its entire experience to someone else.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-29T00:00:00-03:00">2026-09-29</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/" hreflang="pt-BR">Portuguese original</a>.</p><p>I have been thinking a lot about publishing a book I wrote some years ago.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/como-voce-publicaria-um-livro-sem-entregar-a-experiencia-para-outra-pessoa/encadernacao.webp" alt="A person bends over a workbench beside a wooden frame." width="1500" height="1000" loading="lazy" decoding="async" />
+  <figcaption>An apprentice bookbinder at work. Bengt Oberger / <a href="https://commons.wikimedia.org/wiki/File:Apprentice_in_bookbinding_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
+</figure>
+
+<p>The manuscript exists. The story exists. The idea of an edition is beginning to take shape too.</p>
+
+<p>The book is <a href="https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/"><em>Jeff mais leve que o ar</em></a>. For now, instead of publishing the chapters, I am recording the decisions that come before a possible edition.</p>
+
+<p>But what occupies me most is not exactly writing the book.</p>
+
+<p>It is deciding <strong>how to put it into the world</strong>.</p>
+
+<p>The most obvious solution would be to find a publisher.</p>
+
+<p>But then the first question arises: when a publisher charges the author to publish, what exactly is being bought?</p>
+
+<p>Printing?</p>
+
+<p>Distribution?</p>
+
+<p>Editorial services?</p>
+
+<p>Or the feeling of having been published?</p>
+
+<p>At what point does hiring a publisher stop being an editorial partnership and become merely buying a package with your own book inside?</p>
+
+<p>Another possibility would be to follow the more common self-publishing route and put everything on a major platform.</p>
+
+<p>Amazon, for example.</p>
+
+<p>The convenience is hard to ignore. In its presentation of <a href="https://kdp.amazon.com/pt_BR">Kindle Direct Publishing</a>, Amazon brings together digital and print publishing, a presence in its stores, print on demand, and shipping copies to buyers. It is infrastructure I would probably never build alone.</p>
+
+<p>But then another question arises.</p>
+
+<p><strong>Whose experience does it become?</strong></p>
+
+<p>When someone finds my book on a platform like that, are they entering the book’s world or the store’s?</p>
+
+<p>Does that matter?</p>
+
+<p>Perhaps not.</p>
+
+<p>Perhaps a great deal.</p>
+
+<p>I could also go to the opposite extreme.</p>
+
+<p>Publish everything on my own site.</p>
+
+<p>HTML.</p>
+
+<p>EPUB.</p>
+
+<p>PDF.</p>
+
+<p>Without handing a large platform control over the catalog, the format, and the relationship with the reader.</p>
+
+<p>But then a different problem appears.</p>
+
+<p>Does a book available for download still feel like a book?</p>
+
+<p>Or does it begin to feel like just another file?</p>
+
+<p>Is there a difference between:</p>
+
+<blockquote>
+  <p>downloading a PDF</p>
+</blockquote>
+
+<p>and</p>
+
+<blockquote>
+  <p>acquiring a digital edition?</p>
+</blockquote>
+
+<p>If so, where does that difference begin?</p>
+
+<p>With the price?</p>
+
+<p>The cover?</p>
+
+<p>The layout?</p>
+
+<p>The presence of publication details?</p>
+
+<p>The care taken with typography?</p>
+
+<p>The sense that it was produced as a work rather than simply exported from a word processor?</p>
+
+<p>And there is still the physical book.</p>
+
+<p>I have been thinking about illustrations made on paper, acquiring the originals, and using those images within the work.</p>
+
+<p>In that scenario, printing becomes more than a way to carry text.</p>
+
+<p>It becomes part of the object.</p>
+
+<p>But then new questions appear.</p>
+
+<p>Does it make sense to print hundreds of copies without knowing who will read them?</p>
+
+<p>Is it better to make fewer?</p>
+
+<p>Would a first edition of 50, 100, or 200 copies have more meaning?</p>
+
+<p>Does numbering the books add anything, or would it be an artificial attempt to create scarcity?</p>
+
+<p>And if the book is available to read free on the web, does that reduce the value of the physical edition?</p>
+
+<p>Or does it do precisely the opposite?</p>
+
+<p>Someone might read it all on the site and still want the object.</p>
+
+<p>Perhaps no one would.</p>
+
+<p>How much of a book’s value is in the text?</p>
+
+<p>How much in the paper?</p>
+
+<p>How much in the edition?</p>
+
+<p>How much in the idea of owning that object?</p>
+
+<p>I also keep thinking about distribution.</p>
+
+<p>If I sell directly, I keep the relationship with the buyer.</p>
+
+<p>But how many people will never find the book?</p>
+
+<p>If I use a major platform, I probably gain reach.</p>
+
+<p>But how much of that relationship stops being mine?</p>
+
+<p>Is there a reasonable point between those two things?</p>
+
+<p>Can a platform be merely a channel, without becoming the book’s home?</p>
+
+<p>Or does the channel always end up shaping the work in practice?</p>
+
+<p>And perhaps the most uncomfortable question is another one.</p>
+
+<p><strong>What does “publishing” mean today?</strong></p>
+
+<p>Having an ISBN?</p>
+
+<p>Being in a bookstore?</p>
+
+<p>Having printed copies?</p>
+
+<p>Being on Amazon?</p>
+
+<p>Having readers?</p>
+
+<p>Having sold a certain number?</p>
+
+<p>Or simply accepting that the text has reached the form in which I want to place it before other people?</p>
+
+<p>I do not have an answer yet.</p>
+
+<p>And perhaps that is exactly why I am writing.</p>
+
+<p>If you had written a book and wanted to publish it without simply paying someone to call it published, but also without turning it into a forgotten download file, <strong>what would you do?</strong></p>
+
+<p>Look for a traditional publisher?</p>
+
+<p>Publish through a major platform?</p>
+
+<p>Create your own edition?</p>
+
+<p>Produce a small print run?</p>
+
+<p>Make the entire book available on the web?</p>
+
+<p>Sell only the physical object?</p>
+
+<p>Combine those paths?</p>
+
+<p>And, above all:</p>
+
+<p><strong>What would make a book feel, to you, like something that had truly been published?</strong></p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The illustration brief for Jeff mais leve que o ar</title>
+      <link>https://www.gpupo.com/en/writing/illustration-brief-jeff-lighter-than-air/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/illustration-brief-jeff-lighter-than-air/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>The studies generated in ChatGPT 5.6 SOL are not part of the book: they are a starting point for hiring an artist and seeking a distinct visual identity.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-29T00:00:00-03:00">2026-09-29</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/briefing-de-ilustracao/" hreflang="pt-BR">Portuguese original</a>.</p><p>I wrote <em>Jeff mais leve que o ar</em> a long time ago. When I decided to return to the book, I first thought of publishing it directly on gpupo.com, chapter by chapter. I decided to postpone that publication.</p>
+
+<p>Before turning the manuscript into a navigable work, I want to look after another part of the project: the cover and interior illustrations. The current stage is finding and hiring an illustrator to create a cover and seven artworks for Book I.</p>
+
+<p>I prepared a brief to make visible what had existed only as a combination of scenes, atmospheres, and references in my head. This post is a public version of that document, so I can share it with artists, readers, and people interested in following the process.</p>
+
+<p>It joins the <a href="https://www.gpupo.com/ficcao/jeff-mais-leve-que-o-ar/">behind-the-scenes material for <em>Jeff mais leve que o ar</em></a>, where I will collect texts related to the book’s development.</p>
+
+<blockquote class="important">
+  <p><strong>About the images in this post:</strong> all eight visual studies were created in <strong>ChatGPT 5.6 SOL</strong>. They are merely examples of composition, contrast, and atmosphere. <strong>They are not part of the work, are not the book’s illustrations, and must not be reproduced literally.</strong> The final cover and artwork will be a separate work, developed with the illustrator who joins the project.</p>
+</blockquote>
+
+<h2 id="my-view-of-the-project">My view of the project</h2>
+
+<p>I have no illusion that I will make money from this project. The book may find few readers. It may never repay the investment in production. I am not commissioning illustrations because I made an optimistic sales forecast.</p>
+
+<p>That does not diminish my wish to offer a sincere work to whoever chooses to read it. If the book reaches only a few people, I still want them to find a text and a published object treated with care.</p>
+
+<p>I also do not want to choose someone merely to execute more accurately images a machine has already suggested. I am looking for a person whose work has its own identity and who can bring something to the book that I could not draw, foresee, or fully request.</p>
+
+<p>The brief communicates the terrain: scenes, the contrast between innocence and threat, the landscape’s presence, the amount of white, the relationship between contemplation and violence. It should not imprison the illustrator’s line.</p>
+
+<p>The final artworks must be original, and the illustrator will remain credited as their creator. Any generative AI use in final production must also be agreed beforehand. The intention is to move beyond these examples toward a visual language carrying the artist’s identity.</p>
+
+<h2 id="general-direction">General direction</h2>
+
+<p><em>Jeff mais leve que o ar</em> mixes memory, childhood, strange humor, solitude, fantasy, western elements, violence, and almost supernatural moments.</p>
+
+<p>The book should not look simply like a western or a children’s work. The contrast between <strong>innocence, strangeness, and threat</strong> is central to the visual identity I seek.</p>
+
+<p>The seven interior artworks should primarily use <strong>black on white, pen or India ink, hatching, and cross-hatching</strong>. The cover may introduce color while remaining related to the same line work.</p>
+
+<p>Settings should be as important as characters. White space matters as much as areas of black.</p>
+
+<blockquote>
+  <p><strong>Visual principle:</strong> a memory drawn in black on white, in which the world frequently occupies more space than the people.</p>
+</blockquote>
+
+<h2 id="0-cover--jeff-mais-leve-que-o-ar">0. Cover — <em>Jeff mais leve que o ar</em></h2>
+
+<p>The cover must present <strong>Jeff mais leve que o ar</strong> and the name <strong>Gilmar Pupo</strong>, without a subtitle.</p>
+
+<p>The main direction is Jeff sitting in the shade of a large tree, observing a broad rural landscape. The setting may include a dirt road, fences, fields, vegetation, and distant hills or mountains. Sky should occupy a significant part of the composition.</p>
+
+<p>The first impression should be <strong>childhood, contemplation, isolation, and horizon</strong>. The story’s threat should remain only suggested.</p>
+
+<p>Plenty of sky, a small character before the setting, a feeling of space and distance. I want to avoid interpreting the title literally through flight, balloons, or levitation.</p>
+
+<p>The cover may use color. I prefer visible line work close to the interior illustrations, with delicate blues, muted greens, earth tones, yellows, and ochres. Both clean artwork without typography and a laid-out version are desirable.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/capa.webp" alt="AI-generated visual study of a boy sitting beneath a tree before a road, fields, and mountains, with a provisional title in the sky." width="1000" height="1000" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. This is only an atmosphere and composition reference and is not part of the work.</figcaption>
+</figure>
+
+<h2 id="1-the-wait">1. The wait</h2>
+
+<p><strong>Mood:</strong> silence, heat, and stillness.</p>
+
+<p>Jeff is beneath a tree beside a dirt road. He plays with a twig and traces the edge of the shade on the ground. Around him are the road, cotton fields, a large stone, and a distant horizon.</p>
+
+<p>The character should look small before the landscape. The composition should breathe, especially in the sky.</p>
+
+<p><strong>Narrative role:</strong> convey waiting, repetition, and obsessive attention to small elements of the surroundings.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/01-a-espera.webp" alt="AI-generated visual study of a boy drawing on the ground beneath a large tree beside a rural road." width="750" height="1000" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="2-the-orange-tree">2. The orange tree</h2>
+
+<p><strong>Mood:</strong> everyday life interrupted.</p>
+
+<p>The image may look from inside the house toward the porch and yard. Ordinary objects appear in the foreground: table, glass of milk, cookie tin, candle, and chair. Outside, the boot and the orange tree.</p>
+
+<p>The mother’s presence should be distant, partial, or obscured by branches. The image should not be graphic or sensationalist.</p>
+
+<p><strong>Visual key:</strong> horror arises from the contrast between household objects and what lies beyond the door.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/02-a-laranjeira.webp" alt="AI-generated visual study seen from inside a house, with a table and household objects in the foreground and a tree in the yard." width="800" height="1000" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="3-the-dry-well">3. The dry well</h2>
+
+<p>This may be the most <strong>minimalist and expressionist</strong> image of the set.</p>
+
+<p>Jeff leans over the well. Almost the entire page may remain white, while the opening becomes a circular or oval mass of black.</p>
+
+<p>At the bottom, only <strong>two small eyes</strong>. No clear revelation of a creature.</p>
+
+<p><strong>Goal:</strong> sustain uncertainty between reality, memory, fear, and imagination.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/03-o-poco-seco.webp" alt="AI-generated visual study of a boy leaning over the completely dark opening of a well, with two small eyes at the bottom." width="667" height="1000" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="4-the-noisy-wizard">4. The Noisy Wizard</h2>
+
+<p>This artwork represents a story Jeff wrote as a child and serves as a deliberate break within the set.</p>
+
+<p>The <strong>Noisy Wizard</strong> is standing. The <strong>Legendary Sage</strong> is an old man hanging upside down by his ankle. <strong>Caramelo</strong>, the giant squirrel, approaches to sniff him.</p>
+
+<p>Preserve the absurd, funny situation: <strong>the Sage is hanging, not the Wizard</strong>.</p>
+
+<p>The image should retain the hatching and ink language of the others while allowing more fantastic proportions, humor, and exaggeration.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/04-o-mago-barulhento.webp" alt="AI-generated visual study with a wizard, an old man hanging upside down from a tree, and a giant squirrel." width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="5-nails-in-the-dead-tree">5. Nails in the Dead Tree</h2>
+
+<p>Eric and Jeff are in a dry field before an enormous dead tree. The tree should dominate the composition.</p>
+
+<p>Eric leans on his crutch, seen in profile, finishing the motion of throwing a nail. Jeff stands slightly behind, watching. A small target is attached to the trunk, and the nails may create strong diagonals.</p>
+
+<p>On a distant hill, <strong>two very small wolves</strong> may appear, almost hidden.</p>
+
+<p><strong>Narrative role:</strong> beyond the game, the scene represents Jeff beginning to want something again.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/05-cravos-na-morta.webp" alt="AI-generated visual study of two boys before a dead tree; one throws a nail at a target on its trunk." width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="6-the-heavy-rain">6. The heavy rain</h2>
+
+<p>This is the most violent and cinematic image of the set.</p>
+
+<p><strong>Mood:</strong> western/noir. Inside the shed. Ned appears almost as a silhouette, outlined by lightning. The Indigenous man advances with a hammer.</p>
+
+<p>Tools, boxes, and bodies should be only partly visible through the hatching. Avoid gore.</p>
+
+<p><strong>Direction:</strong> deep blacks, maximum contrast, and movement built through posture, shadow, and lightning.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/06-a-forte-chuva.webp" alt="AI-generated visual study of a confrontation in a dark shed, illuminated by lightning during a storm." width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally.</figcaption>
+</figure>
+
+<h2 id="7-the-door-to-hell">7. The door to hell</h2>
+
+<p><strong>Frank and Jeremy are adults of the same generation and should appear approximately the same age.</strong> They are brothers; neither should look significantly older than the other.</p>
+
+<p><strong>Jeff is the only child in the scene.</strong></p>
+
+<p>Composition:</p>
+
+<ul>
+  <li>Frank and Jeremy sitting on the porch, both adults of similar apparent age;</li>
+  <li>differences conveyed through posture, clothes, expression, and personality, rather than age;</li>
+  <li>Jeff as a child, behind the window glass, watching them;</li>
+  <li>on the table: a whiskey bottle, a map, notes, a sheet with a rainbow on its reverse, and the small gold stone;</li>
+  <li>the stone remains the visual center, with white space or contrast around it;</li>
+  <li>an apparently peaceful conversation, with a threat the reader perceives retrospectively.</li>
+</ul>
+
+<p><strong>Visual key:</strong> hell does not need to be shown. It is contained in that small stone on the table.</p>
+
+<figure class="editorial-photo editorial-photo--reference">
+  <img src="https://www.gpupo.com/assets/images/jeff-mais-leve-que-o-ar/07-a-porta-para-o-inferno.webp" alt="AI-generated visual study of two adult men talking before maps, papers, a bottle, and a small stone, while two children watch through a window." width="1400" height="933" loading="lazy" decoding="async" />
+  <figcaption>Visual study created in ChatGPT 5.6 SOL. Composition and atmosphere reference; it is not an illustration for the book and must not be reproduced literally. The second child in the window is an inconsistency in the image: Jeff should be the only child in the scene.</figcaption>
+</figure>
+
+<h2 id="the-movement-of-the-set">The movement of the set</h2>
+
+<p>This is the path I imagine for the images:</p>
+
+<blockquote>
+  <p>horizon and contemplation → waiting → rupture → mystery → imagination → friendship → violence → destiny</p>
+</blockquote>
+
+<p>The cover should be the most open, spacious image. The book begins with sky, fields, and distance and ends before a small stone on a table.</p>
+
+<p>I want to avoid conventional children’s illustration, video-game concept art, excessive photographic realism, generic Wild West aesthetics, gore, detail that eliminates white space, and solutions that reveal mysteries deliberately left ambiguous in the text.</p>
+
+<aside class="book-proposal" aria-labelledby="book-proposal-title">
+  <h2 id="book-proposal-title" class="no_anchor">Would you like to submit a proposal?</h2>
+  <p>Read the full brief and send your proposal to<br />
+    <a class="book-proposal-email" href="mailto:gilmar.pupo+projeto-livro@gmail.com"><strong>gilmar.pupo+projeto-livro@gmail.com</strong></a>
+  </p>
+  <p>You can write the email directly or use ChatGPT to organize your proposal from this brief.</p>
+  <p><strong>Include in your proposal:</strong></p>
+  <ul class="book-proposal-requirements">
+    <li>your name and the city where you work;</li>
+    <li>a portfolio link;</li>
+    <li>reference work related to this project;</li>
+    <li>your intended technique;</li>
+    <li>proposed paper, size, and materials;</li>
+    <li>how the physical artworks will be produced;</li>
+    <li>how the originals will be delivered;</li>
+    <li>price for the cover and seven illustrations;</li>
+    <li>price for the originals, if charged separately;</li>
+    <li>price for assignment of economic rights, if charged separately;</li>
+    <li>total proposal price;</li>
+    <li>production and delivery schedule;</li>
+    <li>payment terms;</li>
+    <li>number of included revision rounds;</li>
+    <li>whether generative AI will be used;</li>
+    <li>any other relevant conditions or qualifications.</li>
+  </ul>
+  <p>The button below helps prepare this material. It opens ChatGPT with a prompt based on this brief, identifies missing information, and helps organize a draft email. It does not send the proposal: you can review it before forwarding.</p>
+  <p>ChatGPT is only a convenience. Its use is not required to participate.</p>
+  <div class="ai-prompt-actions">
+    <a id="proposal-with-chatgpt" class="btn btn-primary" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Prepare my proposal with ChatGPT ↗</a>
+    <a class="btn" href="mailto:gilmar.pupo+projeto-livro@gmail.com?subject=Illustration%20proposal%20%E2%80%94%20Jeff%20mais%20leve%20que%20o%20ar">Send a proposal by email</a>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const briefing = "https://www.gpupo.com/en/writing/illustration-brief-jeff-lighter-than-air/";
+  const email = "gilmar.pupo+projeto-livro@gmail.com";
+  const prompt = `Read the full project brief: ${briefing}
+I want to submit a proposal to illustrate "Jeff mais leve que o ar".
+Help me prepare an email to ${email}.
+First identify the information the author requests. Then ask only the questions needed to complete my proposal: name and city, portfolio, reference work, technique, paper and materials, physical production, delivery of originals, cover and seven illustration price, originals price if separate, economic rights assignment price if separate, total, schedule, payment, revision rounds, generative AI use, and additional conditions.
+Do not invent information about me.
+Once you have everything, produce an email subject and final email body in Portuguese, with clear, professional, relatively informal wording and my conditions, if any. Do not write as though I have already been chosen for the project.`;
+  document.getElementById("proposal-with-chatgpt").setAttribute("href", "https://chatgpt.com/?q=" + encodeURIComponent(prompt.trim()));
+})();
+</script>
+
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>Rosa’s sertão, Billy Joel’s New York, and the places we carry</title>
+      <link>https://www.gpupo.com/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/rosas-sertao-billy-joels-new-york-and-the-places-we-carry/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>A connection between Guimarães Rosa, Billy Joel, and Ariano Suassuna: when a place breaks free of the map and becomes a way of seeing the world.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-28T00:00:00-03:00">2026-09-28</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/o-sertao-de-rosa-a-nova-york-de-billy-joel-e-os-lugares-que-carregamos/" hreflang="pt-BR">Portuguese original</a>.</p><p>Guimarães Rosa’s metaphorical <em>sertão</em> and Billy Joel’s <em><a data-component="UI-002" class="streaming-track" href="https://open.spotify.com/search/Billy%20Joel%20New%20York%20State%20of%20Mind" data-streaming-track="" data-artist="Billy Joel" data-title="New York State of Mind">New York State of Mind</a></em> are of the same nature.</p>
+
+<p>In both cases, <strong>the place is not necessarily the place</strong>.</p>
+
+<p>The sertão can be here where I live.</p>
+
+<p>So can New York.</p>
+
+<p>My city has not geographically turned into Minas Gerais or Manhattan. But those names can designate something beyond their original territory.</p>
+
+<p>The sertão can be a condition, a crossing, a way of perceiving the world.</p>
+
+<p>New York can be a state of mind, an inner disposition, a way of being in the world.</p>
+
+<p>In that sense, a place stops answering only <strong>“Where am I?”</strong> and begins answering another question too:</p>
+
+<p><strong>“From what place am I seeing the world?”</strong></p>
+
+<p>It is possible to be in New York without being in New York.</p>
+
+<p>It is possible to be in the sertão without being in the sertão.</p>
+
+<p>The geography remains, but the place has become something else.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/grande-sertao-veredas-vitor-1234.webp" alt="A wetland stream crosses the vegetation beneath a blue sky in Grande Sertão Veredas National Park." width="1280" height="960" loading="lazy" decoding="async" />
+  <figcaption>A vereda in Grande Sertão Veredas National Park, Minas Gerais, Brazil. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grande_Sertao_Veredas_1.jpg">Vitor 1234/Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; image converted to WebP.</figcaption>
+</figure>
+
+<p>That is why I am often in the Northeast of Ariano Suassuna and <em>Romance d’A Pedra do Reino</em>, even without leaving Curitiba.</p>
+
+<p>I see this city divided between a blue faction and a red one. I recognize noblemen, prophets, magistrates, knights, struggles for kingdoms, and small improvised courts. Those things are not literally before me, but that sertão gave me a language for seeing the place where I am.</p>
+
+<p>That is the sense in which the place is not necessarily the place.</p>
+
+<p>Rosa’s sertão can be here. So can Ariano’s mythical Northeast.</p>
+
+<p>And New York can emerge in a Leroy Hutson song, even if the song does not mention New York.</p>
+
+<p>Because, at some point, New York is more than New York. It is a light, a rhythm, a night, a particular feeling of city. Just as the sertão no longer needs to be a coordinate on a map for me to recognize it.</p>
+
+<p>Perhaps that is the point: once certain places enter us through literature, music, or memory, they partially detach from their geography.</p>
+
+<p>We begin to find them elsewhere.</p>
+
+<p>Sometimes even where we have always been.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>The subtle mysteries and strange comfort of Blackwater</title>
+      <link>https://www.gpupo.com/en/writing/subtle-mysteries-and-the-strange-comfort-of-blackwater/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/subtle-mysteries-and-the-strange-comfort-of-blackwater/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>After all six volumes, Blackwater earned four stars from me: a saga where the supernatural enters quietly and almost everything finds a way to work out.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-25T00:00:00-03:00">2026-09-25</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/tres-estrelas-e-ainda-lendo-blackwater/" hreflang="pt-BR">Portuguese original</a>.</p><p>On September 25, I finished <em>The Rain</em>, the sixth volume of <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Blackwater+Michael+McDowell" data-book-link="" data-title="Blackwater" data-author="Michael McDowell" data-query="Blackwater Michael McDowell">Blackwater</a></em>, and could finally rate the entire series: four stars.</p>
+
+<p>What stayed with me was not a major twist at the end. It was the way the supernatural entered the Caskey family’s routine without announcing every mystery, and the unexpected comfort of following a story where almost everything finds a way to work out.</p>
+
+<p>I had given each of the first three books three stars. I do not regret those ratings, but they record only the impression left by each part. The complete series worked better for me.</p>
+
+<p>I finished <em>The House</em> and began <em>The War</em> on the same day. Six days later, I had reached the series’ end. I may not have been enthusiastic about each individual volume, but I was very interested in staying in that story.</p>
+
+<h2 id="the-strange-almost-never-raises-its-voice">The strange almost never raises its voice</h2>
+
+<p>One of the things I liked most was how Michael McDowell presents mysteries. There is something strange in Perdido from the beginning, but the text does not interrupt family life every time it wants to remind us.</p>
+
+<p>Mystery appears among houses, businesses, marriages, disputes, and family conversations. Some information arrives without emphasis. Other things remain without the explanation I would expect in a story more concerned with resolving every secret in front of the reader.</p>
+
+<p>That subtlety worked for me. McDowell does not need to turn every clue into an announcement or prepare a revelation to justify every oddity. The uncanny is part of Perdido’s routine. Often the characters seem more willing to keep living than to investigate what I, as a reader, would like to understand.</p>
+
+<p>The result is a kind of mystery that depends on more than what will happen next. I also wanted to observe how much the family would accept, ignore, or incorporate.</p>
+
+<h2 id="a-story-with-a-little-cozy-feeling">A story with a little cozy feeling</h2>
+
+<p>It may seem strange to call <em>Blackwater</em> cozy. The series contains violence, deaths, resentments, and supernatural events. I am not trying to fit it into a genre category.</p>
+
+<p>I am talking about how reading it felt.</p>
+
+<p>Despite everything threatening the Caskeys, the story spends much time showing life going on. The family grows, businesses advance, new houses appear, and problems almost always find some accommodation. Almost everything keeps working out, though not always fairly or peacefully.</p>
+
+<p>That removed some tension, but also created an unexpected comfort. I wanted to know what would happen, yet I equally enjoyed returning to Perdido and spending more time with that family. The series became company.</p>
+
+<p>Some of that time together came through audiobooks while walking the dog.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/blackwater-audiolivro-passeio-cachorro.webp" alt="Gilmar Pupo wears headphones while walking his dog on a sunny sidewalk." width="941" height="1672" loading="lazy" decoding="async" />
+  <figcaption>Walking the dog while listening to one of the <em>Blackwater</em> audiobooks.</figcaption>
+</figure>
+
+<p><em>Blackwater</em> was <a href="https://www.valancourtbooks.com/blackwater-1983.html">originally published in six volumes</a> in 1983. After finishing them all, that division seemed less important than the full span of time the narrative follows. No single volume impressed me as much as the shape the six built together.</p>
+
+<p>So I keep the three stars for the early books and give the series four. The extra point is for the patient construction, quietly presented mysteries, and that strange combination of the supernatural with a story where almost everything finds a way to keep working out.</p>
+
+<p>For me, it was not a series of six extraordinary books. It was a very good story that needed all six to show properly what it was doing.</p>
+]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>What Murakami changed in my writing: rhythm, imitation, and memory</title>
+      <link>https://www.gpupo.com/en/writing/what-murakami-changed-in-my-writing/</link>
+      <guid isPermaLink="true">https://www.gpupo.com/en/writing/what-murakami-changed-in-my-writing/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0300</pubDate>
+      <dc:creator>Gilmar Pupo</dc:creator>
+      <category>Writing</category>
+      <description>Reviewing my notes and drafts showed me how Murakami changed the way I read, write, and deal with imitation.</description>
+      <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-09-19T00:00:00-03:00">2026-09-19</time>. English translation: <time datetime="2026-12-12T00:00:00-03:00">2026-12-12</time>. <a href="https://www.gpupo.com/escrita/o-que-murakami-mudou-na-minha-escrita/" hreflang="pt-BR">Portuguese original</a>.</p><p>Reviewing the notes I wrote over recent months, I see that Haruki Murakami mattered to how I began thinking about my own writing.</p>
+
+<figure class="editorial-photo">
+  <img src="https://www.gpupo.com/assets/images/o-que-murakami-mudou-na-minha-escrita/caminhantes-monte-fuji.webp" alt="A line of hikers crosses a volcanic slope with clouds and green hills in the distance." width="1440" height="959" loading="lazy" decoding="async" />
+  <figcaption>Hikers descending Mount Fuji on the Yoshida Trail after sunrise. Flittergreeze / <a href="https://commons.wikimedia.org/wiki/File:Mt.%20Fuji%20descent.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Optimized copy.</figcaption>
+</figure>
+
+<p>I read him by two different routes. In <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Novelist+as+a+Vocation+Haruki+Murakami" data-book-link="" data-title="Novelist as a Vocation" data-author="Haruki Murakami" data-query="Novelist as a Vocation Haruki Murakami">Novelist as a Vocation</a></em>, I found a writer discussing his craft. In <em><a data-component="UI-001" class="streaming-track" href="https://books.google.com/books?q=Kafka+on+the+Shore+Haruki+Murakami" data-book-link="" data-title="Kafka on the Shore" data-author="Haruki Murakami" data-query="Kafka on the Shore Haruki Murakami">Kafka on the Shore</a></em>, I found the novelist at work. When I brought the notes from those readings together, I realized they had already escaped the books and entered my drafts.</p>
+
+<p>An idea about the novelist’s slow rhythm reappeared when I tried writing fiction. A musical reference in <em>Kafka on the Shore</em> took me to Schubert, Beethoven, and the Beach Boys. The teenage Kafka’s escape led me to Truffaut. A Truffaut film returned me to a classroom in Paraná in 1993.</p>
+
+<p>I did not notice this influence all at once. It became clearer now, in review. Murakami changed some things I wanted to write, but also how I read, listened to music, revisited memories, and admitted my imitations.</p>
+
+<h2 id="climbing-the-mountain-instead-of-explaining-it">Climbing the mountain instead of explaining it</h2>
+
+<p>An image reappears in my notes on <em>Novelist as a Vocation</em>: the parable of Mount Fuji.</p>
+
+<p>Two men want to understand the mountain. One observes it from different angles, compares the views, and quickly reaches a conclusion. For the other, looking is not enough. He begins climbing, crosses difficult paths, and only after the physical experience considers that he has understood something, even if he cannot explain it completely.</p>
+
+<p>As I recorded the passage, Murakami places the novelist closer to the second man. Fiction would be more than a slower way of presenting an already available conclusion. Some understanding appears while traveling the path.</p>
+
+<p>Rereading this, I recognize a conflict with my work in technology and consulting. In those settings, breaking down a problem, finding a model, and reaching a decision faster is usually a strength. When I try to write fiction, the same agility can anticipate an explanation the text has not yet lived through.</p>
+
+<p>For me, climbing the mountain came to mean tolerating scenes that have not yet revealed their function, following a memory as far as it can go, and accepting writing as a way of discovering the subject.</p>
+
+<p>This is not a defense of slowness in all writing. A report and a novel do not promise the same experience. The distinction that stayed with me was different: there are things I can summarize after understanding them, and things I only begin to understand because I tried to narrate them.</p>
+
+<h2 id="writing-also-requires-a-body-and-time">Writing also requires a body and time</h2>
+
+<p>On another page, I noted that writing a novel for four or five hours a day requires physical fitness. The idea seemed peripheral. Now it seems connected to the same mountain image.</p>
+
+<p>Murakami discusses routine, solitude, patience, and endurance. The page may be mental, but the work happens in a body that grows tired, must sustain attention, and return the next day. The publisher’s presentation of <em>Novelist as a Vocation</em> also highlights the relationship between his writing method, memory, and running routine.</p>
+
+<p>What that note changed was my suspicion of a process dependent solely on enthusiasm. If writing a long text means crossing the mountain, inspiration does not replace the ability to keep walking.</p>
+
+<p>I also began accepting a difference in cadence. I had described the novelist’s cadence as slow and calm because the material needs to remain open for a while, rather than for lack of clarity. Rereading that idea, I see permission not to demand that every draft immediately know what it wants to say.</p>
+
+<h2 id="not-everything-i-note-stays-alive">Not everything I note stays alive</h2>
+
+<p>This is where reading Murakami most conflicts with how I work. I keep an Obsidian vault, take reading notes, connect references, and record ideas before they disappear. He describes greater trust in memory.</p>
+
+<p>In <em>Novelist as a Vocation</em>, memory appears as a kind of mental archive. Details, faces, conversations, and sensations remain there, settling. In my reading, forgetting acts as a filter: what does not endure may not have had enough force; what matters may reappear when writing needs it.</p>
+
+<p>My response was not to abandon notes. They preserve sources, distinguish my ideas from things I read, and let me return to a subject months later. This essay itself exists only because I found records scattered across literature, writing, music, cinema, and my diary.</p>
+
+<p>But reviewing them clarified that storing an observation does not make it important. Creating links does not by itself produce a story. A note preserves material; time, memory, and rewriting show whether it remains alive.</p>
+
+<p>I do not need to choose between Murakami’s mental archive and my vault. I can record rigorously without forcing every fragment into a text. Some things stay in the archive. Others return on their own and ask for another form.</p>
+
+<h2 id="imitation-stopped-being-an-accusation">Imitation stopped being an accusation</h2>
+
+<p>It was in the drafts that I recognized the most personal change: I began admitting imitation.</p>
+
+<p>While reading, I noted a question: if I recognize a classic because only that author could have written it, what could I write that only I would write? The question still interests me, but I now see how it can become a paralyzing demand for originality before practice.</p>
+
+<p>I had recorded two seemingly opposing ideas. On one side, an original work creates its own logic and changes the field around it. The example noted was Stravinsky’s <em>The Rite of Spring</em>: a work whose novelty goes beyond looking different. On the other, a writer’s formation includes reading, translation, absorbing rhythm, and prolonged contact with other voices.</p>
+
+<p>Murakami describes translation as taking a machine apart to understand how it works and then reassembling it. Translating writers such as F. Scott Fitzgerald and Raymond Carver, he studied structure, word choice, and pulse. In my reading, translation appears less as submission to another voice than as training in attention.</p>
+
+<p>That helped me exchange an impossible question, “Was this original from birth?”, for more concrete ones: what am I imitating, which mechanism am I trying to understand, and what happens when that mechanism encounters my material?</p>
+
+<p>One draft shows the risk of superficial imitation. In it, a fourteen-year-old boy observes Brazil’s 1993 referendum while a Crow speaks to him through the window. There is a forest to cross and sentences that could have escaped directly from <em>Kafka on the Shore</em>. I had identified the text as an exercise in “Haruki Murakami style.” It made the influence visible but left the mechanism too exposed.</p>
+
+<p>In another draft, called <em>O corte do papel</em> (“The Cut of the Paper”), the influence begins meeting material that is mine. The narrative starts from the chart I printed to track eye drops for a dog with a corneal injury. The sound of a ruler cutting paper leads to a sleepless night, a dream in which two guitars are broken, François Truffaut’s <em>The 400 Blows</em> and <em>Antoine and Colette</em>, and finally the memory of a teacher who, in 1993, taught us to cut paper and defended monarchy during the referendum.</p>
+
+<p>The associative logic and presence of dreams still show my reading of Murakami. But the dog, guitars, cheese bread, cold room, teacher, and referendum belong to my experience. Placing the drafts side by side made that shift seem more fertile: acknowledging the influence and letting it move through material that could not come from the imitated author.</p>
+
+<p>The second text is not resolved either. It remains a draft, with repetitions, detours, and passages to revise. The influence did not produce a finished voice. It produced work I can now examine.</p>
+
+<h2 id="one-reading-opened-others">One reading opened others</h2>
+
+<p>When I grouped the notes on <em>Kafka on the Shore</em>, I found an extensive list: Schubert, Beethoven, Haydn, Mozart, Prince, Radiohead, the Beatles, Duke Ellington, Bob Dylan, the Beach Boys, and Otis Redding. There were also Sophocles, Franz Kafka, Edgar Allan Poe, Plato, and Truffaut.</p>
+
+<p>Without review, that list could have remained a cultural inventory. What I see now is the path opened between references. Schubert’s Sonata in D major, D. 850, reappeared in a note on imperfection. Kafka Tamura’s escape came closer to Antoine Doinel. Watching Truffaut’s films, I connected the characters’ ages, my mother’s age, and a teacher from adolescence.</p>
+
+<p>That is how I began understanding a practical form of influence. A book offers themes and devices to copy, but also reorganizes my attention. Certain songs, films, and memories gain passage because an earlier reading opened the door.</p>
+
+<p>The story <em>On Seeing the 100% Perfect Girl One Beautiful April Morning</em> reinforced another perception. A small situation can contain a much larger inner story. An encounter that does not happen carries an imagined narrative about two people, separation, memory, and recognition. After reading and hearing the story, I began paying closer attention to what an everyday scene can hold even when its characters do not realize that possibility.</p>
+
+<h2 id="the-rhythm-imitation-does-not-reproduce">The rhythm imitation does not reproduce</h2>
+
+<p>Among the translation notes, one word repeats: rhythm. Translation would involve perceiving a text’s pulse and rebuilding it, beyond substituting units of one language for another. That idea eventually offered a criterion for rereading my own prose.</p>
+
+<p>In both drafts, distinguishing atmosphere from ornamentation became easier. A crow, a forest, and an enigmatic sentence produce recognizable signs of Murakami. They do not reproduce the rhythm that makes those elements necessary. A seemingly irregular sequence, paper cutting, dream, coffee, film, school memory, may find a rhythm if each passage prepares the next and the voice sustains the movement.</p>
+
+<p>I still need to work on that continuity. The draft accumulates material faster than it decides what stays. What I take from the reading is greater attention to relationships between parts, rather than “write strangely.” Rhythm helps me ask when to develop an association, when to interrupt it, and when an image is there merely because it recalls another writer.</p>
+
+<h2 id="i-am-still-discovering-whom-i-write-for">I am still discovering whom I write for</h2>
+
+<p>At the end of this review, I found two very short notes. The first says that good readers matter, rather than prizes or people who do not read. The second asks: whom do I write for?</p>
+
+<p>I still have no answer. Together, however, the two sentences shift my concern with generic approval. A good reader need not like everything; they need to find enough attention in the text to take it seriously. That increases my responsibility toward writing.</p>
+
+<p>Today I can name Murakami’s effect on me more clearly. I began reading with more openness to lateral references, accepting fiction’s slowness, treating body and routine as part of the work, questioning whether archiving equals developing, and no longer considering imitation a fault to hide.</p>
+
+<p>The next step remains in the drafts. I want to remove borrowed signs that merely announce an influence and preserve what that reading helped me see: the dry sound of paper, two guitars broken in a dream, a Truffaut screening at 2:40 a.m., and a teacher demonstrating a ruler while Brazil debated restoring the monarchy.</p>
+
+<p>This material is not yet a work. But after reviewing the path that brought me to it, I can already recognize it as my own.</p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>MURAKAMI, Haruki. <em>Novelist as a Vocation</em>. Translated by Philip Gabriel and Ted Goossen. Knopf, 2022. Originally published in Japanese in 2015. <a href="https://www.penguinrandomhouse.com/books/547926/novelist-as-a-vocation-by-haruki-murakami/">Edition and publisher’s presentation</a>.</li>
+  <li>MURAKAMI, Haruki. <em>Kafka on the Shore</em>. Translated by Philip Gabriel. Vintage, 2006. <a href="https://www.penguinrandomhouse.com/books/118718/kafka-on-the-shore-by-haruki-murakami/">Edition and publisher’s presentation</a>.</li>
+  <li>MURAKAMI, Haruki. “On Seeing the 100% Perfect Girl One Beautiful April Morning.” In: <em>The Elephant Vanishes</em>.</li>
+  <li>Personal notes and drafts produced between January and September 2026.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,1330 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+    .site-nav ul li a {
+      background-image: none;
+    }
+    .site-nav > ul.nav-category-list > li > button svg {
+      transform: rotate(-90deg);
+    }
+    .site-nav > ul.nav-category-list > li.nav-list-item > ul.nav-list {
+      display: block;
+    }
+
+  </style>
+
+  
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7VM0ZXN60"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      
+        gtag('config', 'G-Q7VM0ZXN60', { 'anonymize_ip': true });
+      
+    </script>
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#315b7d">
+<meta name="theme-color" content="#fbfcfd">
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL? | Gilmar Pupo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?" />
+<meta name="author" content="Gilmar Pupo" />
+<meta property="og:locale" content="es_ES" />
+<meta name="description" content="Para los resúmenes de Miniflux me bastó con una tabla. En cambio, para actualizar Langfuse instalé ClickHouse aunque en casa no tenía los problemas de rendimiento que motivaron el cambio." />
+<meta property="og:description" content="Para los resúmenes de Miniflux me bastó con una tabla. En cambio, para actualizar Langfuse instalé ClickHouse aunque en casa no tenía los problemas de rendimiento que motivaron el cambio." />
+<link rel="canonical" href="https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/" />
+<meta property="og:url" content="https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/" />
+<meta property="og:site_name" content="Gilmar Pupo" />
+<meta property="og:image" content="https://www.gpupo.com/assets/images/postgres-only-arquitetura-modular-editorial.webp" />
+<meta property="og:image:height" content="1024" />
+<meta property="og:image:width" content="1536" />
+<meta property="og:image:alt" content="Un cilindro iluminado en el centro de una estructura modular sobre un plano. Unas flechas azules lo conectan con cinco módulos." />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-10-26T00:00:00-03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://www.gpupo.com/assets/images/postgres-only-arquitetura-modular-editorial.webp" />
+<meta name="twitter:image:alt" content="Un cilindro iluminado en el centro de una estructura modular sobre un plano. Unas flechas azules lo conectan con cinco módulos." />
+<meta property="twitter:title" content="¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?" />
+<meta name="twitter:site" content="@" />
+<meta name="twitter:creator" content="@Gilmar Pupo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-10-26T00:00:00-03:00","datePublished":"2026-10-26T00:00:00-03:00","description":"Para los resúmenes de Miniflux me bastó con una tabla. En cambio, para actualizar Langfuse instalé ClickHouse aunque en casa no tenía los problemas de rendimiento que motivaron el cambio.","headline":"¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?","image":{"alt":"Un cilindro iluminado en el centro de una estructura modular sobre un plano. Unas flechas azules lo conectan con cinco módulos.","width":1536,"height":1024,"url":"https://www.gpupo.com/assets/images/postgres-only-arquitetura-modular-editorial.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/"},"url":"https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="alternate" hreflang="en" href="https://www.gpupo.com/en/tech/postgres-only-until-it-is-no-longer/">
+<link rel="alternate" hreflang="es-ES" href="https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gpupo.com/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/">
+<link rel="alternate" hreflang="x-default" href="https://www.gpupo.com/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/">
+  
+
+<noscript>
+  <style>
+    #menu-button, #main-header .search, .ask-my-texts-suggestions { display: none; }
+    #site-nav { display: block; }
+  </style>
+</noscript>
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Español" href="https://www.gpupo.com/feed-es.xml">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Gilmar Pupo — Tecnología" href="https://www.gpupo.com/es/tecnologia/feed.xml">
+
+
+
+
+
+<link rel="alternate" type="text/markdown" href="/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/index.md">
+
+
+
+
+
+<meta name="gpupo:editorial" content="tech_es">
+
+
+<meta name="gpupo:content_type" content="article">
+
+
+
+<meta property="article:section" content="tech_es">
+
+
+
+
+  
+  
+  
+  
+  
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/#editorial-work",
+  "url": "https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/",
+  "name": "¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?",
+  "headline": "¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?",
+  "description": "Para los resúmenes de Miniflux me bastó con una tabla. En cambio, para actualizar Langfuse instalé ClickHouse aunque en casa no tenía los problemas de rendimiento que motivaron el cambio.",
+  "inLanguage": "es-ES",
+  "datePublished": "2026-10-26T00:00:00-03:00",
+  
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.gpupo.com/#person",
+    "name": "Gilmar Pupo",
+    "url": "https://www.gpupo.com/autores/gilmar-pupo/",
+    "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/"]
+  },
+  
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Tecnología",
+    "url": "https://www.gpupo.com/es/tecnologia/"
+  },
+  "genre": "Tecnología",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "editorial",
+      "value": "tech_es"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "content_type",
+      "value": "article"
+    }
+  ]
+}
+</script>
+
+
+
+<script src="/assets/js/ask-my-texts.js?v=488be23" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.gpupo.com/#person",
+  "name": "Gilmar Pupo",
+  "url": "https://www.gpupo.com/about/",
+  "description": "Ayudo a las empresas a tomar decisiones y a desarrollar sistemas y productos para resolver problemas de tecnología e inteligencia artificial.",
+  "image": "https://www.gpupo.com/assets/profile.jpeg",
+  "sameAs": ["https://github.com/gpupo","https://www.linkedin.com/in/gpupo/","https://mastodon.social/@gpupo","https://www.threads.com/@g1mar","https://www.instagram.com/gpupo.en/","https://www.threads.com/@gpupo.en","https://bsky.app/profile/g1mar.bsky.social"]
+}
+</script>
+
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Saltar al contenido principal</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <header class="side-bar">
+  <div class="site-header">
+    <a href="/es/" class="site-title lh-tight"><span aria-hidden="true">gil://</span><span class="sr-only">Gilmar Pupo</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Menú" aria-controls="site-nav" aria-expanded="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  
+    <nav aria-label="Edición en español" id="site-nav" class="site-nav">
+  
+    <ul class="nav-list">
+      <li class="nav-list-item">
+  <a href="/es/" class="nav-list-link">Inicio</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/tecnologia/" class="nav-list-link active" aria-current="location">Tecnología</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/musica/" class="nav-list-link">Música</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/equipo-musical/" class="nav-list-link">Equipo musical</a>
+</li>
+
+      
+        
+        <li class="nav-list-item">
+  <a href="/es/escritura/" class="nav-list-link">Escritura</a>
+</li>
+
+      
+      <li class="nav-list-item">
+  <a href="/es/archivo/" class="nav-list-link">Todas las publicaciones</a>
+</li>
+
+      <li class="nav-list-item">
+  <a href="/es/sobre-mi/" class="nav-list-link">Sobre mí</a>
+</li>
+
+      <li class="nav-list-item"><a href="/feed-es.xml" class="nav-list-link">Suscribirse por RSS</a></li>
+    </ul>
+  
+  
+    
+    <ul class="nav-list" aria-label="Idioma del sitio">
+      <li class="nav-list-item">
+        <a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/" class="nav-list-link" hreflang="pt-BR">Leer en portugués</a>
+      </li>
+      <li class="nav-list-item">
+        <a class="nav-list-link" href="/en/tech/postgres-only-until-it-is-no-longer/" lang="en" hreflang="en">Read in English</a>
+        
+      </li>
+    </ul>
+  
+</nav>
+
+
+
+  
+</header>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Buscar en gpupo.com" autocomplete="off">
+    <label for="search-input" class="search-label">
+      <span class="sr-only">Buscar en gpupo.com</span>
+      <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><use xlink:href="#svg-search"></use></svg>
+    </label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+</div>
+
+    <div class="main-content-wrap">
+      
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-editorial="tech_es" data-content-type="article"><header class="post-header">
+    <p class="eyebrow"><a href="/es/tecnologia/">Tecnología</a> </p>
+<h1 itemprop="headline">
+  
+  
+    ¿Para qué voy a instalar otro servicio si ya tengo PostgreSQL?
+  
+  
+</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-10-26T00:00:00-03:00" itemprop="datePublished">26/10/2026</time>
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"> · por <a itemprop="url" href="/es/autores/gilmar-pupo/"><span itemprop="name">Gilmar Pupo</span></a></span>
+    </p>
+    
+<p class="post-meta"><a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/" lang="pt-BR" hreflang="pt-BR">Ler em português</a>
+     · <a href="/en/tech/postgres-only-until-it-is-no-longer/" lang="en" hreflang="en">Read in English</a>
+  
+  
+   · Traducción del 28/12/2026
+</p>
+  
+    <p class="post-deck" itemprop="description">Para los resúmenes de Miniflux me bastó con una tabla. En cambio, para actualizar Langfuse instalé ClickHouse aunque en casa no tenía los problemas de rendimiento que motivaron el cambio.</p>
+    <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
+  </header>
+
+  
+  
+  
+  <nav class="post-toc" aria-labelledby="post-toc-title">
+<h2 id="post-toc-title">
+  
+  
+    <a href="#post-toc-title" class="anchor-heading" aria-labelledby="post-toc-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> En este artículo
+  
+  
+</h2>
+    
+    <ul><li><a href="#qué-pasa-con-el-resumen-cuando-miniflux-borra-la-noticia">Qué pasa con el resumen cuando Miniflux borra la noticia</a></li><li><a href="#dónde-guardo-el-catálogo-de-vídeos-y-dónde-las-transcripciones">Dónde guardo el catálogo de vídeos y dónde las transcripciones</a></li><li><a href="#cuánto-código-cuesta-ahorrarse-un-servicio">¿Cuánto código cuesta ahorrarse un servicio?</a></li><li><a href="#cómo-acabé-instalando-clickhouse">Cómo acabé instalando ClickHouse</a></li><li><a href="#qué-pasa-si-paro-postgresql">Qué pasa si paro PostgreSQL</a></li><li><a href="#primero-pruebo-con-postgresql">Primero pruebo con PostgreSQL</a></li></ul>
+  </nav>
+  
+  
+
+  <div class="post-body" itemprop="articleBody">
+    <p>Cada vez que se me ocurre instalar otro servicio en mi <em>homelab</em>, procuro acordarme de quién va a tener que averiguar por qué ha dejado de funcionar.</p>
+
+<p>El departamento de operaciones soy yo.</p>
+
+<p>También me toca configurarlo, hacerle sitio en el disco, gestionar las credenciales y ocuparme de las actualizaciones, la supervisión y las copias de seguridad. Así que, antes de instalar Elasticsearch, Pinecone, Redis, MongoDB o Kafka, me pregunto si puedo apañarme con el PostgreSQL que ya tengo en casa.</p>
+
+<p>Me gusta cómo suena <code class="language-plaintext highlighter-rouge">Postgres-only</code>. Eso sí, con Redis y ClickHouse en casa, me cuesta un poco defender lo de «only».</p>
+
+<p>Con PostgreSQL puedo buscar texto, guardar documentos JSON, trabajar con vectores, particionar tablas y comunicar procesos entre sí. Que dos productos permitan hacer algo parecido me dice más bien poco sobre cómo se van a comportar con mis datos y mis consultas.</p>
+
+<p>Por eso empiezo por PostgreSQL y, si me basta, ahí me quedo.</p>
+
+<p>En el caso de las noticias que leo por RSS, me bastó con añadir una tabla. En el de los vídeos, preferí guardar parte de los datos fuera. Y con Langfuse, la decisión ya venía tomada.</p>
+
+<figure class="editorial-photo">
+  <img src="/assets/images/postgres-only-arquitetura-modular-editorial.webp" alt="Un cilindro iluminado en el centro de una estructura modular sobre un plano. Unas flechas azules lo conectan con cinco módulos." width="1536" height="1024" loading="lazy" decoding="async" />
+  <figcaption>Cada módulo que añado al esquema es otro componente del que me tengo que ocupar.</figcaption>
+</figure>
+<h2 id="qué-pasa-con-el-resumen-cuando-miniflux-borra-la-noticia">
+  
+  
+    <a href="#qué-pasa-con-el-resumen-cuando-miniflux-borra-la-noticia" class="anchor-heading" aria-labelledby="qué-pasa-con-el-resumen-cuando-miniflux-borra-la-noticia"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué pasa con el resumen cuando Miniflux borra la noticia
+  
+  
+</h2>
+    
+
+<p>En junio de 2026 trabajaba en una automatización que lee las noticias de mis canales RSS en Miniflux y las resume con IA.</p>
+
+<p>De cada noticia quería guardar el resumen en el idioma original y su traducción.</p>
+
+<p>Dos textos. Parece mentira lo que puede uno complicarse la vida para guardar dos textos.</p>
+
+<p>Podía crear otra base de datos para los resúmenes, meterlos en el HTML de la propia noticia o montar un sistema de almacenamiento para todo lo que produjera la automatización.</p>
+
+<p>Miniflux ya guardaba las noticias en PostgreSQL.</p>
+
+<p>¿Y si guardaba los resúmenes en la misma base de datos?</p>
+
+<p>Creé una tabla para los dos textos sin tocar las de Miniflux.</p>
+
+<div class="language-sql highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre><span class="k">CREATE</span> <span class="k">TABLE</span> <span class="n">entries_summaries</span> <span class="p">(</span>
+    <span class="n">entry_id</span> <span class="nb">bigint</span> <span class="k">PRIMARY</span> <span class="k">KEY</span>
+        <span class="k">REFERENCES</span> <span class="n">entries</span><span class="p">(</span><span class="n">id</span><span class="p">)</span> <span class="k">ON</span> <span class="k">DELETE</span> <span class="k">CASCADE</span><span class="p">,</span>
+    <span class="n">summary_original</span> <span class="nb">text</span><span class="p">,</span>
+    <span class="n">summary_translation</span> <span class="nb">text</span><span class="p">,</span>
+    <span class="n">created_at</span> <span class="n">timestamptz</span> <span class="k">DEFAULT</span> <span class="n">now</span><span class="p">()</span>
+<span class="p">);</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Lo que más me gusta de esta solución es que apenas necesita explicación.</p>
+
+<p>La automatización guarda los dos textos en una fila. Para preparar el boletín, la aplicación los recupera junto con la noticia mediante un <code class="language-plaintext highlighter-rouge">JOIN</code>. Cuando Miniflux borra la noticia, PostgreSQL borra también la fila con los dos textos.</p>
+
+<p>Me ahorré escribir una rutina para cuadrar los identificadores de un sistema con los del otro. Y, si tengo que restaurar una copia de seguridad, la noticia y el resumen van juntos.</p>
+
+<p>Para mantener ese vínculo entre la noticia y su resumen me bastó una clave foránea con <code class="language-plaintext highlighter-rouge">ON DELETE CASCADE</code>.</p>
+
+<p>Eso sí, he añadido una tabla a la base de datos de una aplicación ajena. La mía depende de <code class="language-plaintext highlighter-rouge">entries(id)</code> y nadie en Miniflux me garantiza que mi extensión vaya a funcionar con la siguiente versión.</p>
+
+<p>Cada vez que actualizo Miniflux, me toca comprobarlo.</p>
+
+<p>En su día preferí hacer esa comprobación a encargarme de otro servicio y de sus copias de seguridad.</p>
+<h2 id="dónde-guardo-el-catálogo-de-vídeos-y-dónde-las-transcripciones">
+  
+  
+    <a href="#dónde-guardo-el-catálogo-de-vídeos-y-dónde-las-transcripciones" class="anchor-heading" aria-labelledby="dónde-guardo-el-catálogo-de-vídeos-y-dónde-las-transcripciones"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Dónde guardo el catálogo de vídeos y dónde las transcripciones
+  
+  
+</h2>
+    
+
+<p>En <a href="/es/tecnologia/como-converti-videos-y-podcasts-en-una-biblioteca-de-investigacion-personal/">Video Data Product</a> organizo y proceso información sobre vídeos.</p>
+
+<p>Aquí era fácil caer en el extremo opuesto. Si PostgreSQL admite documentos JSON y textos largos, ¿por qué no guardarlo todo ahí?</p>
+
+<p>Para decidir qué guardar en cada sitio, me fijé en cómo iba a consultarlo.</p>
+
+<p>En PostgreSQL tengo el catálogo, las colecciones y las valoraciones. Ahí consulto también dónde está cada vídeo y en qué punto del procesamiento se encuentra.</p>
+
+<p>La tabla principal combina las columnas relacionales con dos campos <code class="language-plaintext highlighter-rouge">jsonb</code> para los metadatos y los estados que varían según el proceso.</p>
+
+<p>También necesitaba buscar los vídeos por el título, el canal o el identificador.</p>
+
+<p>Antes de instalar un buscador aparte, probé con la búsqueda de texto de PostgreSQL. Di más peso al título y al identificador que al nombre del canal.</p>
+
+<div class="language-sql highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre><span class="n">search_vector</span> <span class="n">tsvector</span> <span class="k">GENERATED</span> <span class="n">ALWAYS</span> <span class="k">AS</span> <span class="p">(</span>
+    <span class="n">setweight</span><span class="p">(</span><span class="n">to_tsvector</span><span class="p">(</span><span class="s1">'simple'</span><span class="p">,</span> <span class="n">coalesce</span><span class="p">(</span><span class="n">video_id</span><span class="p">,</span> <span class="s1">''</span><span class="p">)),</span> <span class="s1">'A'</span><span class="p">)</span>
+    <span class="o">||</span> <span class="n">setweight</span><span class="p">(</span><span class="n">to_tsvector</span><span class="p">(</span><span class="s1">'simple'</span><span class="p">,</span> <span class="n">coalesce</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="s1">''</span><span class="p">)),</span> <span class="s1">'A'</span><span class="p">)</span>
+    <span class="o">||</span> <span class="n">setweight</span><span class="p">(</span><span class="n">to_tsvector</span><span class="p">(</span><span class="s1">'simple'</span><span class="p">,</span> <span class="n">coalesce</span><span class="p">(</span><span class="n">channel</span><span class="p">,</span> <span class="s1">''</span><span class="p">)),</span> <span class="s1">'B'</span><span class="p">)</span>
+<span class="p">)</span> <span class="n">STORED</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
+
+<p>Creé un índice GIN sobre la columna <code class="language-plaintext highlighter-rouge">search_vector</code> y ya podía hacer las búsquedas en la misma base de datos que alojaba el catálogo.</p>
+
+<p>Con <a href="https://www.postgresql.org/docs/current/datatype-json.html"><code class="language-plaintext highlighter-rouge">jsonb</code></a> y la <a href="https://www.postgresql.org/docs/current/textsearch-controls.html">búsqueda de texto completo</a> de PostgreSQL me bastó para las consultas que necesitaba hacer en este proyecto.</p>
+
+<p>Ahora bien, una vez localizado un vídeo, a menudo quiero leer la transcripción entera.</p>
+
+<p>Las transcripciones pueden ocupar bastante, igual que las descripciones y los archivos que genero para el análisis semántico. Por lo general, cuando necesito uno de esos archivos, lo recupero de una pieza.</p>
+
+<p>Esos archivos los guardo en un servicio de almacenamiento de objetos compatible con S3.</p>
+
+<p>En PostgreSQL consulto qué archivos corresponden a cada vídeo y dónde encontrarlos. Puedo borrar la caché local sin perder los originales.</p>
+
+<p>Mantener los dos sistemas me obliga a coordinar las copias de seguridad.</p>
+
+<p>Y si la transcripción que quiero leer no está en la caché, me toca esperar a que se descargue.</p>
+
+<p>En este caso sí me compensó añadir un servicio. Sé qué tengo que conservar y de qué puedo prescindir.</p>
+
+<p>Si mañana pierdo la caché, vuelvo a descargar los archivos. Si pierdo los originales, más me vale tener una buena copia de seguridad.</p>
+<h2 id="cuánto-código-cuesta-ahorrarse-un-servicio">
+  
+  
+    <a href="#cuánto-código-cuesta-ahorrarse-un-servicio" class="anchor-heading" aria-labelledby="cuánto-código-cuesta-ahorrarse-un-servicio"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Cuánto código cuesta ahorrarse un servicio?
+  
+  
+</h2>
+    
+
+<p>Me divierte descubrir que un programa que conozco de sobra hace algo para lo que se me habría ocurrido instalar otro.</p>
+
+<p>Con PostgreSQL tengo para rato.</p>
+
+<p>Ya he usado <code class="language-plaintext highlighter-rouge">jsonb</code> para guardar documentos semiestructurados.</p>
+
+<p>En una búsqueda de texto puedo combinar <code class="language-plaintext highlighter-rouge">tsvector</code>, <code class="language-plaintext highlighter-rouge">tsquery</code> e índices GIN.</p>
+
+<p>Si quiero buscar vectores por similitud, puedo probar <a href="https://github.com/pgvector/pgvector">pgvector</a>.</p>
+
+<p>Si una tabla crece mucho, puedo estudiar si me conviene el <a href="https://www.postgresql.org/docs/current/ddl-partitioning.html">particionamiento declarativo</a>.</p>
+
+<p>Con esa lista delante, casi parece que puedo ahorrarme el buscador, la base de datos vectorial y cualquier otro servicio que se me ocurra. Luego toca probarlo con mis consultas.</p>
+
+<p>Por defecto, pgvector hace una búsqueda exacta. También ofrece dos tipos de índices para búsquedas aproximadas, HNSW e IVFFlat. Por lo general, construir un índice HNSW lleva más tiempo y consume más memoria que construir uno IVFFlat.</p>
+
+<p>Para elegir, probaría con el volumen de datos y los filtros de la aplicación. Mediría la latencia y compararía los resultados con los de la búsqueda exacta. ¿Qué proporción de los vecinos más cercanos sigo encontrando? Eso es lo que mide el <em>recall</em>.</p>
+
+<p>Con las tablas grandes, antes de crear particiones me gustaría saber qué consultas podrían saltarse algunas de ellas. Si aún no sé cómo voy a acceder a los datos, lo único seguro es que tendré particiones que mantener.</p>
+
+<p>Otras veces, antes de medir cuánto tarda una consulta, me interesa saber qué datos seguirán ahí después de un fallo.</p>
+
+<p>Una tabla <code class="language-plaintext highlighter-rouge">UNLOGGED</code> puede reducir el coste de escritura, pero <a href="https://www.postgresql.org/about/featurematrix/detail/unlogged-tables/">no ofrece las mismas garantías de recuperación y replicación</a> que una tabla convencional. Para decidir si me serviría en lugar de Redis o Valkey, tendría que saber, entre otras cosas, qué datos puedo permitirme perder.</p>
+
+<p>Con <code class="language-plaintext highlighter-rouge">LISTEN</code> y <code class="language-plaintext highlighter-rouge">NOTIFY</code> <a href="https://www.postgresql.org/docs/current/sql-notify.html">un proceso puede avisar a otro</a> de que ha ocurrido algo. ¿Y si el segundo estaba desconectado cuando llegó el aviso?</p>
+
+<p>Si necesito conservar los eventos para que cada consumidor pueda volver a leerlos por su cuenta, podría guardarlos en una tabla y anotar hasta dónde ha leído cada uno. También podría usar un <em>broker</em> de mensajes que ya ofrezca esas garantías.</p>
+
+<p>Si me quedo con la tabla, me ahorro instalar y mantener el <em>broker</em>.</p>
+
+<p>¿Y cuánto me va a costar programar y mantener todo eso en mi aplicación?</p>
+
+<p>Con los resúmenes de Miniflux me bastó con definir la tabla. Aquí tendría que resolver también cómo reanudar la lectura después de una interrupción.</p>
+
+<p>Puedo quitar el <em>broker</em> del diagrama y acabar con buena parte de su complejidad repartida por el código de la aplicación.</p>
+<h2 id="cómo-acabé-instalando-clickhouse">
+  
+  
+    <a href="#cómo-acabé-instalando-clickhouse" class="anchor-heading" aria-labelledby="cómo-acabé-instalando-clickhouse"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cómo acabé instalando ClickHouse
+  
+  
+</h2>
+    
+
+<p>Con el catálogo de vídeos pude elegir qué guardar en cada sitio. Hace poco, en el mismo <em>homelab</em>, tuve bastante menos margen.</p>
+
+<p>Quería actualizar <a href="/es/tecnologia/como-usar-langfuse-v4-para-transformar-trazas-en-pruebas-para-la-proxima-version/">Langfuse</a>.</p>
+
+<p>La versión 2 guardaba las trazas en PostgreSQL. Para alojar la versión 3 en mis propios servidores, además de PostgreSQL necesitaba ClickHouse para los eventos analíticos, Redis para las colas y la caché, y almacenamiento de objetos compatible con S3.</p>
+
+<p>Si el equipo de Langfuse me hubiera recomendado instalar ClickHouse para mejorar el rendimiento, habría podido dejarlo para más adelante. Pero la versión 3 lo requería.</p>
+
+<p>En mi instalación, la aplicación web, el <em>worker</em>, ClickHouse y Redis pasaron a ejecutarse en el mismo <em>job</em>. PostgreSQL y Garage siguieron fuera de él.</p>
+
+<p>Tuve que configurar volúmenes, credenciales y comprobaciones de estado, decidir qué datos debían persistir y seguir un orden concreto para migrarlos.</p>
+
+<p>Justo el trabajo que trato de ahorrarme cada vez que se me ocurre instalar algo.</p>
+
+<p>¿Para qué necesitaba yo ClickHouse?</p>
+
+<p>Según la <a href="https://langfuse.com/self-hosting/upgrade/upgrade-guides/upgrade-v2-to-v3">guía de migración de Langfuse</a>, cuando las tablas llegaban a tener millones de trazas, el equipo se encontraba con cuellos de botella tanto al incorporar datos como al consultarlos. De ahí que eligieran ClickHouse.</p>
+
+<p>El equipo llegó a plantearse un adaptador para que las instalaciones pequeñas pudieran seguir solo con PostgreSQL. Lo descartó por el coste de mantener dos arquitecturas.</p>
+
+<p>Yo no tenía millones de trazas en casa.</p>
+
+<p>Lo que quería era tener Langfuse al día y usar una configuración que el proyecto admitiera.</p>
+
+<p>Para seguir solo con PostgreSQL siempre podía quedarme en la versión 2.</p>
+
+<p>Pero si ni siquiera el equipo de Langfuse estaba dispuesto a mantener dos arquitecturas, ¿qué sentido tenía empeñarme en que la nueva versión funcionase como la anterior?</p>
+
+<p>Preferí actualizar. Así acabé instalando ClickHouse sin tener el problema de rendimiento que había llevado al equipo de Langfuse a elegirlo.</p>
+
+<p>Con la actualización vinieron también Redis y el almacenamiento de objetos compatible con S3.</p>
+
+<p>No me hizo ninguna gracia tener que mantener más servicios. Quedarme en la versión 2 me apetecía aún menos.</p>
+<h2 id="qué-pasa-si-paro-postgresql">
+  
+  
+    <a href="#qué-pasa-si-paro-postgresql" class="anchor-heading" aria-labelledby="qué-pasa-si-paro-postgresql"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué pasa si paro PostgreSQL
+  
+  
+</h2>
+    
+
+<p>¿Me simplifica la vida tener tantas aplicaciones en una misma instancia de PostgreSQL? Depende de lo que me toque hacer ese día.</p>
+
+<p>Si voy a poner en marcha otra aplicación, casi siempre sí.</p>
+
+<p>Conozco PostgreSQL. Ya lo superviso, hago copias de seguridad y sé por dónde empezar a buscar cuando falla. Crear otra base de datos suele llevarme menos trabajo que aprender a instalar y mantener otro producto.</p>
+
+<p>Para hacer una parada de mantenimiento, en cambio, tengo que mirar cuántas aplicaciones dependen de esa instancia.</p>
+
+<p>Puedo asignarle a cada una su propia base de datos y su propio usuario. Así separo los permisos. Si la instancia se cae o se satura, el problema puede afectar a todas a la vez.</p>
+
+<p>También hay un límite a la cantidad de trabajo que le puedo pedir a un solo servidor.</p>
+
+<p>En casa las cargas son pequeñas, los recursos limitados y el departamento de operaciones sigue siendo el mismo.</p>
+
+<p>En esas condiciones suele compensarme tener pocos servicios. Con otras cargas, la cuenta podría salir al revés.</p>
+
+<p>Antes de buscar otro servicio, prefiero averiguar si alguna de las aplicaciones que ya tengo está dejando a las demás sin recursos.</p>
+<h2 id="primero-pruebo-con-postgresql">
+  
+  
+    <a href="#primero-pruebo-con-postgresql" class="anchor-heading" aria-labelledby="primero-pruebo-con-postgresql"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Primero pruebo con PostgreSQL
+  
+  
+</h2>
+    
+
+<p>Cuando necesito algo nuevo, miro cómo representaría los datos en PostgreSQL, qué consultas tendría que hacer y qué garantías me ofrece si algo falla.</p>
+
+<p>Si encaja, empiezo por ahí.</p>
+
+<p>Luego me fijo en el volumen de datos y en cuánto crece. Vigilo la concurrencia y la latencia de las consultas, y tengo en cuenta qué haría falta para recuperar el servicio. Si me cuesta demasiado cumplir alguno de esos requisitos, vuelvo a estudiar las alternativas.</p>
+
+<p>A veces dos servicios bastan para hacer el trabajo de cinco. Otras veces, empeñarme en hacerlo todo con PostgreSQL me obligaría a escribir buena parte del servicio que me quiero ahorrar.</p>
+
+<p>De poco me sirve contar los logotipos del diagrama de arquitectura.</p>
+
+<p>Lo que quiero poder explicar es para qué está ahí cada servicio y qué trabajo me va a dar.</p>
+
+<p>Me sigue haciendo más gracia <code class="language-plaintext highlighter-rouge">Postgres-only</code>, pero <code class="language-plaintext highlighter-rouge">Postgres-first</code> describe mejor lo que hago.</p>
+
+<p>Si mañana Miniflux borra una noticia, PostgreSQL se encargará de borrar el resumen. La próxima actualización de ClickHouse me toca a mí.</p>
+
+  </div>
+
+  
+  <footer class="post-tags" aria-label="Etiquetas del artículo">Etiquetas: PostgreSQL, Arquitectura, Base de datos, Homelab, Ingeniería de software</footer>
+  
+  
+  
+  <aside class="related-posts" aria-labelledby="related-posts-title">
+<h2 id="related-posts-title">
+  
+  
+    <a href="#related-posts-title" class="anchor-heading" aria-labelledby="related-posts-title"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Artículos relacionados
+  
+  
+</h2>
+    
+    <ul>
+    
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/owasp-noir-que-rutas-cambiaron-antes-de-la-implementacion/">OWASP Noir: ¿qué rutas cambiaron antes de la implementación?</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/del-gesto-al-prompt-un-panel-para-orientar-los-cambios-con-agentes/">Del gesto al prompt, un panel para orientar los cambios con agentes</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/teatro-de-seguridad-en-la-era-de-los-agentes-de-ia/">Teatro de seguridad en la era de los agentes de IA</a> </li>
+          
+        
+      
+    
+      
+        
+        
+        
+      
+    
+      
+        
+        
+        
+          <li><a href="/es/tecnologia/la-liquidez-de-la-informacion-en-la-era-de-la-inteligencia-artificial/">La liquidez de la información en la era de la inteligencia artificial</a> </li>
+          
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  </aside>
+  
+  
+  <p><a href="/es/tecnologia/">Más artículos de Tecnología</a></p>
+</article>
+
+          
+
+          
+            
+          
+        </main>
+        
+<hr>
+<footer>
+  
+
+  
+
+
+
+<ul class="footer-social" aria-label="Redes sociales y suscripciones">
+  
+    
+    
+    
+    <li>
+      <a href="https://github.com/gpupo" target="_blank" rel="noopener noreferrer">
+        
+<svg class="github-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.293-1.552 3.297-1.23 3.297-1.23.647 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.624-5.373-12-12-12"></path></svg>
+
+
+        GitHub
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/in/gpupo/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="linkedin-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.75h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.536zM5.337 7.189a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.554V8.75h3.565v11.702zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+
+
+        LinkedIn
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://mastodon.social/@gpupo" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Font Awesome Free 5.15.4 by @fontawesome: https://fontawesome.com/license/free -->
+<svg class="mastodon-icon social-nav-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M433 179.11c0-97.2-63.71-125.7-63.71-125.7-62.52-28.7-228.56-28.4-290.48 0 0 0-63.72 28.5-63.72 125.7 0 115.7-6.6 259.4 105.63 289.1 40.51 10.7 75.32 13 103.33 11.4 50.81-2.8 79.32-18.1 79.32-18.1l-1.7-36.9s-36.31 11.4-77.12 10.1c-40.41-1.4-83-4.4-89.63-54a102.54 102.54 0 0 1-.9-13.9c85.63 20.9 158.65 9.1 178.75 6.7 56.12-6.7 105-41.3 111.23-72.9 9.8-49.8 9-121.5 9-121.5zm-75.12 125.2h-46.63v-114.2c0-49.7-64-51.6-64 6.9v62.5h-46.33V197c0-58.5-64-56.6-64-6.9v114.2H90.19c0-122.1-5.2-147.9 18.41-175 25.9-28.9 79.82-30.8 103.83 6.1l11.6 19.5 11.6-19.5c24.11-37.1 78.12-34.8 103.83-6.1 23.71 27.3 18.4 53 18.4 175z"></path></svg>
+
+
+        Mastodon
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@g1mar" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @g1mar
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.instagram.com/gpupo.en/" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="instagram-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+  <rect x="2" y="2" width="20" height="20" rx="6"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+</svg>
+
+
+        Instagram @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.threads.com/@gpupo.en" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="threads-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"></path></svg>
+
+
+        Threads @gpupo.en
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://bsky.app/profile/g1mar.bsky.social" target="_blank" rel="nofollow noopener noreferrer">
+        
+<!-- Simple Icons: https://simpleicons.org/ (CC0-1.0) -->
+<svg class="bluesky-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"></path></svg>
+
+
+        Bluesky
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.gpupo.com/feed-es.xml">
+        
+<svg class="rss-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"></circle><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path></svg>
+
+
+        RSS en español
+      </a>
+    </li>
+  
+    
+    
+    
+    <li>
+      <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7039318039770640384" target="_blank" rel="nofollow noopener noreferrer">
+        
+<svg class="newsletter-icon social-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path></svg>
+
+
+        Boletín en LinkedIn
+      </a>
+    </li>
+  
+</ul>
+
+
+
+
+<nav aria-label="Pie de página"><p class="text-small">
+  <a href="/es/">Inicio</a> ·
+  <a href="/es/sobre-mi/">Sobre mí</a> ·
+  <a href="/es/archivo/">Todas las publicaciones</a> ·
+  <a href="/feed-es.xml">Suscribirse al RSS en español</a>
+</p></nav>
+<p class="text-small">
+  <a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/" hreflang="pt-BR">Leer en portugués</a> ·
+  <a href="/en/tech/postgres-only-until-it-is-no-longer/" lang="en" hreflang="en">English</a>
+</p>
+<p class="editorial-transparency">
+  Este sitio es mi archivo personal. Escribo, reviso y me responsabilizo de lo que publico. Utilizo Obsidian, Jekyll, bibliotecas de software y herramientas de IA para investigar, organizar, editar y automatizar tareas.
+</p>
+<p class="text-small mb-0">
+  Información del sitio en portugués ·
+  <a href="/contact/" hreflang="pt-BR">Contacto</a> ·
+  <a href="/privacy/" hreflang="pt-BR">Privacidad</a> ·
+  <a href="/imagens/" hreflang="pt-BR">Índice de imágenes</a> ·
+  <a href="/podcast/" hreflang="pt-BR">Pupocast</a>
+  
+</p>
+
+<span class="canonical-link">
+  <a href="https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/" rel="canonical">https://www.gpupo.com/es/tecnologia/solo-postgres-hasta-que-deja-de-bastar/</a>
+</span>
+
+
+  <div class="d-md-none mt-4 fs-2">
+    
+    
+      <a href="#top">Volver arriba</a>
+    
+  </div>
+</footer>
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+  
+  
+  
+</body>
+</html>
+
