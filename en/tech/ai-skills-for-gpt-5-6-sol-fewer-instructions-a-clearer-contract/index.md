@@ -362,4 +362,4 @@ Or, in shorter form:
 
 My expectation is that many skills created for previous generations can be between 30% and 60% smaller without losing capacity. This range is a review estimate, not a measured result.
 
-I would start with a skill that already works, remove a group of instructions at a time and repeat the same tasks. The criteria is not to end up with the smallest file. It’s about preserving outcome, boundaries, and safety using less context and less micromanagement.
+I’d pick a skill that already works, remove one group of instructions and rerun the same tasks. I’d keep the cut only if the agent still delivered the expected result within the same safety limits.

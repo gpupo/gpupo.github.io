@@ -61,8 +61,8 @@
 <meta property="og:title" content="Distributed computing with Spark: from local to cluster mode" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="An example of PySpark that separates local execution, parallelism and distribution, with the costs and limits of operating a cluster." />
-<meta property="og:description" content="An example of PySpark that separates local execution, parallelism and distribution, with the costs and limits of operating a cluster." />
+<meta name="description" content="Run a PySpark word count locally and see what changes when executors on different machines need access to the same files." />
+<meta property="og:description" content="Run a PySpark word count locally and see what changes when executors on different machines need access to the same files." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-02-27T14:17:00-03:00","datePublished":"2023-02-27T14:17:00-03:00","description":"An example of PySpark that separates local execution, parallelism and distribution, with the costs and limits of operating a cluster.","headline":"Distributed computing with Spark: from local to cluster mode","image":{"alt":"Technicians work in an aisle between rows of connected computer cabinets.","width":800,"height":543,"url":"https://www.gpupo.com/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/"},"url":"https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-02-27T14:17:00-03:00","datePublished":"2023-02-27T14:17:00-03:00","description":"Run a PySpark word count locally and see what changes when executors on different machines need access to the same files.","headline":"Distributed computing with Spark: from local to cluster mode","image":{"alt":"Technicians work in an aisle between rows of connected computer cabinets.","width":800,"height":543,"url":"https://www.gpupo.com/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/"},"url":"https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/distributed-computing-with-spark-from-local-to-cluster-mode/",
   "name": "Distributed computing with Spark: from local to cluster mode",
   "headline": "Distributed computing with Spark: from local to cluster mode",
-  "description": "An example of PySpark that separates local execution, parallelism and distribution, with the costs and limits of operating a cluster.",
+  "description": "Run a PySpark word count locally and see what changes when executors on different machines need access to the same files.",
   "inLanguage": "en",
   "datePublished": "2023-02-27T14:17:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">An example of PySpark that separates local execution, parallelism and distribution, with the costs and limits of operating a cluster.</p>
+    <p class="post-deck" itemprop="description">Run a PySpark word count locally and see what changes when executors on different machines need access to the same files.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/artigos/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,20 +397,20 @@
   
 </h2>
     
-    <ul><li><a href="#what-changes-when-work-is-distributed">What changes when work is distributed</a></li><li><a href="#a-corrected-word-counter">A corrected word counter</a></li><li><a href="#first-in-local-mode">First in local mode</a></li><li><a href="#then-in-a-cluster">Then in a cluster</a></li><li><a href="#fault-tolerance-has-conditions">Fault tolerance has conditions</a></li><li><a href="#streaming-does-not-mean-real-time">Streaming does not mean real time</a></li><li><a href="#when-would-i-start-without-cluster">When would I start without cluster</a></li></ul>
+    <ul><li><a href="#what-changes-when-work-is-distributed">What changes when work is distributed</a></li><li><a href="#a-corrected-word-counter">A corrected word counter</a></li><li><a href="#first-in-local-mode">First in local mode</a></li><li><a href="#then-in-a-cluster">Then in a cluster</a></li><li><a href="#fault-tolerance-has-conditions">Fault tolerance has conditions</a></li><li><a href="#streaming-does-not-mean-real-time">Streaming does not mean real time</a></li><li><a href="#when-would-i-start-without-cluster">When I’d stick with one machine</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Splitting processing across multiple machines can increase capacity, but it also introduces coordination, data transfer, and new failure modes. For small pools, a local program often finishes before a cluster can distribute the work.</p>
+    <p>Splitting processing across multiple machines can increase capacity, but it also introduces coordination, data transfer, and new failure modes. For small datasets, a local program often finishes before a cluster can distribute the work.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp" alt="Technicians work in an aisle between rows of connected computer cabinets." width="800" height="543" loading="lazy" decoding="async" />
   <figcaption>A MEGWARE computer cluster. MEGWARE Computer GmbH / <a href="https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>Distributed computing makes sense when the load recurrently exceeds the resources of a machine, when the available time requires parallelism or when the data is already stored in a distributed way. It is not automatically synonymous with speed, availability or real-time processing.</p>
+<p>Distributed computing makes sense when the load regularly exceeds the resources of a machine, when the available time requires parallelism or when the data is already stored in a distributed way. It is not automatically synonymous with speed, availability or real-time processing.</p>
 
 <p>Apache Spark helps make these differences visible because the same program can run on one machine or use distributed executors across a cluster.</p>
 <h2 id="what-changes-when-work-is-distributed">
@@ -505,7 +505,7 @@ cluster manager                 ┌────────┬──────
 <span class="n">spark</span><span class="p">.</span><span class="nf">stop</span><span class="p">()</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The first version of this article imported <code class="language-plaintext highlighter-rouge">SparkContex</code>, a name that does not exist, and then used <code class="language-plaintext highlighter-rouge">SparkContext</code>. The example also fixed the master as <code class="language-plaintext highlighter-rouge">local</code>, despite presenting it as a demonstration of a cluster.</p>
+<p>The first version of this article imported <code class="language-plaintext highlighter-rouge">SparkContex</code>, a name that does not exist, and then used <code class="language-plaintext highlighter-rouge">SparkContext</code>. The example also hardcoded the master as <code class="language-plaintext highlighter-rouge">local</code>, despite presenting it as a demonstration of a cluster.</p>
 
 <p>The new code leaves the choice of environment to <code class="language-plaintext highlighter-rouge">spark-submit</code>.</p>
 <h2 id="first-in-local-mode">
@@ -523,7 +523,7 @@ cluster manager                 ┌────────┬──────
 </pre></td><td class="rouge-code"><pre>spark-submit <span class="nt">--master</span> <span class="s1">'local[*]'</span> word_count.py
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p><code class="language-plaintext highlighter-rouge">local[*]</code> allows local parallelism, but continues to use a single machine. It’s useful for development and for loads that fit on that host. Does not validate networking, shared storage, cluster permissions, loss of executors, or scaling.</p>
+<p><code class="language-plaintext highlighter-rouge">local[*]</code> allows local parallelism, but continues to use a single machine. It’s useful for development and for loads that fit on that host. It doesn’t test networking, shared storage, cluster permissions, loss of executors, or scaling.</p>
 
 <p>This limit needs to be made explicit: running a distributed library in local mode does not transform the test into a distributed computing experiment.</p>
 <h2 id="then-in-a-cluster">
@@ -538,13 +538,13 @@ cluster manager                 ┌────────┬──────
 <p>In the cluster, the same program needs to be submitted to the chosen manager. In addition to the master address, there are decisions that the local example does not cover:</p>
 
 <ul>
-  <li>where the file <code class="language-plaintext highlighter-rouge">dados/*.txt</code> is stored;</li>
+  <li>where the files matching <code class="language-plaintext highlighter-rouge">dados/*.txt</code> are stored;</li>
   <li>how all executors access the input;</li>
   <li>how many partitions will be created;</li>
   <li>how much CPU and memory each executor receives;</li>
   <li>where logs and results will be persisted;</li>
   <li>how credentials are distributed;</li>
-  <li>what happens when driver or executor fails.</li>
+  <li>what happens when the driver or an executor fails.</li>
 </ul>
 
 <p>The <a href="https://spark.apache.org/docs/latest/cluster-overview.html" title="Cluster Mode Overview — Apache Spark">Spark cluster guide</a> shows the supported managers and executor allocation cycle. The exact command depends on the environment. Copying a <code class="language-plaintext highlighter-rouge">--master</code> without explaining storage, networking, and credentials produces a configuration that appears distributed but may not be operable.</p>
@@ -563,10 +563,10 @@ cluster manager                 ┌────────┬──────
 
 <ul>
   <li>a task can be repeated after the loss of an executor;</li>
-  <li>the driver can close and take the application with it;</li>
+  <li>if the driver exits, the application can stop;</li>
   <li>the source may not allow rereading;</li>
-  <li>external writing can produce duplicate effects;</li>
-  <li>data kept just outside the playable stream may be lost;</li>
+  <li>retrying a write to an external system can duplicate its effects;</li>
+  <li>data that exists only outside the reproducible workflow may be lost;</li>
   <li>a cluster with no available capacity may remain unavailable even with automatic retry.</li>
 </ul>
 
@@ -582,7 +582,7 @@ cluster manager                 ┌────────┬──────
 
 <p>Structured Streaming allows you to handle continuous inputs with the DataFrame APIs. By default, Spark processes this data in micro-batches. The frequency depends on the trigger, volume, cluster capacity and time for each batch.</p>
 
-<p>The <a href="https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html" title="Structured Streaming Programming Guide — Apache Spark">Structured Streaming documentation</a> also distinguishes sources that allow offset recovery from those intended only for testing. Socket source, for example, does not guarantee end-to-end fault tolerance.</p>
+<p>The <a href="https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html" title="Structured Streaming Programming Guide — Apache Spark">Structured Streaming documentation</a> also distinguishes sources that allow offset recovery from those intended only for testing. The socket source, for example, does not guarantee end-to-end fault tolerance.</p>
 
 <p>Before calling a pipeline “real-time,” I would define an observable goal:</p>
 
@@ -598,7 +598,7 @@ cluster manager                 ┌────────┬──────
 <h2 id="when-would-i-start-without-cluster">
   
   
-    <a href="#when-would-i-start-without-cluster" class="anchor-heading" aria-labelledby="when-would-i-start-without-cluster"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When would I start without cluster
+    <a href="#when-would-i-start-without-cluster" class="anchor-heading" aria-labelledby="when-would-i-start-without-cluster"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When I’d stick with one machine
   
   
 </h2>
@@ -607,13 +607,13 @@ cluster manager                 ┌────────┬──────
 <p>I would keep processing local while:</p>
 
 <ul>
-  <li>the data fits with margin on a machine;</li>
+  <li>the data fits on one machine with room to spare;</li>
   <li>execution time meets the available window;</li>
   <li>a failure can be resolved by repeating the work;</li>
   <li>the cost of operating the cluster exceeds the cost of the load.</li>
 </ul>
 
-<p>I would migrate when measurements show a recurring boundary and there is a clear boundary to partition the data. Before that, optimizing reading, format, filters and queries can solve the problem with fewer components.</p>
+<p>I would migrate when measurements show a recurring bottleneck and I can see a clear way to partition the data. Before that, optimizing reading, format, filters and queries can solve the problem with fewer components.</p>
 
 <p>The next practical step is to run the same job with a representative set, recording duration, volume read, data moved and memory used. These numbers make it possible to decide whether the distribution solves a real limit or just adds infrastructure.</p>
 

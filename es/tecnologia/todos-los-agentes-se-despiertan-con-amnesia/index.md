@@ -145,7 +145,7 @@ La segunda pregunta conduce a una arquitectura más simple, que dirige las regla
 
 Cualquier agente puede despertarse con amnesia.
 
-El problema comienza cuando dejamos que los conocimientos importantes duerman solo dentro de la sesión.
+Si una decisión solo queda registrada en la conversación, el siguiente agente quizá tenga que tomarla de nuevo.
 
 
 

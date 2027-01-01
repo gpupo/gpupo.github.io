@@ -10,7 +10,7 @@ Tags: Retrospectiva 2026, Tecnologia, Agentes de IA, Infraestrutura, Segurança,
 
 ---
 
-Quando um projeto de software prevê que alguém vai assumir o controle se a automação falhar, vale imaginar a tela que essa pessoa vai encontrar. Ela consegue ver o que aconteceu até ali? Ainda dá tempo de intervir?
+Quando o plano é passar o controle a uma pessoa se a automação falhar, tento imaginar a tela que ela vai encontrar. Dá para saber o que aconteceu até ali? Ainda há tempo de intervir?
 
 Na viagem da Artemis II à Lua, a NASA reservou parte do quarto dia de voo para um [teste de pilotagem manual][pilotos]. Durante 41 minutos, Christina Koch e Jeremy Hansen se revezaram nos controles da cápsula Orion. A equipe em terra queria saber como a nave respondia aos comandos em dois modos de operação dos propulsores.
 

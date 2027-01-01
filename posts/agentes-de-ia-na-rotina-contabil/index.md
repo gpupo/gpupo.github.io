@@ -179,4 +179,4 @@ Precisa também saber quando parar.
 
 Os experimentos mostram que é possível processar centenas de documentos e cruzar mais de mil registros. Ainda não tenho uma medição consolidada dos ganhos de produtividade ou da redução de erros nesses processos.
 
-Já vejo um benefício em explicitar processos que, durante muito tempo, existiram apenas na cabeça das pessoas. Ao documentar as regras e os critérios de conferência para um agente, temos também a oportunidade de revisar como fazemos o trabalho.
+Já vi um benefício ao preparar as instruções. Para explicar ao agente como conferir os documentos, precisamos pôr no papel regras que antes só existiam na cabeça de quem fazia o trabalho. Com as regras à vista, dá para discutir se ainda fazem sentido.

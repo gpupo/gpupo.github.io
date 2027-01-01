@@ -180,4 +180,4 @@ For jobs with a recognizable beginning, current state, and next step, I would st
 
 The objective is not to make the agent remember everything. It's making sure he knows **where we are and where we need to go**.
 
-Sometimes a good memory isn't the one that holds everything. It is the one that records what is necessary and makes clear what can be forgotten.
+Here’s how I’d test a handoff. Can I start a fresh session and tell what’s been checked and what to do next without rereading the conversation?

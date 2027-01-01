@@ -93,4 +93,4 @@ It also did not isolate all variables. The model that judged quality is another 
 
 Therefore, “TDD is dead” would be a conclusion that the data does not support. The most useful reading is another: a practice created and refined for people should not enter the loop of an agent by inheritance. If it adds instructions, shifts and cost, its contribution needs to show up in comparable assessments.
 
-Maybe we're trying to teach agents to work like humans when the real challenge is building a better way to check a system that doesn't work like us. Testing remains central. What is no longer automatic is the idea that the path to them needs to remain the same.
+I worry about an agent making two mistakes that agree, one in the test and one in the implementation. I still want the tests. I also want to know where the expected result came from.

@@ -1,4 +1,4 @@
-# When the industry connects the digital world to the physical
+# When sensor data changes a decision on the factory floor
 
 Published: 2024-05-07
 Author: Gilmar Pupo
@@ -26,7 +26,7 @@ The integration between digital and physical makes sense when it closes this cyc
 
 ## The cycle needs to start with the process
 
-In a pull operation, production responds to actual demand rather than manufacturing solely based on forecast. For this to work, the company needs to see what is happening quickly enough to adjust capacity, inventory and logistics.
+In a pull system, actual demand drives production. Forecasts alone don’t determine what gets made. The company needs to see changes in time to adjust capacity, inventory and logistics.
 
 Available technologies can help in different parts of the cycle:
 
@@ -35,10 +35,10 @@ Available technologies can help in different parts of the cycle:
 - storage preserves history and context;
 - analysis identifies deviations and restrictions;
 - software supports the decision;
-- robotics or people perform the action;
+- robots or people perform the action;
 - new measurements show whether the intervention worked.
 
-The value is not in installing all of these components. It's about reducing the time between a problem and a useful decision.
+What matters is how quickly someone can act on a problem.
 
 ## Where to start
 
@@ -52,12 +52,12 @@ Then, I would define the minimum necessary:
 4. what latency is acceptable;
 5. how the process works if the system is unavailable.
 
-This last question is important. A physical system cannot depend on automation without fallback just because the dashboard appears complete.
+A complete dashboard is no substitute for a fallback plan. How will the physical process continue if the automation fails?
 
 ## Don't turn everything into software
 
-Digitizing an operation can also mean adding dependency, integration cost and new points of failure. The product or process needs to generate some measurable benefit: less waiting, less waste, less variation, more security or better ability to plan.
+Digitizing an operation can also mean adding dependencies, integration costs and new points of failure. The product or process needs to generate some measurable benefit: less waiting, less waste, less variation, better safety or better ability to plan.
 
-Instead of talking about “digital transformation” as a destination, I would treat the work as a sequence of cycles: observe, test, measure and decide whether the integration deserves to grow.
+I’d start small, observe the process, test a change and measure the result before expanding the integration.
 
-The border between the digital and the physical becomes more useful when it stops being a slogan and becomes a concrete link between data and an action.
+Which decision on the factory floor would change if we had this data sooner?

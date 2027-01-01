@@ -213,4 +213,4 @@ Los detalles de implementación que no cambian el comportamiento del producto no
 
 La IA puede ayudar a organizar entrevistas, entradas, reglas existentes y decisiones anteriores en un primer borrador. También puede señalar brechas. Sin embargo, la prioridad, el alcance y los criterios de éxito siguen siendo decisiones de las que el equipo debe asumir la responsabilidad. La generación de un documento bien estructurado no valida automáticamente su contenido.
 
-Para empezar, elija una característica con ambigüedad recurrente y registre solo los criterios de problema, objetivo, fuera del alcance y aceptación. Luego, instruya al agente para que lea este archivo antes del próximo cambio y observe qué decisiones aún deben tomarse durante la implementación. Estas brechas indican lo que vale la pena agregar al PRD; no la existencia de una plantilla más grande.
+Empezaría con un cambio pequeño. Anotaría el problema, el público, el alcance y los criterios de aceptación. Pediría al agente que leyera el archivo antes de programar. Las decisiones que aún tenga que tomar por su cuenta me dirán qué falta en el PRD.

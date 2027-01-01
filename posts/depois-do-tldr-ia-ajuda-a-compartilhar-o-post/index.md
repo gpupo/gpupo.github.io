@@ -187,6 +187,6 @@ Agora também podemos colocar links que levam pessoas a **conversas sobre a pág
 
 E talvez alguns dos usos mais interessantes de IA na web não sejam enormes sistemas generativos escondidos atrás da interface.
 
-Talvez sejam justamente esses pequenos convites:
+Talvez o convite que eu queira fazer no fim de cada texto seja mais simples.
 
 **leia isto, pense sobre isto, converse sobre isto — e depois conte para alguém o que ficou com você.**

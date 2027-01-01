@@ -12,7 +12,7 @@ I'm a technology consultant and software architect based in Curitiba, Brazil. Th
 
 ## Start here
 
-- 2026-12-10 · Technology · [2026 was the year of the agentic website](https://www.gpupo.com/en/tech/2026-was-the-year-of-the-agentic-website/) — How I prepared gpupo.com for agents to find, read and cite my texts, with canonical HTML, Markdown in the Jekyll build and conversations that start in the editorial file.
+- 2026-12-10 · Technology · [2026 was the year of the agentic website](https://www.gpupo.com/en/tech/2026-was-the-year-of-the-agentic-website/) — How gpupo.com serves Markdown to agents and lets readers go back to the HTML article to check a claim attributed to me.
 - 2026-12-05 · Music · [The interface is part of the instrument](https://www.gpupo.com/en/music/the-interface-is-part-of-the-instrument/) — How musical instrument interfaces influence behavior, sound exploration, and creativity, starting from Robert Moog’s and Don Buchla’s different approaches.
 - 2026-12-09 · Writing · [Artificial intelligence, art, and the value of the journey](https://www.gpupo.com/en/writing/artificial-intelligence-art-and-the-value-of-the-journey/) — A conversation with Eduardo Hayashi made me reconsider the place of artificial intelligence in my lyric drafts and in what I still want to learn at the piano.
 

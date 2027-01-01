@@ -530,4 +530,4 @@ a orientar a evolução do sistema:
 
 > **Como sabemos se este sistema está ficando melhor?**
 
-Para mim, essa é uma das perguntas centrais de AI Engineering em 2026.
+É a pergunta que eu quero conseguir responder antes de liberar a próxima versão.

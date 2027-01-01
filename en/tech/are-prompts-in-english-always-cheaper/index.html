@@ -61,8 +61,8 @@
 <meta property="og:title" content="Are prompts in English always cheaper?" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="Tokenization may produce different costs across languages, but the decision needs to be measured in the actual model and flow." />
-<meta property="og:description" content="Tokenization may produce different costs across languages, but the decision needs to be measured in the actual model and flow." />
+<meta name="description" content="How I’d compare English and Portuguese prompts on the same model, factoring in token counts, review costs and answer quality." />
+<meta property="og:description" content="How I’d compare English and Portuguese prompts on the same model, factoring in token counts, review costs and answer quality." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-25T17:27:15-03:00","datePublished":"2026-04-25T17:27:15-03:00","description":"Tokenization may produce different costs across languages, but the decision needs to be measured in the actual model and flow.","headline":"Are prompts in English always cheaper?","image":{"alt":"Four illuminated scenes show figures in blue and red robes holding books.","width":278,"height":265,"url":"https://www.gpupo.com/assets/images/prompts-em-ingles-e-tokenizacao/translation.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/"},"url":"https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-25T17:27:15-03:00","datePublished":"2026-04-25T17:27:15-03:00","description":"How I’d compare English and Portuguese prompts on the same model, factoring in token counts, review costs and answer quality.","headline":"Are prompts in English always cheaper?","image":{"alt":"Four illuminated scenes show figures in blue and red robes holding books.","width":278,"height":265,"url":"https://www.gpupo.com/assets/images/prompts-em-ingles-e-tokenizacao/translation.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/"},"url":"https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/are-prompts-in-english-always-cheaper/",
   "name": "Are prompts in English always cheaper?",
   "headline": "Are prompts in English always cheaper?",
-  "description": "Tokenization may produce different costs across languages, but the decision needs to be measured in the actual model and flow.",
+  "description": "How I’d compare English and Portuguese prompts on the same model, factoring in token counts, review costs and answer quality.",
   "inLanguage": "en",
   "datePublished": "2026-04-25T17:27:15-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">Tokenization may produce different costs across languages, but the decision needs to be measured in the actual model and flow.</p>
+    <p class="post-deck" itemprop="description">How I’d compare English and Portuguese prompts on the same model, factoring in token counts, review costs and answer quality.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/prompts-em-ingles-e-tokenizacao/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,13 +397,13 @@
   
 </h2>
     
-    <ul><li><a href="#when-it-matters">When it matters</a></li><li><a href="#how-would-i-measure">How would I measure</a></li></ul>
+    <ul><li><a href="#when-it-matters">When it matters</a></li><li><a href="#how-would-i-measure">How I’d compare the two prompts</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>The number of tokens in a prompt is not a property of the language alone. It depends on the text, vocabulary, and tokenization algorithm used by the model. Two instructions with similar meaning, one in English and one in Portuguese, can produce different counts. The direction and size of this difference needs to be measured in the chosen model.</p>
+    <p>Two prompts that say much the same thing in English and Portuguese can have different token counts. Which one uses fewer tokens, and by how much? That depends on the wording, the model’s vocabulary and its tokenization algorithm. I’d measure both on the model I plan to use.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/prompts-em-ingles-e-tokenizacao/translation.webp" alt="Four illuminated scenes show figures in blue and red robes holding books." width="278" height="265" loading="lazy" decoding="async" />
@@ -420,14 +420,14 @@
 </h2>
     
 
-<p>In an isolated call, reducing a few tokens may not change any decisions. In a high volume flow, a recurring difference can affect the budget. The impact needs to be calculated with the actual number of requests and the current price list.</p>
+<p>In an isolated call, reducing a few tokens may not change any decisions. In a high-volume workflow, a recurring difference can affect the budget. The impact needs to be calculated with the actual number of requests and the current price list.</p>
 
 <p>The calculation needs to consider more than the language of the prompt:</p>
 
 <ul>
   <li>number of calls;</li>
   <li>amount of context sent;</li>
-  <li>entry and exit tokens;</li>
+  <li>input and output tokens;</li>
   <li>model price;</li>
   <li>translation or revision cost;</li>
   <li>impact on the quality of the response.</li>
@@ -437,7 +437,7 @@
 <h2 id="how-would-i-measure">
   
   
-    <a href="#how-would-i-measure" class="anchor-heading" aria-labelledby="how-would-i-measure"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How would I measure
+    <a href="#how-would-i-measure" class="anchor-heading" aria-labelledby="how-would-i-measure"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I’d compare the two prompts
   
   
 </h2>
@@ -457,7 +457,7 @@
 
 <p>It’s also worth testing mixed prompts. Technical terms, API names and commands can remain in the language used by the documentation, while the explanation and output remain in Portuguese. This option must meet the same quality and cost criteria.</p>
 
-<p>The point is not to declare a winning language. Tokens are a unit of cost, but the language should only be changed after the comparison shows savings without material loss of quality.</p>
+<p>I’d switch languages only if the comparison showed savings without a meaningful drop in answer quality.</p>
 
   </div>
 

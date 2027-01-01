@@ -168,4 +168,4 @@ In 1999, helping someone with Outlook Express meant making email accessible on a
 
 Still, having options remains valuable. Eduardo found the Thunderbird strange because it is no longer part of his daily life. I keep using it because it's part of mine: there are five different accounts, providers and contexts combined into one client that works well.
 
-The email capture from Marvin ended up showing two stories. The most obvious one was about how I operate my homelab. The other was in the framing of the message: After more than two decades, I still prefer my email accounts to adapt to my chosen client, rather than the other way around.
+I posted the screenshot to show how I run my homelab. Eduardo noticed the window around the message. More than two decades later, I still prefer to choose my email client and bring all my accounts to it.

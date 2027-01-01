@@ -10,9 +10,9 @@ Tags: Infraestrutura, Nuvem, Hardware, Arquitetura
 
 ---
 
-No início da minha experiência com Linux, instalar e configurar uma máquina exigia conhecer o hardware. Era preciso entender memória, discos, controladores e limitações do equipamento para conseguir um sistema eficiente.
+Quando comecei a usar Linux, para fazer uma máquina rodar bem eu precisava conhecer a memória, os discos, os controladores e os limites daquele equipamento.
 
-Hoje, um servidor pode nascer com um comando ou uma chamada de API. A abstração é valiosa: reduz trabalho operacional e permite testar ideias rapidamente. Mas ela também esconde as decisões que continuam existindo por baixo da interface.
+Hoje, um comando ou uma chamada de API põe um servidor de pé. Gosto da facilidade com que posso testar uma ideia. O que me preocupa é a quantidade de decisões que a interface esconde.
 
 ## A nuvem ainda é hardware
 
@@ -25,7 +25,7 @@ Uma nuvem não elimina a infraestrutura física. Ela centraliza recursos e ofere
   <figcaption>Data center do observatório Gemini Sul, no Chile, fotografado com lente olho de peixe. Um exemplo da infraestrutura física por trás de serviços computacionais; não é o homelab do autor. Autoria: International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Cópia otimizada.</figcaption>
 </figure>
 
-Quando uma aplicação precisa de mais memória, a interface pode oferecer um novo tamanho de máquina. Ainda assim, continuam existindo custo de memória, largura de banda, latência, I/O, compartilhamento de recursos e falhas de hardware.
+Se falta memória para uma aplicação, o console da nuvem pode me oferecer uma máquina maior. Antes de aceitar a oferta, eu ainda preciso entender se o limite está na memória, na largura de banda ou na latência de I/O. Também entram na conta o preço da memória, a disputa por recursos e as falhas de hardware.
 
 Ignorar esses fatores costuma ser confortável até a primeira fatura inesperada ou a primeira interrupção causada por um recurso compartilhado.
 
@@ -41,12 +41,12 @@ Antes de colocar um sistema na nuvem, eu tentaria responder:
 - como os dados e a aplicação serão retirados do serviço;
 - a equipe tem conhecimento para operar a alternativa escolhida.
 
-A resposta não precisa ser nuvem ou data center próprio. Servidores dedicados, colocation, laboratório local e uma arquitetura híbrida podem fazer sentido dependendo do padrão de uso.
+Dependendo da carga, eu também consideraria um servidor dedicado, colocation, um laboratório local ou uma combinação dessas opções com a nuvem.
 
 ## Voltar ao fundamento
 
-Não defendo que todo desenvolvedor precise montar um servidor. Defendo que a abstração não substitua o entendimento dos compromissos. Um teste simples em uma máquina antiga pode ensinar mais sobre memória, disco e rede do que uma sequência de telas em um console.
+Dá para aprender bastante sobre memória, disco e rede com um teste numa máquina antiga. Nem todo desenvolvedor precisa montar um servidor, mas vale entender o que se ganha e o que se perde ao escolher um serviço.
 
 Conhecer a camada física ajuda a interpretar métricas da camada de aplicação. Também ajuda a questionar uma escolha aparentemente conveniente quando o custo, a latência ou a capacidade de recuperação não combinam com o projeto.
 
-Mesmo quando não controlamos o hardware, vale saber em que plataforma o próximo sistema será executado. A nuvem simplifica o acesso. Não simplifica automaticamente a decisão.
+A nuvem facilita o acesso ao hardware. Decidir se aquela máquina resolve o problema ainda é trabalho nosso.

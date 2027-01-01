@@ -80,7 +80,7 @@ This review does not need to have the same weight for every change. A small, eas
 
 We can increasingly automate production. The responsibility for coherence, limits and direction remains with whoever decides to embody the change.
 
-Before another **next**, someone still needs to take care of it.
+Before I type **next** again, I want to take another look at the whole system.
 
 ## Reference
 

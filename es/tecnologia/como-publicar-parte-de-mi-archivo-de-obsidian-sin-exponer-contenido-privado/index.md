@@ -1,4 +1,4 @@
-# Cómo publicar parte de mi archivo de Obsidian sin exponer contenido privado
+# Cómo selecciono las notas de Obsidian que quiero publicar
 
 Published: 2026-03-10
 Author: Gilmar Pupo
@@ -15,26 +15,26 @@ Tags: Obsidian, Markdown, Git, Bash, Automatización
 
 ---
 
-Obsidian trabaja directamente con archivos Markdown, lo que facilita la edición, el procesamiento y la publicación de notas, pero también hace que sea peligroso tratar la bóveda entera como contenido público.
+Quería compartir algunas notas de Obsidian sin mantener dos versiones de cada texto. Como Obsidian guarda las notas en archivos Markdown, puedo seleccionarlas y copiarlas con un script.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp" alt="Filas de compartimentos de metal numerados, cada uno con su propio candado." width="1280" height="960" loading="lazy" decoding="async">
-  <figcaption>Cajas de seguridad. Aunque / <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
+  <img src="/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp" alt="Filas de compartimentos de metal numerados, cada uno con su propia cerradura." width="1280" height="960" loading="lazy" decoding="async">
+  <figcaption>Cajas de seguridad. Although / <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Quería mantener Vault privada como la fuente principal, mientras que todavía compartir un subconjunto de notas. La solución era separar la decisión de publicación del almacenamiento: la nota permanece en la bóveda privada, y un script copia sólo los archivos explícitamente marcados a un repositorio público.
+Sigo editando todo en mi bóveda privada. Marco con dos propiedades las notas que quiero publicar. El script hace una primera selección y reviso las copias antes de enviarlas al repositorio público.
 
 ## La fuente de la verdad permanece privada
 
 El flujo se puede resumir así:
 
-1. Private Vault contiene todas las notas.
+1. Mi bóveda privada contiene todas las notas.
 2. Una nota recibe metadatos que autorizan la publicación.
-3. Un script atraviesa el directorio elegido.
-4. Solo las notas autorizadas se copian en otro directorio.
+3. Un script recorre el directorio elegido.
+4. El script copia los archivos seleccionados a un directorio local para su revisión.
 5. El directorio público se versiona y publica por separado.
 
-Una posible materia frontal sería:
+Por ejemplo, podría usar estos campos en el front matter.
 
 ```yaml
 ---
@@ -43,11 +43,11 @@ publish: true
 ---
 ```
 
-Los nombres de los campos no son importantes, lo importante es que los criterios sean explícitos, fáciles de revisar y que el guion los aplique de forma predecible.
+En este ejemplo, solo autorizo la publicación si ambas propiedades tienen el valor verdadero en el front matter.
 
 ## El espejo filtrado
 
-Un script inicial puede ser pequeño:
+**Usa el ejemplo solo para preseleccionar archivos en una carpeta local vacía.** `rg` busca ambas líneas en todo el archivo. También copiará una nota privada que cite el ejemplo anterior en el cuerpo, aunque tenga `public: false` en el front matter. No publiques la carpeta de forma automática.
 
 ```bash
 find "$VAULT/notes" -name '*.md' -print0 |
@@ -58,21 +58,21 @@ while IFS= read -r -d '' note; do
 done
 ```
 
-En un flujo real, agregaría eliminar archivos que ya no son públicos, preservar subdirectorios, copiar archivos adjuntos autorizados y un paso de validación antes de cometer.
+Antes de automatizar la publicación, usaría un lector de YAML para comprobar solo el front matter. Conservaría las subcarpetas para evitar que dos notas con el mismo nombre se sobrescriban, copiaría solo los adjuntos autorizados y retiraría de la salida las notas que ya no sean públicas.
 
-El repositorio público debe ser tratado como un resultado derivado, no debe convertirse en un segundo lugar para editar la nota, porque esto crearía dos fuentes de verdad y desacuerdos difíciles de resolver.
+Si editara las copias del repositorio público, acabaría con dos versiones que tendría que conciliar.
 
 ## Qué revisar antes de copiar
 
-El filtro de materia frontal no protege contra todo. También verificaría:
+Incluso después de comprobar la autorización, revisaría qué se publica con la nota.
 
 - enlaces a notas privadas;
 - archivos adjuntos e imágenes con información sensible;
-- nombres de personas, anfitriones y caminos locales;
-- Historial de Git;
+- nombres de personas, equipos y rutas locales;
+- historial de Git;
 - metadatos que revelan más contexto que el cuerpo de la nota.
-- referencias que solo tienen sentido dentro de la Bóveda original.
+- referencias que solo tienen sentido dentro de la bóveda original.
 
 Después de copiar, vale la pena realizar una búsqueda de patrones que no deban abandonar el entorno privado y revisar la diferencia antes de publicar.
 
-Este modelo funciona porque combina la autorización explícita con herramientas simples. Markdown mantiene la portabilidad, Bash automatiza la selección y Git proporciona el historial. El resultado es la publicación selectiva sin convertir la bóveda privada en una colección de carpetas que deben mantenerse manualmente.
+Si encuentro algo que corregir, vuelvo al original en mi bóveda privada y genero otra copia.

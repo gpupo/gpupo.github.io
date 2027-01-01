@@ -61,8 +61,8 @@
 <meta property="og:title" content="La vulnerabilidad puede estar en una dependencia que no declaraste" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Una auditoría uv mostró por qué los archivos de bloqueo, la actualización controlada, las pruebas y la CI deben ser parte de la seguridad de una aplicación Python." />
-<meta property="og:description" content="Una auditoría uv mostró por qué los archivos de bloqueo, la actualización controlada, las pruebas y la CI deben ser parte de la seguridad de una aplicación Python." />
+<meta name="description" content="Cómo detecté con uv audit paquetes vulnerables en producción y comprobé la corrección sin modificar el código de la aplicación." />
+<meta property="og:description" content="Cómo detecté con uv audit paquetes vulnerables en producción y comprobé la corrección sin modificar el código de la aplicación." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-11T00:02:46-03:00","datePublished":"2026-06-11T00:02:46-03:00","description":"Una auditoría uv mostró por qué los archivos de bloqueo, la actualización controlada, las pruebas y la CI deben ser parte de la seguridad de una aplicación Python.","headline":"La vulnerabilidad puede estar en una dependencia que no declaraste","image":{"alt":"Los enlaces metálicos entrelazados corren diagonalmente a través del marco, desapareciendo del foco en ambos extremos.","width":800,"height":600,"url":"https://www.gpupo.com/assets/images/seguranca-dependencias-transitivas/chain.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/"},"url":"https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-11T00:02:46-03:00","datePublished":"2026-06-11T00:02:46-03:00","description":"Cómo detecté con uv audit paquetes vulnerables en producción y comprobé la corrección sin modificar el código de la aplicación.","headline":"La vulnerabilidad puede estar en una dependencia que no declaraste","image":{"alt":"Los enlaces metálicos entrelazados corren diagonalmente a través del marco, desapareciendo del foco en ambos extremos.","width":800,"height":600,"url":"https://www.gpupo.com/assets/images/seguranca-dependencias-transitivas/chain.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/"},"url":"https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/la-vulnerabilidad-puede-estar-en-la-dependencia-que-no-declaro/",
   "name": "La vulnerabilidad puede estar en una dependencia que no declaraste",
   "headline": "La vulnerabilidad puede estar en una dependencia que no declaraste",
-  "description": "Una auditoría uv mostró por qué los archivos de bloqueo, la actualización controlada, las pruebas y la CI deben ser parte de la seguridad de una aplicación Python.",
+  "description": "Cómo detecté con uv audit paquetes vulnerables en producción y comprobé la corrección sin modificar el código de la aplicación.",
   "inLanguage": "es-ES",
   "datePublished": "2026-06-11T00:02:46-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Una auditoría uv mostró por qué los archivos de bloqueo, la actualización controlada, las pruebas y la CI deben ser parte de la seguridad de una aplicación Python.</p>
+    <p class="post-deck" itemprop="description">Cómo detecté con uv audit paquetes vulnerables en producción y comprobé la corrección sin modificar el código de la aplicación.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/seguranca-dependencias-transitivas/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,30 +398,30 @@
   
 </h2>
     
-    <ul><li><a href="#la-corrección-no-requiere-nuevo-código">La corrección no requiere nuevo código</a></li><li><a href="#el-archivo-de-bloqueo-es-parte-de-la-operación">El archivo de bloqueo es parte de la operación</a></li></ul>
+    <ul><li><a href="#la-corrección-no-requiere-nuevo-código">Cómo lo corregí sin escribir código nuevo</a></li><li><a href="#el-archivo-de-bloqueo-es-parte-de-la-operación">El archivo de bloqueo es parte de la operación</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>La seguridad del software no termina en el código que escribimos, a menudo el riesgo está en una dependencia transitiva: un paquete que no aparece en el archivo principal, sino que entra en la aplicación a través de otra biblioteca.</p>
+    <p>Una biblioteca puede instalar otros paquetes. Esas dependencias transitivas pueden introducir vulnerabilidades aunque sus nombres no figuren en la lista principal de dependencias del proyecto.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/seguranca-dependencias-transitivas/chain.webp" alt="Los enlaces metálicos entrelazados corren diagonalmente a través del marco, desapareciendo del foco en ambos extremos." width="800" height="600" loading="lazy" decoding="async" />
   <figcaption>Una cadena vista de cerca. Toni Lozano / <a href="https://commons.wikimedia.org/wiki/File:Broad_chain_closeup.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>En una auditoría rutinaria con <code class="language-plaintext highlighter-rouge">uv audit</code>, encontré vulnerabilidades en el ecosistema Python. Estaban presentes en el entorno de producción, aunque no se agregaron directamente a <code class="language-plaintext highlighter-rouge">pyproject.toml</code>.</p>
+<p>En una comprobación rutinaria con <code class="language-plaintext highlighter-rouge">uv audit</code> encontré en producción paquetes de Python vulnerables que no había incluido directamente en <code class="language-plaintext highlighter-rouge">pyproject.toml</code>.</p>
 <h2 id="la-corrección-no-requiere-nuevo-código">
   
   
-    <a href="#la-corrección-no-requiere-nuevo-código" class="anchor-heading" aria-labelledby="la-corrección-no-requiere-nuevo-código"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La corrección no requiere nuevo código
+    <a href="#la-corrección-no-requiere-nuevo-código" class="anchor-heading" aria-labelledby="la-corrección-no-requiere-nuevo-código"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cómo lo corregí sin escribir código nuevo
   
   
 </h2>
     
 
-<p>El primer impulso podría ser cambiar la aplicación. No era necesario. El ajuste era actualizar, de manera controlada, las versiones resueltas en el archivo de bloqueo, sincronizar el entorno y ejecutar las comprobaciones nuevamente.</p>
+<p>Pude dejar intacto el código de la aplicación. Actualicé de forma controlada las versiones del archivo de bloqueo, sincronicé el entorno y repetí las comprobaciones.</p>
 
 <p>El flujo fue:</p>
 
@@ -431,10 +431,10 @@
   <li>sincronizar el entorno desde este archivo de bloqueo;</li>
   <li>ejecutar la auditoría de nuevo;</li>
   <li>ejecutar el conjunto de pruebas;</li>
-  <li>observar el comportamiento de la aplicación antes de realizar el cambio.</li>
+  <li>observar el comportamiento de la aplicación antes de desplegar la actualización.</li>
 </ol>
 
-<p>En la ejecución que grabé, se analizaron 53 paquetes, la auditoría terminó sin vulnerabilidades activas, y 199 pruebas automatizadas pasaron. Estos números describen ese proyecto y esa ejecución, no una garantía para ninguna aplicación de Python.</p>
+<p>En la ejecución que documenté, la auditoría analizó 53 paquetes y no detectó vulnerabilidades activas. Las 199 pruebas automatizadas pasaron. Estos resultados corresponden a esa ejecución y a ese proyecto.</p>
 <h2 id="el-archivo-de-bloqueo-es-parte-de-la-operación">
   
   
@@ -444,7 +444,7 @@
 </h2>
     
 
-<p>Un archivo de bloqueo no es solo un detalle de reproducibilidad. Registra el árbol que se instalará y le permite revisar el cambio antes de ponerlo en producción. Si cada entorno resuelve las dependencias de manera diferente, el resultado de la auditoría también es difícil de interpretar.</p>
+<p>Un archivo de bloqueo no es solo un detalle de reproducibilidad. Registra el árbol que se instalará y permite revisar el cambio antes de ponerlo en producción. Si cada entorno resuelve las dependencias de manera diferente, el resultado de la auditoría también es difícil de interpretar.</p>
 
 <p>Trataría la cadena como un componente del sistema:</p>
 
@@ -453,12 +453,12 @@
   <li>actualización controlada, con diferencias revisables;</li>
   <li>pruebas de regresión después de la actualización;</li>
   <li>generación de artefactos reproducibles;</li>
-  <li>que evita la promoción de una vulnerabilidad conocida sin una decisión explícita.</li>
+  <li>un pipeline que impida desplegar una versión con una vulnerabilidad conocida sin una decisión explícita.</li>
 </ul>
 
-<p>También vale la pena observar el contexto de la alerta. Una vulnerabilidad en una biblioteca puede requerir que una configuración específica sea explotable, pero eso no es razón para ignorar la actualización. Es una razón para documentar el riesgo y decidir con evidencia.</p>
+<p>Conviene comprobar en qué condiciones afecta el problema a la aplicación. Si la vulnerabilidad requiere una configuración concreta, documentaría el riesgo antes de decidir cómo proceder con la actualización.</p>
 
-<p>Las dependencias transitivas no son invisibles para el sistema. Solo son invisibles para aquellos que solo miran los archivos escritos directamente por el equipo. La seguridad continua requiere mirar todo el árbol, automatizar la verificación y validar la aplicación después de la remediación.</p>
+<p>Si solo revisamos los archivos que escribe el equipo, dejamos fuera parte de lo que se ejecuta en producción. Automatizaría la revisión de todo el árbol de dependencias y probaría la aplicación después de cada corrección.</p>
 
   </div>
 

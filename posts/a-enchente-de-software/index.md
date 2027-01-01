@@ -119,4 +119,4 @@ Os dados que temos ainda não permitem afirmar que a indústria de software este
 
 O caso do curl é instrutivo justamente porque não exigiu uma crise da indústria inteira para que um mecanismo útil deixasse de funcionar.
 
-Volto à pergunta de Silas. De todos os programas que somos capazes de criar, de quantos conseguimos dar conta?
+Volto à pergunta de Silas, agora pensando nos programas que somos capazes de criar. De quantos deles conseguimos dar conta?

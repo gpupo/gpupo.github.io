@@ -148,4 +148,4 @@ Antes de usar el resultado, haría tres comprobaciones: mover una tarjeta a trav
 
 Este flujo tiene sentido cuando la decisión se beneficia de la comparación visual, pero la actualización depende de que alguien o un agente tenga acceso a los registros. Hay un costo: la página puede quedar obsoleta y copiar el texto es un paso adicional. Para un cambio aislado que ya se ajusta a una oración clara, abrir un panel de control puede requerir más trabajo.
 
-Lo primero que diseñaría sería el texto de salida. Si identifica el registro, delimita el cambio y le permite verificar el estado anterior, se vuelve más fácil decidir qué gestos debe ofrecer la interfaz. La tarjeta se mueve en segundos; la instrucción necesita retener el significado de esa decisión hasta que llegue al archivo.
+Empezaría por el texto que genera el panel. Tiene que identificar la tarea e indicar la prioridad anterior y la nueva. Si el agente encuentra otro valor en el archivo, sabrá que debe comprobarlo antes de aplicar el cambio.

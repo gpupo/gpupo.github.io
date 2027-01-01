@@ -238,4 +238,4 @@ Pero me siento cada vez más cómodo con ello.
 
 **No 100 metros.**
 
-Y tengo la intención de llegar al siguiente puesto de control de forma segura.
+Quiero llegar a la próxima etapa con ganas de seguir aprendiendo.

@@ -142,8 +142,4 @@ execução e revisão.
 A melhor colaboração não é a que dispensa revisão humana. É a que torna a
 revisão pequena, específica e eficaz.
 
-O agente entrou com energia para montar, documentar e verificar a partitura. Eu
-entrei com o conhecimento do instrumento, das minhas preferências e do padrão
-que quero manter. Uma frase foi suficiente para corrigir a direção porque o
-trabalho estava legível — e porque eu consegui reconhecer o critério que ainda
-estava apenas na minha cabeça.
+O agente montou, documentou e verificou a partitura. Eu precisei reconhecer uma convenção que até ali só existia na minha cabeça. Como eu conseguia ler e conferir o trabalho, bastou uma frase para corrigir a direção.

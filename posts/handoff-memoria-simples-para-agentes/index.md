@@ -223,5 +223,4 @@ começaria pela solução mais simples:
 O objetivo não é fazer o agente lembrar de tudo. É garantir que ele saiba
 **onde estamos e para onde devemos ir**.
 
-Às vezes, uma boa memória não é aquela que guarda tudo. É aquela que registra o
-necessário e deixa claro o que pode ser esquecido.
+Meu teste para o handoff é abrir outra sessão. Consigo descobrir o que já foi verificado e qual é a próxima ação sem reler a conversa inteira?

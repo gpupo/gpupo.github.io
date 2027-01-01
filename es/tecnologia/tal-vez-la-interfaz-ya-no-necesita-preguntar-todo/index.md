@@ -329,4 +329,4 @@ Es muy posible que algunas cosas se conviertan en formas nuevamente porque simpl
 
 Pero la forma ya no es mi respuesta automática.
 
-Y este cambio de pregunta ya está cambiando la forma en que estoy pensando sobre las interfaces.
+Ahora, antes de diseñar los campos, me pregunto qué tendré que comprobar una vez que el agente interprete mi petición.

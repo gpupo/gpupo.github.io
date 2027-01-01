@@ -92,4 +92,4 @@ Al entrar en cada tabla, tmux muestra “SESSIONS” o “TOOLS” durante dos s
 
 La configuración expresa dos categorías estables y evita ocupar una combinación global para cada acción. El diseño tiene sentido siempre y cuando las categorías sigan siendo pequeñas y distintas.
 
-Si aparecen submodos, excepciones y teclas con tres significados, la ganancia se pierde. En este punto preferiría eliminar acciones poco utilizadas o dejarlas en la paleta de comandos tmux. Un diagrama de teclas es útil como un vocabulario corto; se convierte en un lenguaje privado cuando intenta contener todo.
+Si tengo que recordar tres significados para una misma tecla, el atajo pierde la gracia. Sacaría de la tabla los comandos que apenas uso y los dejaría en la paleta de comandos de tmux.

@@ -362,4 +362,4 @@ O, en forma más corta:
 
 Mi expectativa es que muchas habilidades creadas para generaciones anteriores pueden ser entre 30% y 60% más pequeñas sin perder capacidad. Este rango es una estimación de revisión, no un resultado medido.
 
-Empezaría con una habilidad que ya funciona, eliminaría un grupo de instrucciones a la vez y repetiría las mismas tareas. El criterio no es terminar con el archivo más pequeño. Se trata de preservar el resultado, los límites y la seguridad utilizando menos contexto y menos microgestión.
+Elegiría una skill que ya funciona, quitaría un grupo de instrucciones y repetiría las mismas tareas. Mantendría el recorte solo si el agente siguiera dando el resultado esperado dentro de los mismos límites de seguridad.

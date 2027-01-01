@@ -36,7 +36,4 @@ a [documentação do Codex CLI](https://learn.chatgpt.com/docs/developer-command
 É o que costumo chamar de modo YOLO: o Codex pode agir no ambiente sem me pedir
 licença a cada comando.
 
-Essa sobrecarga vale para as sessões Bash que carregam meu `~/.bashrc`. Num novo
-terminal, `codex` já passa pela função; as demais opções que eu digitar continuam
-chegando ao executável. Como o acesso é amplo, o pedido que faço ao agente e os
-arquivos disponíveis naquela sessão continuam importando.
+A função vale nas sessões do Bash que carregam meu `~/.bashrc`. Quando digito `codex`, as demais opções que eu passar chegam ao executável. Com esse acesso, preciso prestar atenção tanto ao pedido que faço quanto aos arquivos disponíveis na sessão.

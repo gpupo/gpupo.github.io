@@ -1,4 +1,4 @@
-# Usar un agente de IA para evaluar el riesgo de estafa en los correos electrónicos de oferta
+# Cómo usé la IA para evaluar una oferta de trabajo que me pareció sospechosa
 
 Published: 2026-11-18
 Author: Gilmar Pupo

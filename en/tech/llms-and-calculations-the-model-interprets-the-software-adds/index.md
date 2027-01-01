@@ -228,4 +228,4 @@ When I design the next Agent, I try to respond first:
 4. what evidence validates the output;
 5. who or what interrupts the process when this evidence does not appear.
 
-The LLM can decide the calculation that represents the user's intent. The execution of the calculation, however, must be in a layer that does not need to be improvised.
+I’d let the model interpret the question and choose the parameters. To check the answer, I want to rerun the calculation with the same data and rules without asking the LLM again.

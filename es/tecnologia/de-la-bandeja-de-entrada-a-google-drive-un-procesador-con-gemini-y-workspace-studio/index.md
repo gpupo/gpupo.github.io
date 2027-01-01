@@ -539,4 +539,4 @@ Elegiría entre las dos opciones después de una prueba pequeña. ¿Se leyó bie
 [document-ai]: https://cloud.google.com/document-ai/docs/overview "Google Cloud — Visión general de la IA de documentos"
 [document-ai-precos]: https://cloud.google.com/document-ai/pricing "Google Cloud: Precios de documentos de IA"
 [studio-limites]: https://support.google.com/workspace-studio/answer/16765942?hl=pt-BR "Google Limit Limites do Workspace Studio"
-[quotas]: https://developers.google.com/apps-script/guides/services/quotas "Cuotas de script de Google Apps Apps"
+[quotas]: https://developers.google.com/apps-script/guides/services/quotas "Cuotas de Google Apps Script"

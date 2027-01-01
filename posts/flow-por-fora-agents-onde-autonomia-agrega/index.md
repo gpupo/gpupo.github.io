@@ -216,8 +216,6 @@ pergunta, contas com volumes diferentes e casos que exigem paginação. O crité
 não seria apenas uma resposta correta; seria também encaminhar cada caso para o
 caminho que consegue responder por inteiro.
 
-Flow por fora não é uma defesa contra Agents. É uma forma de reservar autonomia
-para as decisões que precisam dela e manter o processo observável quando as
-peças começam a interagir.
+Deixo a sequência, os limites e as regras de parada no Flow. Assim consigo acompanhar a execução e reservar a autonomia dos Agents para as decisões que pedem interpretação.
 
 No [terceiro texto](/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/), trato da fronteira mais concreta dessa arquitetura: o LLM pode decidir qual cálculo deve acontecer, mas não deveria ser a calculadora.

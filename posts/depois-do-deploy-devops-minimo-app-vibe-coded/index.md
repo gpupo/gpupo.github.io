@@ -392,7 +392,7 @@ E alguém pergunta:
 
 > o que aconteceu?
 
-Sem logs, a investigação rapidamente vira arqueologia.
+Sem logs, até descobrir o que aconteceu antes da falha dá trabalho.
 
 Vale registrar coisas como:
 

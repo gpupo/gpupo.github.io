@@ -24,21 +24,23 @@ Microservices, serverless, Big Data and web-scale can be excellent choices. The 
 
 Before choosing an architecture, I would try to balance three criteria: simplicity, robustness and cost. They don't produce the same answer for every project, but they help make the decision explicit.
 
-## Simplicity reduces the cost of switching
+## Simplicity reduces the cost of change
+{: id="simplicity-reduces-the-cost-of-switching"}
 
-Accidental complexity is complexity that does not belong to the original problem, but was created by the solution. Each service, queue, protocol, and integration adds context that someone will need to understand, test, and operate.
+The solution can introduce complexity that the original problem never had. Every service, queue, protocol and integration adds something the team has to understand, test and operate.
 
-A simple architecture reduces the time for a new person to contribute, makes it easier to diagnose a failure, and reduces the number of places that need to be changed for a small change.
+With a simpler design, new team members can contribute sooner, failures are easier to diagnose and a small change touches fewer parts of the system.
 
 Before adding a technology, the question I would ask is: “does this make the system fundamentally simpler in the long run?” If the answer depends on a promise that is difficult to measure, the cost already deserves to be treated as a risk.
 
-## Robustness is not the absence of flaws
+## Robustness is not the absence of failures
+{: id="robustness-is-not-the-absence-of-flaws"}
 
-A robust system is not one that never fails. It is one in which failures are understood, detected and contained.
+I’d judge robustness by how well the team understands, detects and contains failures.
 
-The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team doesn't master.
+The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.
 
-I would note:
+I’d check the following.
 
 - how an unavailable dependency affects the flow;
 - whether an operation can be repeated without duplicating effects;
@@ -48,10 +50,10 @@ I would note:
 
 ## Infrastructure is also a product decision
 
-The cloud is valuable when elasticity, managed services, or usage variability are worth the price. For stable, heavy load, a dedicated server may be more predictable. Colocation or a hybrid architecture may also be alternatives.
+The cloud is valuable when elasticity, managed services, or usage variability are worth the price. For a steady, heavy workload, a dedicated server may be more predictable. Colocation or a hybrid architecture may also be alternatives.
 
-It’s not a decision between “cloud” and “self-server” forever. It is a comparison of the total cost, including operation, data transfer, availability, team knowledge and effort to change platforms.
+I’d compare the total cost of cloud and self-hosted options, including operations, data transfer, availability, team expertise and the effort required to switch platforms. The choice can change over time.
 
 When trade-offs also involve domain, team structure and business objectives, the work of [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) connects these decisions to the technical evolution of the system.
 
-Simplicity, robustness and cost do not always move in the same direction. Redundancy can increase robustness and cost; a managed service can reduce operational work and increase price or dependency. The architecture I would choose is the one that makes these conflicts explicit to the real context, even when it's not the newest option.
+Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. I’d choose the design that makes those trade-offs clear for this project, even if it uses older technology.

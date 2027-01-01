@@ -131,7 +131,7 @@ For those who already work with Git and need to keep technical presentations clo
 
 I would start with an existing deck and a specific problem: a dense slide, a passage that doesn't connect two ideas, or a difficult-to-explain diagram. I would give the agent the objective and sources, review the diff, and open the result in the browser.
 
-The argument and the essay remain with me. The change only deserves to stay when it helps explain the subject to that audience, in the time I have to present it.
+I make the final call in rehearsal. If the change helps me explain the material to this audience in the time available, I keep it.
 
 
 

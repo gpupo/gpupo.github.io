@@ -19,40 +19,42 @@ Tags: Conferencias, Liderazgo, Filosofía
 
 <figure class="editorial-photo">
   <img src="/assets/images/o-gato-comeu-meu-codigo-fonte/gato-no-teclado.webp" alt="Un gatito atigrado se sienta en el teclado de un ordenador portátil abierta." width="1500" height="1125" loading="lazy" decoding="async">
-  <figcaption>Una vista familiar para cualquiera que escriba código en casa con un gato. <a href="https://commons.wikimedia.org/wiki/File:Midge_cat_and_computer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>. Copia WebP sin recortar.</figcaption>
+  <figcaption>Una vista familiar para cualquiera que escriba código en casa con un gato. dougwoods / <a href="https://commons.wikimedia.org/wiki/File:Midge_cat_and_computer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>. Copia reducida y optimizada en WebP, sin recortar.</figcaption>
 </figure>
 
 [Ver en YouTube](https://youtu.be/i3wDcObliQg)
 
-“The Cat Ate My Source Code” fue presentado en la Cumbre DevStack el 22 de junio de 2023. La grabación discute la responsabilidad profesional, el aprendizaje, la resiliencia, el autocontrol y el trabajo en equipo.
+La charla «O gato comeu meu código-fonte» se presentó en el DevStack Summit el 22 de junio de 2023. La charla trata la responsabilidad profesional, el aprendizaje, la resiliencia, el autocontrol y el trabajo en equipo.
 
-El título se refiere a una sección de <em> <a data-component="UI-001" class="streaming-track" href="https://books.google.es/books?q=The+Pragmatic+Programmer+David+Thomas%2C+Andrew+Hunt" data-book-link data-title="The Pragmatic Programmer" data-author="David Thomas, Andrew Hunt" data-query="The Pragmatic Programmer David Thomas, Andrew Hunt">The Pragmatic Programmer</a> </em>, de David Thomas y Andrew Hunt. [La página](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) del editor incluye “El gato se comió mi código fuente” en la tabla de contenido y coloca la responsabilidad personal entre los temas del libro.
+El título se refiere a una sección de <em> <a data-component="UI-001" class="streaming-track" href="https://books.google.es/books?q=The+Pragmatic+Programmer+David+Thomas%2C+Andrew+Hunt" data-book-link data-title="The Pragmatic Programmer" data-author="David Thomas, Andrew Hunt" data-query="The Pragmatic Programmer David Thomas, Andrew Hunt">The Pragmatic Programmer</a> </em>, de David Thomas y Andrew Hunt. [La editorial](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) incluye «The Cat Ate My Source Code» en el índice y destaca la responsabilidad personal entre los temas del libro.
 
 ## La idea central
 
-Cuando se produce un problema, es necesario explicar las circunstancias, pero no lo suficiente. El propósito de la charla es cambiar la conversación de una justificación a una respuesta operativa:
+Cuando algo sale mal, explicar las circunstancias es solo el primer paso. La charla propone pasar de justificar lo ocurrido a decidir qué podemos hacer.
 
 - lo que sabemos sobre el problema;
 - lo que aún no sabemos;
 - qué parte está bajo nuestro control;
 - qué opciones podemos ofrecer;
-- ¿Qué apoyo necesitamos?
+- qué apoyo necesitamos;
 - cómo reducir la posibilidad de repetición.
 
 Ofrecer opciones no significa ocultar un error o prometer algo que no se puede cumplir, sino comunicar límites, consecuencias y próximos pasos con claridad.
 
-## La responsabilidad no es culpa total
+## Hasta dónde llega la responsabilidad
+{: id="la-responsabilidad-no-es-culpa-total"}
 
 La descripción original hablaba de asumir “toda la responsabilidad, independientemente de las circunstancias”. Esta formulación era demasiado amplia. Los profesionales son responsables de sus decisiones, pero los sistemas, los plazos, las jerarquías, los recursos y las acciones de otras personas también influyen en un resultado.
 
 Mi recomendación es separar tres preguntas:
 
 1. **Causa:** ¿Qué factores produjeron el problema?
-2. **Responsabilidad:** ¿Qué decisiones le correspondía a cada participante?
-3. **Agencia:** ¿Qué puede hacer cada persona ahora?
+2. **Responsabilidad:** ¿Qué decisiones le correspondían a cada participante?
+3. **Margen de acción:** ¿Qué puede hacer cada persona ahora?
 
 Esta separación nos permite reconocer las condiciones externas sin convertir el análisis en una búsqueda de excusas, evitando también atribuir a un individuo las faltas que pertenecen al proceso o a la organización.
 
-## Límite de este registro
+## Sobre la grabación
+{: id="límite-de-este-registro"}
 
-Esta página presenta la grabación y un resumen editorial de los temas. No es una transcripción y no reemplaza el contexto completo de la conferencia. Para evaluar los argumentos y ejemplos, vea el video.
+Esta página reúne la grabación y un breve resumen. Para valorar los argumentos y los ejemplos en su contexto, mira el vídeo completo.

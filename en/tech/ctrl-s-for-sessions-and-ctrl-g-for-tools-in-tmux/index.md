@@ -92,4 +92,4 @@ When I enter a key table, tmux displays “SESSIONS” or “TOOLS” on the mes
 
 The configuration expresses two stable categories and avoids occupying a global combination for each action. The design makes sense as long as the categories remain small and distinct.
 
-If submodes, exceptions and keys with three meanings start to appear, the gain is lost. At this point I would prefer to remove little-used actions or leave them in the tmux command palette. A key chart is useful as a short vocabulary; it becomes a private language when it tries to contain everything.
+If I have to remember three meanings for the same key, the shortcut has lost its appeal. I’d move the commands I rarely use out of the key table and leave them in the tmux command palette.

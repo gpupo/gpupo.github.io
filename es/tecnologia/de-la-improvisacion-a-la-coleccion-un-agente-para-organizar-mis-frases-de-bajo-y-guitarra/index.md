@@ -15,7 +15,7 @@ Tags: Bajo, Guitarra, Grabación de música, Estudio de música, Agentes, Python
 
 ---
 
-Durante mi estudio de música, toco una frase, la repito con otra intención, cambio el timbre, cojo el bajo y vuelvo a la guitarra. En medio de este proceso aparece una idea que merece ser guardada. Luego otra. Lo siguiente que sé, son varios minutos de grabación. ¿Y luego para encontrar esos pocos segundos que importan?
+Cuando practico, toco una frase, pruebo otra intención, cambio el sonido, cojo el bajo y vuelvo a la guitarra. Aparece una idea que merece la pena guardar. Luego otra. Para cuando me doy cuenta, llevo varios minutos grabando. ¿Cómo vuelvo a encontrar esos pocos segundos?
 
 <figure class="editorial-photo">
   <img src="/assets/images/do-improviso-ao-acervo-um-agente-para-organizar-minhas-frases-de-baixo-e-guitarra/multitrack-recording.webp" alt="Una grabadora con dos carretes y una fila de controles." width="980" height="726" loading="lazy" decoding="async">
@@ -55,4 +55,4 @@ Esto facilita la localización de una sesión y la distinción de ideas de bajo 
 
 El proyecto también admite escrituras dentro de subcarpetas. Puedo copiar las carpetas creadas por el grabador a un área de entrada llamada `INBOX`, manteniendo la organización que proviene de la tarjeta.
 
-La identificación del instrumento puede provenir del nombre de la carpeta o asignarse durante el procesamiento. Para los archivos que llegaron sin esta información, utilicé un análisis de frecuencia, realizado por separado, para inferir si eran bajo o guitarra. Luego pasé esta clasificación al guión. En este material, la diferencia entre los timbres estaba claramente marcada: el bajo concentraba más energía en el bajo.
+A veces el nombre de la carpeta identifica el instrumento. Para las grabaciones sin identificar, analicé las frecuencias por separado y pasé la clasificación al script. En estas grabaciones se distinguían bien los dos instrumentos. Las pistas de bajo tenían más energía en las frecuencias graves.

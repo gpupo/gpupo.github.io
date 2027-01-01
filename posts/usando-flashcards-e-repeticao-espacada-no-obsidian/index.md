@@ -197,8 +197,4 @@ curta e um assunto que já precisa ser estudado:
 7. Reescrever cartões que continuam ambíguos, fáceis por pistas acidentais ou
    grandes demais para uma resposta clara.
 
-O plugin também oferece revisão de notas inteiras com a tag `#review`. Essa
-possibilidade está documentada oficialmente, mas não encontrei evidência de
-uso dela nas minhas notas. Para o meu material observado, a distinção mais
-útil continua sendo esta: a nota preserva a explicação e suas relações; o
-flashcard seleciona uma pequena parte que vale tentar recuperar no futuro.
+A documentação do plugin também descreve a revisão de notas inteiras com a tag `#review`. Não encontrei esse uso no meu vault. Nas minhas notas de inglês, mantenho a explicação e os links juntos. Para o cartão, escolho só o trecho que quero tentar lembrar depois.

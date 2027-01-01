@@ -61,8 +61,8 @@
 <meta property="og:title" content="A local pipeline for filtering technical noise" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="How I combined Miniflux, a local model, and Mattermost to classify technical news before it occupies my attention." />
-<meta property="og:description" content="How I combined Miniflux, a local model, and Mattermost to classify technical news before it occupies my attention." />
+<meta name="description" content="How I combined Miniflux, a local model, and Mattermost to classify technical news before I decide what to read." />
+<meta property="og:description" content="How I combined Miniflux, a local model, and Mattermost to classify technical news before I decide what to read." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-10T13:41:07-03:00","datePublished":"2026-06-10T13:41:07-03:00","description":"How I combined Miniflux, a local model, and Mattermost to classify technical news before it occupies my attention.","headline":"A local pipeline for filtering technical noise","image":{"alt":"Three laboratory sieves with metal rims rest on a workbench.","width":1200,"height":900,"url":"https://www.gpupo.com/assets/images/curadoria-tecnica-local-com-ia/sieve.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/"},"url":"https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-10T13:41:07-03:00","datePublished":"2026-06-10T13:41:07-03:00","description":"How I combined Miniflux, a local model, and Mattermost to classify technical news before I decide what to read.","headline":"A local pipeline for filtering technical noise","image":{"alt":"Three laboratory sieves with metal rims rest on a workbench.","width":1200,"height":900,"url":"https://www.gpupo.com/assets/images/curadoria-tecnica-local-com-ia/sieve.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/"},"url":"https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/a-local-pipeline-for-filtering-technical-noise/",
   "name": "A local pipeline for filtering technical noise",
   "headline": "A local pipeline for filtering technical noise",
-  "description": "How I combined Miniflux, a local model, and Mattermost to classify technical news before it occupies my attention.",
+  "description": "How I combined Miniflux, a local model, and Mattermost to classify technical news before I decide what to read.",
   "inLanguage": "en",
   "datePublished": "2026-06-10T13:41:07-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">How I combined Miniflux, a local model, and Mattermost to classify technical news before it occupies my attention.</p>
+    <p class="post-deck" itemprop="description">How I combined Miniflux, a local model, and Mattermost to classify technical news before I decide what to read.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/curadoria-tecnica-local-com-ia/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -403,7 +403,7 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>I didn’t need another news source. I needed to spend less attention filtering content that was unrelated to the technical problems I’m trying to solve.</p>
+    <p>I didn’t need another news source. I needed to spend less time filtering out stories unrelated to the technical problems I’m trying to solve.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/curadoria-tecnica-local-com-ia/sieve.webp" alt="Three laboratory sieves with metal rims rest on a workbench." width="1200" height="900" loading="lazy" decoding="async" />
@@ -430,9 +430,9 @@
   <li>only those approved go to Mattermost.</li>
 </ol>
 
-<p>In the first production run, 23 news stories were analyzed. Nine were approved and 14 discarded. This represented a 60.8% reduction in the volume that would reach my inbox.</p>
+<p>On the first production run, the model reviewed 23 stories. Nine reached Mattermost and 14 were filtered out, reducing the volume by about 60.9%.</p>
 
-<p>The goal was to apply my own criteria before I spent time reading.</p>
+<p>That tells me how much less I had to read. To judge how well the filter worked, I’d also need to look at the 14 stories it rejected.</p>
 <h2 id="what-was-discarded">
   
   
@@ -446,7 +446,7 @@
 
 <p>It prioritized topics such as the Linux kernel, BPF, operating systems, hardware, data engineering, pipelines and tools aimed at developers.</p>
 
-<p>This list should not be treated as a definitive rule. An item outside of favorite themes may be important. Therefore, I would maintain a way to consult the discarded ones and review samples periodically.</p>
+<p>I wouldn’t treat that list as a fixed rule. An article outside my usual interests might still matter, so I’d keep the rejected articles accessible and review a sample periodically.</p>
 <h2 id="automation-does-not-replace-criteria">
   
   
@@ -461,14 +461,14 @@
 <p>I would watch for at least three signs:</p>
 
 <ul>
-  <li>quantity of items processed;</li>
+  <li>number of items processed;</li>
   <li>proportion of those approved;</li>
   <li>false negatives found during a manual review.</li>
 </ul>
 
 <p>I would also separate deterministic work from interpretation. Collecting, marking as read and publishing are tasks that can follow rules. Summarizing and judging relevance are tasks where the model can help, but they require observation.</p>
 
-<p>The result is more than an aggregator. It is a local layer of attention filtering. The gain is not in receiving more content, but in deciding where it is worth looking.</p>
+<p>If an important story slips through, I want to be able to retrieve it and work out which instruction needs revising.</p>
 
   </div>
 

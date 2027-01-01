@@ -19,9 +19,9 @@ ID de Gist: 7e934be8ddfbe7642a9ce43182f34684
 
 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una. El objetivo no es solo convertir formatos, sino hacer explícitas las tres decisiones de un pequeño proceso ETL:
 
-- **extracción:** cómo se leerá el JSON
+- **extracción:** cómo se leerá el JSON;
 - **transformación:** qué estructuras se aceptan y cómo se definirán las columnas;
-- **carga:** donde se escribirán los CSV y cómo evitar sobrescribirlos.
+- **carga:** dónde se escribirán los CSV y cómo evitar sobrescribirlos.
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">
@@ -30,7 +30,7 @@ Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera u
   <figcaption>Los tres pasos de ETL: extracción, transformación y carga. Traducción de etiquetas al portugués y ajuste de alineación; el flujo del diagrama original se ha conservado. Autor: JakobVoss, después de Clemens Kynast. <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Copia optimizada.</figcaption>
 </figure>
 
-Utilice este contenido en `dados.json`:
+Guarda este contenido en `dados.json`:
 
 ```json
 {
@@ -73,14 +73,14 @@ Utilice este contenido en `dados.json`:
 
 ## Antes de programar
 
-Definir el contrato de ejercicio. En este caso:
+Define las reglas del ejercicio. En este caso:
 
-1. la raíz JSON debe ser un objeto
+1. la raíz JSON debe ser un objeto;
 2. cada clave raíz identifica una colección;
-3. cada colección debe ser una lista de objetos
+3. cada colección debe ser una lista de objetos;
 4. los valores de cada registro deben ser escalares o nulos;
 5. una colección vacía genera un archivo vacío, ya que no hay columnas que inferir;
-6. Un archivo existente no debe sobrescribirse silenciosamente.
+6. un archivo existente no debe sobrescribirse silenciosamente.
 
 Estas reglas son opciones de esta implementación. Otra canalización podría tomar un esquema separado, serializar objetos anidados o permitir la sobreescritura.
 
@@ -189,7 +189,7 @@ if __name__ == "__main__":
     run(arguments.input, arguments.output_directory)
 ```
 
-Guarde el código como `json_to_csv.py` y ejecute:
+Guarda el código como `json_to_csv.py` y ejecuta:
 
 ```bash
 python json_to_csv.py dados.json saida
@@ -199,22 +199,22 @@ El directorio `saida` recibirá `pessoas.csv` y `veiculos.csv`.
 
 ## Por qué usar `DictWriter`
 
-El primer ejemplo de este ejercicio obtuvo el encabezado con las claves del primer registro y luego escribió `item.values()`. Esto supuso que todos los objetos tenían exactamente los mismos campos, en el mismo orden. Un campo faltante, adicional o reordenado podría cambiar los valores a la columna incorrecta.
+La primera versión tomaba las claves del primer registro como cabecera y luego escribía `item.values()`. Daba por hecho que todos los objetos tenían los mismos campos en el mismo orden. Bastaba con añadir, quitar o mover un campo para que un valor acabara en la columna equivocada.
 
 `csv.DictWriter` asocia cada valor con el nombre del campo. La función `collect_headers` recorre todos los registros para incluir campos que solo aparecen después del primero. Cuando un registro no contiene una de estas claves, el módulo escribe una celda vacía.
 
 ## Casos que el ejercicio debe probar
 
-Después del ejemplo principal, inténtalo deliberadamente:
+Una vez que funcione el ejemplo, prueba estos cambios de uno en uno:
 
 - cambiar el orden de los campos en un registro;
 - eliminar `cidade` de una persona;
 - añadir un campo solo al último vehículo;
 - insertar una lista en lugar de un valor escalar;
 - dejar una colección vacía;
-- ejecute el programa dos veces en el mismo directorio.
+- ejecutar el programa dos veces en el mismo directorio.
 
-Los tres primeros casos comprueban la transformación de las columnas y los otros comprueban si el contrato falla visiblemente o conserva la decisión definida.
+En los tres primeros casos, comprueba que cada valor quede en su columna. En los demás, el programa debe rechazar la lista anidada, generar un archivo vacío para la colección vacía y evitar que se sobrescriban archivos existentes.
 
 ## Limitaciones
 

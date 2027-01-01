@@ -26,9 +26,9 @@ Probé esta configuración en un **Dell Inspiron 15 3535** con **Ubuntu 26.04**,
 
 ## Por qué elegí keyd
 
-El remapping debe funcionar en todo el sistema, no solo en una aplicación o dentro de la sesión gráfica. `keyd` opera en el nivel de dispositivo de entrada, antes de GNOME, Wayland y aplicaciones. Por lo tanto, la misma regla se aplica en terminales, navegadores, aplicaciones gráficas y otras sesiones.
+La reasignación debía funcionar en todo el sistema, no solo en una aplicación o dentro de la sesión gráfica. `keyd` opera en el nivel de dispositivo de entrada, antes de GNOME, Wayland y aplicaciones. Por lo tanto, la misma regla se aplica en terminales, navegadores, aplicaciones gráficas y otras sesiones.
 
-Soluciones tradicionales como `xmodmap` dependen de X11 y no son adecuados para una sesión moderna basada en Wayland. `gsettings` le permiten deshabilitar o cambiar algunos comportamientos predefinidos de bloqueo de mayúsculas, pero no ofrecen una reasignación arbitraria a F8 tan directamente.
+Descarté `xmodmap` porque depende de X11. GNOME Tweaks y `gsettings` permiten desactivar Bloq Mayús o cambiar algunos comportamientos predefinidos, pero asignarle F8 no es tan sencillo.
 
 ## Instalación de keyd
 
@@ -39,7 +39,8 @@ sudo apt update
 sudo apt install keyd
 ```
 
-## Crear el remap
+## Configurar la reasignación
+{:#crear-el-remap}
 
 El archivo de configuración utilizado por el servicio es `/etc/keyd/default.conf`:
 
@@ -67,7 +68,7 @@ Para habilitar el servicio al arrancar e iniciarlo inmediatamente:
 sudo systemctl enable --now keyd
 ```
 
-Hay una particularidad en la versión empaquetada por Ubuntu. El servicio todavía se llama `keyd.service`, pero el ejecutable administrativo se instala como `keyd.rvaiya`, No sólo `keyd` como aparece en parte de la documentación del proyecto anterior.
+Hay una particularidad en la versión empaquetada por Ubuntu. El servicio todavía se llama `keyd.service`, pero el ejecutable administrativo se instala como `keyd.rvaiya`. En parte de la documentación original aparece simplemente como `keyd`.
 
 Después de cambiar el archivo, vuelvo a cargar la configuración con:
 
@@ -89,9 +90,9 @@ El resultado esperado es:
 active
 ```
 
-Luego, simplemente presione la tecla Caps Lock física en una aplicación que use F8. En mi caso, el evento producido fue la tecla F8, tanto en aplicaciones gráficas como en el terminal.
+Pulsa Bloq Mayús en una aplicación que utilice F8. En mi caso, recibí el evento de F8 tanto en las aplicaciones gráficas como en el terminal.
 
-Cuando necesite investigar el evento de entrada en detalle, la `keyd` ofrece un monitor:
+Para examinar el evento de entrada en detalle, `keyd` ofrece un monitor:
 
 ```bash
 sudo keyd.rvaiya monitor
@@ -109,26 +110,29 @@ sudo journalctl -u keyd -n 30 --no-pager
 
 No he adoptado `xmodmap` porque depende de X11. En una sesión de Wayland, puede que el remapeo no funcione o puede estar restringido a componentes específicos.
 
-### GNOME retoca y `gsettings`
+### GNOME Tweaks y `gsettings`
+{:#gnome-retoca-y-gsettings}
 
-Estas opciones son útiles para desactivar Caps Lock o modificar comportamientos predefinidos, pero no son la alternativa más directa a convertir la clave a F8.
+Estas opciones son útiles para desactivar Bloq Mayús o modificar comportamientos predefinidos, pero no son la alternativa más directa para reasignar la tecla a F8.
 
-### Reasignación de entrada
+### Input Remapper
+{: id="reasignación-de-entrada"}
 
-Input Remapper tiene una interfaz gráfica y soporte Wayland. Aún así, para una sola regla permanente, agrega más componentes y configuración de lo necesario. El archivo declarativo `keyd` resuelve el caso con solo unas pocas líneas.
+Input Remapper tiene una interfaz gráfica y es compatible con Wayland. Aun así, para una sola regla permanente, agrega más componentes y configuración de lo necesario. El archivo declarativo `keyd` resuelve el caso con solo unas pocas líneas.
 
-## ¿Qué cambios en el uso diario?
+## ¿Qué cambia en el uso diario?
+{: id="qué-cambios-en-el-uso-diario"}
 
 El resultado es un pequeño cambio, pero con un efecto global:
 
-- el bloqueo de tapas original ya no está disponible;
+- la función original de Bloq Mayús ya no está disponible;
 - cualquier teclado conectado se ve afectado por la regla;
 - el servicio se inicia automáticamente durante el arranque;
-- reasignación funciona en Wayland y fuera de la sesión de gráficos;
-- la configuración sigue siendo pequeña, declarativa y verificable;
+- la reasignación funciona en Wayland y fuera de la sesión gráfica;
+- la configuración sigue siendo pequeña, declarativa y fácil de mantener bajo control de versiones;
 - no hay dependencia de las extensiones de GNOME o scripts de inicio de sesión.
 
-Esta cobertura es precisamente la principal ventaja de `keyd`, pero también requiere atención: si otro teclado necesita mantener el comportamiento original de Caps Lock, el identificador `*` debe reemplazarse con reglas específicas para los dispositivos deseados.
+Esta cobertura es precisamente la principal ventaja de `keyd`, pero también requiere atención: si otro teclado necesita mantener el comportamiento original de Bloq Mayús, el identificador `*` debe reemplazarse con reglas específicas para los dispositivos deseados.
 
 ## Revertir el cambio
 
@@ -154,6 +158,6 @@ sudo apt remove keyd
 
 ## Resultado
 
-`keyd` solucionado el problema sin depender del servidor de gráficos. Después de la activación, el **Tapas Lock** la llave física comenzó a producir permanentemente el evento correspondiente a la **F8** en Ubuntu.
+Desde que activé `keyd`, cada pulsación de **Bloq Mayús** genera el evento de **F8** en Ubuntu sin depender del servidor gráfico.
 
 Para este tipo de ajuste, una pequeña configuración en el nivel correcto de la pila de entrada termina siendo más confiable que una solución vinculada al entorno de escritorio. Y en este caso, también convirtió una tecla casi inútil en un atajo que realmente uso.

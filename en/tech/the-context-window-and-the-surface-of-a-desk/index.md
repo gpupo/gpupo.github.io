@@ -1,4 +1,4 @@
-# The context window and the surface of a desk
+# What fits in an agent’s context window?
 
 Published: 2026-11-24
 Author: Gilmar Pupo
@@ -100,7 +100,7 @@ After recording the approved guidelines, the production stage could begin with t
 
 This is how I try to organize work with agents: define what needs to be on the table now, record what was decided and prepare the next step.
 
-Before looking for a bigger table, it's worth looking at the papers I left lying around.
+Before I look for a bigger desk, I’d take another look at the papers I’ve left lying around.
 
 ## Technical references
 

@@ -238,4 +238,4 @@ But I'm increasingly comfortable with it.
 
 **Not 100 meters.**
 
-And I intend to get to the next checkpoint safely.
+I want to reach the next checkpoint with enough energy to keep learning.

@@ -79,11 +79,7 @@ qualquer processo apenas porque a tecnologia existe. Muda a comparação: a
 decisão precisa considerar tanto o custo de experimentar quanto o custo de não
 responder a uma oportunidade concreta.
 
-Eu começaria pequeno: um problema delimitado, pessoas capazes de avaliar o
-resultado e uma condição explícita para interromper ou ampliar o teste. A
-recomendação vale quando é possível observar o trabalho real. Se o erro tiver
-alto impacto ou a avaliação for ambígua, o experimento precisa de mais controle,
-não de mais entusiasmo.
+Eu escolheria um problema pequeno e chamaria quem conhece o trabalho para avaliar o resultado. Antes de começar, combinaria em que condições ampliar ou interromper o teste. Se um erro custar caro ou houver dúvida sobre como avaliar a resposta, eu aumentaria os controles.
 
 A pergunta que levo daqui é esta:
 

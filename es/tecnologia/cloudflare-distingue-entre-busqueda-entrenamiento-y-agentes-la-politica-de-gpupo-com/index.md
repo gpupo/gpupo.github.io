@@ -79,4 +79,4 @@ Agent → Allow
 
 Si alguien le pregunta a un asistente cómo organizo mis notas personales, quiero que el agente pueda encontrar los textos relevantes, consultar el material y atribuir la respuesta al corpus. Esto es diferente de incorporar todos mis textos en los pesos de un modelo.
 
-Los agentes de bloqueo contradirían el trabajo que he hecho para hacer que el sitio sea legible por software. Liberarlos, por otro lado, no requiere que trate la capacitación como el mismo tipo de acceso.
+Preparé el sitio para que un agente pudiera consultar un artículo a petición de alguien. Quiero permitir esa lectura y decidir por separado sobre el entrenamiento de modelos.

@@ -10,7 +10,7 @@ Tags: Agentes de IA, Arquitetura de software, Orquestração, Crew, Flow
 
 ---
 
-Uma análise de um agente financeiro me deixou com dois problemas diferentes.
+Ao analisar um agente financeiro, encontrei dois problemas.
 
 As respostas eram mais lentas do que deveriam para perguntas simples. E, em
 um caso documentado, a mesma pergunta, para a mesma conta, produziu seis

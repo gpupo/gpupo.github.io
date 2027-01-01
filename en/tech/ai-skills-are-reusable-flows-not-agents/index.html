@@ -56,13 +56,13 @@
 
 
   <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>AI Skills are reusable flows, not agents | Gilmar Pupo</title>
+<title>How Codex agents use skills to repeat a workflow | Gilmar Pupo</title>
 <meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="AI Skills are reusable flows, not agents" />
+<meta property="og:title" content="How Codex agents use skills to repeat a workflow" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="How to define context, tools, thresholds and completion criteria in reusable workflows for AI agents." />
-<meta property="og:description" content="How to define context, tools, thresholds and completion criteria in reusable workflows for AI agents." />
+<meta name="description" content="How to define context, tools, limits and completion criteria in reusable workflows for AI agents." />
+<meta property="og:description" content="How to define context, tools, limits and completion criteria in reusable workflows for AI agents." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -75,11 +75,11 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://www.gpupo.com/assets/images/ai-skills-como-capacidades-configuradas/tool.webp" />
 <meta name="twitter:image:alt" content="Wooden-handled carpentry tools lie against a white background." />
-<meta property="twitter:title" content="AI Skills are reusable flows, not agents" />
+<meta property="twitter:title" content="How Codex agents use skills to repeat a workflow" />
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-18T11:17:08-03:00","datePublished":"2026-04-18T11:17:08-03:00","description":"How to define context, tools, thresholds and completion criteria in reusable workflows for AI agents.","headline":"AI Skills are reusable flows, not agents","image":{"alt":"Wooden-handled carpentry tools lie against a white background.","width":1280,"height":1051,"url":"https://www.gpupo.com/assets/images/ai-skills-como-capacidades-configuradas/tool.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/"},"url":"https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-18T11:17:08-03:00","datePublished":"2026-04-18T11:17:08-03:00","description":"How to define context, tools, limits and completion criteria in reusable workflows for AI agents.","headline":"How Codex agents use skills to repeat a workflow","image":{"alt":"Wooden-handled carpentry tools lie against a white background.","width":1280,"height":1051,"url":"https://www.gpupo.com/assets/images/ai-skills-como-capacidades-configuradas/tool.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/"},"url":"https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -137,9 +137,9 @@
   "@type": "BlogPosting",
   "@id": "https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/#editorial-work",
   "url": "https://www.gpupo.com/en/tech/ai-skills-are-reusable-flows-not-agents/",
-  "name": "AI Skills are reusable flows, not agents",
-  "headline": "AI Skills are reusable flows, not agents",
-  "description": "How to define context, tools, thresholds and completion criteria in reusable workflows for AI agents.",
+  "name": "How Codex agents use skills to repeat a workflow",
+  "headline": "How Codex agents use skills to repeat a workflow",
+  "description": "How to define context, tools, limits and completion criteria in reusable workflows for AI agents.",
   "inLanguage": "en",
   "datePublished": "2026-04-18T11:17:08-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -364,7 +364,7 @@
 <h1 itemprop="headline">
   
   
-    AI Skills are reusable flows, not agents
+    How Codex agents use skills to repeat a workflow
   
   
 </h1>
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">How to define context, tools, thresholds and completion criteria in reusable workflows for AI agents.</p>
+    <p class="post-deck" itemprop="description">How to define context, tools, limits and completion criteria in reusable workflows for AI agents.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/ai-skills-como-capacidades-configuradas/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -425,8 +425,8 @@
 <ul>
   <li>objective;</li>
   <li>minimum necessary context;</li>
-  <li>tools you can use;</li>
-  <li>files or systems that you can change;</li>
+  <li>tools the agent can use;</li>
+  <li>files or systems the agent can change;</li>
   <li>output format;</li>
   <li>stopping conditions;</li>
   <li>situations that require escalation.</li>
@@ -444,7 +444,7 @@
 
 <p>The operator defines the strategy, and the agent applies the appropriate skills at each stage. This allows you to combine different workflows: exploring a repository, writing a proposal, running tests, reviewing a change, or summarizing an incident.</p>
 
-<p>The moment matters. If the agent loads a review skill before the implementation exists, it will not have the necessary material. A compression skill applied too late can make the context expensive. The flow needs to indicate when each skill enters and what evidence it delivers to the next step.</p>
+<p>Timing matters. Load a review skill before there’s an implementation and the agent has nothing to review. Wait too long to compact the context and costs can climb. The workflow should specify when to use each skill and what evidence to pass on to the next step.</p>
 <h2 id="how-to-avoid-a-confusing-skills-catalog">
   
   
@@ -454,19 +454,19 @@
 </h2>
     
 
-<p>I would start with few skills and observe:</p>
+<p>I would start with a few skills and observe:</p>
 
 <ol>
-  <li>which tasks each person actually completes;</li>
+  <li>which tasks each skill actually completes;</li>
   <li>where context is often lacking;</li>
-  <li>which tools produce risk;</li>
+  <li>which tools pose a risk;</li>
   <li>which outputs need human validation;</li>
   <li>whether division reduces work or just adds coordination.</li>
 </ol>
 
-<p>It would also record executions. Without history, it is difficult to know whether the skill improved the process or just produced longer responses.</p>
+<p>I’d also log each run. Without that history, it is difficult to know whether the skill improved the process or just produced longer responses.</p>
 
-<p>The value of a skill is not in appearing autonomous. It’s about making a workflow reusable, limited and observable. With explicit instructions, resources, and completion criteria, the agent moves from relying on a single perfect conversation to performing responsibilities that can be tested.</p>
+<p>With explicit instructions, resources and completion criteria, I can reuse a workflow, limit what the agent can do and check the results without relying on a single perfect conversation.</p>
 
   </div>
 

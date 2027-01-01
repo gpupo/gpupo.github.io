@@ -61,8 +61,8 @@
 <meta property="og:title" content="Ejercicio ETL: convertir colecciones JSON en archivos CSV" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="ID de la lista: 7e934be8ddfbe7642a9ce43182f34684 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una." />
-<meta property="og:description" content="ID de la lista: 7e934be8ddfbe7642a9ce43182f34684 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una." />
+<meta name="description" content="Convierte dos colecciones de un JSON en archivos CSV con Python. Usa DictWriter para que cada valor quede en su columna aunque falten campos o cambie el orden." />
+<meta property="og:description" content="Convierte dos colecciones de un JSON en archivos CSV con Python. Usa DictWriter para que cada valor quede en su columna aunque falten campos o cambie el orden." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -77,7 +77,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-06-26T00:00:00-03:00","datePublished":"2023-06-26T00:00:00-03:00","description":"ID de la lista: 7e934be8ddfbe7642a9ce43182f34684 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una.","headline":"Ejercicio ETL: convertir colecciones JSON en archivos CSV","image":{"alt":"Gilmar Pupo","url":"https://www.gpupo.com/android-chrome-512x512.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/"},"url":"https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-06-26T00:00:00-03:00","datePublished":"2023-06-26T00:00:00-03:00","description":"Convierte dos colecciones de un JSON en archivos CSV con Python. Usa DictWriter para que cada valor quede en su columna aunque falten campos o cambie el orden.","headline":"Ejercicio ETL: convertir colecciones JSON en archivos CSV","image":{"alt":"Gilmar Pupo","url":"https://www.gpupo.com/android-chrome-512x512.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/"},"url":"https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -137,7 +137,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/ejercicio-etl-convertir-colecciones-json-en-archivos-csv/",
   "name": "Ejercicio ETL: convertir colecciones JSON en archivos CSV",
   "headline": "Ejercicio ETL: convertir colecciones JSON en archivos CSV",
-  "description": "ID de la lista: 7e934be8ddfbe7642a9ce43182f34684 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una.",
+  "description": "Convierte dos colecciones de un JSON en archivos CSV con Python. Usa DictWriter para que cada valor quede en su columna aunque falten campos o cambie el orden.",
   "inLanguage": "es-ES",
   "datePublished": "2023-06-26T00:00:00-03:00",
   
@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -380,7 +380,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">ID de la lista: 7e934be8ddfbe7642a9ce43182f34684 Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una.</p>
+    <p class="post-deck" itemprop="description">Convierte dos colecciones de un JSON en archivos CSV con Python. Usa DictWriter para que cada valor quede en su columna aunque falten campos o cambie el orden.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/lessons/desafios-para-estudantes-de-etl/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -392,9 +392,9 @@
 <p>Este ejercicio introductorio toma un archivo JSON con dos colecciones y genera un CSV para cada una. El objetivo no es solo convertir formatos, sino hacer explícitas las tres decisiones de un pequeño proceso ETL:</p>
 
 <ul>
-  <li><strong>extracción:</strong> cómo se leerá el JSON</li>
+  <li><strong>extracción:</strong> cómo se leerá el JSON;</li>
   <li><strong>transformación:</strong> qué estructuras se aceptan y cómo se definirán las columnas;</li>
-  <li><strong>carga:</strong> donde se escribirán los CSV y cómo evitar sobrescribirlos.</li>
+  <li><strong>carga:</strong> dónde se escribirán los CSV y cómo evitar sobrescribirlos.</li>
 </ul>
 
 <figure class="editorial-photo">
@@ -404,7 +404,7 @@
   <figcaption>Los tres pasos de ETL: extracción, transformación y carga. Traducción de etiquetas al portugués y ajuste de alineación; el flujo del diagrama original se ha conservado. Autor: JakobVoss, después de Clemens Kynast. <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Copia optimizada.</figcaption>
 </figure>
 
-<p>Utilice este contenido en <code class="language-plaintext highlighter-rouge">dados.json</code>:</p>
+<p>Guarda este contenido en <code class="language-plaintext highlighter-rouge">dados.json</code>:</p>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -488,15 +488,15 @@
 </h2>
     
 
-<p>Definir el contrato de ejercicio. En este caso:</p>
+<p>Define las reglas del ejercicio. En este caso:</p>
 
 <ol>
-  <li>la raíz JSON debe ser un objeto</li>
+  <li>la raíz JSON debe ser un objeto;</li>
   <li>cada clave raíz identifica una colección;</li>
-  <li>cada colección debe ser una lista de objetos</li>
+  <li>cada colección debe ser una lista de objetos;</li>
   <li>los valores de cada registro deben ser escalares o nulos;</li>
   <li>una colección vacía genera un archivo vacío, ya que no hay columnas que inferir;</li>
-  <li>Un archivo existente no debe sobrescribirse silenciosamente.</li>
+  <li>un archivo existente no debe sobrescribirse silenciosamente.</li>
 </ol>
 
 <p>Estas reglas son opciones de esta implementación. Otra canalización podría tomar un esquema separado, serializar objetos anidados o permitir la sobreescritura.</p>
@@ -711,7 +711,7 @@
     <span class="nf">run</span><span class="p">(</span><span class="n">arguments</span><span class="p">.</span><span class="nb">input</span><span class="p">,</span> <span class="n">arguments</span><span class="p">.</span><span class="n">output_directory</span><span class="p">)</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Guarde el código como <code class="language-plaintext highlighter-rouge">json_to_csv.py</code> y ejecute:</p>
+<p>Guarda el código como <code class="language-plaintext highlighter-rouge">json_to_csv.py</code> y ejecuta:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre>python json_to_csv.py dados.json saida
@@ -727,7 +727,7 @@
 </h2>
     
 
-<p>El primer ejemplo de este ejercicio obtuvo el encabezado con las claves del primer registro y luego escribió <code class="language-plaintext highlighter-rouge">item.values()</code>. Esto supuso que todos los objetos tenían exactamente los mismos campos, en el mismo orden. Un campo faltante, adicional o reordenado podría cambiar los valores a la columna incorrecta.</p>
+<p>La primera versión tomaba las claves del primer registro como cabecera y luego escribía <code class="language-plaintext highlighter-rouge">item.values()</code>. Daba por hecho que todos los objetos tenían los mismos campos en el mismo orden. Bastaba con añadir, quitar o mover un campo para que un valor acabara en la columna equivocada.</p>
 
 <p><code class="language-plaintext highlighter-rouge">csv.DictWriter</code> asocia cada valor con el nombre del campo. La función <code class="language-plaintext highlighter-rouge">collect_headers</code> recorre todos los registros para incluir campos que solo aparecen después del primero. Cuando un registro no contiene una de estas claves, el módulo escribe una celda vacía.</p>
 <h2 id="casos-que-el-ejercicio-debe-probar">
@@ -739,7 +739,7 @@
 </h2>
     
 
-<p>Después del ejemplo principal, inténtalo deliberadamente:</p>
+<p>Una vez que funcione el ejemplo, prueba estos cambios de uno en uno:</p>
 
 <ul>
   <li>cambiar el orden de los campos en un registro;</li>
@@ -747,10 +747,10 @@
   <li>añadir un campo solo al último vehículo;</li>
   <li>insertar una lista en lugar de un valor escalar;</li>
   <li>dejar una colección vacía;</li>
-  <li>ejecute el programa dos veces en el mismo directorio.</li>
+  <li>ejecutar el programa dos veces en el mismo directorio.</li>
 </ul>
 
-<p>Los tres primeros casos comprueban la transformación de las columnas y los otros comprueban si el contrato falla visiblemente o conserva la decisión definida.</p>
+<p>En los tres primeros casos, comprueba que cada valor quede en su columna. En los demás, el programa debe rechazar la lista anidada, generar un archivo vacío para la colección vacía y evitar que se sobrescriban archivos existentes.</p>
 <h2 id="limitaciones">
   
   
@@ -1627,7 +1627,7 @@
         
         
         
-          <li><a href="/es/tecnologia/llm-local-para-la-descripcion-del-producto-generar-texto-sin-inventar-atributos/">LLM local para la descripción del producto: generar texto sin inventar atributos</a> </li>
+          <li><a href="/es/tecnologia/llm-local-para-la-descripcion-del-producto-generar-texto-sin-inventar-atributos/">Cómo separar los datos del producto del texto que redacta un LLM local</a> </li>
           
         
       
@@ -1636,7 +1636,7 @@
         
         
         
-          <li><a href="/es/tecnologia/cuando-la-industria-conecta-el-mundo-digital-con-el-fisico/">Cuando la industria conecta el mundo digital con el físico</a> </li>
+          <li><a href="/es/tecnologia/cuando-la-industria-conecta-el-mundo-digital-con-el-fisico/">Cuándo cambia una decisión en la fábrica gracias a los sensores</a> </li>
           
         
       

@@ -65,4 +65,4 @@ Antes de aprobar la próxima integración, comenzaría con un componente y harí
 > Si deja de ser confiable hoy, ¿dónde se encuentra el incidente por primera vez?
 > ¿Límite real?
 
-Si la respuesta no está en el diagrama, la política y una prueba, tal vez este sea el esfuerzo de seguridad que ya necesitamos poner en el plan 2027.
+Buscaría la respuesta en el diagrama, la política de acceso y una prueba. Si falta alguna de esas piezas, ya sé por dónde empezar el plan de seguridad de 2027.

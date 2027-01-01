@@ -15,7 +15,7 @@ Tags: AI, Homelab, Automation, Curation, Miniflux
 
 ---
 
-I didn't need another news source. I needed to spend less attention filtering content that was unrelated to the technical problems I'm trying to solve.
+I didn't need another news source. I needed to spend less time filtering out stories unrelated to the technical problems I'm trying to solve.
 
 <figure class="editorial-photo">
   <img src="/assets/images/curadoria-tecnica-local-com-ia/sieve.webp" alt="Three laboratory sieves with metal rims rest on a workbench." width="1200" height="900" loading="lazy" decoding="async">
@@ -34,9 +34,9 @@ Processing follows a simple sequence:
 4. the item is marked as processed;
 5. only those approved go to Mattermost.
 
-In the first production run, 23 news stories were analyzed. Nine were approved and 14 discarded. This represented a 60.8% reduction in the volume that would reach my inbox.
+On the first production run, the model reviewed 23 stories. Nine reached Mattermost and 14 were filtered out, reducing the volume by about 60.9%.
 
-The goal was to apply my own criteria before I spent time reading.
+That tells me how much less I had to read. To judge how well the filter worked, I’d also need to look at the 14 stories it rejected.
 
 ## What was discarded
 
@@ -44,7 +44,7 @@ The filter rejected AI hype, opinions lacking technical depth, corporate announc
 
 It prioritized topics such as the Linux kernel, BPF, operating systems, hardware, data engineering, pipelines and tools aimed at developers.
 
-This list should not be treated as a definitive rule. An item outside of favorite themes may be important. Therefore, I would maintain a way to consult the discarded ones and review samples periodically.
+I wouldn’t treat that list as a fixed rule. An article outside my usual interests might still matter, so I’d keep the rejected articles accessible and review a sample periodically.
 
 ## Automation does not replace criteria
 
@@ -52,10 +52,10 @@ The model does not know by itself what is relevant to me. The result depends on 
 
 I would watch for at least three signs:
 
-- quantity of items processed;
+- number of items processed;
 - proportion of those approved;
 - false negatives found during a manual review.
 
 I would also separate deterministic work from interpretation. Collecting, marking as read and publishing are tasks that can follow rules. Summarizing and judging relevance are tasks where the model can help, but they require observation.
 
-The result is more than an aggregator. It is a local layer of attention filtering. The gain is not in receiving more content, but in deciding where it is worth looking.
+If an important story slips through, I want to be able to retrieve it and work out which instruction needs revising.

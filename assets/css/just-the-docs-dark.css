@@ -8661,6 +8661,10 @@ img.rounded {
   color: #e6e1e8;
   font-size: 0.9rem;
 }
+.note-source a[target=_blank]::after {
+  content: " ↗";
+  font-weight: 500;
+}
 
 .article-card {
   background: #fff;
@@ -9894,6 +9898,39 @@ img.rounded {
   width: 8rem;
 }
 
+.notes-pagination,
+.notes-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.notes-pagination {
+  gap: 0.5rem 1rem;
+  margin-block: 2rem;
+  font-size: 0.9rem;
+}
+.notes-pagination a, .notes-pagination [aria-current] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+}
+.notes-pagination [aria-current] {
+  background: #315b7d;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+@media (max-width: 48rem) {
+  .notes-pages {
+    order: -1;
+    width: 100%;
+  }
+}
 .article-list-item {
   border-bottom: 1px solid #dce4e8;
   padding: 1rem 0 1.5rem;

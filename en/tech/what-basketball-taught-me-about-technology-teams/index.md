@@ -15,39 +15,41 @@ Tags: Leadership, Teams, Strategy, Apprenticeship
 
 ---
 
-In some teams, the search for individual results begins to override collective work. Each person protects their own metrics, collaboration decreases and the group's performance becomes worse, even when some individual indicators look good.
+A team can be getting worse even as some people’s numbers improve. When everyone is busy protecting their own metrics, they have less reason to help each other.
 
 <figure class="editorial-photo">
   <img src="/assets/images/basquete-ingles-e-conexoes/clinica-de-basquete.webp" alt="People in red shirts lift a young player toward the hoop." width="1500" height="1258" loading="lazy" decoding="async">
   <figcaption>A youth basketball clinic. Ashlee Galloway / <a href="https://commons.wikimedia.org/wiki/File:College_Teams_hold_youth_basketball_clinic_at_JB_Charleston_Hoops_from_Home_121108-F-AV409-064.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:College_Teams_hold_youth_basketball_clinic_at_JB_Charleston_Hoops_from_Home_121108-F-AV409-064.jpg#Licensing">public domain</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-I like to use basketball as a reference to think about this problem. The team does not win because one player accumulates all the actions. You win when each person understands the game, plays their role and helps the rest of the team play better.
+I think of basketball. One player can take every shot and the team can still lose. It takes players who read the game, do their jobs and help their teammates play better.
 
-## Role is not the entire identity
+## Playing your position and covering for a teammate
+{: id="role-is-not-the-entire-identity"}
 
-A team needs clear responsibilities, but that doesn't mean that each person should act as if they were isolated in a fixed position. The match changes. A colleague needs help, a strategy stops working and someone needs to cover an unexpected gap.
+A team needs clear responsibilities, but that doesn't mean that each person should act as if they were isolated in a fixed position. The game changes. A teammate needs help, a strategy stops working and someone needs to cover an unexpected gap.
 
-In technology, this appears when the expert refuses to share context because the task belongs to another area. The division of responsibilities remains important, but knowledge needs to circulate enough so that the team does not become dependent on a single person.
+On a technology team, a specialist might refuse to share what they know because the task belongs to another group. I want clear ownership, but I also want enough knowledge to circulate that the team can manage without any one person.
 
-## Assists are also a result
+## Assists count too
+{: id="assists-are-also-a-result"}
 
-The work of reviewing a change, improving documentation or unblocking someone else doesn't always appear on a dashboard. Still, it can have more impact than producing an isolated delivery.
+The work of reviewing a change, improving documentation or unblocking someone else doesn't always appear on a dashboard. Still, it can have more impact than shipping a feature on your own.
 
-I would try to observe some questions in the result reviews:
+When reviewing the team’s work, I’d ask a few questions.
 
-- the team delivered something that works for the user;
-- there was collaboration between the necessary areas;
-- someone reduced a risk that could appear later;
-- knowledge was distributed or concentrated in one person;
-- the rhythm can be repeated in the next cycle.
+- Did we deliver something that works for the user?
+- Did the groups that needed to work together do so?
+- Did anyone reduce a risk that might have surfaced later?
+- Did we share what we learned or does only one person know it?
+- Can we sustain this pace next cycle?
 
-If we only measure who scored the most points, we encourage the behavior of those who play for their own statistics.
+If we only count points, we encourage people to play for their own stats.
 
 ## Strategy needs to adapt
 
-An initial plan helps coordinate the team, but does not replace reading the context. In a product, a hypothesis may no longer make sense when new data emerges. In an operation, a failure may require the team to change priority. Consistency is not about repeating the same play; is to maintain decision criteria while the scenario changes.
+A plan helps the team coordinate, but we still have to read the game. New data can undermine a product hypothesis. An outage can change our priorities. We can keep the same criteria for making decisions even when we need to change the play.
 
-This vision also appears in my learning of English. A conversation about basketball introduced me to references, vocabulary and people that I wouldn't have encountered on my own. The connection was not a break from learning. It was part of it.
+I’ve seen this in my own experience learning English. One conversation about basketball introduced me to people, vocabulary and references I’d never have come across on my own. Making that connection was part of learning the language.
 
-In the end, a strong team is not one in which everyone tries to be a protagonist. It is one in which the collective result is important enough for each person to play their role well, offer assistance and agree to adapt the strategy when the game changes.
+On a strong team, the result matters enough that everyone is willing to play their part, make the assist and change the plan as the game unfolds.

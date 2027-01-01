@@ -191,6 +191,4 @@ reduz bastante o risco:
 Um checkpoint fica mais útil quando sua mensagem ajuda a reconhecer o que
 funcionava naquele momento e como isso foi verificado.
 
-A IA tornou muito barato mudar as coisas. O Git torna barato comparar essas
-mudanças e recuperar um ponto conhecido. O que nunca foi registrado, porém, não
-tem checkpoint para onde voltar.
+Com IA, ficou muito fácil mudar muita coisa de uma vez. O Git me deixa comparar as mudanças e voltar a um ponto conhecido. Para o que ficou só na conversa, não há checkpoint.

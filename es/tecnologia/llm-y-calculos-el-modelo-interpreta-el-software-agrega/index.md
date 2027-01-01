@@ -228,4 +228,4 @@ Cuando diseño el siguiente agente, trato de responder primero:
 4. qué evidencia valida el resultado;
 5. quién o qué interrumpe el proceso cuando esta evidencia no aparece.
 
-El LLM puede decidir el cálculo que representa la intención del usuario. La ejecución del cálculo, sin embargo, debe estar en una capa que no necesite ser improvisada.
+Dejaría que el modelo interpretara la pregunta y eligiera los parámetros. Para comprobar la respuesta, quiero repetir el cálculo con los mismos datos y reglas sin volver a preguntarle al modelo.

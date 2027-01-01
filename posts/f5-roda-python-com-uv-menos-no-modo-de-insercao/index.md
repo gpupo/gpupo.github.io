@@ -116,6 +116,4 @@ o arquivo” envolve salvar, escolher interpretador, descobrir ambiente, instala
 ou sincronizar dependências, definir diretório e preservar a saída. Duas linhas
 quase idênticas conseguiram discordar num desses contratos.
 
-O próximo ajuste não é adicionar mais uma camada ao editor. É decidir se a
-diferença entre `uv` e `python3` ainda tem propósito. Se não tiver, a melhor
-documentação será fazer os dois modos executarem exatamente a mesma função.
+Antes de mexer nos atalhos, quero saber se ainda preciso dessa diferença entre `uv` e `python3`. Se não precisar, vou fazer os dois mapeamentos chamarem a mesma função.

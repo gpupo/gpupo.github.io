@@ -206,7 +206,7 @@ Minha decisão foi não avançar sem uma validação independente.
 
 O aprendizado que fica é que a segurança digital não pode se limitar à proteção de dispositivos, credenciais e redes.
 
-Nossa identidade profissional, nossa reputação e nossas expectativas também constituem superfícies de ataque.
+O que publicamos sobre a nossa trajetória diz muito sobre o tipo de oportunidade que gostaríamos de receber.
 
 E, às vezes, um ataque começa com uma mensagem que parece simplesmente reconhecer o valor do nosso trabalho.
 

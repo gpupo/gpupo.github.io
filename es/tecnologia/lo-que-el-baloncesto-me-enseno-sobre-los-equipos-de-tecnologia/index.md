@@ -22,32 +22,33 @@ En algunos equipos, la búsqueda de resultados individuales comienza a anular el
   <figcaption>Una clínica de baloncesto juvenil. Ashlee Galloway / <a href="https://commons.wikimedia.org/wiki/File:College_Teams_hold_youth_basketball_clinic_at_JB_Charleston_Hoops_from_Home_121108-F-AV409-064.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:College_Teams_hold_youth_basketball_clinic_at_JB_Charleston_Hoops_from_Home_121108-F-AV409-064.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Me gusta usar el baloncesto como referencia para pensar en este problema. El equipo no gana porque un jugador acumula todas las acciones. Ganas cuando cada persona entiende el juego, juega su papel y ayuda al resto del equipo a jugar mejor.
+Cuando pienso en este problema, me acuerdo del baloncesto. Un jugador puede tirar siempre a canasta y aun así perder el partido. El equipo necesita que cada uno sepa leer el juego, cumpla su función y ayude a los demás a jugar mejor.
 
 ## El rol no es toda la identidad
 
 Un equipo necesita responsabilidades claras, pero eso no significa que cada persona deba actuar como si estuviera aislada en una posición fija. El partido cambia. Un colega necesita ayuda, una estrategia deja de funcionar y alguien necesita cubrir una brecha inesperada.
 
-En tecnología, esto aparece cuando el experto se niega a compartir el contexto porque la tarea pertenece a otro área. La división de responsabilidades sigue siendo importante, pero el conocimiento necesita circular lo suficiente para que el equipo no se vuelva dependiente de una sola persona.
+En tecnología, esto aparece cuando el experto se niega a compartir el contexto porque la tarea pertenece a otra área. La división de responsabilidades sigue siendo importante, pero el conocimiento necesita circular lo suficiente para que el equipo no se vuelva dependiente de una sola persona.
 
-## Las ayudas también son un resultado
+## Las asistencias también cuentan
+{: id="las-ayudas-también-son-un-resultado"}
 
-El trabajo de revisar un cambio, mejorar la documentación o desbloquear a otra persona no siempre aparece en un panel de control. Aún así, puede tener más impacto que producir una entrega aislada.
+El trabajo de revisar un cambio, mejorar la documentación o desbloquear a otra persona no siempre aparece en un panel de control. Aun así, puede aportar más al equipo que terminar una tarea en solitario.
 
-Intentaría observar algunas preguntas en las revisiones de resultados:
+Al revisar los resultados, me haría algunas preguntas.
 
-- el equipo entregó algo que funciona para el usuario;
-- se ha producido una colaboración entre las áreas necesarias;
-- alguien redujo un riesgo que podría aparecer más tarde;
-- el conocimiento se distribuyó o concentró en una sola persona
-- el ritmo se puede repetir en el siguiente ciclo.
+- ¿Entregamos algo que le sirve al usuario?
+- ¿Colaboraron las áreas que tenían que trabajar juntas?
+- ¿Alguien redujo un riesgo que podía manifestarse más adelante?
+- ¿Compartimos lo aprendido o solo lo sabe una persona?
+- ¿Podemos mantener este ritmo en el próximo ciclo?
 
 Si solo medimos quién anotó más puntos, fomentamos el comportamiento de quienes juegan por sus propias estadísticas.
 
 ## La estrategia debe adaptarse
 
-Un plan inicial ayuda a coordinar el equipo, pero no reemplaza la lectura del contexto. En un producto, una hipótesis ya no tiene sentido cuando surgen nuevos datos. En una operación, un fracaso puede requerir que el equipo cambie de prioridad. La consistencia no se trata de repetir el mismo juego; es mantener los criterios de decisión mientras cambia el escenario.
+El plan inicial ayuda a coordinar al equipo, pero hay que saber leer el partido. Los datos nuevos pueden invalidar una hipótesis sobre el producto. Un fallo en producción puede cambiar las prioridades. Podemos mantener los criterios de decisión aunque tengamos que cambiar de jugada.
 
-Esta visión también aparece en mi aprendizaje de inglés. Una conversación sobre baloncesto me introdujo a referencias, vocabulario y personas que no habría encontrado por mi cuenta. La conexión no fue un descanso del aprendizaje. Fue parte de eso.
+También lo he vivido al aprender inglés. Gracias a una conversación sobre baloncesto descubrí referencias, aprendí palabras y conocí a personas que no habría encontrado por mi cuenta. Esa conversación fue parte del aprendizaje.
 
-Al final, un equipo fuerte no es aquel en el que todos tratan de ser protagonistas, es uno en el que el resultado colectivo es lo suficientemente importante como para que cada persona juegue bien su papel, ofrezca asistencia y se comprometa a adaptar la estrategia cuando el juego cambie.
+En un buen equipo, el resultado colectivo importa lo suficiente como para que cada uno cumpla su función, dé asistencias y acepte cambiar de estrategia cuando el partido lo exige.

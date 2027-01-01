@@ -170,4 +170,4 @@ The goal is not to produce software that consumes as few tokens as possible.
 
 It's about building systems in which people and agents can work without having to continually rediscover what should already be clear.
 
-**If the AI needs to relearn the design with each change, perhaps the problem is not how much intelligence costs. Whatever the lack of organization of knowledge costs.**
+**If the agent has to relearn the project with every change, how much are we paying to reconstruct what the team already knew?**

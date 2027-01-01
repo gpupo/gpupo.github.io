@@ -49,9 +49,9 @@ The agent did a lot of things right. It used the score I had provided as a refer
 
 It also recorded editorial choices and tested the results. The work's documentation includes 65 notes on each staff and 65 editable correspondences between traditional notation and tablature. After saving to MuseScore, a MusicXML comparison confirmed that concert pitches, rhythms, slurs, and string and fret positions remained the same.
 
-But the agent made a decision that I wouldn't have made. It chose a treble clef with an octave indication below because the melody was visually cleaner. There was a technical justification: the high register would require fewer supplementary lines.
+But the agent made a decision that I wouldn't have made. It chose a treble clef with an octave indication below because the melody was visually cleaner. There was a technical justification: the high register would require fewer ledger lines.
 
-An important convention was missing from my context. In my library, a score for double bass must use a bass clef, even when registering the melody makes the reading visually less compact.
+An important convention was missing from my context. In my library, a score for double bass must use a bass clef, even when the melody’s register makes the notation less compact.
 
 My review fit in one sentence.
 

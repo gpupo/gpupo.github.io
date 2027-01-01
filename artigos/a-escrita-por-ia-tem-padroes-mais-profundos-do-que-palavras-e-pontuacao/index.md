@@ -194,6 +194,6 @@ Os autores fizeram controles adicionais, incluindo uma avaliação com textos de
 
 Ainda assim, o paper não oferece uma receita para “humanizar” conteúdo. Tentar adicionar ambiguidades, referências culturais, falhas ou mudanças temporais de forma aleatória apenas criaria outro padrão artificial.
 
-A aplicação mais útil está na direção oposta: preservar as irregularidades que já existem no material e impedir que o agente as remova para produzir uma história mais limpa.
+Ao revisar um relato, eu procuraria as dúvidas, as tentativas frustradas e as mudanças de ideia que já estavam no original. O trabalho do agente é preservar o que aconteceu, mesmo quando isso complica a história.
 
 [1]: https://arxiv.org/pdf/2604.03136 "StoryScope: Investigating idiosyncrasies in AI fiction"

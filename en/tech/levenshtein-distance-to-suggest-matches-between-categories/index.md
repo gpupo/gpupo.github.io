@@ -24,17 +24,18 @@ When two catalogs use different names for similar categories, the Levenshtein di
   <figcaption>A sample query against a movie rental catalog. BernardoSulzbach / <a href="https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-This produces a **textual similarity**, not a confirmation of equivalence. “Engine oil” and “oil filter” share characters but represent different categories. The result of this example should enter a review queue, never be automatically applied to the catalog.
+This produces a **textual similarity score**, not a confirmation of equivalence. “Engine oil” and “oil filter” share characters but represent different categories. The result of this example should enter a review queue, never be automatically applied to the catalog.
 
-## The first script problem
+## The problem with the first script
+{:#the-first-script-problem}
 
-The previous version always chose the category with the highest score and recorded its identifier as a result. It did not record the score, did not compare the first option with the second and did not predict an inconclusive status. Thus, even a bad match was presented as an answer.
+The previous version always chose the category with the highest score and recorded its identifier as a result. It did not record the score, did not compare the first option with the second and had no way to mark a result as inconclusive. Thus, even a bad match was presented as an answer.
 
 There were also implicit assumptions about the position of columns in CSV files. The review below uses column names, normalizes only simple typographical differences, and retains enough evidence for review.
 
 ## A version that generates candidates
 
-The script only uses the Python standard library. The minimum score and difference limits for the second option are mandatory parameters: they must be calibrated with examples already classified in the catalogue, not chosen for convenience.
+The script uses only the Python standard library. You must specify both a minimum score and a minimum gap between the two highest scores. Calibrate both thresholds with examples already classified in the catalog.
 
 ```python
 from __future__ import annotations
@@ -251,12 +252,12 @@ The values `0.80` and `0.10` are just examples of interface usage. They do not c
 
 ## How to interpret the output
 
-`candidate_score` is the similarity calculated by this implementation, not a hit probability. `runner_up_score` shows the strength of the second option and `score_margin`, the separation between the first two. A small margin indicates ambiguity even when the highest score appears high.
+`candidate_score` measures how closely the names match. It doesn’t tell you the probability that the match is correct. `runner_up_score` is the second-highest score. Subtract it from the highest to get `score_margin`. A narrow gap signals ambiguity even if the top score is high.
 
-The state `candidate` only means that the record has exceeded the configured limits. Approval remains a catalog decision. To measure the quality of the process, separate a set of previously reviewed pairs and calculate how many correct and incorrect suggestions each configuration produces.
+The state `candidate` only means that the record has met the configured limits. Approval remains a catalog decision. To measure the quality of the process, separate a set of previously reviewed pairs and calculate how many correct and incorrect suggestions each configuration produces.
 
 ## Limitations
 
-The comparison considers the spelling, not the meaning of the categories. Synonyms may receive low scores; Semantically distinct categories may have similar spellings. Additionally, comparing each source against all reference categories becomes expensive as files grow. Large catalogs require an earlier step of blocking by language, taxonomy branch, or other attributes.
+The comparison considers the spelling, not the meaning of the categories. Synonyms may receive low scores. Semantically distinct categories may have similar spellings. Additionally, comparing each source against all reference categories becomes expensive as files grow. Large catalogs require an earlier step of blocking by language, taxonomy branch, or other attributes.
 
 The module [`csv`](https://docs.python.org/3/library/csv.html) documents the classes `DictReader` and `DictWriter` used in the example. The historical definition of distance can be consulted in the article by Vladimir Levenshtein, [*Binary Codes Capable of Correcting Deletions, Insertions and Reversals*](https://www.mathnet.ru/eng/dan31411).

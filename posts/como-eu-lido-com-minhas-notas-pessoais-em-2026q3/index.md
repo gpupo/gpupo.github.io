@@ -1,4 +1,4 @@
-# Como eu lido com minhas notas pessoais em 2026Q3 mostrando os fundamentos de anotação e fichamento
+# Como organizo anotações e fichamentos no Obsidian no terceiro trimestre de 2026
 
 Published: 2026-09-11
 Author: Gilmar Pupo

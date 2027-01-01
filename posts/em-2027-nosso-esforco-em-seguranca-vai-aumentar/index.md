@@ -93,5 +93,4 @@ pergunta da Blast Radius Review:
 > Se ele deixar de ser confiável hoje, onde o incidente encontra o primeiro
 > limite real?
 
-Se a resposta não estiver no diagrama, na política e em um teste, talvez esse
-seja o esforço de segurança que já precisamos colocar no plano de 2027.
+Eu procuraria a resposta no diagrama, na política de acesso e em um teste. Onde faltar uma dessas peças, já tenho por onde começar o planejamento de segurança de 2027.

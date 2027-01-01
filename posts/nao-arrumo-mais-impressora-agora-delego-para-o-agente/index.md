@@ -220,5 +220,4 @@ percorrer esse caminho com energia. Eu continuo decidindo o que pode mudar,
 fornecendo credenciais apenas pela interface apropriada e verificando o que só
 uma pessoa diante da máquina consegue verificar.
 
-Não deixei de ser responsável pelo resultado. Deixei de ser o operador de cada
-comando necessário para chegar até ele.
+Dessa vez, consegui deixar os comandos com o agente. A página de teste ainda precisava sair da impressora e passar pelas minhas mãos.

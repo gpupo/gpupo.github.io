@@ -168,4 +168,4 @@ En 1999, ayudar a alguien con Outlook Express significaba hacer que el correo el
 
 Aún así, tener opciones sigue siendo valioso. Eduardo encontró el Thunderbird extraño porque ya no es parte de su vida diaria. Sigo usándolo porque es parte de mí: hay cinco cuentas, proveedores y contextos diferentes combinados en un cliente que funciona bien.
 
-La captura de correo electrónico de Marvin terminó mostrando dos historias. La más obvia era sobre cómo opero mi homelab. El otro estaba en el encuadre del mensaje: Después de más de dos décadas, todavía prefiero mis cuentas de correo electrónico para adaptarme a mi cliente elegido, en lugar de al revés.
+Publiqué la captura para enseñar cómo gestiono mi homelab. Eduardo se fijó en la ventana que rodeaba el mensaje. Más de dos décadas después, sigo prefiriendo elegir el cliente de correo y reunir en él todas mis cuentas.

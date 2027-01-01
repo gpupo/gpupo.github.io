@@ -93,4 +93,4 @@ Tampoco aisló todas las variables. El modelo que juzgó la calidad es otro LLM,
 
 Por lo tanto, “TDD está muerto” sería una conclusión que los datos no apoyan. La lectura más útil es otra: una práctica creada y refinada para las personas no debe entrar en el bucle de un agente por herencia. Si agrega instrucciones, cambios y costo, su contribución debe aparecer en evaluaciones comparables.
 
-Tal vez estamos tratando de enseñar a los agentes a trabajar como humanos cuando el verdadero desafío es construir una mejor manera de verificar un sistema que no funciona como nosotros. Las pruebas siguen siendo centrales. Lo que ya no es automático es la idea de que el camino hacia ellos debe seguir siendo el mismo.
+Me preocupa que el agente cometa dos errores que encajen entre sí, uno en la prueba y otro en la implementación. Sigo queriendo las pruebas. También quiero saber de dónde salió el resultado esperado.

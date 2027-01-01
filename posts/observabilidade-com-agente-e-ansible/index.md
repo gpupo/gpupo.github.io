@@ -1,4 +1,4 @@
-# Usar um agente para ajustar observabilidade com Ansible
+# Como ajustei os logs com um agente de IA e Ansible
 
 Published: 2026-05-20
 Author: Gilmar Pupo
@@ -10,14 +10,14 @@ Tags: Observabilidade, IA, Ansible, Grafana, Operações
 
 ---
 
-Configurar observabilidade costuma exigir um ciclo cansativo: alterar uma configuração, publicar, acessar a máquina, observar o resultado e repetir. Encontrei um workflow mais rápido ao dar ao agente de IA o Ansible e o projeto, permitindo que ele ajustasse os logs enquanto eu acompanhava o output via SSH.
+A cada ajuste nos logs, eu precisava alterar a configuração, publicar a mudança, entrar na máquina e conferir a saída. Encontrei um jeito mais rápido. Dei ao agente de IA acesso ao projeto e ao Ansible. Enquanto ele ajustava os logs, eu acompanhava a saída por SSH.
 
 <figure class="editorial-photo">
   <img src="/assets/images/observabilidade-com-agente-e-ansible/control-room.webp" alt="Operadores acompanham instrumentos em um painel curvo em preto e branco." width="1280" height="789" loading="lazy" decoding="async">
   <figcaption>Sala de controle da central de Lucens em 1968. Josef Schmid / <a href="https://commons.wikimedia.org/wiki/File:Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-O agente podia trabalhar na configuração do Alloy, nos dashboards do Grafana e no setup dos aplicativos. A vantagem não estava em permitir qualquer alteração. Estava em reduzir o tempo entre uma hipótese e a evidência no ambiente.
+O agente podia mexer na configuração do Alloy, nos painéis do Grafana e nos aplicativos. Assim eu conseguia testar mais cedo se a mudança produzia o sinal que esperava.
 
 ## O ciclo de feedback
 
@@ -30,7 +30,7 @@ Eu organizaria o trabalho assim:
 5. comparar o resultado com a hipótese;
 6. manter ou reverter a alteração.
 
-O Ansible é importante porque transforma a mudança em algo repetível. O agente pode propor a alteração, mas a aplicação deveria acontecer por uma definição versionada, com diff e possibilidade de rollback.
+Com o Ansible, consigo repetir a mudança. Eu manteria a definição no controle de versão para poder revisar o diff antes de aplicar a proposta do agente e reverter a alteração se necessário.
 
 ## Limites que eu manteria
 
@@ -51,4 +51,4 @@ O ganho de tempo aparece no troubleshooting repetitivo: ajustar uma consulta, in
 
 Isso não substitui conhecimento de observabilidade. Ainda é preciso saber qual sinal representa o comportamento do sistema, distinguir ausência de dados de ausência de problema e evitar dashboards que apenas acumulam gráficos.
 
-Um bom workflow torna a operação mais rápida sem torná-la opaca. Agente para explorar, Ansible para repetir, observabilidade para verificar e uma pessoa para decidir quando a mudança deve ficar.
+Eu deixaria o agente explorar as hipóteses e usaria o Ansible para repetir cada ajuste. Com os logs e as métricas à vista, cabe a uma pessoa decidir se a mudança fica.

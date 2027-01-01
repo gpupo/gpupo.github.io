@@ -239,7 +239,4 @@ porque ele já não faz parte do cotidiano dele. Eu continuo usando porque faz
 parte do meu: são cinco contas, provedores e contextos diferentes reunidos em
 um cliente que funciona bem.
 
-A captura do e-mail do Marvin acabou mostrando duas histórias. A mais óbvia era
-sobre como opero meu homelab. A outra estava na moldura da mensagem: depois de
-mais de duas décadas, ainda prefiro que minhas contas de e-mail se adaptem ao
-cliente que escolhi, e não o contrário.
+Eu tinha publicado a captura para mostrar como opero o homelab. Eduardo olhou para a moldura da mensagem. Mais de duas décadas depois, ainda prefiro escolher o cliente e reunir nele as minhas contas de e-mail.

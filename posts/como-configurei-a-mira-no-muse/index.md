@@ -47,7 +47,7 @@ Consegui conectar a Mira ao WhatsApp — e o caminho foi mais simples do que eu 
 
 Não instalei aplicativo nenhum no iOS. Abri a versão web do Muse no navegador do computador e autorizei a conexão pelo aplicativo do WhatsApp no iPhone. Foi só isso.
 
-Agora consigo falar com ela direto pelo WhatsApp. As conversas de lá ficam num chat separado, e o que eu peço por lá volta por lá mesmo.
+Agora também converso com a Mira pelo WhatsApp. O histórico fica em um chat separado e recebo as respostas ali mesmo.
 
 [primeiro-dia]: /posts/meu-primeiro-dia-usando-o-muse/
 [primeiros-passos]: https://www.meta.com/help/superintelligence/1331373868832401/

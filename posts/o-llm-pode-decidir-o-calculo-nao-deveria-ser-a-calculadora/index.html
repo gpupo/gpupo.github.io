@@ -61,8 +61,8 @@
 <meta property="og:title" content="LLMs e cálculos: o modelo interpreta, o software soma" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável." />
-<meta property="og:description" content="Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável." />
+<meta name="description" content="Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?" />
+<meta property="og:description" content="Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?" />
 <link rel="canonical" href="https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -77,7 +77,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-20T00:00:00-03:00","datePublished":"2026-08-20T00:00:00-03:00","description":"Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável.","headline":"LLMs e cálculos: o modelo interpreta, o software soma","image":{"alt":"Diagrama em estilo de esboço mostrando agentes e ferramentas distribuídos ao redor de um fluxo com etapas de execução e validação","url":"https://www.gpupo.com/assets/images/agent-crew-flow-orchestration.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/"},"url":"https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-20T00:00:00-03:00","datePublished":"2026-08-20T00:00:00-03:00","description":"Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?","headline":"LLMs e cálculos: o modelo interpreta, o software soma","image":{"alt":"Diagrama em estilo de esboço mostrando agentes e ferramentas distribuídos ao redor de um fluxo com etapas de execução e validação","url":"https://www.gpupo.com/assets/images/agent-crew-flow-orchestration.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/"},"url":"https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -89,6 +89,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -125,7 +126,7 @@
   "url": "https://www.gpupo.com/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/",
   "name": "LLMs e cálculos: o modelo interpreta, o software soma",
   "headline": "LLMs e cálculos: o modelo interpreta, o software soma",
-  "description": "Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável.",
+  "description": "Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?",
   "inLanguage": "pt-BR",
   "datePublished": "2026-08-20T00:00:00-03:00",
   
@@ -160,7 +161,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -369,6 +370,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -501,7 +510,7 @@
 </div>
 
     
-    <p class="post-deck">Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável.</p>
+    <p class="post-deck">Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?</p>
     
   </header>
 
@@ -888,8 +897,7 @@ humana. Não existe uma única peça responsável por garantir o sistema inteiro
   <li>quem ou o que interrompe o processo quando essa evidência não aparece.</li>
 </ol>
 
-<p>O LLM pode decidir o cálculo que representa a intenção do usuário. A execução
-do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
+<p>Deixo o modelo interpretar a pergunta e escolher os parâmetros. Para conferir a resposta, quero conseguir repetir o cálculo com os mesmos dados e as mesmas regras, sem depender de uma nova resposta do LLM.</p>
 
   </div>
 
@@ -1059,6 +1067,8 @@ do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
     <ul>
       
     
+      
+        
       
         
           
@@ -1810,6 +1820,8 @@ do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
       
         
       
+        
+      
     
       
         
@@ -2172,6 +2184,8 @@ do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
       
         
       
+        
+      
     
       
         
@@ -2534,7 +2548,11 @@ do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -3085,6 +3103,14 @@ do cálculo, porém, deve ficar em uma camada que não precise improvisar.</p>
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

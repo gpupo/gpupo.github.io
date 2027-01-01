@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gilmar Pupo — Notas</title>
+    <link>https://www.gpupo.com/notas/</link>
+    <atom:link href="https://www.gpupo.com/notas/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Notas e microblog de Gilmar Pupo</description>
+    <language>pt-BR</language>
+    
+    
+    <item>
+      <title>Você arriscaria a vida por essa recomendação?</title>
+      <link>https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/</link>
+      <guid>https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>A lauren propôs fazer essa pergunta ao modelo depois de pedir uma recomendação.</description>
+    </item>
+    
+    <item>
+      <title>Um livro de 1974 instruindo uma IA</title>
+      <link>https://www.gpupo.com/notas/um-livro-de-1974-instruindo-uma-ia/</link>
+      <guid>https://www.gpupo.com/notas/um-livro-de-1974-instruindo-uma-ia/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Em 2026, Paul Grenyer usou um livro de 1974 para instruir uma IA. Funcionou melhor do que esperava.</description>
+    </item>
+    
+    <item>
+      <title>O som precisa de sangue</title>
+      <link>https://www.gpupo.com/notas/o-som-precisa-de-sangue/</link>
+      <guid>https://www.gpupo.com/notas/o-som-precisa-de-sangue/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Kit Langton chama de “blood sound” a ideia de fazer pelo áudio o que o sangue faz pelos gráficos. Ele fala de instrumentos modelados fisicamente e de…</description>
+    </item>
+    
+    <item>
+      <title>O mesmo agente em PHP, Go e Rust</title>
+      <link>https://www.gpupo.com/notas/o-mesmo-agente-em-php-go-e-rust/</link>
+      <guid>https://www.gpupo.com/notas/o-mesmo-agente-em-php-go-e-rust/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Alberto Arena implementou o mesmo agente de IA três vezes. Uma em PHP com Laravel, outra em Go e outra em Rust. Depois, mediu e comparou as três versões.</description>
+    </item>
+    
+    <item>
+      <title>IA contra artistas</title>
+      <link>https://www.gpupo.com/notas/ia-contra-artistas/</link>
+      <guid>https://www.gpupo.com/notas/ia-contra-artistas/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Para a red rachel, os “tech bros” são hostis à arte, à música e à escrita e usam a IA contra os artistas.</description>
+    </item>
+    
+    <item>
+      <title>Engenharia reversa da música</title>
+      <link>https://www.gpupo.com/notas/engenharia-reversa-da-musica/</link>
+      <guid>https://www.gpupo.com/notas/engenharia-reversa-da-musica/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Uma música do Daft Punk reduzida a 2,9 KB de código Strudel, contra 139 KB do MP3. Um agente escrevia os sintetizadores, ouvia o resultado, comparava com…</description>
+    </item>
+    
+    <item>
+      <title>Editar vídeo conversando com o agente</title>
+      <link>https://www.gpupo.com/notas/editar-video-conversando-com-o-agente/</link>
+      <guid>https://www.gpupo.com/notas/editar-video-conversando-com-o-agente/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Segundo a apresentação do OpenFilm, dá para editar um vídeo conversando com o Claude Code ou o Codex e exportar o resultado em 4K.</description>
+    </item>
+    
+    <item>
+      <title>Atacar o agente pela fatura</title>
+      <link>https://www.gpupo.com/notas/atacar-o-agente-pela-fatura/</link>
+      <guid>https://www.gpupo.com/notas/atacar-o-agente-pela-fatura/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Uma modalidade de ataque contra agentes de IA consiste em induzi-los a consumir mais recursos computacionais do que o necessário.</description>
+    </item>
+    
+    <item>
+      <title>IA e múltiplos agentes</title>
+      <link>https://www.gpupo.com/notas/2026-06-12-ia-e-multiplos-agentes/</link>
+      <guid>https://www.gpupo.com/notas/2026-06-12-ia-e-multiplos-agentes/</guid>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 -0300</pubDate>
+      <description>Tenho observado um padrão nos experimentos com IA para dev: os melhores resultados não vêm de um único modelo, mas de múltiplos agentes especializados.…</description>
+    </item>
+    
+    <item>
+      <title>Virtualização no macOS</title>
+      <link>https://www.gpupo.com/notas/2026-06-11-virtualizacao-no-macos/</link>
+      <guid>https://www.gpupo.com/notas/2026-06-11-virtualizacao-no-macos/</guid>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 -0300</pubDate>
+      <description>Novo milestone no homelab: suporte a Container Machines da Apple no macOS local. Uma alternativa super rápida ao Docker Desktop e Colima, escrita em…</description>
+    </item>
+    
+  </channel>
+</rss>

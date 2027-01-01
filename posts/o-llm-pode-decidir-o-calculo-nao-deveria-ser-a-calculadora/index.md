@@ -260,5 +260,4 @@ Quando eu desenho o próximo Agent, tento responder antes:
 4. qual evidência valida a saída;
 5. quem ou o que interrompe o processo quando essa evidência não aparece.
 
-O LLM pode decidir o cálculo que representa a intenção do usuário. A execução
-do cálculo, porém, deve ficar em uma camada que não precise improvisar.
+Deixo o modelo interpretar a pergunta e escolher os parâmetros. Para conferir a resposta, quero conseguir repetir o cálculo com os mesmos dados e as mesmas regras, sem depender de uma nova resposta do LLM.

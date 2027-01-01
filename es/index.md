@@ -12,7 +12,7 @@ Soy consultor tecnológico y arquitecto de software en Curitiba, Brasil. Este es
 
 ## Por dónde empezar
 
-- 2026-12-10 · Tecnología · [2026 fue el año de la web para agentes](https://www.gpupo.com/es/tecnologia/2026-fue-el-ano-de-la-web-para-agentes/) — Cómo preparé gpupo.com para que los agentes encuentren, lean y citen mis textos, con HTML canónico, Markdown en la compilación de Jekyll y conversaciones que comienzan en el archivo editorial.
+- 2026-12-10 · Tecnología · [2026 fue el año de la web para agentes](https://www.gpupo.com/es/tecnologia/2026-fue-el-ano-de-la-web-para-agentes/) — Cómo ofrece gpupo.com versiones en Markdown a los agentes y permite al lector volver al artículo en HTML para comprobar una afirmación que se me atribuye.
 - 2026-12-05 · Música · [La interfaz es parte del instrumento](https://www.gpupo.com/es/musica/la-interfaz-es-parte-del-instrumento/) — Cómo las interfaces de instrumentos musicales influyen en el comportamiento, la exploración del sonido y la creatividad, a partir de los diferentes enfoques de Robert Moog y Don Buchla.
 - 2026-12-09 · Escritura · [Inteligencia artificial, arte y el valor del viaje](https://www.gpupo.com/es/escritura/inteligencia-artificial-arte-y-el-valor-del-viaje/) — Una conversación con Eduardo Hayashi me hizo reconsiderar el lugar de la inteligencia artificial en mis borradores líricos y en lo que todavía quiero aprender al piano.
 

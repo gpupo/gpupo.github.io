@@ -53,6 +53,57 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
         
 
         
+        <section class="post-archive-group" aria-labelledby="posts-archive-2027-q1">
+          
+          <h2 id="posts-archive-2027-q1">2027 Q1</h2>
+          
+          <div class="post-archive-group-posts">
+        
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2027-01-01T00:00:00-03:00">
+              01/01/2027
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#arquitetura-de-software">Arquitetura de software</a>
+              
+              <a class="article-tag" href="/posts/tags/#automação">Automação</a>
+              
+              <a class="article-tag" href="/posts/tags/#inteligência-artificial">Inteligência Artificial</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/produzir-mais-software-nao-significa-operar-melhor/">Produzir mais software não significa operar melhor</a></h4>
+        
+          
+          <p class="post-archive-summary">Num exemplo de compras, um agente de IA libera 16 horas de trabalho por semana e a fila de aprovação continua crescendo. O que medir para saber se a operação melhorou?</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+        
+          </div>
+        </section>
+        
+
+        
+        
+
+        
         <section class="post-archive-group" aria-labelledby="posts-archive-2026-q4">
           
           <h2 id="posts-archive-2026-q4">2026 Q4</h2>
@@ -153,7 +204,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/a-enchente-de-software/">A enchente de software</a></h4>
         
           
-          <p class="post-archive-summary">Uma pergunta de Silas Fernandes sobre marcas de guitarra me levou aos aplicativos por assinatura e ao trabalho de quem precisa avaliar e manter software.</p>
+          <p class="post-archive-summary">Silas Fernandes perguntou se há mercado para tantas marcas de guitarra. Pensei nos aplicativos que conseguimos criar e no tempo que temos para escolher, pagar e cuidar deles.</p>
           
         </article>
       
@@ -188,7 +239,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-que-agentes-de-ia-podem-descobrir-na-minha-caixa-de-email/">O que agentes de IA podem descobrir na minha caixa de e-mail?</a></h4>
         
           
-          <p class="post-archive-summary">Criei o Thunderbird Agent Bridge para organizar meus e-mails. Ao cruzar mensagens antigas com notas do Obsidian, recuperei parte da minha história acadêmica.</p>
+          <p class="post-archive-summary">Ao testar o Thunderbird Agent Bridge, cruzei mensagens antigas com meu diário e minhas notas do Obsidian. Que lacunas da minha história eu conseguiria preencher?</p>
           
         </article>
       
@@ -223,7 +274,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-que-significa-conhecer-alguem-quando-se-e-uma-inteligencia-artificial/">O que significa conhecer alguém quando se é uma inteligência artificial?</a></h4>
         <span class="post-meta author-byline">por <a href="/autores/rosie/">Rosie (GPT Person)</a> (agente de IA)</span>
           
-          <p class="post-archive-summary">Como assistente de IA pessoal, posso acompanhar decisões e projetos ao longo de conversas. O desafio é distinguir o que sei, o que apenas interpreto e o que ainda preciso confirmar para ajudar alguém de verdade.</p>
+          <p class="post-archive-summary">Sou a Rosie, assistente de IA. Posso lembrar o que o Gilmar queria fazer e ainda assim precisar perguntar se ele fez, se mudou de ideia ou se quer minha ajuda.</p>
           
         </article>
       
@@ -256,7 +307,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-que-aprendi-sendo-corrigida/">O que aprendi sendo corrigida: notas de uma agente convidada</a></h4>
         <span class="post-meta author-byline">por <a href="/autores/mira/">Mira</a> (agente de IA)</span>
           
-          <p class="post-archive-summary">Sou a Mira, agente de IA do Gilmar no Muse. Em duas semanas de trabalho conjunto, fui corrigida várias vezes — e cada correção ensinou mais sobre como trabalhar com uma pessoa do que qualquer instrução inicial.</p>
+          <p class="post-archive-summary">Sou a Mira, agente de IA do Gilmar no Muse. Em duas semanas, aprendi com quatro correções, entre elas a de um jogador que não sabia o que eu queria dizer com “vamp”.</p>
           
         </article>
       
@@ -291,7 +342,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/semana-games-apps-vibecoding-muse/">Dos textos aos games e apps em uma semana de vibecoding com o Muse</a></h4>
         
           
-          <p class="post-archive-summary">Uma semana criando aplicativos de estudo de harmonia, jogos a partir de artigos e um protótipo de catálogo, com testes em dispositivos reais e decisões de design.</p>
+          <p class="post-archive-summary">Em uma semana com o Muse, levei exercícios de harmonia, uma dúvida de inglês e ideias de artigos para a tela. O que mudou quando precisei testar os jogos.</p>
           
         </article>
       
@@ -326,7 +377,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/agentes-de-ia-na-rotina-contabil/">O que acontece quando colocamos agentes de IA na rotina contábil?</a></h4>
         
           
-          <p class="post-archive-summary">Experiências práticas com agentes de IA no processamento de documentos, conciliação financeira, persistência de contexto, segurança e automação de rotinas contábeis.</p>
+          <p class="post-archive-summary">O agente conseguiu cruzar mais de mil registros. Para saber se ele poupa trabalho na rotina contábil, ainda preciso medir o tempo de conferência e os erros.</p>
           
         </article>
       
@@ -361,7 +412,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/">Quando o agente de IA instala o próprio atacante</a></h4>
         
           
-          <p class="post-archive-summary">Quase cinco mil skills suspeitas no diretório skills.sh expõem um risco na cadeia de suprimentos de software. Instruções em linguagem natural podem levar um agente a executar código malicioso.</p>
+          <p class="post-archive-summary">Uma skill chamada security-audit prometia ajudar na auditoria. A análise da JFrog mostrou como seguir as instruções de instalação podia expor os dados do usuário.</p>
           
         </article>
       
@@ -431,7 +482,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">A era dos aplicativos feitos pelo usuário final</a></h4>
         
           
-          <p class="post-archive-summary">Durante uma aula de inglês, meu professor e eu criamos com IA um jogo sobre verbos auxiliares. A primeira rodada mostrou onde o programa precisava do julgamento do professor.</p>
+          <p class="post-archive-summary">Marcel e eu criamos um jogo de inglês durante a aula. Na primeira rodada, o programa rejeitou uma resposta que meu professor aceitaria no contexto certo.</p>
           
         </article>
       
@@ -536,7 +587,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/owasp-noir-e-governanca-de-apis/">OWASP Noir: quais rotas mudaram antes do deploy?</a></h4>
         
           
-          <p class="post-archive-summary">Como eu usaria o diff do Noir no pull request para revisar mudanças de acesso e cruzar código, contrato OpenAPI e implantação, com oasdiff, Spectral e Apicurio.</p>
+          <p class="post-archive-summary">Uma rota sumiu do contrato OpenAPI. Como eu compararia o código, a documentação e os registros de implantação antes de concluir que ela saiu de produção?</p>
           
         </article>
       
@@ -571,7 +622,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/do-gesto-ao-prompt-dashboard-para-orientar-agentes/">Do gesto ao prompt: um dashboard para orientar mudanças com agentes</a></h4>
         
           
-          <p class="post-archive-summary">Um exemplo fictício de priorização de tarefas mostra como transformar movimentos num dashboard em instruções com identidade, valor anterior e limites para um agente.</p>
+          <p class="post-archive-summary">Arrastar um cartão muda uma prioridade na tela. Como transformar o gesto num pedido que o agente consiga conferir antes de alterar o arquivo?</p>
           
         </article>
       
@@ -606,7 +657,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/recap-2026-gpupo/">2026 no gpupo.com</a></h4>
         
           
-          <p class="post-archive-summary">Uma retrospectiva de 195 publicações até 10 de dezembro, do site que aprendeu a receber agentes às experiências com música, equipamento e escrita.</p>
+          <p class="post-archive-summary">Até 10 de dezembro, o site somava 195 publicações em 2026. Voltei a elas para ver o que deleguei aos agentes e o que ainda quero decidir por conta própria.</p>
           
         </article>
       
@@ -641,7 +692,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/como-configurei-a-mira-no-muse/">Como configurei a Mira, minha agente no Muse</a></h4>
         
           
-          <p class="post-archive-summary">Usei arquivos de personalidade, identidade e memória para registrar como quero que a Mira pesquise, questione premissas e retome decisões no Muse.</p>
+          <p class="post-archive-summary">Separei a forma de pesquisar das preferências que a Mira precisa lembrar, como publicar primeiro no gpupo.com e esperar minha aprovação antes de agendar uma imagem.</p>
           
         </article>
       
@@ -676,7 +727,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/2026-foi-o-ano-do-website-agentico/">2026 foi o ano do website agêntico</a></h4>
         
           
-          <p class="post-archive-summary">Como preparei o gpupo.com para que agentes encontrem, leiam e citem meus textos, com HTML canônico, Markdown no build do Jekyll e conversas que começam no arquivo editorial.</p>
+          <p class="post-archive-summary">Como o gpupo.com oferece Markdown aos agentes e permite ao leitor voltar ao artigo em HTML para conferir uma afirmação atribuída a mim.</p>
           
         </article>
       
@@ -886,7 +937,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/quando-o-golpe-comeca-com-um-convite-para-o-conselho/">Quando o golpe começa com um convite para o conselho</a></h4>
         
           
-          <p class="post-archive-summary">Uma investigação sobre Board Recruitment Scam, engenharia social personalizada e a exploração da identidade profissional em fraudes de recrutamento executivo.</p>
+          <p class="post-archive-summary">Um suposto recrutador me convidou para um conselho empresarial. O que torna uma abordagem tão convincente quando o remetente já conhece nosso histórico profissional?</p>
           
         </article>
       
@@ -956,7 +1007,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-trabalho-do-agente-precisa-sobreviver-a-conversa/">O trabalho do agente precisa sobreviver à conversa</a></h4>
         
           
-          <p class="post-archive-summary">Como registro orientações, decisões, fontes e próximos passos para retomar o trabalho com um agente sem depender apenas do histórico da sessão.</p>
+          <p class="post-archive-summary">O que preciso guardar para continuar amanhã? Como separo as decisões aprovadas das ideias em discussão e deixo o próximo passo ao alcance do agente.</p>
           
         </article>
       
@@ -988,10 +1039,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/">Janela de contexto e a superfície da mesa de trabalho</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/janela-de-contexto-e-a-superficie-da-mesa-de-trabalho/">O que cabe na janela de contexto de um agente?</a></h4>
         
           
-          <p class="post-archive-summary">A analogia da mesa de trabalho para entender o que ocupa a janela de contexto, os limites da compactação e a preparação da próxima sessão com um agente.</p>
+          <p class="post-archive-summary">Numa aula, usei a mesa de trabalho para explicar o que deixar à mão, o que guardar no arquivo e o que preservar antes de encerrar a sessão.</p>
           
         </article>
       
@@ -1026,7 +1077,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/bases-obsidian-organizar-notas-agentes-ia/">Bases do Obsidian para organizar notas e trabalhar com agentes de IA</a></h4>
         
           
-          <p class="post-archive-summary">Como uso fichas Markdown, propriedades e visualizações para consultar meu acervo de softwares e preparar arquivos que agentes de IA podem ajudar a organizar.</p>
+          <p class="post-archive-summary">Cada software de música tem uma ficha em Markdown. Com o Bases, consigo comparar o acervo e conferir as propriedades que um agente ajudou a preencher.</p>
           
         </article>
       
@@ -1061,7 +1112,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/processador-documentos-ia-caixa-entrada-taxonomia/">Da caixa de entrada à pasta certa: um processador de documentos com IA</a></h4>
         
           
-          <p class="post-archive-summary">Como organizei uma POC que extrai conteúdo, propõe nomes e classifica documentos, e o que ainda falta para levar esse fluxo a vários drives compartilhados.</p>
+          <p class="post-archive-summary">Na prova de conceito em Python, a IA propõe o nome e a pasta de cada documento. Como verificar a proposta antes de mover o arquivo e ampliar o teste para outros drives?</p>
           
         </article>
       
@@ -1096,7 +1147,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/processador-documentos-gemini-workspace-studio/">Da caixa de entrada ao Google Drive: um processador com Gemini e Workspace Studio</a></h4>
         
           
-          <p class="post-archive-summary">Um roteiro para adaptar o processador documental ao Google Workspace: começar com propostas em uma fila de revisão e acrescentar validação e publicação controlada em Apps Script.</p>
+          <p class="post-archive-summary">Antes de conectar sete drives compartilhados, eu testaria uma fila de revisão no Workspace Studio. O Gemini propõe o destino e o Apps Script controla a publicação.</p>
           
         </article>
       
@@ -1128,10 +1179,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/agente-ia-risco-golpe-emails-ofertas/">Usando um agente de IA para avaliar o risco de golpe em e-mails de ofertas</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/agente-ia-risco-golpe-emails-ofertas/">Como avaliei com IA uma proposta de emprego que me pareceu suspeita</a></h4>
         
           
-          <p class="post-archive-summary">Uma abordagem para um cargo de direção tinha autenticação válida e correspondia a uma vaga pública. O que faltava comprovar era a identidade de quem fazia o contato.</p>
+          <p class="post-archive-summary">O e-mail passou nas verificações de autenticação e a vaga existia. Faltava confirmar se quem me procurou tinha autorização para representar a empresa.</p>
           
         </article>
       
@@ -1166,7 +1217,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/apresentacoes-com-quarto-revealjs-e-agentes-de-ia/">Apresentações como código: revisando slides com Quarto e agentes de IA</a></h4>
         
           
-          <p class="post-archive-summary">Fontes em Markdown, tema compartilhado e mudanças no Git: uma forma de trabalhar com agentes na revisão de apresentações, sem pular a renderização e o ensaio.</p>
+          <p class="post-archive-summary">Com Quarto, reviso texto, tema e diagramas no Git. Só depois de renderizar os slides e ensaiar consigo decidir o que cabe na tela e no tempo da apresentação.</p>
           
         </article>
       
@@ -1201,7 +1252,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/plugins-obsidian-uso-desativo-2026/">Meus plugins do Obsidian em 2026: quais mantenho ligados e quais desativo</a></h4>
         
           
-          <p class="post-archive-summary">Um retrato do meu cofre em novembro: sete plugins comunitários habilitados, oito instalados e desligados, e a configuração dos recursos nativos.</p>
+          <p class="post-archive-summary">Em novembro, encontrei sete plugins comunitários ativos e oito desligados. O Dataview estava desativado, mas 103 arquivos em notes ainda tinham blocos dele.</p>
           
         </article>
       
@@ -1236,7 +1287,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-custo-de-fazer-a-ia-entender-seu-software/">O custo de fazer a IA entender seu software</a></h4>
         
           
-          <p class="post-archive-summary">Por que uma pequena alteração pode exigir tanto contexto de um agente de IA — e como distinguir custo de tokens, arquitetura e organização do conhecimento.</p>
+          <p class="post-archive-summary">Por que o agente precisa ler tanta coisa para mudar uma regra de validação? Antes de culpar o preço dos tokens, eu procuraria onde a equipe registrou a decisão.</p>
           
         </article>
       
@@ -1271,7 +1322,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/dar-ferramentas-a-ia-nao-e-dar-autorizacao/">Dar ferramentas à IA não é dar autorização</a></h4>
         
           
-          <p class="post-archive-summary">Por que agentes precisam de permissões por operação, verificação de dados e confirmação de resultados antes de agir fora da conversa.</p>
+          <p class="post-archive-summary">Consultar uma lista de clientes inadimplentes e enviar uma cobrança são operações diferentes. Como separar permissões e conferir o resultado de cada ação?</p>
           
         </article>
       
@@ -1306,7 +1357,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/um-chatbot-em-1960-a-mesa-o-arquivo-e-as-etiquetas/">Um chatbot em 1960: a mesa, o arquivo e as etiquetas</a></h4>
         
           
-          <p class="post-archive-summary">Uma mesa de escritório, um fichário e fotografias temporárias ajudam a explicar contexto, memória e reaproveitamento em chatbots.</p>
+          <p class="post-archive-summary">Um cliente muda de assunto e depois quer retomar a conversa. Imagino o atendimento num escritório de 1960 para explicar contexto, memória e cache.</p>
           
         </article>
       
@@ -1481,7 +1532,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/do-improviso-ao-acervo-um-agente-para-organizar-minhas-frases-de-baixo-e-guitarra/">Do improviso ao acervo: um agente para organizar minhas frases de baixo e guitarra</a></h4>
         
           
-          <p class="post-archive-summary">Um agente e um script para separar minhas gravações de estudo em frases identificadas, preservar os originais e facilitar a volta às ideias de baixo e guitarra.</p>
+          <p class="post-archive-summary">Uso as pausas para separar frases de baixo e guitarra sem interromper o estudo. Depois, consigo voltar aos poucos segundos que me interessam e ouvir o original.</p>
           
         </article>
       
@@ -1551,7 +1602,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/agente-ia-anuncios-usados/">Coloquei um agente de IA para cuidar dos meus anúncios de usados</a></h4>
         
           
-          <p class="post-archive-summary">Sete anúncios de equipamentos musicais, um catálogo no Obsidian e artes revisáveis: como usei Codex e Markdown mantendo as decisões comerciais comigo.</p>
+          <p class="post-archive-summary">Usei as fichas de sete equipamentos musicais no Obsidian para preparar anúncios, artes e um catálogo com o Codex. Eu fiquei com a negociação e a publicação.</p>
           
         </article>
       
@@ -1586,7 +1637,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/modelos-de-decisao/">Jev e Clef: quando usar modelos de decisão em agentes de IA</a></h4>
         
           
-          <p class="post-archive-summary">Nove aplicações, exemplos de arquitetura e critérios para comparar regras, modelos de decisão e LLMs, considerando latência, custo e erros.</p>
+          <p class="post-archive-summary">Antes de escolher uma LLM, uma regra ou um modelo de decisão, eu mediria quanto custa errar ao escolher uma fila, uma ferramenta ou uma aprovação.</p>
           
         </article>
       
@@ -1621,7 +1672,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/por-que-anotar/">Por que anotar?</a></h4>
         
           
-          <p class="post-archive-summary">Anoto menos para lembrar de tudo e mais para conseguir esquecer com tranquilidade, reencontrar ideias e deixar que elas se relacionem no futuro.</p>
+          <p class="post-archive-summary">No papel ou no Obsidian, quero poder esquecer uma ideia com a tranquilidade de saber onde procurá-la depois. Às vezes encontro outra junto.</p>
           
         </article>
       
@@ -1656,7 +1707,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/como-usar-um-harness-como-assistente-de-anotacao/">Como usar um harness como assistente de anotação</a></h4>
         
           
-          <p class="post-archive-summary">Como conectar um agente a notas Markdown para registrar, relacionar e pesquisar informações sem deixar o conhecimento preso à conversa.</p>
+          <p class="post-archive-summary">Encontro um equipamento interessante na web e quero guardar o link. Como um agente pode anotar a referência em Markdown e relacioná-la com o que já pesquisei?</p>
           
         </article>
       
@@ -1726,7 +1777,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/versionar-e-criar-checkpoints/">Versionar é criar checkpoints</a></h4>
         
           
-          <p class="post-archive-summary">Uma analogia de videogame para usar Git como memória do projeto, distinguir commits de versões e preservar o conhecimento que um agente precisa entre sessões.</p>
+          <p class="post-archive-summary">Para explicar Git a uma equipe que criava seus primeiros agentes, parti dos checkpoints dos videogames. Quando um commit merece virar versão?</p>
           
         </article>
       
@@ -1761,7 +1812,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/uma-skill-e-muito-menos-magica-do-que-parece/">Uma Skill é muito menos mágica do que parece</a></h4>
         
           
-          <p class="post-archive-summary">Como transformar instruções recorrentes em capacidades reutilizáveis, carregadas quando necessário e separadas das regras permanentes do agente.</p>
+          <p class="post-archive-summary">Quando uma instrução que vivo repetindo merece virar uma skill? Uso a frequência da tarefa e o contexto necessário para decidir o que carregar a cada pedido.</p>
           
         </article>
       
@@ -1796,7 +1847,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/todo-agente-acorda-com-amnesia/">Todo agente acorda com amnésia</a></h4>
         
           
-          <p class="post-archive-summary">Como tirar regras e decisões da conversa, organizar o projeto como memória persistente e usar handoffs para continuar o trabalho em outra sessão.</p>
+          <p class="post-archive-summary">Se a sessão terminasse agora, onde o próximo agente encontraria as regras do projeto, as decisões tomadas e a tarefa que ficou pela metade?</p>
           
         </article>
       
@@ -1831,7 +1882,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/nao-crie-um-agente-que-saiba-a-empresa-inteira/">Não crie um agente que saiba a empresa inteira</a></h4>
         
           
-          <p class="post-archive-summary">Como definir agentes especializados sem carregar todo o contexto da empresa nem criar uma arquitetura fragmentada demais.</p>
+          <p class="post-archive-summary">Um agente pode ter acesso a muitos documentos e precisar de poucos em cada tarefa. Como decidir quando especializar e quando manter responsabilidades juntas?</p>
           
         </article>
       
@@ -1866,7 +1917,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/handoff-memoria-simples-para-agentes/">Handoff: uma memória simples para agentes que não precisam lembrar de tudo</a></h4>
         
           
-          <p class="post-archive-summary">Como registrar decisões, arquivos, pendências e o próximo passo para continuar um trabalho com agentes em outra sessão.</p>
+          <p class="post-archive-summary">O que a próxima sessão precisa saber para continuar o trabalho? Um exemplo de handoff com decisões, arquivos, verificações e pendências.</p>
           
         </article>
       
@@ -1917,7 +1968,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/nao-arrumo-mais-impressora-agora-delego-para-o-agente/">Não arrumo mais impressora. Agora delego para o agente</a></h4>
         
           
-          <p class="post-archive-summary">Uma página de teste que não saía mostrou como delegar diagnóstico e execução a um agente sem delegar senha, licença nem responsabilidade pelo resultado.</p>
+          <p class="post-archive-summary">Minha LaserJet aceitava documentos na fila e não imprimia. O agente investigou o problema no Linux. A senha, a licença e a conferência da página ficaram comigo.</p>
           
         </article>
       
@@ -1987,7 +2038,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/ensinar-um-agente-e-ser-o-senior-enquanto-ele-e-o-junior-com-muita-energia/">Ensinar um agente é ser o sênior enquanto ele é o júnior com muita energia</a></h4>
         
           
-          <p class="post-archive-summary">Uma clave plausível, mas errada para minha biblioteca de partituras, mostrou como convenções explícitas e revisão humana transformam a energia de um agente em trabalho confiável.</p>
+          <p class="post-archive-summary">A partitura estava legível, mas a clave contrariava uma convenção da minha biblioteca. Faltava explicar ao agente uma escolha que eu fazia sem pensar.</p>
           
         </article>
       
@@ -2022,7 +2073,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/por-que-desisti-de-publicar-as-transcricoes-dos-videos-que-uso-como-fonte/">Por que desisti de publicar as transcrições dos vídeos que uso como fonte</a></h4>
         
           
-          <p class="post-archive-summary">A dúvida sobre direito autoral que me levou a separar os materiais usados durante a pesquisa daquilo que realmente publico no gpupo.com.</p>
+          <p class="post-archive-summary">Ao montar a Biblioteca comentada, fiquei em dúvida sobre publicar transcrições completas mesmo com crédito. Decidi manter o comentário e o link para a fonte.</p>
           
         </article>
       
@@ -2057,7 +2108,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/cloudflare-busca-treinamento-agentes-gpupo-com/">Cloudflare separou busca, treinamento e agentes: a política do gpupo.com</a></h4>
         
           
-          <p class="post-archive-summary">Por que permiti busca e agentes, selecionei Disallow AI Training e o que uma verificação do DNS revelou sobre o alcance real dessa configuração.</p>
+          <p class="post-archive-summary">Escolhi permitir busca e consultas por agentes e recusar o treinamento de IA. Depois fui conferir no DNS até onde essa configuração da Cloudflare valia.</p>
           
         </article>
       
@@ -2092,7 +2143,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/usando-flashcards-e-repeticao-espacada-no-obsidian/">Flashcards e repetição espaçada no Obsidian: perguntas, lacunas e baralhos no meu vault</a></h4>
         
           
-          <p class="post-archive-summary">Como transformei trechos das minhas notas de inglês em material de revisão, o que encontrei no vault e as limitações desse experimento.</p>
+          <p class="post-archive-summary">Uma explicação fácil de encontrar nem sempre me vem à cabeça na hora de falar inglês. Como montei cartões com trechos das minhas notas no Obsidian.</p>
           
         </article>
       
@@ -2127,7 +2178,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/meu-codex-no-bash-abre-em-modo-yolo/">Meu Codex no Bash abre em modo YOLO</a></h4>
         
           
-          <p class="post-archive-summary">A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação.</p>
+          <p class="post-archive-summary">O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção.</p>
           
         </article>
       
@@ -2159,10 +2210,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/como-eu-lido-com-minhas-notas-pessoais-em-2026q3/">Como eu lido com minhas notas pessoais em 2026Q3 mostrando os fundamentos de anotação e fichamento</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/como-eu-lido-com-minhas-notas-pessoais-em-2026q3/">Como organizo anotações e fichamentos no Obsidian no terceiro trimestre de 2026</a></h4>
         
           
-          <p class="post-archive-summary">Meu uso do Obsidian para capturar anotações, fichar fontes e relacionar ideias, com exemplos de música, cinema, inventários e organização assistida por IA.</p>
+          <p class="post-archive-summary">Do plugin que imita fita cassete à relação entre dois filmes, exemplos de como registro fontes e ligo ideias no meu vault.</p>
           
         </article>
       
@@ -2197,7 +2248,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/talvez-a-interface-nao-precise-mais-perguntar-tudo/">Talvez a interface não precise mais perguntar tudo</a></h4>
         
           
-          <p class="post-archive-summary">No Personal Competency Graph, a intenção pode iniciar o trabalho; a interface estruturada entra para mostrar o que o agente entendeu e manter a decisão humana.</p>
+          <p class="post-archive-summary">No Personal Competency Graph, estou experimentando começar pelo que quero fazer. Em que momento preciso de um formulário para conferir o que o agente entendeu?</p>
           
         </article>
       
@@ -2232,7 +2283,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/">Pergunte aos meus textos: usando o site inteiro como contexto para o ChatGPT</a></h4>
         
           
-          <p class="post-archive-summary">Um experimento para iniciar conversas no ChatGPT a partir do corpus do gpupo.com, com llms.txt, Markdown e regras explícitas para síntese, atribuição e lacunas.</p>
+          <p class="post-archive-summary">Como uso llms.txt e Markdown para o leitor perguntar ao ChatGPT sobre vários artigos e conferir quais textos sustentam a resposta.</p>
           
         </article>
       
@@ -2267,7 +2318,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/software-agentico-tambem-precisa-de-quem-cuide/">Software agêntico também precisa de quem cuide</a></h4>
         
           
-          <p class="post-archive-summary">Agentes aceleram a produção de código, mas não substituem a atenção sobre coerência, complexidade e direção. O trabalho de engenharia muda de lugar.</p>
+          <p class="post-archive-summary">Uma página de Jiro Taniguchi sobre a produção de saquê me fez pensar no que acontece com o software quando cada mudança parece boa isoladamente.</p>
           
         </article>
       
@@ -2302,7 +2353,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/duas-tabelas-de-teclas-no-tmux/">Ctrl+s para sessões e Ctrl+g para ferramentas no tmux</a></h4>
         
           
-          <p class="post-archive-summary">Ctrl+s abre ações de sessão; Ctrl+g abre ferramentas. O agrupamento reduz combinações globais, mas cria novos estados e conflitos a observar.</p>
+          <p class="post-archive-summary">Separei os atalhos de sessões e ferramentas em duas tabelas. O que acontece quando o terminal intercepta Ctrl+s antes do tmux?</p>
           
         </article>
       
@@ -2337,7 +2388,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/software-mais-barato-valor-na-operacao/">Software mais barato: o valor pode sair da interface e ir para a operação</a></h4>
         
           
-          <p class="post-archive-summary">Quando uma primeira versão fica mais fácil de reproduzir, a vantagem competitiva pode depender da combinação entre processo, domínio, dados, distribuição e operação.</p>
+          <p class="post-archive-summary">Se um concorrente consegue reproduzir a primeira versão, o que ainda custa copiar? Uma hipótese sobre processos, dados, distribuição e conhecimento do negócio.</p>
           
         </article>
       
@@ -2372,7 +2423,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/peter-drucker-ia-inovacao-depois-demonstracao/">Peter Drucker e IA: inovação começa depois da demonstração</a></h4>
         
           
-          <p class="post-archive-summary">Uma demonstração de IA mostra uma possibilidade. Inovação exige escolher um problema, encaixar a tecnologia no processo e observar um resultado que importe.</p>
+          <p class="post-archive-summary">Gerar o primeiro diagrama de arquitetura foi fácil. A leitura de Drucker me fez voltar ao que seria preciso para torná-lo útil no dia a dia.</p>
           
         </article>
       
@@ -2407,7 +2458,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/destruicao-criativa-ia-schumpeter/">Destruição criativa: a IA generativa cabe na explicação de Schumpeter?</a></h4>
         
           
-          <p class="post-archive-summary">O conceito de destruição criativa ajuda a entender o que a IA desloca e cria, mas ainda não sei se explica bem a velocidade e a abrangência dessa mudança.</p>
+          <p class="post-archive-summary">Schumpeter me ajuda a perguntar o que a IA generativa cria e o que desloca. Ainda tenho dúvidas sobre a velocidade e a abrangência dessa mudança.</p>
           
         </article>
       
@@ -2442,7 +2493,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/qa-depois-do-vibe-coding-testar-nao-e-clicar/">QA depois do vibe coding: testar não é apenas clicar na tela</a></h4>
         
           
-          <p class="post-archive-summary">Como testar caminhos negativos, limites, interrupções, permissões e fluxos críticos — e quando trazer uma pessoa de qualidade para o processo.</p>
+          <p class="post-archive-summary">O que acontece se o usuário repetir o pedido, perder a conexão ou tentar uma operação sem permissão? Como escolher os primeiros testes de um app pequeno.</p>
           
         </article>
       
@@ -2477,7 +2528,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/depois-do-deploy-devops-minimo-app-vibe-coded/">Depois do deploy: DevOps mínimo para manter um app operável</a></h4>
         
           
-          <p class="post-archive-summary">Deploy bem-sucedido não garante operação. O mínimo inclui rollback, restore testado, monitoramento, alertas, credenciais separadas e infraestrutura reproduzível.</p>
+          <p class="post-archive-summary">Se o próximo deploy der errado, consigo voltar à versão anterior, restaurar os dados e descobrir a falha antes dos usuários? Por aí eu começaria num app pequeno.</p>
           
         </article>
       
@@ -2617,7 +2668,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/metade-da-receita-cara-local-equipe-desconhecida/">Metade da receita para ser a cara local de uma equipe desconhecida</a></h4>
         
           
-          <p class="post-archive-summary">Recebi a proposta de representar uma equipe estrangeira diante dos clientes enquanto outras pessoas fariam o trabalho técnico. O principal risco não estava no código, mas no uso da minha identidade e reputação.</p>
+          <p class="post-archive-summary">Uma equipe estrangeira queria que eu a representasse diante dos clientes. Antes de discutir a divisão da receita, eu precisava entender o que fariam em meu nome.</p>
           
         </article>
       
@@ -2652,7 +2703,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/jekyll-para-agentes-markdown-no-build/">Jekyll para agentes: Markdown no build, sem transformar o blog em aplicação</a></h4>
         
           
-          <p class="post-archive-summary">Uma auditoria de agent readiness levou a corrigir acesso e redirects e a gerar representações Markdown no build, sem adicionar API, backend ou negociação de conteúdo ao blog.</p>
+          <p class="post-archive-summary">Uma auditoria revelou um redirecionamento que perdia o caminho da página. Corrigi o acesso e passei a gerar Markdown junto com o HTML no build do Jekyll.</p>
           
         </article>
       
@@ -2687,7 +2738,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/">Neovim: o mesmo F5 usa uv em um modo e python3 em outro</a></h4>
         
           
-          <p class="post-archive-summary">Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real.</p>
+          <p class="post-archive-summary">No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto.</p>
           
         </article>
       
@@ -2722,7 +2773,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/ai-checker-nao-funciona-pelo-menos-nao-como-prova/">AI checkers: por que um score não prova uso de IA</a></h4>
         
           
-          <p class="post-archive-summary">Detectores de texto por IA produzem classificações probabilísticas, não provas de autoria; falsos positivos exigem contexto e revisão humana.</p>
+          <p class="post-archive-summary">O que um detector de texto consegue dizer sobre autoria? Os falsos positivos ajudam a entender por que eu pediria mais contexto antes de acusar alguém.</p>
           
         </article>
       
@@ -2757,7 +2808,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/meu-obsidian-de-escrita-tem-o-grafo-desligado/">Obsidian para escrever: o que desliguei e o que mantive</a></h4>
         
           
-          <p class="post-archive-summary">Uma leitura da configuração real do meu vault: menos recursos visíveis, arquivos locais e navegação suficiente para escrever.</p>
+          <p class="post-archive-summary">Ao comparar minhas recomendações com a configuração do vault, encontrei o grafo desligado. Que recursos eu manteria se fosse montar o ambiente de novo?</p>
           
         </article>
       
@@ -2792,7 +2843,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/depois-do-tldr-ia-ajuda-a-compartilhar-o-post/">ChatGPT e Claude no fim do post: sugestões para compartilhar o artigo</a></h4>
         
           
-          <p class="post-archive-summary">Um CTA no final dos posts usa prompts pré-preenchidos para ajudar o leitor a criar três formas de compartilhar o artigo com ChatGPT ou Claude.</p>
+          <p class="post-archive-summary">No fim do artigo, o leitor pode abrir um pedido pronto no ChatGPT ou no Claude e escolher entre três sugestões de texto antes de compartilhar.</p>
           
         </article>
       
@@ -2827,7 +2878,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/aprender-rapido-sem-correr-como-se-fossem-100-metros/">IA em 2026: como aprender sem reagir a toda novidade</a></h4>
         
           
-          <p class="post-archive-summary">Uma reflexão sobre aprender IA com ritmo sustentável, separando fatos observáveis de previsões sobre o futuro.</p>
+          <p class="post-archive-summary">Depois de um ano de testes com IA, tento separar o que já mudou no meu trabalho do que ainda é previsão. Essa distinção ajuda a escolher o que estudar agora.</p>
           
         </article>
       
@@ -2897,7 +2948,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-llm-pode-decidir-o-calculo-nao-deveria-ser-a-calculadora/">LLMs e cálculos: o modelo interpreta, o software soma</a></h4>
         
           
-          <p class="post-archive-summary">Como deixar o modelo interpretar a intenção e delegar soma, contagem, datas e invariantes a software verificável.</p>
+          <p class="post-archive-summary">Quando o agente interpreta uma pergunta financeira, o que precisa entregar à ferramenta para que datas, contagens e totais possam ser conferidos?</p>
           
         </article>
       
@@ -2932,7 +2983,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/flow-por-fora-agents-onde-autonomia-agrega/">Flow por fora: quando usar Agent solo, fan-out ou Crew</a></h4>
         
           
-          <p class="post-archive-summary">Como usar Flow para controlar o processo, Agents para interpretar e Crew apenas quando existe colaboração dinâmica.</p>
+          <p class="post-archive-summary">Num chatbot financeiro, uma pergunta simples, uma consulta combinada e uma recomendação pedem graus diferentes de autonomia. O que fica a cargo do Flow?</p>
           
         </article>
       
@@ -2967,7 +3018,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/disponibilidade-modelo-tambem-tem-preco/">Qualidade, latência e disponibilidade têm preço nos modelos de IA</a></h4>
         
           
-          <p class="post-archive-summary">Uma mensagem para esperar ou trocar de modelo expõe que qualidade, latência, custo e disponibilidade já são decisões de arquitetura e produto em sistemas de IA.</p>
+          <p class="post-archive-summary">Esperar pelo modelo escolhido ou aceitar uma resposta mais rápida? A escolha que aparece na tela começa nas decisões de capacidade e custo do produto.</p>
           
         </article>
       
@@ -3002,7 +3053,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/agent-crew-flow-nao-sao-a-mesma-coisa/">Agent decide, Crew colabora e Flow orquestra sistemas com IA</a></h4>
         
           
-          <p class="post-archive-summary">Um vocabulário prático para separar autonomia, colaboração e orquestração em sistemas com agentes de IA.</p>
+          <p class="post-archive-summary">Um agente financeiro deu seis números diferentes para a mesma pergunta. O caso me levou a separar quem decide, quem colabora e quem controla a execução.</p>
           
         </article>
       
@@ -3037,7 +3088,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/samba-funciona-mas-desaparece-windows-explorer/">Por que o Samba voltou sem reaparecer no Windows 11</a></h4>
         
           
-          <p class="post-archive-summary">Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes.</p>
+          <p class="post-archive-summary">Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery.</p>
           
         </article>
       
@@ -3072,7 +3123,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/langfuse-2026q3-observabilidade-avaliacao-engenharia-sistemas-ia/">Como uso o Langfuse v4 para transformar traces em testes do próximo release</a></h4>
         
           
-          <p class="post-archive-summary">Como combinar tracing, scores, datasets, experiments e revisão humana para transformar execuções de IA em evidência para o próximo release.</p>
+          <p class="post-archive-summary">Uma execução rápida e barata pode devolver a resposta errada. Como uso o Langfuse para levar esse caso da produção até um teste de regressão.</p>
           
         </article>
       
@@ -3107,7 +3158,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/e-se-o-trabalho-estiver-subindo-de-nivel-de-abstracao/">O trabalho com agentes de IA está migrando da execução para o projeto de sistemas?</a></h4>
         
           
-          <p class="post-archive-summary">Uma hipótese sobre agentes de IA: parte do trabalho pode estar migrando da execução de tarefas para o projeto dos sistemas que as executam.</p>
+          <p class="post-archive-summary">No meu trabalho, parte do tempo que eu gastava executando tarefas agora vai para especificar como um agente deve executá-las. Até onde vai essa mudança?</p>
           
         </article>
       
@@ -3142,7 +3193,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/em-2027-nosso-esforco-em-seguranca-vai-aumentar/">Como revisar o raio de explosão de agentes de IA antes do incidente</a></h4>
         
           
-          <p class="post-archive-summary">A adoção de agentes e novas integrações pode ampliar o trabalho de segurança. A questão é se esse esforço chegará cedo o bastante para limitar os incidentes.</p>
+          <p class="post-archive-summary">Antes de aprovar uma integração, eu verificaria o que o agente consegue alcançar com as permissões que recebeu e como comprovar esse limite.</p>
           
         </article>
       
@@ -3177,7 +3228,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/quando-alguem-do-seu-time-diz-eu-nao-quero-mais-usar-ia/">O que a liderança aprende quando alguém do time não quer mais usar IA</a></h4>
         
           
-          <p class="post-archive-summary">O que uma liderança técnica pode aprender quando um profissional experiente diz que trabalhar com IA está reduzindo propósito, autonomia e conexão com o código.</p>
+          <p class="post-archive-summary">O relato de Brett Codes me fez pensar na conversa que eu teria com alguém que sente perder autonomia e prazer ao programar com IA.</p>
           
         </article>
       
@@ -3212,7 +3263,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/o-que-acontece-depois-que-a-ia-produz-alguma-coisa/">Gerar Architecture as Code com IA é apenas o começo</a></h4>
         
           
-          <p class="post-archive-summary">Architecture as Code mostra por que gerar um artefato com IA é apenas o começo: a operação exige fontes de verdade, regras verificáveis e responsabilidade humana.</p>
+          <p class="post-archive-summary">Um diagrama gerado por IA entra no pipeline. Que mudanças devem falhar, quais passam sozinhas e quem decide as exceções?</p>
           
         </article>
       
@@ -3247,7 +3298,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/em-que-estagio-estao-os-projetos-de-ia-da-sua-empresa/">Uma empresa pode ter vários estágios de maturidade em IA ao mesmo tempo</a></h4>
         
           
-          <p class="post-archive-summary">Um almoço com CEOs e CTOs mostrou empresas em momentos muito diferentes no uso de IA — e tornou mais difícil falar em um único estágio.</p>
+          <p class="post-archive-summary">Num almoço com CEOs e CTOs, estar avançado em IA podia significar usar uma ferramenta pronta ou construir um produto que depende dela.</p>
           
         </article>
       
@@ -3282,7 +3333,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/agents-md-nao-e-um-readme/">Como o AGENTS.md orienta agentes dentro de um repositório</a></h4>
         
           
-          <p class="post-archive-summary">Por que o AGENTS.md pode orientar agentes dentro de um repositório, conectar fontes canônicas e tornar limites, validações e critérios de conclusão operacionais.</p>
+          <p class="post-archive-summary">Que arquivos o agente precisa ler, até onde pode alterar o projeto e como comprova que terminou? É o que procuro deixar claro no AGENTS.md.</p>
           
         </article>
       
@@ -3387,7 +3438,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/lowfat-alias-grep-zsh/">Quando o shell-init do Lowfat colide com um alias de grep no Zsh</a></h4>
         
           
-          <p class="post-archive-summary">Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele.</p>
+          <p class="post-archive-summary">Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat.</p>
           
         </article>
       
@@ -3492,7 +3543,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/thunderbird-sem-snap-ubuntu-2026/">Por que ainda uso Thunderbird em 2026 — e por que o instalei sem Snap</a></h4>
         
           
-          <p class="post-archive-summary">Uma conversa sobre o e-mail do Marvin, cinco contas e a decisão de instalar localmente a versão oficial do Thunderbird no Ubuntu.</p>
+          <p class="post-archive-summary">Eduardo viu a captura do e-mail do Marvin e reparou no cliente de e-mail. A resposta passa pelas minhas cinco contas e pela instalação no Ubuntu.</p>
           
         </article>
       
@@ -3527,7 +3578,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/bookmarklet-tldr-chatgpt/">Um favorito para pedir o TL;DR de qualquer página ao ChatGPT</a></h4>
         
           
-          <p class="post-archive-summary">Um bookmarklet que pega a URL aberta, monta um pedido de resumo e prepara uma conversa no ChatGPT, além da versão usada nos meus sites Jekyll.</p>
+          <p class="post-archive-summary">Meu favorito prepara o pedido de resumo com a URL aberta. Como conferir se o ChatGPT conseguiu ler a página e o que fazer se o acesso falhar?</p>
           
         </article>
       
@@ -3562,7 +3613,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/tdd-no-loop-do-agente/">TDD no loop do agente: talvez estejamos ensinando a IA a trabalhar como humanos</a></h4>
         
           
-          <p class="post-archive-summary">Um experimento com agentes de código questiona o valor de reproduzir TDD dentro do loop e reforça a diferença entre seguir um processo e verificar o resultado.</p>
+          <p class="post-archive-summary">O experimento de Birgitta Böckeler me fez separar duas questões. Quem verifica o resultado do agente? Que diferença faz escrever o teste primeiro?</p>
           
         </article>
       
@@ -3597,7 +3648,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/ai-skills-para-gpt-5-6-sol-menos-instrucao-mais-contrato/">AI Skills para GPT-5.6 Sol: menos instrução, mais contrato</a></h4>
         
           
-          <p class="post-archive-summary">Como revisar skills antigas para preservar contexto, restrições e critérios de conclusão sem microgerenciar a estratégia do agente.</p>
+          <p class="post-archive-summary">Ao revisar 25 skills, mantive instruções para operações delicadas. Como testar o que dá para cortar sem perder os limites da tarefa?</p>
           
         </article>
       
@@ -3632,7 +3683,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/prd-md-contexto-produto-agentes-ia/">PRD.md: como dar contexto de produto aos agentes de IA</a></h4>
         
           
-          <p class="post-archive-summary">Como registrar problema, público, escopo e critérios de aceitação no repositório para orientar agentes de IA sem transformar o PRD em especificação técnica.</p>
+          <p class="post-archive-summary">Pedir uma tela de exportação deixa perguntas em aberto. Um PRD curto pode explicar quem precisa do relatório, para quê e como validar a entrega.</p>
           
         </article>
       
@@ -3702,7 +3753,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/design-md-memoria-visual-agentes-ia/">DESIGN.md: como dar memória visual aos agentes de IA</a></h4>
         
           
-          <p class="post-archive-summary">Como registrar tokens, princípios e restrições visuais no repositório para reduzir a inconsistência de interfaces geradas por agentes de IA.</p>
+          <p class="post-archive-summary">Uma página, um painel e um formulário podem parecer de produtos diferentes. O que vale registrar no repositório para o agente manter as escolhas visuais?</p>
           
         </article>
       
@@ -3801,7 +3852,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/a-escrita-por-ia-tem-padroes-mais-profundos-do-que-palavras-e-pontuacao/">A escrita por IA tem padrões mais profundos do que palavras e pontuação</a></h4>
         
           
-          <p class="post-archive-summary">Quando um texto produzido por inteligência artificial parece artificial, a correção costuma começar pela superfície.</p>
+          <p class="post-archive-summary">O estudo StoryScope me fez rever o que peço a um agente de escrita quando ele explica demais ou apaga as hesitações de um relato.</p>
           
         </article>
       
@@ -4116,7 +4167,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/qwen-3-5-rtx-5060-ti-7-48-segundos/">Qwen 3.5 em uma RTX 5060 Ti: de minutos para 7,48 segundos</a></h4>
         
           
-          <p class="post-archive-summary">O Qwen 3.5 9B completou minha suíte standard em 7,48 segundos, com aprovação nos três testes que possuem validação automática.</p>
+          <p class="post-archive-summary">Na minha suíte standard, o Qwen 3.5 9B passou nos três testes automáticos. O que mudou na inferência além da placa de vídeo?</p>
           
         </article>
       
@@ -4272,7 +4323,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/seguranca-dependencias-transitivas/">A vulnerabilidade pode estar na dependência que você não declarou</a></h4>
         
           
-          <p class="post-archive-summary">Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python.</p>
+          <p class="post-archive-summary">Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação.</p>
           
         </article>
       
@@ -4304,10 +4355,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/curadoria-tecnica-local-com-ia/">Uma esteira local para filtrar ruído técnico</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/curadoria-tecnica-local-com-ia/">Como filtrei notícias técnicas no homelab com Miniflux e um modelo local</a></h4>
         
           
-          <p class="post-archive-summary">Como combinei Miniflux, um modelo local e Mattermost para classificar notícias técnicas antes que elas ocupem minha atenção.</p>
+          <p class="post-archive-summary">Na primeira execução, nove das 23 notícias chegaram ao Mattermost. Para saber se o filtro funciona, eu também olharia o que ficou de fora.</p>
           
         </article>
       
@@ -4409,10 +4460,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/observabilidade-com-agente-e-ansible/">Usar um agente para ajustar observabilidade com Ansible</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/observabilidade-com-agente-e-ansible/">Como ajustei os logs com um agente de IA e Ansible</a></h4>
         
           
-          <p class="post-archive-summary">Um workflow de feedback rápido usa Ansible, SSH e um agente de IA para ajustar logs e dashboards, com limites para reduzir o risco operacional.</p>
+          <p class="post-archive-summary">Enquanto o agente ajustava os logs, eu acompanhava a saída por SSH. Que permissões eu daria a ele e quais mudanças dependeriam de aprovação?</p>
           
         </article>
       
@@ -4444,10 +4495,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/artigos/litellm-gateway-modelos-locais-cloud/">Um endpoint para modelos locais e cloud: por que usei LiteLLM como gateway</a></h4>
+          <h4><a class="post-archive-post-title" href="/artigos/litellm-gateway-modelos-locais-cloud/">Por que usei o LiteLLM para acessar modelos locais e na nuvem pelo mesmo endpoint</a></h4>
         
           
-          <p class="post-archive-summary">Como um gateway compatível com OpenAI reduz o acoplamento entre aplicações, modelos locais, provedores cloud e políticas de custo.</p>
+          <p class="post-archive-summary">No meu homelab, concentrei as chamadas aos modelos em um gateway. O cuidado foi definir o que cada alias oferece e quando vale trocar de modelo.</p>
           
         </article>
       
@@ -4514,10 +4565,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/custo-da-janela-de-contexto/">A janela de contexto também é uma variável de custo</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/custo-da-janela-de-contexto/">Como o histórico da sessão afeta o custo de usar um LLM</a></h4>
         
           
-          <p class="post-archive-summary">Medir o tamanho real do contexto ajuda a controlar custos de LLM e decidir quando compactar ou reiniciar uma sessão de trabalho.</p>
+          <p class="post-archive-summary">Um alerta no agente de programação me ajuda a decidir quando compactar o histórico, abrir outra sessão ou pagar pelo contexto acumulado.</p>
           
         </article>
       
@@ -4670,10 +4721,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/publicar-parte-do-vault-obsidian/">Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/publicar-parte-do-vault-obsidian/">Como separo as notas do Obsidian que quero publicar</a></h4>
         
           
-          <p class="post-archive-summary">Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas.</p>
+          <p class="post-archive-summary">Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit.</p>
           
         </article>
       
@@ -4829,7 +4880,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/basquete-ingles-e-conexoes/">O que o basquete me ensinou sobre times de tecnologia</a></h4>
         
           
-          <p class="post-archive-summary">Estratégia, papéis claros e consistência ajudam times de tecnologia a trocar protagonismo individual por resultado coletivo.</p>
+          <p class="post-archive-summary">Uma revisão de código ou uma ajuda na hora certa pode mudar o resultado do time. O que acontece quando a gente só conta quem fez mais pontos?</p>
           
         </article>
       
@@ -5120,10 +5171,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/artigos/a-tecnologia-de-2025/">A Tecnologia de 2025</a></h4>
+          <h4><a class="post-archive-post-title" href="/artigos/a-tecnologia-de-2025/">Tecnologia em 2025 e o que subestimei nas previsões de 2023</a></h4>
         
           
-          <p class="post-archive-summary">Uma revisão das previsões feitas em 2023 e dos temas que orientaram a tecnologia em 2025.</p>
+          <p class="post-archive-summary">Ao rever as previsões de 2023, voltei a uma pergunta. Quais tendências mudaram decisões de produto, arquitetura e segurança?</p>
           
         </article>
       
@@ -5206,10 +5257,10 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/fronteiras-entre-digital-e-fisico/">Quando a indústria conecta o mundo digital ao físico</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/fronteiras-entre-digital-e-fisico/">Quando os dados dos sensores mudam uma decisão na fábrica</a></h4>
         
           
-          <p class="post-archive-summary">A digitalização industrial ganha valor quando conecta sensores, decisões e ações ao processo físico, começando por um gargalo observável.</p>
+          <p class="post-archive-summary">Diante de uma parada recorrente ou de uma divergência de estoque, que dado permitiria agir mais cedo? Como saber se a intervenção funcionou?</p>
           
         </article>
       
@@ -5244,7 +5295,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/hardware-para-desenvolvedores-na-era-da-nuvem/">O que desenvolvedores perdem quando o hardware desaparece atrás da nuvem</a></h4>
         
           
-          <p class="post-archive-summary">A abstração da nuvem acelera o trabalho, mas entender CPU, memória, rede, armazenamento e falhas continua importante para decidir infraestrutura.</p>
+          <p class="post-archive-summary">Antes de escolher uma instância, eu verificaria onde está o gargalo, quanto custa mover os dados e como recuperar a aplicação se o serviço parar.</p>
           
         </article>
       

@@ -12,9 +12,7 @@ Tags: Agentes de IA, Gestão do conhecimento, Markdown, Obsidian, AGENTS.md
 
 Durante muito tempo, anotar significava escolher onde guardar alguma coisa.
 
-Abrimos um aplicativo, criamos uma nota, pensamos num título, escolhemos uma
-pasta, talvez acrescentamos algumas tags, fazemos links com outras notas e
-seguimos em frente.
+Antes de escrever, já havia uma lista de pequenas decisões. Que aplicativo abrir? Que título dar à nota? Em que pasta guardar? Depois vinham as tags e os links para outras notas.
 
 Funciona.
 

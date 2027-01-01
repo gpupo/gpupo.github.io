@@ -171,4 +171,4 @@ Mi recomendación es comenzar con clases de tareas, no una jerarquía de plantil
 
 Estamos dejando de gestionar una llamada aislada para pasar a un modelo, y estamos empezando a gestionar una cartera de potencia de cálculo para inferencia.
 
-El pequeño mensaje que dice que el sistema está pensando un poco más no explica por qué sucedió la espera, pero recuerde que la calidad, la velocidad y la disponibilidad usan recursos finitos, y que decidir cómo distribuirlos ya es parte del producto.
+El mensaje no me dice por qué tuve que esperar. Sí me dice que alguien decidió darme la opción de cambiar de modelo. Esa elección forma parte del producto.

@@ -183,8 +183,7 @@ corrente para um handoff verificável.
 
 Todo agente pode acordar com amnésia.
 
-O problema começa quando deixamos o conhecimento importante dormir apenas
-dentro da sessão.
+Se a única cópia de uma decisão está na conversa, o próximo agente pode ter de tomar a mesma decisão outra vez.
 
 
 

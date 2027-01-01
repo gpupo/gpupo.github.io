@@ -332,7 +332,7 @@ Os dados de revisão têm mascaramento de alguns identificadores, mas isso não 
 
 Antes de reproduzir a solução, eu retiraria do código identificadores concretos usados em regras e qualquer senha de contingência fixa, levando essas configurações para armazenamento local protegido. O conteúdo do documento também deve ser tratado como dado não confiável: uma instrução encontrada num PDF não pode ampliar os destinos ou as permissões do processador.
 
-O que eu colocaria em piloto é um cesto, poucos tipos documentais e uma pessoa responsável pela revisão. A expansão viria depois de observar se as pessoas encontram os arquivos pelo padrão criado e se o custo de corrigir as decisões cabe na rotina. Padronizar nomes e pastas é uma parte do trabalho; o resultado que interessa é conseguir guardar e recuperar o documento sem criar outra tarefa de organização.
+Eu começaria o piloto com um cesto, poucos tipos de documento e uma pessoa encarregada da revisão. Antes de ampliar o fluxo, observaria se as pessoas conseguem encontrar os arquivos e quanto tempo gastam corrigindo as classificações. Se a cada busca alguém precisa reorganizar uma pasta, ainda temos trabalho pela frente.
 
 Na continuação, apresento um [roteiro para levar esse fluxo ao Google Workspace com Gemini, Workspace Studio e Apps Script](/posts/processador-documentos-gemini-workspace-studio/).
 

@@ -354,5 +354,4 @@ funcionam melhor assim.
 
 Mas o formulário deixou de ser minha resposta automática.
 
-E só essa mudança de pergunta já está alterando bastante a maneira como estou
-pensando interfaces.
+Agora, antes de desenhar os campos, me pergunto o que vou precisar conferir depois que o agente interpretar o pedido.

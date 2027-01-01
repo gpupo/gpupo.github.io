@@ -216,4 +216,4 @@ No es de procedencia.
 
 No es plagio.
 
-Y definitivamente no debe ser tratado como evidencia.
+Una puntuación por sí sola no demuestra quién escribió el texto.

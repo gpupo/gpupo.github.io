@@ -90,6 +90,6 @@ Durante años escribía, revisaba, subía, compartía y hacía. Esta semana, el 
 
 Algunas piezas de escritura tienen una decisión oculta dentro de ellas. Se hace obvio cuando alguien tiene que hacerlo con una partitura en la pantalla.
 
-Hoy empecé el siguiente. Un guión mío, con melodías MIDI que compuse, se está convirtiendo en un juego de campaña sobre un tordo y una canción que aún no existe. En [*No quiero que IA escriba mi música*](/es/musica/no-quiero-que-la-ia-escriba-mi-musica/), cuento la historia de cómo mi búsqueda de repertorio e ideas para una canción se convirtió en la aventura del pájaro. Si la semana pasada se trataba de transformar lo que ya había escrito, tal vez la próxima semana escribiré con un ojo en lo que alguien podría tocar.
+Hoy empecé el siguiente. Un guión mío, con melodías MIDI que compuse, se está convirtiendo en un juego de campaña sobre un tordo y una canción que aún no existe. En [*No quiero que IA escriba mi música*](/es/musica/no-quiero-que-la-ia-escriba-mi-musica/), cuento la historia de cómo mi búsqueda de repertorio e ideas para una canción se convirtió en la aventura del pájaro. Si la semana pasada se trataba de transformar lo que ya había escrito, quizá la próxima semana escriba pensando ya en lo que se podría convertir en un juego.
 
 Eso fue divertido.

@@ -1,4 +1,4 @@
-# How to publish part of my Obsidian Vault without exposing private content
+# How I select Obsidian notes to publish
 
 Published: 2026-03-10
 Author: Gilmar Pupo
@@ -15,26 +15,26 @@ Tags: Obsidian, Markdown, Git, Bash, Automation
 
 ---
 
-Obsidian works directly with Markdown files. This makes it easier to version, process, and publish notes, but it also makes it dangerous to treat the entire Vault as public content.
+I wanted to share some of my Obsidian notes without maintaining two versions of each one. Since Obsidian stores notes as Markdown files, a script can select and copy them.
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp" alt="Rows of numbered metal compartments, each with its own lock." width="1280" height="960" loading="lazy" decoding="async">
   <figcaption>Safe deposit boxes. Although / <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg#Licensing">public domain</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-I wanted to keep Vault private as the main source while still sharing a subset of notes. The solution was to separate the publishing decision from storage: the note remains in the private Vault, and a script copies only the explicitly marked files to a public repository.
+I edit everything in my private vault and mark the notes I want to publish with two properties. The script makes a first pass. I review the copies before they go into the public repository.
 
 ## The source of truth remains private
 
 The flow can be summarized like this:
 
-1. Private Vault contains all notes.
+1. My private vault contains all notes.
 2. A note receives metadata that authorizes publication.
 3. A script traverses the chosen directory.
-4. Only authorized notes are copied to another directory.
+4. The script copies matching files to a local directory for review.
 5. The public directory is versioned and published separately.
 
-A possible frontmatter would be:
+Here’s one way to mark a note in the front matter.
 
 ```yaml
 ---
@@ -43,11 +43,11 @@ publish: true
 ---
 ```
 
-The field names are not important. The important thing is that the criteria is explicit, easy to review, and applied by the script in a predictable way.
+In this example, I only authorize publication if both properties are set to true in the front matter.
 
 ## The filtered mirror
 
-An initial script can be small:
+**Use this example only to shortlist files in an empty local directory.** `rg` searches the entire file for both lines. A private note that quotes the example above in its body will also be copied, even with `public: false` in its front matter. Don’t publish this directory automatically.
 
 ```bash
 find "$VAULT/notes" -name '*.md' -print0 |
@@ -58,13 +58,13 @@ while IFS= read -r -d '' note; do
 done
 ```
 
-In a real flow, I would add removing files that are no longer public, preserving subdirectories, copying authorized attachments, and a validation step before committing.
+Before automating publication, I’d parse just the YAML front matter. I’d also preserve subdirectories so files with the same name can’t overwrite each other, copy only approved attachments and remove notes that are no longer public from the output.
 
-The public repository needs to be treated as a derived output. It should not become a second place to edit the note, because this would create two sources of truth and difficult-to-resolve disagreements.
+I keep edits in the original vault. Editing the copies in the public repository would leave me with two versions to reconcile.
 
 ## What to review before copying
 
-The frontmatter filter doesn't protect against everything. I would also check:
+Even after confirming permission to publish, I’d check what goes out with each note.
 
 - links to private notes;
 - attachments and images with sensitive information;
@@ -75,4 +75,4 @@ The frontmatter filter doesn't protect against everything. I would also check:
 
 After copying, it is worth running a search for patterns that should not leave the private environment and reviewing the diff before publishing.
 
-This model works because it combines explicit authorization with simple tools. Markdown maintains portability, Bash automates selection, and Git provides history. The result is selective publishing without turning the private Vault into a collection of folders that need to be manually maintained.
+If I find something to fix, I edit the original in my private vault and make a fresh copy.

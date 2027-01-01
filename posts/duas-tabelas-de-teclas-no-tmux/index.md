@@ -114,7 +114,4 @@ A configuração expressa duas categorias estáveis e evita ocupar uma
 combinação global para cada ação. O desenho faz sentido enquanto as categorias
 continuarem pequenas e distintas.
 
-Se começarem a surgir submodos, exceções e teclas com três significados, o
-ganho se perde. Nesse ponto eu preferiria retirar ações pouco usadas ou deixá-las
-na paleta de comandos do tmux. Uma tabela de teclas é útil como vocabulário
-curto; vira um idioma particular quando tenta abrigar tudo.
+Se eu precisar lembrar três significados para a mesma tecla, o atalho já perdeu a graça. Nesse caso, prefiro tirar da tabela as ações que quase nunca uso e deixá-las na paleta de comandos do tmux.

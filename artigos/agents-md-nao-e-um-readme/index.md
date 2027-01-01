@@ -386,9 +386,7 @@ Um apresenta o sistema.
 
 O outro prepara o agente para colaborar com ele.
 
-E talvez a parte mais interessante esteja justamente aí: não estamos apenas
-ensinando agentes a escrever código. Estamos aprendendo a projetar ambientes em
-que humanos e agentes consigam trabalhar melhor juntos.
+Quando um agente precisa adivinhar qual comando valida a entrega ou onde termina a autorização para mexer no projeto, já sei o que revisar no `AGENTS.md`.
 
 
 

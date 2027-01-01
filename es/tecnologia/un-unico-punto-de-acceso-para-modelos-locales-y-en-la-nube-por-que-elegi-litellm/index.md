@@ -15,14 +15,14 @@ Tags: AI, LiteLLM, LLM, Arquitectura, Infraestructura
 
 ---
 
-Cuando una aplicación llama a un único modelo, apuntando directamente al proveedor parece ser la solución más sencilla. El problema comienza cuando el mismo entorno comienza a combinar un modelo local para tareas baratas, un servicio remoto para mayores demandas y un proveedor en la nube para casos donde la calidad o la capacidad importan más que el costo.
+Cuando una aplicación llama a un único modelo, apuntar directamente al proveedor parece ser la solución más sencilla. El problema comienza cuando el mismo entorno comienza a combinar un modelo local para tareas baratas, un servicio remoto para mayores demandas y un proveedor en la nube para casos donde la calidad o la capacidad importan más que el coste.
 
 <figure class="editorial-photo">
   <img src="/assets/images/litellm-gateway-modelos-locais-cloud/router-computing.webp" alt="Los cables amarillos se conectan a los módulos de red dentro de un gabinete." width="1280" height="960" loading="lazy" decoding="async">
-  <figcaption>Un router Cisco ASR 9006. Redfox hq (cargador original) / <a href="https://commons.wikimedia.org/wiki/File:ASR9006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Copia WebP sin recortar.</figcaption>
+  <figcaption>Un router Cisco ASR 9006. Redfox hq (quien subió el archivo original) / <a href="https://commons.wikimedia.org/wiki/File:ASR9006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Sin una capa intermedia, cada aplicación necesita saber a qué URL llamar, cómo autenticar, qué SDK usar, qué nombres de plantilla existen y qué hacer cuando un proveedor falla. Cambiar el modelo ya no es una decisión operativa y comienza a requerir cambios distribuidos en el código.
+Sin una capa intermedia, cada aplicación necesita saber a qué URL llamar, cómo autenticarse, qué SDK usar, qué modelos hay disponibles y qué hacer cuando un proveedor falla. Cambiar el modelo ya no es una decisión operativa y comienza a requerir cambios distribuidos en el código.
 
 En mi homelab, la decisión fue colocar [LiteLLM Proxy](https://docs.litellm.ai/) entre las aplicaciones y los proveedores. Ofrece una API compatible con OpenAI y puede enrutar llamadas a modelos locales, otras instancias de LiteLLM y servicios en la nube.
 
@@ -51,8 +51,8 @@ Para un experimento aislado, esto es adecuado. Pero, cuando hay varios consumido
 * un script elige un modelo local;
 * una herramienta de línea de comandos apunta directamente a la nube;
 * un servicio utiliza otro SDK porque el proveedor solicita una interfaz diferente;
-* Una clave de privilegio alta aparece en más entornos de los que debería;
-* cambiar una plantilla requiere cambiar la configuración en varios repositorios.
+* una clave con demasiados privilegios aparece en más entornos de los que debería;
+* cambiar de modelo requiere cambiar la configuración en varios repositorios.
 
 El coste de esta dispersión no es solo mantenimiento. Reduce la capacidad de responder preguntas básicas: ¿qué aplicación usó qué modelo? ¿Cuánto costó? ¿Qué falló? ¿Qué clientes aún dependen del proveedor anterior?
 
@@ -60,7 +60,7 @@ Una puerta de enlace no resuelve automáticamente estas preguntas, pero crea el 
 
 ## La frontera que quería crear
 
-LiteLLM funciona como traductor y proxy. La aplicación habla una interfaz conocida, y la puerta de enlace traduce la llamada al proveedor configurado. La documentación del proyecto describe el soporte para múltiples proveedores, respuestas de formato OpenAI, enrutamiento, retrocesos y seguimiento de uso. [La página oficial](https://docs.litellm.ai/) es la mejor referencia para verificar la lista de integraciones y características de la versión en uso.
+LiteLLM funciona como traductor y proxy. La aplicación habla una interfaz conocida, y la puerta de enlace traduce la llamada al proveedor configurado. La documentación del proyecto describe el soporte para múltiples proveedores, respuestas de formato OpenAI, enrutamiento, modelos de respaldo y seguimiento de uso. [La página oficial](https://docs.litellm.ai/) es la mejor referencia para verificar la lista de integraciones y características de la versión en uso.
 
 En mi caso, la frontera se veía así:
 
@@ -74,7 +74,7 @@ Cliente
 
 El cliente no necesita saber si `chat-rapido` es servido por una instancia local o un proveedor externo. Necesita saber que hay límites de capacidad y que el alias tiene un propósito claro.
 
-Esta última parte es importante. Evitaría exponer alias que solo repitan el nombre del proveedor, como `modelo-x-provedor-y`. Esto solo hace que el acoplamiento se salga de lugar.
+Esta última parte es importante. Evitaría exponer alias que solo repitan el nombre del proveedor, como `modelo-x-provedor-y`. Eso solo trasladaría el acoplamiento al nombre.
 
 Prefiero nombres vinculados a la intención de uso:
 
@@ -85,7 +85,7 @@ raciocinio
 embedding-local
 ```
 
-El alias es una promesa operativa. `chat-rapido`, por ejemplo, puede priorizar el coste y el tiempo de respuesta. Si el extremo posterior cambia, la promesa debe seguir siendo válida o el alias debe obtener una nueva versión.
+El alias es una promesa operativa. `chat-rapido`, por ejemplo, puede priorizar el coste y el tiempo de respuesta. Si el backend cambia, la promesa debe seguir siendo válida o el alias debe obtener una nueva versión.
 
 ## Un archivo de configuración hace visible la decisión
 
@@ -121,7 +121,7 @@ El archivo de configuración no debe llevar claves reales. Hace referencia a var
 
 ## El encadenamiento de puertas de enlace tiene un uso específico
 
-LiteLLM también puede usar otra instancia compatible con OpenAI como destino. En la configuración, esto aparece como una plantilla con prefijo `openai/`, una URL base y una credencial limitada para la puerta de enlace remota.
+LiteLLM también puede usar otra instancia compatible con OpenAI como destino. En la configuración, esto aparece como un modelo con el prefijo `openai/`, una URL base y una credencial limitada para la puerta de enlace remota.
 
 ```yaml
 model_list:
@@ -132,7 +132,7 @@ model_list:
       api_key: os.environ/REMOTE_GATEWAY_API_KEY
 ```
 
-Este encadenamiento es útil cuando una instancia local necesita mantener el contrato para sus clientes, pero puede que no conozca todos los proveedores, políticas y credenciales disponibles en otro entorno.
+Este encadenamiento es útil cuando una instancia local necesita mantener el contrato para sus clientes, pero no debería necesitar conocer todos los proveedores, políticas y credenciales disponibles en otro entorno.
 
 Lo usaría para separar responsabilidades, no para construir una cadena arbitraria de proxies. Cada salto agrega latencia, nuevos modos de falla y un paso de diagnóstico adicional. Si el cliente puede llamar al destino correcto con una política clara, un proxy adicional podría ser complejidad.
 
@@ -160,9 +160,10 @@ La ganancia es que el código del cliente se centra en la interacción: mensaje,
 
 Esto también ayuda cuando las herramientas más antiguas ya entienden el protocolo OpenAI pero no son compatibles de forma nativa con un proveedor en particular. En lugar de cambiar la herramienta, configuro la URL de la puerta de enlace y un alias permitido para ese uso.
 
-## Fallback no es sinónimo de cambiar ningún modelo
+## ¿Cuándo se puede recurrir a otro modelo?
+{: id="fallback-no-es-sinónimo-de-cambiar-ningún-modelo"}
 
-Una de las características más atractivas de una puerta de enlace es poder configurar la reserva. Cuando un modelo no está disponible, el proxy puede probar otro objetivo. Esta capacidad es útil, pero debe aplicarse juiciosamente.
+Si un modelo deja de estar disponible, la puerta de enlace puede probar otro destino. Antes de activar ese mecanismo de respaldo, preguntaría qué puede aceptar el cliente en lugar de la respuesta esperada.
 
 Separaría las tareas en dos grupos.
 
@@ -174,9 +175,9 @@ Comenzaría con el enrutamiento explícito y solo agregaría un fallback despué
 
 * qué modelos son realmente equivalentes para esa tarea;
 * qué parámetros y herramientas deben existir en ambos destinos;
-* cómo se informará al cliente de que ha habido un intercambio;
+* cómo sabrá el cliente que ha cambiado el modelo;
 * qué prueba de calidad protege el cambio;
-* Cuando el fallo debe llegar al usuario en lugar de estar enmascarado.
+* cuándo conviene mostrar el fallo al usuario.
 
 La puerta de enlace hace posible el cambio. No convierte diferentes modelos en componentes intercambiables por definición.
 
@@ -186,29 +187,29 @@ Un error común es colocar la credencial administrativa de la puerta de enlace e
 
 Separaría al menos tres niveles de acceso:
 
-* una credencial administrativa, reservada para la operación de pasarela;
+* una credencial administrativa, reservada para la administración de la puerta de enlace;
 * credenciales de aplicación, limitadas a los alias y límites necesarios;
-* credenciales de proveedor, mantenidas únicamente por la pasarela.
+* credenciales de proveedor, mantenidas únicamente por la puerta de enlace.
 
-Litellm ofrece claves virtuales, límites y capacidades de seguimiento por proyecto; Estas características son útiles cuando hay más de un consumidor o cuando se necesita asignar costos. Incluso en un espacio pequeño, la separación vale la pena porque reduce el impacto de una fuga y deja claro quién usa qué.
+LiteLLM permite usar claves virtuales, establecer límites y seguir el uso por proyecto. Me resulta útil para asignar costes cuando hay varios clientes. Incluso en un entorno pequeño, separar las credenciales reduce el impacto de una filtración y aclara quién usa cada modelo.
 
-También decidiría cuidadosamente qué grabar. Los registros de latencia, estado, modelo, recuento de tokens y coste a menudo son suficientes para operar el servicio. Las solicitudes de grabación y las respuestas completas pueden ser útiles para la depuración, pero necesitan una política de retención y acceso compatible con el contenido procesado.
+También decidiría qué registrar. Para operar el servicio suelen bastar la latencia, el estado, el modelo, el número de tokens y el coste. Guardar los prompts y las respuestas completas puede ayudar a depurar errores, pero exige una política de acceso y conservación adecuada al contenido.
 
 ## Lo que miraría antes de agregar más modelos
 
 Con muchos modelos disponibles, el problema cambia de la integración a la elección. Ponerlos todos en el catálogo no ayuda si nadie sabe cuál usar.
 
-Seguimos, por cierto y por parte del consumidor:
+Para cada alias y cada cliente, seguiría estas métricas.
 
-* categorías de tasa de éxito y error;
+* tasa de éxito y categorías de error;
 * latencia, especialmente p50 y p95;
 * tokens de entrada y salida;
-* Costo estimado para los destinos pagados;
-* volumen de las reservas;
+* coste estimado de los destinos de pago;
+* número de veces que se usa el modelo de respaldo;
 * concentración de uso en un único modelo;
-* fallas debido a límites de velocidad o tiempos de espera.
+* fallos por límites de solicitudes o por superar el tiempo de espera.
 
-Si `chat-rapido` comienza a recibir solicitudes que requieren un mayor contexto o herramientas no disponibles localmente, esto aparece como un error, un retroceso o latencia. La respuesta podría ser ajustar el alias, crear uno más específico u guiar al cliente para elegir una capacidad diferente.
+Si las solicitudes a `chat-rapido` necesitan más contexto o herramientas que no están disponibles en local, buscaría errores, cambios al modelo de respaldo o aumentos de latencia. Podría ajustar el alias, crear otro más específico u orientar al cliente hacia un modelo con los recursos adecuados.
 
 ## Cuando no crearía esta puerta de enlace
 
@@ -220,7 +221,7 @@ Consideraría introducirlo cuando aparezca al menos una de estas condiciones:
 
 * dos o más aplicaciones consumen diferentes modelos;
 * existe una intención real de cambiar entre local y nube;
-* Los costos deben ser medidos por proyecto o cliente.
+* hay que medir los costes por proyecto o cliente.
 * el equipo quiere eliminar las credenciales del proveedor de las aplicaciones;
 * distintas herramientas ya soportan una interfaz compatible con OpenAI.
 
@@ -228,6 +229,6 @@ Consideraría introducirlo cuando aparezca al menos una de estas condiciones:
 
 LiteLLM resolvió un problema de organización: separar lo que la aplicación quiere hacer de la infraestructura que ejecuta el modelo.
 
-Para empezar, expondría dos o tres alias con propósitos bien definidos, mantendría las credenciales del proveedor dentro de la puerta de enlace y la latencia, el error y el coste del instrumento desde el primer cliente. Después de observar el uso real, agregaría enrutamiento, reserva o nuevos destinos cuando hay una necesidad clara.
+Empezaría con dos o tres alias bien definidos. Guardaría las credenciales de los proveedores en la puerta de enlace y mediría la latencia, los errores y el coste desde el primer cliente. Añadiría reglas de enrutamiento, modelos de respaldo o nuevos destinos cuando el uso real lo justificara.
 
-Un único punto final no elimina las opciones de IA, sino que las coloca en un lugar donde pueden revisarse, probarse y operarse sin cambiar cada aplicación con cada cambio de modelo.
+Cuando cambio de modelo, puedo revisar y probar el ajuste en la puerta de enlace sin modificar cada aplicación.

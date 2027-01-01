@@ -88,9 +88,4 @@ Também há escolhas que merecem revisão independente. O `file-recovery` está
 desligado, por exemplo. Um backup do vault pode reduzir parte do risco, mas não
 substitui necessariamente a recuperação local de uma edição recente.
 
-Se eu reconstruísse o ambiente em outra máquina, começaria pelos recursos
-ativos no JSON, não pela nota de recomendações. Depois acrescentaria uma função
-somente diante de uma tarefa que ela resolve. O valor deste inventário não está
-em ensinar a configuração “certa” do Obsidian. Está em lembrar que o aplicativo
-de escrita efetivo é o conjunto que permanece ligado, não o conjunto que um dia
-pareceu interessante numa nota.
+Se eu montasse o ambiente em outra máquina, começaria pelos recursos que encontrei ativos no JSON. A nota de recomendações ficaria para depois, quando aparecesse uma tarefa que eu ainda não conseguisse resolver.

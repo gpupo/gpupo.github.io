@@ -157,5 +157,4 @@ A recuperação de arquivos merece uma avaliação separada. A
 [documentação do recurso](https://obsidian.md/help/plugins/file-recovery) descreve
 a recuperação por snapshots periódicos, cópias do conteúdo das notas. Como essa opção está
 desligada aqui, ela não deve ser contada como uma proteção ativa deste cofre.
-Publish e Sync também estão desabilitados; esse estado não informa quais
-processos de publicação ou sincronização existem fora do aplicativo.
+Publish e Sync também estão desligados. A configuração do Obsidian não mostra o que uso fora do aplicativo para publicar ou sincronizar arquivos.

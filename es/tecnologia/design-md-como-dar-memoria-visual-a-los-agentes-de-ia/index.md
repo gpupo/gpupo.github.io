@@ -270,6 +270,6 @@ Archivos como `AGENTS.md`, ADRs y `DESIGN.md` hacen que parte de este contexto s
 
 Comenzaría con un archivo corto, vinculado a los tokens y componentes reales, y una instrucción explícita para que el agente lo lea antes de modificar la interfaz. La primera revisión debería buscar contradicciones entre el documento y el código.
 
-Sin este mantenimiento, `DESIGN.md` envejece como cualquier documentación. Con responsabilidades claras, se convierte en un contrato versable entre diseño, producto, ingeniería y los agentes que cambian la interfaz.
+Si cambia un componente y nadie actualiza el archivo, el agente recibe instrucciones contradictorias. Dejaría claro quién mantiene `DESIGN.md` al día con los componentes.
 
 [1]: https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch?hl=pt_br "Diseño para código com Antigravedad e Stitch MCP"

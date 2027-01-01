@@ -177,15 +177,13 @@ Quero poder esquecer tranquilamente. Quero saber que uma ideia, uma indicação,
 uma decisão ou uma lembrança está em algum lugar onde consigo encontrá-la de
 novo.
 
-E quero que, eventualmente, coisas registradas em momentos diferentes voltem a
-se encontrar.
+E gosto quando duas anotações feitas em épocas diferentes acabam se encontrando.
 
 Anotar, para mim, é isso.
 
 Não é tentar guardar tudo.
 
-É não obrigar minha cabeça a continuar carregando aquilo que pode ficar em
-outro lugar.
+Assim, posso tirar da cabeça o que já deixei bem guardado.
 
 
 

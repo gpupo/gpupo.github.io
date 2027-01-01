@@ -61,8 +61,8 @@
 <meta property="og:title" content="Levenshtein distance to suggest matches between categories" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="Gist ID: 15d7634f81ced00d26423841bac9efc3 When two catalogs use different names for similar categories, the Levenshtein distance can help you sort possible" />
-<meta property="og:description" content="Gist ID: 15d7634f81ced00d26423841bac9efc3 When two catalogs use different names for similar categories, the Levenshtein distance can help you sort possible" />
+<meta name="description" content="Rank category names from two CSV files in Python and flag ambiguous matches for review using the gap between the two highest scores." />
+<meta property="og:description" content="Rank category names from two CSV files in Python and flag ambiguous matches for review using the gap between the two highest scores." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-06-17T00:00:00-03:00","datePublished":"2023-06-17T00:00:00-03:00","description":"Gist ID: 15d7634f81ced00d26423841bac9efc3 When two catalogs use different names for similar categories, the Levenshtein distance can help you sort possible","headline":"Levenshtein distance to suggest matches between categories","image":{"alt":"A terminal lists movie titles and prices in columns on a dark background.","width":968,"height":839,"url":"https://www.gpupo.com/assets/images/uso-de-distancia-de-levenshtein-para-calcular-a-similaridade-entre-as-categorias-entre-dois-arquivos-csv/database.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/"},"url":"https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-06-17T00:00:00-03:00","datePublished":"2023-06-17T00:00:00-03:00","description":"Rank category names from two CSV files in Python and flag ambiguous matches for review using the gap between the two highest scores.","headline":"Levenshtein distance to suggest matches between categories","image":{"alt":"A terminal lists movie titles and prices in columns on a dark background.","width":968,"height":839,"url":"https://www.gpupo.com/assets/images/uso-de-distancia-de-levenshtein-para-calcular-a-similaridade-entre-as-categorias-entre-dois-arquivos-csv/database.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/"},"url":"https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/levenshtein-distance-to-suggest-matches-between-categories/",
   "name": "Levenshtein distance to suggest matches between categories",
   "headline": "Levenshtein distance to suggest matches between categories",
-  "description": "Gist ID: 15d7634f81ced00d26423841bac9efc3 When two catalogs use different names for similar categories, the Levenshtein distance can help you sort possible",
+  "description": "Rank category names from two CSV files in Python and flag ambiguous matches for review using the gap between the two highest scores.",
   "inLanguage": "en",
   "datePublished": "2023-06-17T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">Gist ID: 15d7634f81ced00d26423841bac9efc3 When two catalogs use different names for similar categories, the Levenshtein distance can help you sort possible</p>
+    <p class="post-deck" itemprop="description">Rank category names from two CSV files in Python and flag ambiguous matches for review using the gap between the two highest scores.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/lessons/uso-de-distancia-de-levenshtein-para-calcular-a-similaridade-entre-as-categorias-entre-dois-arquivos-csv/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,17 +397,17 @@
   <figcaption>A sample query against a movie rental catalog. BernardoSulzbach / <a href="https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>This produces a <strong>textual similarity</strong>, not a confirmation of equivalence. “Engine oil” and “oil filter” share characters but represent different categories. The result of this example should enter a review queue, never be automatically applied to the catalog.</p>
+<p>This produces a <strong>textual similarity score</strong>, not a confirmation of equivalence. “Engine oil” and “oil filter” share characters but represent different categories. The result of this example should enter a review queue, never be automatically applied to the catalog.</p>
 <h2 id="the-first-script-problem">
   
   
-    <a href="#the-first-script-problem" class="anchor-heading" aria-labelledby="the-first-script-problem"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The first script problem
+    <a href="#the-first-script-problem" class="anchor-heading" aria-labelledby="the-first-script-problem"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The problem with the first script
   
   
 </h2>
     
 
-<p>The previous version always chose the category with the highest score and recorded its identifier as a result. It did not record the score, did not compare the first option with the second and did not predict an inconclusive status. Thus, even a bad match was presented as an answer.</p>
+<p>The previous version always chose the category with the highest score and recorded its identifier as a result. It did not record the score, did not compare the first option with the second and had no way to mark a result as inconclusive. Thus, even a bad match was presented as an answer.</p>
 
 <p>There were also implicit assumptions about the position of columns in CSV files. The review below uses column names, normalizes only simple typographical differences, and retains enough evidence for review.</p>
 <h2 id="a-version-that-generates-candidates">
@@ -419,7 +419,7 @@
 </h2>
     
 
-<p>The script only uses the Python standard library. The minimum score and difference limits for the second option are mandatory parameters: they must be calibrated with examples already classified in the catalogue, not chosen for convenience.</p>
+<p>The script uses only the Python standard library. You must specify both a minimum score and a minimum gap between the two highest scores. Calibrate both thresholds with examples already classified in the catalog.</p>
 
 <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -843,9 +843,9 @@
 </h2>
     
 
-<p><code class="language-plaintext highlighter-rouge">candidate_score</code> is the similarity calculated by this implementation, not a hit probability. <code class="language-plaintext highlighter-rouge">runner_up_score</code> shows the strength of the second option and <code class="language-plaintext highlighter-rouge">score_margin</code>, the separation between the first two. A small margin indicates ambiguity even when the highest score appears high.</p>
+<p><code class="language-plaintext highlighter-rouge">candidate_score</code> measures how closely the names match. It doesn’t tell you the probability that the match is correct. <code class="language-plaintext highlighter-rouge">runner_up_score</code> is the second-highest score. Subtract it from the highest to get <code class="language-plaintext highlighter-rouge">score_margin</code>. A narrow gap signals ambiguity even if the top score is high.</p>
 
-<p>The state <code class="language-plaintext highlighter-rouge">candidate</code> only means that the record has exceeded the configured limits. Approval remains a catalog decision. To measure the quality of the process, separate a set of previously reviewed pairs and calculate how many correct and incorrect suggestions each configuration produces.</p>
+<p>The state <code class="language-plaintext highlighter-rouge">candidate</code> only means that the record has met the configured limits. Approval remains a catalog decision. To measure the quality of the process, separate a set of previously reviewed pairs and calculate how many correct and incorrect suggestions each configuration produces.</p>
 <h2 id="limitations">
   
   
@@ -855,7 +855,7 @@
 </h2>
     
 
-<p>The comparison considers the spelling, not the meaning of the categories. Synonyms may receive low scores; Semantically distinct categories may have similar spellings. Additionally, comparing each source against all reference categories becomes expensive as files grow. Large catalogs require an earlier step of blocking by language, taxonomy branch, or other attributes.</p>
+<p>The comparison considers the spelling, not the meaning of the categories. Synonyms may receive low scores. Semantically distinct categories may have similar spellings. Additionally, comparing each source against all reference categories becomes expensive as files grow. Large catalogs require an earlier step of blocking by language, taxonomy branch, or other attributes.</p>
 
 <p>The module <a href="https://docs.python.org/3/library/csv.html"><code class="language-plaintext highlighter-rouge">csv</code></a> documents the classes <code class="language-plaintext highlighter-rouge">DictReader</code> and <code class="language-plaintext highlighter-rouge">DictWriter</code> used in the example. The historical definition of distance can be consulted in the article by Vladimir Levenshtein, <a href="https://www.mathnet.ru/eng/dan31411"><em>Binary Codes Capable of Correcting Deletions, Insertions and Reversals</em></a>.</p>
 
@@ -1722,7 +1722,7 @@
         
         
         
-          <li><a href="/en/tech/local-llm-for-product-description-generate-text-without-inventing-attributes/">Local LLM for product description: generate text without inventing attributes</a> </li>
+          <li><a href="/en/tech/local-llm-for-product-description-generate-text-without-inventing-attributes/">Using a local LLM to draft product descriptions without letting it rewrite the specs</a> </li>
           
         
       
@@ -1731,7 +1731,7 @@
         
         
         
-          <li><a href="/en/tech/when-the-industry-connects-the-digital-world-to-the-physical/">When the industry connects the digital world to the physical</a> </li>
+          <li><a href="/en/tech/when-the-industry-connects-the-digital-world-to-the-physical/">When sensor data changes a decision on the factory floor</a> </li>
           
         
       

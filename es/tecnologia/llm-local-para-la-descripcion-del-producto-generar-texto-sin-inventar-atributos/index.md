@@ -1,4 +1,4 @@
-# LLM local para la descripción del producto: generar texto sin inventar atributos
+# Cómo separar los datos del producto del texto que redacta un LLM local
 
 Published: 2024-05-09
 Author: Gilmar Pupo
@@ -15,22 +15,22 @@ Tags: Gists, AI, LLMs, Producto
 
 ---
 
-ID de la lista: 4bf43c9e0ab47b6afc845dcb1312eedd
+ID de Gist: 4bf43c9e0ab47b6afc845dcb1312eedd
 
-En 2024, probé una pequeña ejecución de modelo con Ollama para reescribir la descripción de un ventilador de enfriamiento. El mensaje contenía el nombre, dos características y listas de compatibilidad e incompatibilidad. La respuesta agregó declaraciones que no estaban en la entrada.
+En 2024 probé un modelo pequeño con Ollama para reescribir la descripción de un ventilador de refrigeración. El prompt incluía el nombre, dos características y listas de compatibilidad e incompatibilidad. El modelo añadió afirmaciones que esos datos no respaldaban.
 
 <figure class="editorial-photo">
   <img src="/assets/images/uso-de-um-llm-pequeno-para-melhoria-de-descricao-de-produto/computer-fan.webp" alt="Ventiladores cuadrados de refrigeración negros con rejillas y cables sobre fondo blanco." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Ejemplos de ventiladores de 80 mm para ordenador. cappie2000 / <a href="https://commons.wikimedia.org/wiki/File:80mm_fan.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:80mm_fan.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-El resultado generado no se conservó en el post original. Por lo tanto, puedo registrar que observé información no soportada, pero no reconstruí lo que era o midí la frecuencia del problema. Este texto revisa el diseño del experimento, no compara modelos.
+No conservé la respuesta en el artículo original. Recuerdo haber visto afirmaciones sin respaldo, pero no puedo reconstruirlas ni medir con qué frecuencia aparecían. Aquí reviso el diseño del experimento sin comparar modelos.
 
 ## El error no fue la falta de contexto
 
-Mi primera nota sugirió aplicar RAG como el siguiente paso. Para este caso, esta no es la solución inicial: los hechos necesarios ya estaban en el acto.
+En mi primera nota propuse probar RAG. Hoy no empezaría por ahí. El prompt ya contenía todos los datos necesarios.
 
-[RAG combina la generación con la recuperación de documentos externos](https://www.bpstrat.com.br/post/rag-md/). La técnica es útil cuando el sistema necesita localizar información que no encaja o no se proporcionó directamente en la solicitud. Lewis et al. [*Generación de recuperación aumentada para tareas de PNL intensivas en conocimiento*](https://papers.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html), Es una referencia principal para esta arquitectura.
+[RAG combina la generación con la recuperación de documentos externos](https://www.bpstrat.com.br/post/rag-md/). La técnica es útil cuando el sistema necesita localizar información que no encaja o no se proporcionó directamente en la solicitud. El artículo de Lewis y otros [*Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*](https://papers.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html) es una referencia primaria para esta arquitectura.
 
 Recuperar más texto no garantiza que la respuesta se limite a las fuentes. En este experimento, el problema inmediato fue diferente: una salida libre se estaba tratando como una descripción publicable.
 
@@ -38,7 +38,7 @@ Recuperar más texto no garantiza que la respuesta se limite a las fuentes. En e
 
 Un enfoque más seguro mantiene los datos del producto en una estructura controlada y pide al modelo una sola sugerencia de resumen. La compatibilidad, la incompatibilidad y las características se representan directamente desde la fuente, sin pasar por la reescritura del modelo.
 
-El ejemplo siguiente también solicita una salida estructurada. Ollama acepta un esquema JSON en el `format` según el método de [`Structured Outputs`](https://docs.ollama.com/capabilities/structured-outputs) documentación.
+El ejemplo siguiente también solicita una salida estructurada. Ollama acepta un esquema JSON en el parámetro `format`, como explica la documentación de [`Structured Outputs`](https://docs.ollama.com/capabilities/structured-outputs).
 
 ```python
 from __future__ import annotations
@@ -178,7 +178,7 @@ if __name__ == "__main__":
     main()
 ```
 
-Para ejecutar, instale el cliente, elija un modelo disponible en su máquina e inicie Ollama:
+Para ejecutar el ejemplo, instala el cliente, elige un modelo disponible en tu equipo e inicia Ollama:
 
 ```bash
 python -m pip install ollama
@@ -186,13 +186,13 @@ export OLLAMA_MODEL='nome-do-modelo-instalado'
 python product_description.py
 ```
 
-El código no corrige un modelo porque los nombres, versiones y requisitos de hardware disponibles cambian. [`ollama-python`](https://github.com/ollama/ollama-python) el repositorio documenta el cliente y establece que Ollama debe estar instalado y en ejecución.
+El código no fija un modelo concreto porque los nombres, versiones y requisitos de hardware disponibles cambian. El repositorio oficial de [`ollama-python`](https://github.com/ollama/ollama-python) documenta el cliente y establece que Ollama debe estar instalado y en ejecución.
 
 ## Lo que controla esta versión
 
-Los campos críticos se copian desde `FACTS` hasta la salida final. La plantilla no puede cambiar las listas de compatibilidad e incompatibilidad. El esquema JSON limita el formato de la respuesta y `facts_used` hace explícita la afirmación de qué hechos respaldan el resumen.
+Los campos críticos se copian desde `FACTS` hasta la salida final. El modelo no puede cambiar las listas de compatibilidad e incompatibilidad. El esquema JSON limita el formato de la respuesta y `facts_used` indica en qué datos dice basarse el modelo para redactar el resumen.
 
-Esto mejora la trazabilidad, pero no prueba que la oración sea precisa. Un modelo puede producir JSON válido, citar un identificador permitido y aún así escribir una conclusión que los datos no admiten. La temperatura cero reduce la variación; no es una garantía de veracidad.
+Esto mejora la trazabilidad, pero no prueba que la oración sea precisa. Un modelo puede producir JSON válido, citar un identificador permitido y aun así escribir una conclusión que los datos no admiten. La temperatura cero reduce la variación; no es una garantía de veracidad.
 
 ## Validación antes de publicar
 
@@ -202,10 +202,10 @@ Mi recomendación para este flujo es:
 2. validar la estructura de respuesta;
 3. renderizar atributos críticos directamente desde la fuente
 4. comparar el resumen con los hechos presentados;
-5. desaprobar cualquier beneficio o especificación sin evidencia;
+5. rechazar cualquier beneficio o especificación sin evidencia;
 6. mantener la revisión humana antes de la publicación;
 7. evaluar el sistema con un conjunto de productos y criterios registrados.
 
 Si los hechos están dispersos en manuales, hojas de datos y bases de datos, se puede agregar un paso de recuperación. En este caso, cada sección recuperada debe preservar su origen y la evaluación debe medir tanto la recuperación como la fidelidad de generación.
 
-El aprendizaje del experimento es limitado pero útil: un LLM puede sugerir la escritura; por lo tanto, no debe convertirse en la fuente de los atributos del producto.
+Dejaría que el modelo sugiriera la redacción. Los atributos del producto los tomaría directamente de la fuente.

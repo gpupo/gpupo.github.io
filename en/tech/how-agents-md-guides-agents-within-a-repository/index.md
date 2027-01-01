@@ -339,7 +339,7 @@ One presents the system.
 
 The other prepares the agent to collaborate with him.
 
-And perhaps the most interesting part is right there: we are not just teaching agents to write code. We are learning to design environments where humans and agents can work better together.
+If an agent has to guess which command verifies the work or where its permission to make changes ends, I know what to revise in `AGENTS.md`.
 
 
 

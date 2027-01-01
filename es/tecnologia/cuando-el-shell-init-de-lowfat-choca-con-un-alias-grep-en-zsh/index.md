@@ -85,4 +85,4 @@ alias docker='lowfat docker'
 
 La documentación actual del proyecto sigue presentando `shell-init` con `eval` como una de las opciones, junto a hooks, plugins y uso directo. Mi resultado no muestra que esta integración falle en ninguna instalación. Solo muestra lo que sucedió cuando el script generado encontró un alias `grep` que ya existía en mi Zsh.
 
-Hoy el archivo contiene una función, siete alias y una comprobación de que el binario está disponible. Al abrir el shell, los comandos pasan por Lowfat y el error de sintaxis ya no aparece. Así quedó la configuración después de aquella prueba.
+El archivo contiene una función, siete alias y una comprobación del binario. Al abrir Zsh, los comandos pasan por Lowfat y el error de sintaxis ya no aparece.

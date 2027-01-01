@@ -1,4 +1,4 @@
-# AI Skills are reusable flows, not agents
+# How Codex agents use skills to repeat a workflow
 
 Published: 2026-04-18
 Author: Gilmar Pupo
@@ -30,8 +30,8 @@ I would describe each skill with at least:
 
 - objective;
 - minimum necessary context;
-- tools you can use;
-- files or systems that you can change;
+- tools the agent can use;
+- files or systems the agent can change;
 - output format;
 - stopping conditions;
 - situations that require escalation.
@@ -42,18 +42,18 @@ A skill for reviewing tests should not guide changes to the entire architecture.
 
 The operator defines the strategy, and the agent applies the appropriate skills at each stage. This allows you to combine different workflows: exploring a repository, writing a proposal, running tests, reviewing a change, or summarizing an incident.
 
-The moment matters. If the agent loads a review skill before the implementation exists, it will not have the necessary material. A compression skill applied too late can make the context expensive. The flow needs to indicate when each skill enters and what evidence it delivers to the next step.
+Timing matters. Load a review skill before there’s an implementation and the agent has nothing to review. Wait too long to compact the context and costs can climb. The workflow should specify when to use each skill and what evidence to pass on to the next step.
 
 ## How to avoid a confusing skills catalog
 
-I would start with few skills and observe:
+I would start with a few skills and observe:
 
-1. which tasks each person actually completes;
+1. which tasks each skill actually completes;
 2. where context is often lacking;
-3. which tools produce risk;
+3. which tools pose a risk;
 4. which outputs need human validation;
 5. whether division reduces work or just adds coordination.
 
-It would also record executions. Without history, it is difficult to know whether the skill improved the process or just produced longer responses.
+I’d also log each run. Without that history, it is difficult to know whether the skill improved the process or just produced longer responses.
 
-The value of a skill is not in appearing autonomous. It's about making a workflow reusable, limited and observable. With explicit instructions, resources, and completion criteria, the agent moves from relying on a single perfect conversation to performing responsibilities that can be tested.
+With explicit instructions, resources and completion criteria, I can reuse a workflow, limit what the agent can do and check the results without relying on a single perfect conversation.

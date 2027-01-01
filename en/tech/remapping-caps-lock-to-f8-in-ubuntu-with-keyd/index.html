@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -403,14 +403,14 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Caps Lock no longer played a relevant role in my workflow and was still activated accidentally from time to time. The <strong>F8</strong> key, on the other hand, comes in handy quite often. The solution was simple: make any physical press of Caps Lock be interpreted by the system as F8.</p>
+    <p>I barely used Caps Lock, but I still hit it by accident. I use <strong>F8</strong> often, so I set up Ubuntu to treat every press of Caps Lock as F8.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/remapeando-caps-lock-para-f8-no-ubuntu/caps-lock.webp" alt="A finger presses a key on the left side of a keyboard." width="862" height="1150" loading="lazy" decoding="async" />
   <figcaption>The Caps Lock key on a mechanical keyboard. Arlo Barnes / <a href="https://commons.wikimedia.org/wiki/File:Depressing_caps_lock.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>This post records the configuration that I applied and validated on a <strong>Dell Inspiron 15 3535</strong>, with <strong>Ubuntu 26.04</strong>, <strong>GNOME</strong>, <strong>Wayland</strong> and the <a href="https://github.com/rvaiya/keyd"><code class="language-plaintext highlighter-rouge">keyd</code></a> <code class="language-plaintext highlighter-rouge">2.5.0-5</code> package.</p>
+<p>I tested this configuration on a <strong>Dell Inspiron 15 3535</strong>, with <strong>Ubuntu 26.04</strong>, <strong>GNOME</strong>, <strong>Wayland</strong> and the <a href="https://github.com/rvaiya/keyd"><code class="language-plaintext highlighter-rouge">keyd</code></a> <code class="language-plaintext highlighter-rouge">2.5.0-5</code> package.</p>
 <h2 id="why-use-keyd">
   
   
@@ -420,7 +420,7 @@
 </h2>
     
 
-<p>Remapping needs to work system-wide, not just in one application or within the graphics session. <code class="language-plaintext highlighter-rouge">keyd</code> operates at the input device level, before GNOME, Wayland and applications. Therefore, the same rule is applied in terminals, browsers, graphical applications and other sessions.</p>
+<p>Remapping needs to work system-wide, not just in one application or within the graphical session. <code class="language-plaintext highlighter-rouge">keyd</code> operates at the input device level, before GNOME, Wayland and applications. Therefore, the same rule is applied in terminals, browsers, graphical applications and other sessions.</p>
 
 <p>Traditional solutions like <code class="language-plaintext highlighter-rouge">xmodmap</code> rely on X11 and are not suitable for a modern Wayland-based session. GNOME Tweaks and <code class="language-plaintext highlighter-rouge">gsettings</code> allow you to disable or change some predefined Caps Lock behaviors, but they don’t offer arbitrary remapping to F8 so directly.</p>
 <h2 id="installing-keyd">
@@ -468,7 +468,7 @@
 </span><span class="py">capslock</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">f8</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The <code class="language-plaintext highlighter-rouge">*</code> identifier causes the configuration to be applied to all keyboards recognized by the service. Thus, the rule is not limited to the notebook’s internal keyboard: it also applies to external keyboards connected to the computer.</p>
+<p>The <code class="language-plaintext highlighter-rouge">*</code> rule applies to every keyboard the service recognizes, including external keyboards connected to the laptop.</p>
 <h2 id="activating-the-service">
   
   
@@ -484,7 +484,7 @@
 </pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>systemctl <span class="nb">enable</span> <span class="nt">--now</span> keyd
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>There is a particularity in the version packaged by Ubuntu. The service is still called <code class="language-plaintext highlighter-rouge">keyd.service</code>, but the administrative executable is installed as <code class="language-plaintext highlighter-rouge">keyd.rvaiya</code>, not simply <code class="language-plaintext highlighter-rouge">keyd</code> as it appears in some of the upstream project documentation.</p>
+<p>Ubuntu packages the command under a different name. The service is still called <code class="language-plaintext highlighter-rouge">keyd.service</code>, but the administrative executable is installed as <code class="language-plaintext highlighter-rouge">keyd.rvaiya</code>, not simply <code class="language-plaintext highlighter-rouge">keyd</code> as it appears in some of the upstream project documentation.</p>
 
 <p>After changing the file I reload the configuration with:</p>
 
@@ -514,7 +514,7 @@
 
 <p>Then, simply press the physical Caps Lock key in an application that uses F8. In my case, the event produced was the F8 key, both in graphical applications and in the terminal.</p>
 
-<p>When you need to investigate the input event in detail, the <code class="language-plaintext highlighter-rouge">keyd</code> offers a monitor:</p>
+<p>When you need to investigate the input event in detail, <code class="language-plaintext highlighter-rouge">keyd</code> offers a monitor:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>keyd.rvaiya monitor
@@ -578,12 +578,12 @@
   <li>the original Caps Lock is no longer available;</li>
   <li>any connected keyboard is affected by the rule;</li>
   <li>the service starts automatically during boot;</li>
-  <li>remapping works in Wayland and outside the graphics session;</li>
-  <li>the configuration remains small, declarative and versionable;</li>
+  <li>remapping works in Wayland and outside the graphical session;</li>
+  <li>the configuration remains small, declarative and easy to keep under version control;</li>
   <li>no dependency on GNOME extensions or login scripts.</li>
 </ul>
 
-<p>This coverage is precisely the main advantage of <code class="language-plaintext highlighter-rouge">keyd</code>, but it also requires attention: if another keyboard needs to maintain the original Caps Lock behavior, the <code class="language-plaintext highlighter-rouge">*</code> identifier must be replaced with specific rules for the desired devices.</p>
+<p>If you need Caps Lock to keep working on another keyboard, replace <code class="language-plaintext highlighter-rouge">*</code> with rules for the specific devices you want to remap.</p>
 <h2 id="reverting-the-change">
   
   
@@ -623,7 +623,7 @@
 </h2>
     
 
-<p><code class="language-plaintext highlighter-rouge">keyd</code> solved the problem without depending on the graphics server. After activation, the <strong>Caps Lock</strong> physical key started to permanently produce the event corresponding to the <strong>F8</strong> key in Ubuntu.</p>
+<p>With <code class="language-plaintext highlighter-rouge">keyd</code> running, pressing <strong>Caps Lock</strong> consistently produced an <strong>F8</strong> event in Ubuntu, independently of the display server.</p>
 
 <p>For this type of tuning, a small configuration at the right level of the input stack ends up being more reliable than a solution tied to the desktop environment. And in this case, it also turned a nearly useless key into a shortcut I actually use.</p>
 

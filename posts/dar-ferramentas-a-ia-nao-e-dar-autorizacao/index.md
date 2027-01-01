@@ -21,7 +21,7 @@ O usuário pergunta quanto vendeu no mês. O assistente consulta os dados e apre
 
 Depois, pergunta quais clientes estão inadimplentes. O assistente faz outra consulta, organiza as informações e responde.
 
-Até aqui, estamos usando um modelo de linguagem como interface para consultar um sistema.
+Até aqui, o assistente só consultou o sistema. Agora imagine que o usuário faça mais um pedido.
 
 Mas então vem um terceiro pedido:
 

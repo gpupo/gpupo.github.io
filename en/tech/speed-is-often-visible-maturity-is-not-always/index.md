@@ -1,4 +1,4 @@
-# Speed is often visible; maturity is not always
+# Speed is easy to see. Engineering maturity is harder to spot
 
 Published: 2026-01-16
 Author: Gilmar Pupo
@@ -15,42 +15,43 @@ Tags: Software Engineering, Maturity, Technical Debt, Leadership
 
 ---
 
-Speed is easy to notice. A feature was delivered, a deployment took place and the task was removed from the list. Maturity is less visible because it appears in decisions that prevent the next change from becoming more expensive.
+It’s easy to see how fast a team ships. A feature goes live and the task comes off the list. The decisions that keep the next change affordable are harder to spot.
 
 <figure class="editorial-photo">
   <img src="/assets/images/velocidade-e-maturidade-na-engenharia/speedometer.webp" alt="A lit dashboard with a circular speedometer in the center." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>The speedometer of a Toyota Corolla. Kskhh / <a href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-You can speed up by skipping tests, postponing refactorings, accepting couplings, and treating exceptions as a rule. In some contexts, this works for a period of time. The problem appears when the team transforms the exception into a method.
+You can speed up by skipping tests, putting off refactoring, allowing tighter coupling, and treating exceptions as a rule. In some contexts, this works for a period of time. The problem appears when the team transforms the exception into a method.
 
 ## The question changes
 
-A conversation focused only on the deadline asks: “Can you deliver by Friday?” A more complete analysis also asks: “What makes this delivery more expensive next week, next month or next cycle?”
+If we’re focused on the deadline, we ask, “Can we ship by Friday?” I’d add, “If we do, what will cost us more next week, next month or next cycle?”
 
-This question is not used to justify indefinite delays. It serves to make the cost of haste visible.
+That puts a price on rushing without giving us an excuse to delay indefinitely.
 
 Some changes can be quick because they are reversible, well isolated and easy to validate. Others deserve more time because they change data, contracts, security, or core parts of the architecture.
 
-## Fragile speed signs
+## Signs the pace is hard to sustain
+{: id="fragile-speed-signs"}
 
-I would observe when:
+I’d watch for these signs.
 
 - a small change requires coordination between many people;
 - the team is afraid to deploy because they don't know what could break;
 - stabilization takes more time than implementation;
 - tests are removed to meet a date;
 - knowledge of a critical part is concentrated in one person;
-- every urgency becomes a permanent exception.
+- every emergency becomes a permanent exception.
 
 These signs do not prove that the team is slow. They show that the system is charging interest for previous decisions.
 
 ## Choose where to accelerate
 
-Maturity is not about doing everything slowly. It means knowing the limits of the architecture, explaining risks and choosing where speed produces benefits without creating a disproportionate bill for the future.
+To decide where speed pays off, I need to understand the limits of the architecture and spell out what we risk making more expensive later.
 
 When regressions, rework, or validation queues limit flow, an analysis of [when quality improves delivery speed](https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/) helps choose the intervention based on the observed bottleneck.
 
 A simple practice is to classify the change before starting: impact, reversibility, dependencies and form of validation. Classification does not need to be bureaucratic. It just needs to prevent a critical change from being treated as a trivial task.
 
-Delivering quickly can be a sign of efficiency. Being mature means knowing when rushing is just moving work to later.
+Shipping quickly can be a sign of efficiency. Maturity shows in knowing when we’re just putting work off.

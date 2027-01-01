@@ -61,4 +61,4 @@ Una trampa al documentar la configuración personal es convertir el estado en do
 
 También hay opciones que merecen una revisión independiente. `file-recovery` está apagado, por ejemplo. Una copia de seguridad de bóveda puede reducir parte del riesgo, pero no necesariamente reemplaza la recuperación local de una edición reciente.
 
-Si tuviera que reconstruir el entorno en otra máquina, comenzaría con los recursos activos en el JSON, no con la nota de recomendaciones. Luego agregaría una función solo cuando se enfrente a una tarea que resuelve. El valor de este inventario no está en enseñar la configuración “correcta” de Obsidian. Se trata de recordar que la aplicación de escritura efectiva es el conjunto que permanece conectado, no el conjunto que una vez pareció interesante en una nota.
+En otro equipo empezaría por las funciones activadas en el archivo JSON. Volvería a mi lista de recomendaciones cuando surgiera una tarea que no pudiera resolver con esa configuración.

@@ -33,6 +33,8 @@ No meu acervo, pedi também miniaturas para ajudar na identificação visual. Or
 
 A tabela resolve a consulta ao conjunto. A nota permite aprofundar um registro específico.
 
+Na [agenda que fiz para folhear as notas do Obsidian](/escrita/uma-agenda-para-folhear-as-notas-do-obsidian/), cada linha mostra um acontecimento da semana. Um clique na seta ao lado abre a nota de origem.
+
 ## Onde ficam os dados
 
 Os dados das notas continuam nos arquivos Markdown e em suas propriedades. A [configuração da Base](https://obsidian.md/help/bases/syntax) — como visualizações, filtros e fórmulas — pode ficar em um arquivo com extensão `.base`.
@@ -132,7 +134,7 @@ No meu caso, era entender para que serviam os softwares que eu já tinha. Em out
 
 A partir dessa pergunta, defino as propriedades necessárias, organizo algumas fichas e monto a primeira visualização. Depois observo o que realmente ajuda na consulta.
 
-O que me atrai nessa combinação é conseguir trabalhar em duas escalas: percorrer o conjunto pela Base e abrir cada nota para entender seus detalhes. Com os arquivos organizados, também tenho material mais claro para orientar o próximo trabalho do agente.
+Na tabela, percorro o acervo. Quando preciso entender um detalhe, abro a nota daquela linha. As mesmas fichas servem de referência para orientar o próximo trabalho do agente.
 
 ## Referências
 

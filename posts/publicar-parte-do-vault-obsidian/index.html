@@ -56,13 +56,13 @@
 
 
   <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado | Gilmar Pupo</title>
+<title>Como separo as notas do Obsidian que quero publicar | Gilmar Pupo</title>
 <meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado" />
+<meta property="og:title" content="Como separo as notas do Obsidian que quero publicar" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas." />
-<meta property="og:description" content="Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas." />
+<meta name="description" content="Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit." />
+<meta property="og:description" content="Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit." />
 <link rel="canonical" href="https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -75,11 +75,11 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://www.gpupo.com/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp" />
 <meta name="twitter:image:alt" content="Fileiras de pequenos cofres numerados com fechaduras individuais." />
-<meta property="twitter:title" content="Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado" />
+<meta property="twitter:title" content="Como separo as notas do Obsidian que quero publicar" />
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-03-10T19:43:00-03:00","datePublished":"2026-03-10T19:43:00-03:00","description":"Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas.","headline":"Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado","image":{"alt":"Fileiras de pequenos cofres numerados com fechaduras individuais.","width":1280,"height":960,"url":"https://www.gpupo.com/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/"},"url":"https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-03-10T19:43:00-03:00","datePublished":"2026-03-10T19:43:00-03:00","description":"Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit.","headline":"Como separo as notas do Obsidian que quero publicar","image":{"alt":"Fileiras de pequenos cofres numerados com fechaduras individuais.","width":1280,"height":960,"url":"https://www.gpupo.com/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/"},"url":"https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -125,9 +126,9 @@
   "@type": "BlogPosting",
   "@id": "https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/#editorial-work",
   "url": "https://www.gpupo.com/posts/publicar-parte-do-vault-obsidian/",
-  "name": "Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado",
-  "headline": "Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado",
-  "description": "Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas.",
+  "name": "Como separo as notas do Obsidian que quero publicar",
+  "headline": "Como separo as notas do Obsidian que quero publicar",
+  "description": "Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-03-10T19:43:00-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -464,7 +473,7 @@
 <h1 itemprop="headline">
   
   
-    Como publicar parte do meu Vault do Obsidian sem expor o conteúdo privado
+    Como separo as notas do Obsidian que quero publicar
   
   
 </h1>
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Um fluxo com metadados, Bash e Git para manter o Vault privado como fonte de verdade e publicar apenas notas selecionadas.</p>
+    <p class="post-deck">Como usar Bash para separar candidatas à publicação e o que conferir nos metadados, nos anexos e no diff do Git antes do commit.</p>
     
   </header>
 
@@ -525,14 +534,14 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>O Obsidian trabalha diretamente com arquivos Markdown. Isso facilita versionar, processar e publicar as notas, mas também torna perigoso tratar o Vault inteiro como conteúdo público.</p>
+    <p>Queria compartilhar algumas notas do Obsidian sem manter duas versões de cada texto. Como o Obsidian trabalha com arquivos Markdown, dá para selecionar e copiar as notas com um script.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicar-parte-do-vault-obsidian/safe-deposit-box.webp" alt="Fileiras de pequenos cofres numerados com fechaduras individuais." width="1280" height="960" loading="lazy" decoding="async" />
   <figcaption>Cofres de guarda de valores. Although / <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Safeaccounts.jpg#Licensing">domínio público</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-<p>Eu queria manter o Vault privado como fonte principal e, ao mesmo tempo, compartilhar um subconjunto de notas. A solução foi separar a decisão de publicação do armazenamento: a nota continua no Vault privado, e um script copia apenas os arquivos explicitamente marcados para um repositório público.</p>
+<p>Continuo editando tudo no vault privado. As notas que quero publicar recebem duas marcações. O script faz uma primeira seleção e a cópia destinada ao repositório público passa por revisão.</p>
 <h2 id="a-fonte-de-verdade-continua-privada">
   
   
@@ -548,11 +557,11 @@
   <li>O Vault privado contém todas as notas.</li>
   <li>Uma nota recebe metadados que autorizam a publicação.</li>
   <li>Um script percorre o diretório escolhido.</li>
-  <li>Apenas as notas autorizadas são copiadas para outro diretório.</li>
+  <li>Os arquivos selecionados vão para um diretório local de revisão.</li>
   <li>O diretório público é versionado e publicado separadamente.</li>
 </ol>
 
-<p>Um frontmatter possível seria:</p>
+<p>Por exemplo, eu poderia usar estes campos no front matter.</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -564,7 +573,7 @@
 <span class="nn">---</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Os nomes dos campos não são importantes. O importante é que o critério seja explícito, fácil de revisar e aplicado pelo script de forma previsível.</p>
+<p>Nesse exemplo, só autorizo a publicação quando as duas propriedades estão no front matter e têm valor verdadeiro.</p>
 <h2 id="o-espelho-filtrado">
   
   
@@ -574,7 +583,7 @@
 </h2>
     
 
-<p>Um script inicial pode ser pequeno:</p>
+<p><strong>Use o exemplo apenas para triagem em uma pasta local vazia.</strong> O <code class="language-plaintext highlighter-rouge">rg</code> procura as duas linhas no arquivo inteiro. Uma nota privada que mostre o exemplo acima no corpo também será copiada, mesmo com <code class="language-plaintext highlighter-rouge">public: false</code> no front matter. Não publique a pasta automaticamente.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -590,7 +599,7 @@
 done</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Em um fluxo real, eu acrescentaria remoção de arquivos que deixaram de ser públicos, preservação de subdiretórios, cópia de anexos autorizados e uma etapa de validação antes do commit.</p>
+<p>Antes de automatizar a publicação, eu usaria um leitor de YAML para verificar apenas o front matter. Também preservaria as subpastas para evitar que notas com o mesmo nome se sobrescrevam, copiaria só anexos autorizados e retiraria da saída os arquivos que deixaram de ser públicos.</p>
 
 <p>O repositório público precisa ser tratado como uma saída derivada. Ele não deve virar um segundo lugar para editar a nota, porque isso criaria duas fontes de verdade e divergências difíceis de resolver.</p>
 <h2 id="o-que-revisar-antes-de-copiar">
@@ -602,7 +611,7 @@ done</span>
 </h2>
     
 
-<p>O filtro de frontmatter não protege contra tudo. Eu também verificaria:</p>
+<p>Mesmo com a autorização conferida, eu revisaria o conteúdo da nota e o que vai junto com ela.</p>
 
 <ul>
   <li>links para notas privadas;</li>
@@ -615,7 +624,7 @@ done</span>
 
 <p>Depois da cópia, vale executar uma busca por padrões que não deveriam sair do ambiente privado e revisar o diff antes de publicar.</p>
 
-<p>Esse modelo funciona porque combina uma autorização explícita com ferramentas simples. Markdown mantém a portabilidade, Bash automatiza a seleção e Git fornece histórico. O resultado é publicação seletiva sem transformar o Vault privado em uma coleção de pastas que precisam ser mantidas manualmente.</p>
+<p>Se encontrar algo para corrigir, volto ao original no vault privado e gero outra cópia.</p>
 
   </div>
 
@@ -785,6 +794,8 @@ done</span>
     <ul>
       
     
+      
+        
       
         
       
@@ -1536,6 +1547,8 @@ done</span>
       
         
       
+        
+      
     
       
         
@@ -1898,6 +1911,8 @@ done</span>
       
         
       
+        
+      
     
       
         
@@ -2260,7 +2275,11 @@ done</span>
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -2811,6 +2830,14 @@ done</span>
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

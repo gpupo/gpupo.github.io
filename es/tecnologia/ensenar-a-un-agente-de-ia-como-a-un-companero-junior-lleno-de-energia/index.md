@@ -47,15 +47,15 @@ Así que pregunté:
 
 El agente hizo muchas cosas bien, utilizó la partitura que había proporcionado como referencia, escribió las 12 medidas, colocó la melodía en el registro de sonido bajo, creó una tablatura para cuatro cuerdas y vinculó al personal y la TAB en el mismo archivo.
 
-También registró las elecciones editoriales y probó los resultados. La documentación del trabajo incluye 65 notas en cada personal y 65 correspondencias editables entre la notación tradicional y la tablatura. Después de guardar en MuseScore, una comparación de MusicXML confirmó que los tonos de concierto, ritmos, insultos y posiciones de cuerdas y trastes permanecieron iguales.
+También registró las elecciones editoriales y probó los resultados. La documentación del trabajo incluye 65 notas en cada pentagrama y 65 correspondencias editables entre la notación tradicional y la tablatura. Después de guardar en MuseScore, una comparación de MusicXML confirmó que se conservaron las alturas de concierto, los ritmos, las ligaduras y las posiciones de cuerda y traste.
 
-Pero el agente tomó una decisión que yo no habría tomado. Eligió una clave de agudos con una indicación de octava porque la melodía era visualmente más limpia. Había una justificación técnica: el registro alto requeriría menos líneas suplementarias.
+Pero el agente tomó una decisión que yo no habría tomado. Eligió la clave de sol con indicación de octava baja porque la melodía era visualmente más limpia. Había una justificación técnica: el registro alto requeriría menos líneas suplementarias.
 
-Una convención importante faltaba en mi contexto. En mi biblioteca, una partitura para contrabajo debe usar una clave de bajo, incluso cuando se registra la melodía hace que la lectura sea visualmente menos compacta.
+Una convención importante faltaba en mi contexto. En mi biblioteca, una partitura para contrabajo debe usar la clave de fa, incluso cuando el registro de la melodía hace que la notación sea menos compacta.
 
 Mi reseña encaja en una frase.
 
-El agente volvió a poner el pentagrama en clave de bajo indicando la octava de abajo y repitió las comprobaciones, el cambio de representación no alteró la melodía, los ritmos, los insultos o las posiciones de tablatura.
+El agente volvió a escribir la parte en clave de fa con indicación de octava baja y repitió las comprobaciones. El cambio de notación conservó la melodía, los ritmos, las ligaduras y las posiciones de la tablatura.
 
 ## Enseñar no es reescribir el modelo
 

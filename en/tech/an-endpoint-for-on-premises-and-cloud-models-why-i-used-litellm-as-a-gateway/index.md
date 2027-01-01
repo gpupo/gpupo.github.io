@@ -1,4 +1,4 @@
-# An endpoint for on-premises and cloud models: why I used LiteLLM as a gateway
+# Why I use one LiteLLM endpoint for local and cloud models
 
 Published: 2026-05-14
 Author: Gilmar Pupo
@@ -22,7 +22,7 @@ When an application calls a single model, pointing directly to the provider seem
   <figcaption>A Cisco ASR 9006 router. Redfox hq (original uploader) / <a href="https://commons.wikimedia.org/wiki/File:ASR9006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-Without a middle layer, each application needs to know which URL to call, how to authenticate, which SDK to use, what template names exist, and what to do when a provider fails. Changing the model is no longer an operational decision and starts to require distributed changes to the code.
+Without a middle layer, each application needs to know which URL to call, how to authenticate, which SDK to use, which models are available, and what to do when a provider fails. Changing the model is no longer an operational decision and starts to require distributed changes to the code.
 
 In my homelab, the decision was to place [LiteLLM Proxy](https://docs.litellm.ai/) between the applications and providers. It offers an OpenAI-compatible API and can route calls to local models, other instances of LiteLLM itself, and cloud services.
 
@@ -52,17 +52,18 @@ For an isolated experiment, this is adequate. But, when there are several consum
 * a command-line tool points directly to the cloud;
 * a service uses another SDK because the provider asks for a different interface;
 * a high privilege key appears in more environments than it should;
-* changing a template requires changing settings in multiple repositories.
+* switching models requires changing settings in multiple repositories.
 
-The cost of this dispersion is not just maintenance. It reduces the ability to answer basic questions: which application used which model? How much did it cost? What failed? Which customers still depend on the old provider?
+The cost of this dispersion is not just maintenance. It reduces the ability to answer basic questions: which application used which model? How much did it cost? What failed? Which clients still depend on the old provider?
 
 A gateway doesn't automatically resolve these questions, but it creates the place where they can be addressed consistently.
 
-## The border I wanted to create
+## What belongs in the gateway
+{: id="the-border-i-wanted-to-create"}
 
 LiteLLM works as a translator and proxy. The application speaks a known interface, and the gateway translates the call to the configured provider. The project documentation describes support for multiple providers, OpenAI format responses, routing, fallbacks, and usage tracking. [The official page](https://docs.litellm.ai/) is the best reference to check the list of integrations and features of the version in use.
 
-In my case, the border looked like this:
+In my case, the setup looked like this:
 
 ```text
 Cliente
@@ -74,7 +75,7 @@ Cliente
 
 The client doesn’t need to know whether a local instance or an external provider serves `chat-rapido`. It does need to know the alias’s purpose and capacity limits.
 
-That last part is important. I would avoid exposing aliases that just repeat the vendor name, like `modelo-x-provedor-y`. This only moves the coupling out of place.
+That last part is important. I would avoid exposing aliases that just repeat the vendor name, like `modelo-x-provedor-y`. That would just move the coupling into the name.
 
 I prefer names linked to the intention of use:
 
@@ -121,7 +122,7 @@ The configuration file must not carry real keys. It references environment varia
 
 ## Chaining gateways has a specific use
 
-LiteLLM can also use another OpenAI-compatible instance as a target. In configuration, this appears as a template with prefix `openai/`, a base URL, and a limited credential for the remote gateway.
+LiteLLM can also use another OpenAI-compatible instance as a target. In configuration, this appears as a model with the prefix `openai/`, a base URL, and a limited credential for the remote gateway.
 
 ```yaml
 model_list:
@@ -132,7 +133,7 @@ model_list:
       api_key: os.environ/REMOTE_GATEWAY_API_KEY
 ```
 
-This chaining is useful when a local instance needs to maintain the contract for its clients, but may not know all the providers, policies, and credentials available in another environment.
+This chaining is useful when a local instance needs to maintain the contract for its clients, but shouldn’t need to know all the providers, policies, and credentials available in another environment.
 
 I would use it to separate responsibilities, not to build an arbitrary chain of proxies. Each hop adds latency, new failure modes, and an extra diagnostic step. If the client can call the right destination with a clear policy, an additional proxy might just be complexity.
 
@@ -160,9 +161,10 @@ The gain is that the client code is focused on the interaction: message, respons
 
 This also helps when older tools already understand the OpenAI protocol but don't natively support a particular provider. Instead of changing the tool, I configure the gateway URL and an allowed alias for that use.
 
-## Fallback is not synonymous with changing any model
+## When can another model take over?
+{: id="fallback-is-not-synonymous-with-changing-any-model"}
 
-One of the most attractive features of a gateway is being able to configure fallback. When a model becomes unavailable, the proxy can try another target. This ability is useful, but needs to be applied judiciously.
+If a model is unavailable, the proxy can try another destination. Before enabling fallback, I’d ask what the client can accept in place of the expected response.
 
 I would separate the tasks into two groups.
 
@@ -174,7 +176,7 @@ I would start with explicit routing and only add fallback after defining:
 
 * which models are really equivalent for that task;
 * what parameters and tools need to exist in both destinations;
-* how the customer will be informed that there has been an exchange;
+* how the client will know that the gateway switched models;
 * which quality test protects the change;
 * when the fault should reach the user instead of being masked.
 
@@ -190,7 +192,7 @@ I would separate at least three access levels:
 * application credentials, limited to the necessary aliases and limits;
 * provider credentials, maintained only by the gateway.
 
-LiteLLM offers virtual keys, limits, and tracking capabilities on a per-project basis; These features are useful when there is more than one consumer or when cost needs to be assigned. Even in a small space, separation is worth it because it reduces the impact of a leak and makes it clear who uses what.
+LiteLLM offers virtual keys, limits, and tracking capabilities on a per-project basis. These features are useful when there is more than one consumer or when cost needs to be assigned. Even in a small setup, separation is worth it because it reduces the impact of a leak and makes it clear who uses what.
 
 I would also decide carefully what to record. Latency, status, model, token count, and cost logs are often sufficient to operate the service. Recording prompts and responses in full can be useful for debugging, but needs a retention and access policy that is compatible with the content processed.
 
@@ -198,17 +200,17 @@ I would also decide carefully what to record. Latency, status, model, token coun
 
 With many models available, the problem shifts from integration to choice. Putting them all in the catalog doesn't help if no one knows which one to use.
 
-I would follow, by the way and by consumer:
+I’d track the following metrics for each alias and each client.
 
 * success rate and error categories;
 * latency, especially p50 and p95;
-* entry and exit tokens;
+* input and output tokens;
 * estimated cost for paid destinations;
 * volume of fallbacks;
 * concentration of use in a single model;
 * failures due to rate limits or timeouts.
 
-This data turns an abstract conversation into an operational decision. If `chat-rapido` starts receiving requests that require greater context or locally unavailable tools, this appears as an error, fallback, or latency. The answer might be to adjust the alias, create a more specific one, or guide the customer to choose a different capability.
+If requests to `chat-rapido` need more context or tools that aren’t available locally, I’d check for errors, fallbacks and higher latency. I might adjust the alias, create a more specific one or point the client to a model with the right capabilities.
 
 ## When I wouldn't create this gateway
 
@@ -230,4 +232,4 @@ LiteLLM solved an organization problem: separating what the application wants to
 
 To start, I would expose two or three aliases with well-defined purposes, maintain provider credentials within the gateway, and instrument latency, error, and cost from the first client. After observing actual usage, I would add routing, fallback, or new destinations when there is a clear need.
 
-Single endpoint does not eliminate AI choices. It puts them in a place where they can be reviewed, tested, and operated without changing each application with each model change.
+When I switch models, I can review and test the change in the gateway without editing every application.

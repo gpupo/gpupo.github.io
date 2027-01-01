@@ -83,7 +83,7 @@ Por fim, um experimento que aponta para outro futuro: o **[Catálogo Digital](ht
 
 Durante anos, publicar foi o fim do processo: escrevi, revisei, subi, divulguei. Nesta semana, publicar virou matéria-prima. O artigo da mesa virou jogo de montar a mesa. Os posts dos modos viraram prova de ouvido. O pianista virou mistério. O paper virou simulador de decisões.
 
-Descobri que alguns conteúdos têm uma decisão escondida dentro, e essa decisão fica explícita quando alguém precisa tomá-la com um placar na tela.
+Descobri que alguns textos escondem uma decisão. Quando o leitor precisa escolher uma alternativa e vê o efeito no placar, essa decisão aparece.
 
 Hoje mesmo começou o próximo: um roteiro meu, com melodias em MIDI que compus, virando um game de campanha sobre um sabiá e uma canção que ainda não existe. Em [*Não quero que a IA escreva minha música*](/musica/nao-quero-que-a-ia-escreva-minha-musica/), conto como a busca por repertório e ideias para compor virou a aventura do Sabiá. Se a semana passada foi a de transformar o que eu já tinha escrito, talvez a próxima seja a de escrever já pensando no que pode ser jogado.
 

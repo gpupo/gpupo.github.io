@@ -167,4 +167,4 @@ No externalicé la responsabilidad de la impresora, externalicé la fricción de
 
 Los problemas de este tipo son buenos candidatos para la delegación porque mezclan diagnósticos, comandos repetitivos, registros y un resultado concreto. El agente puede recorrer este camino energéticamente. Sigo decidiendo qué puede cambiar, proporcionando credenciales solo a través de la interfaz adecuada y verificando lo que solo una persona en la máquina puede verificar.
 
-Yo seguía siendo responsable del resultado, dejé de ser el operador de todos los comandos necesarios para llegar a él.
+Esta vez pude dejar los comandos en manos del agente. La página de prueba aún tenía que salir de la impresora y pasar por las mías.

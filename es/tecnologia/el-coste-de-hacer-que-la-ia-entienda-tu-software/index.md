@@ -170,4 +170,4 @@ El objetivo no es producir software que consuma la menor cantidad de tokens posi
 
 Se trata de construir sistemas en los que las personas y los agentes puedan trabajar sin tener que redescubrir continuamente lo que ya debería estar claro.
 
-**Si la IA necesita volver a aprender el diseño con cada cambio, tal vez el problema no sea cuánto cuesta la inteligencia. Cualquiera que sea la falta de organización de los costes de conocimiento.**
+**Si el agente tiene que aprender cómo funciona el proyecto con cada cambio, ¿cuánto pagamos por reconstruir lo que el equipo ya sabía?**

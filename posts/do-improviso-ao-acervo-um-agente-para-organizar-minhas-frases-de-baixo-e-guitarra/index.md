@@ -10,7 +10,7 @@ Tags: Baixo, Guitarra, Gravação Musical, Estudo musical, Agentes, Python, FFmp
 
 ---
 
-Durante meu estudo de musica, toco uma frase, repito com outra intenção, troco o timbre, pego o baixo e volto para a guitarra. No meio desse processo aparece uma ideia que merece ser guardada. Depois outra. Quando percebo, há vários minutos de gravação. E depois pra encontrar aqueles poucos segundos que interessam?
+Quando estudo música, toco uma frase, repito com outra intenção, troco o timbre, pego o baixo e volto para a guitarra. Aparece uma ideia que merece ser guardada. Depois outra. Quando percebo, já gravei vários minutos. E depois, como é que eu acho aqueles poucos segundos que me interessaram?
 
 <figure class="editorial-photo">
   <img src="/assets/images/do-improviso-ao-acervo-um-agente-para-organizar-minhas-frases-de-baixo-e-guitarra/multitrack-recording.webp" alt="Gravador de fita com dois carretéis e uma fileira de controles." width="980" height="726" loading="lazy" decoding="async">
@@ -50,4 +50,4 @@ Assim, fica mais fácil localizar uma sessão e distinguir as ideias de baixo da
 
 O projeto também aceita gravações dentro de subpastas. Posso copiar as pastas criadas pelo gravador para uma área de entrada chamada `INBOX`, mantendo a organização que veio do cartão.
 
-A identificação do instrumento pode vir do nome da pasta ou ser atribuída durante o processamento. Para os arquivos que chegaram sem essa informação, usei uma análise das frequências, executada separadamente, para inferir se eram baixo ou guitarra. Passei então essa classificação ao script. Nesse material, a diferença entre os timbres ficou bem marcada: os baixos concentravam mais energia nos graves.
+Às vezes o nome da pasta já identifica o instrumento. Para as gravações que vieram sem essa informação, fiz uma análise de frequências à parte e passei a classificação ao script. Nesse material, dava para distinguir bem os dois instrumentos. As gravações de baixo concentravam mais energia nas frequências graves.

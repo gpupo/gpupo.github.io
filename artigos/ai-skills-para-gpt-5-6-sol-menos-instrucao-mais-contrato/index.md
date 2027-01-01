@@ -410,7 +410,4 @@ Minha expectativa é que muitas skills criadas para gerações anteriores possam
 ficar entre 30% e 60% menores sem perder capacidade. Essa faixa é uma estimativa
 de revisão, não um resultado medido.
 
-Eu começaria por uma skill que já funciona, removeria um grupo de instruções por
-vez e repetiria as mesmas tarefas. O critério não é terminar com o menor arquivo.
-É preservar o resultado, os limites e a segurança usando menos contexto e menos
-microgerenciamento.
+Eu escolheria uma skill que já funciona, cortaria um grupo de instruções e repetiria as mesmas tarefas. Só manteria o corte se o agente entregasse o resultado esperado e respeitasse os mesmos limites de segurança.

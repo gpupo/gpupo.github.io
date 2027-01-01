@@ -1,4 +1,4 @@
-# A Tecnologia de 2025
+# Tecnologia em 2025 e o que subestimei nas previsões de 2023
 
 Published: 2025-06-12
 Author: Gilmar Pupo
@@ -10,23 +10,17 @@ Tags: Tecnologia, IA, Segurança
 
 ---
 
-Em março de 2023, escrevi um texto sobre as tendências tecnológicas que estavam
-moldando o mercado naquele momento. Agora, ao revisitar aquelas previsões em
-2025, a pergunta é mais útil do que simplesmente contar acertos e erros: quais
-ideias mudaram decisões de produto, arquitetura ou segurança, e quais
-permaneceram como promessa?
+Em março de 2023, escrevi sobre as tendências de tecnologia que via no mercado. Ao reler o texto em 2025, percebi que dei pouco espaço à mudança que mais pesou na minha avaliação dois anos depois. A IA generativa já fazia parte do trabalho com software, análise de dados e atendimento.
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-tecnologia-de-2025/microprocessor.webp" alt="Pequeno circuito integrado com contatos metálicos e marcação C4004." width="800" height="599" loading="lazy" decoding="async">
   <figcaption>Microprocessador Intel 4004. Peter1912 / <a href="https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg#Licensing">domínio público</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-A principal mudança que eu não havia destacado foi a entrada da IA generativa
-no centro da tecnologia. Ela alterou a forma de trabalhar com software, dados e
-atendimento e também mudou o critério para avaliar as outras tendências: uma
-ideia passou a valer mais quando conseguia chegar à operação.
+Em vez de contar acertos, preferi perguntar quais daquelas tendências mudaram uma decisão de produto, arquitetura ou segurança. O que chegou à operação e o que continuou como promessa?
 
-## O que se confirmou
+## Onde acertei e onde a previsão ficou pelo caminho
+{: id="o-que-se-confirmou"}
 
 ### Privacidade e segurança ganharam peso
 
@@ -85,17 +79,12 @@ O resultado reforça um critério simples: uma tecnologia precisa resolver melho
 um problema existente do que as alternativas já disponíveis. O uso de uma
 estrutura distribuída, por si só, não cria valor.
 
-## A previsão que ficou fora do centro
+## O que subestimei na IA generativa
+{: id="a-previsão-que-ficou-fora-do-centro"}
 
-A chegada massiva da IA generativa foi a mudança mais relevante que não recebeu
-destaque suficiente no texto de 2023. A tecnologia saiu do espaço de demonstração
-e começou a aparecer em fluxos de trabalho, produtos, atendimento, análise de
-dados e desenvolvimento de software.
+Na revisão de 2025, o que mais me chamou a atenção foi a distância entre mostrar um modelo funcionando e incorporá-lo a um produto.
 
-O impacto não veio somente da capacidade dos modelos. Veio da combinação entre
-modelos, dados, ferramentas, interfaces e processos de validação. Essa combinação
-também explica por que o mesmo modelo pode produzir resultados muito diferentes
-em projetos com contextos e restrições distintos.
+Para mim, parte da explicação está nos dados disponíveis, nas ferramentas, na interface e na forma de validar cada resposta. Mesmo com o mesmo modelo, mudar essas condições pode alterar bastante o resultado.
 
 ## Forças que eu acompanharia em 2025
 
@@ -189,7 +178,4 @@ perguntas:
 - qual custo de operação e de manutenção a equipe consegue absorver;
 - como interromper ou reverter o comportamento quando algo der errado.
 
-Essa abordagem mantém a curiosidade sobre novas tecnologias, mas impede que o
-interesse pela novidade substitua a avaliação da utilidade. Para mim, uma
-tecnologia entra no roadmap quando reduz uma restrição observável, cabe na
-capacidade de operação da equipe e permite revisar a decisão com evidências.
+Eu colocaria a tecnologia no roadmap quando conseguisse apontar qual restrição ela reduz, quem vai operá-la e que evidência me faria rever a escolha.

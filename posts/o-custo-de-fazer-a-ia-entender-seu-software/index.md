@@ -165,4 +165,4 @@ O objetivo não é produzir software que consuma o menor número possível de to
 
 É construir sistemas em que pessoas e agentes consigam trabalhar sem precisar redescobrir continuamente o que já deveria estar claro.
 
-**Se a IA precisa reaprender o projeto a cada mudança, talvez o problema não seja quanto custa a inteligência. Seja quanto custa a falta de organização do conhecimento.**
+**Se a cada alteração o agente precisa reaprender o projeto, quanto estamos pagando para reconstruir um conhecimento que a equipe já tinha?**

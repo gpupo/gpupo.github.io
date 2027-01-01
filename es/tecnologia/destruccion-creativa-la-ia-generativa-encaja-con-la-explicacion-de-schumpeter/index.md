@@ -52,7 +52,7 @@ Esta pregunta ya apareció cuando escribí sobre [La hipótesis de que parte del
 
 Por ahora, la destrucción creativa me parece una lente mejor que los dos extremos: “La IA lo eliminará todo” y “siempre ha sido así, así que no hay nada nuevo”. Ayuda a preguntar qué se está creando, qué está perdiendo valor y quién absorbe los costes de la transición.
 
-La siguiente pregunta es menos histórica y más operativa: si el cambio está en marcha, ¿cómo transforma una organización la nueva tecnología en innovación? Este es el tema del siguiente texto de la secuencia: [Peter Drucker y IA: la innovación comienza después de la demostración](/es/tecnologia/peter-drucker-y-la-ia-la-innovacion-empieza-despues-de-la-demostracion/). En la tercera parte, aplico ambas lecturas a la pregunta [dónde está el valor cuando el software se vuelve más barato construir](/es/tecnologia/software-mas-barato-el-valor-puede-pasar-de-la-interfaz-a-las-operaciones/).
+La siguiente pregunta es menos histórica y más operativa: si el cambio está en marcha, ¿cómo transforma una organización la nueva tecnología en innovación? Este es el tema del siguiente texto de la secuencia: [Peter Drucker y IA: la innovación comienza después de la demostración](/es/tecnologia/peter-drucker-y-la-ia-la-innovacion-empieza-despues-de-la-demostracion/). En la tercera parte, aplico ambas lecturas a la pregunta [dónde está el valor cuando cuesta menos desarrollar software](/es/tecnologia/software-mas-barato-el-valor-puede-pasar-de-la-interfaz-a-las-operaciones/).
 
 ## Referencia
 

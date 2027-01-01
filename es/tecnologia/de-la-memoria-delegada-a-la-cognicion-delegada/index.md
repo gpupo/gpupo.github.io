@@ -22,28 +22,29 @@ Un [estudio publicado en 2011](https://doi.org/10.1126/science.1207745) sugirió
   <figcaption>Módulos RAM. An-d / <a href="https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-La IA generativa crea un cambio diferente. No solo localiza información. Resume, organiza, compara y sugiere una estructura inicial para el problema. Estamos empezando a delegar el procesamiento, no solo la memoria.
+La IA generativa da un paso más. Resume, organiza y compara la información que encuentra. Incluso puede sugerir cómo plantear el problema. Empezamos a delegar parte del razonamiento.
 
 ## Dos oleadas de delegación
 
 En la primera oleada, la información era abundante. La habilidad más importante se convirtió en buscar, comparar y verificar fuentes. La síntesis seguía siendo responsabilidad de quien leyera.
 
-En el segundo, hacemos una pregunta y recibimos una respuesta ya organizada. En lugar de recoger fragmentos, pedimos una explicación. En lugar de armar una lista de alternativas, pedimos una comparación.
+En la segunda, hacemos una pregunta y recibimos una respuesta ya organizada. En lugar de recoger fragmentos, pedimos una explicación. En lugar de armar una lista de alternativas, pedimos una comparación.
 
 Esto reduce el esfuerzo inicial, pero también puede reducir el tiempo que pasamos formulando el problema. El modelo ofrece una estructura antes de que sepamos si esa es la estructura correcta.
 
-## El contratista llega preprocesado
+## El cliente ya ha consultado a la IA
+{: id="el-contratista-llega-preprocesado"}
 
-Este efecto cambia las relaciones profesionales. Un cliente puede llegar a una reunión después de consultar un modelo, comparar enfoques y armar una lista de requisitos. Un candidato puede usar IA para preparar preguntas. Un equipo puede recibir un borrador arquitectónico antes de la primera conversación.
+Este efecto cambia las relaciones profesionales. Un cliente puede llegar a una reunión después de consultar un modelo, comparar enfoques y armar una lista de requisitos. Un candidato puede usar IA para preparar preguntas. Un equipo puede recibir un primer diseño de la arquitectura antes de la primera conversación.
 
-El acceso a la información ya no es el principal diferenciador. Comienzan a pesar más:
+Cuando todos tenemos acceso a la información, otras capacidades cobran más peso.
 
-- separar una buena respuesta de una respuesta meramente plausible.
-- experiencia para reconocer las restricciones que el modelo no recibió;
-- capacidad para adaptar una recomendación al contexto real
+- el criterio para distinguir una buena respuesta de otra que solo parece plausible;
+- experiencia para reconocer las restricciones que nadie comunicó al modelo;
+- la capacidad de adaptar una recomendación al contexto real;
 - disposición a asumir la responsabilidad de la decisión.
 
-La producción de un texto inicial era barata. La calidad discernible sigue siendo costosa.
+Redactar un primer borrador se ha abaratado. Evaluar su calidad sigue siendo costoso.
 
 ## Amplificar o externalizar
 
@@ -51,6 +52,6 @@ El riesgo no es utilizar la IA para resumir una reunión o proponer alternativas
 
 Intentaría mantener algunas tareas deliberadamente humanas: definir el problema, establecer las suposiciones, cuestionar la recomendación y elegir los criterios de éxito. La IA puede ayudar a explorar y organizar, pero la decisión aún debe ser entendida por alguien.
 
-Una práctica simple es pedir al modelo dos cosas separadas: primero, una propuesta; luego, los datos que necesitaría para estar equivocado y las hipótesis que apoyan la propuesta. Esto hace visible la parte que normalmente se oculta detrás del texto que fluye.
+Primero pediría al modelo una propuesta. Después le preguntaría en qué supuestos se basa y qué datos demostrarían que se equivoca. La fluidez del texto puede ocultar ambas cosas.
 
-La primera ola cambió nuestra relación con la memoria, la segunda cambia nuestra relación con la formulación, no es para evitar la herramienta, sino para entender si está expandiendo nuestra capacidad o reemplazando el esfuerzo de pensar.
+Los buscadores cambiaron lo que necesitábamos recordar. La IA generativa cambia cómo planteamos los problemas. ¿Nos ayuda a pensarlos mejor o está haciendo ese esfuerzo por nosotros?

@@ -131,7 +131,7 @@ Para aquellos que ya trabajan con Git y necesitan mantener las presentaciones t�
 
 Empezaría con un mazo existente y un problema específico: una diapositiva densa, un pasaje que no conecta dos ideas o un diagrama difícil de explicar. Le daría al agente el objetivo y las fuentes, revisaría la diferencia y abriría el resultado en el navegador.
 
-El argumento y el ensayo permanecen conmigo. El cambio solo merece quedarse cuando ayuda a explicar el tema a esa audiencia, en el tiempo que tengo para presentarlo.
+Tomo la decisión final en el ensayo. Si el cambio me ayuda a explicar el tema a ese público en el tiempo disponible, lo conservo.
 
 
 

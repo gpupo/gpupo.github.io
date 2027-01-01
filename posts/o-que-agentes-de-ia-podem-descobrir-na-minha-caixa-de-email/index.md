@@ -116,4 +116,4 @@ Posso definir novos procedimentos de trabalho, experimentá-los e modificá-los 
 
 Esse experimento modifica um pouco a maneira como penso sobre [software pessoal](/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/). Em vez de procurar um aplicativo que resolva todas as minhas necessidades, posso construir pequenas capacidades reutilizáveis sobre as ferramentas que já utilizo.
 
-Ainda tenho muitas rotinas para testar. Mas o primeiro resultado já foi suficiente para mudar minha percepção sobre algo que esteve à minha disposição durante anos: uma caixa de e-mail não é apenas um lugar onde recebemos mensagens. É também um acervo histórico que podemos voltar a investigar.
+Ainda tenho várias rotinas para testar. A primeira já me deu um motivo para voltar aos e-mails antigos. Ao lado do diário e das notas, aquelas mensagens ajudam a reconstruir uma parte da minha história.

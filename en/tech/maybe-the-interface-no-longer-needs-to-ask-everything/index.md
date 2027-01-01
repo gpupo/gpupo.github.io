@@ -329,4 +329,4 @@ It's quite possible that some things will become forms again because they simply
 
 But the form is no longer my automatic response.
 
-And just this change of question is already changing the way I'm thinking about interfaces.
+Now, before I draw the fields, I ask myself what I’ll need to check once the agent has interpreted my request.

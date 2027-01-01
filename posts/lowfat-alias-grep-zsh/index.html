@@ -61,8 +61,8 @@
 <meta property="og:title" content="Quando o shell-init do Lowfat colide com um alias de grep no Zsh" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele." />
-<meta property="og:description" content="Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele." />
+<meta name="description" content="Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat." />
+<meta property="og:description" content="Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat." />
 <link rel="canonical" href="https://www.gpupo.com/posts/lowfat-alias-grep-zsh/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/lowfat-alias-grep-zsh/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-13T00:00:00-03:00","datePublished":"2026-08-13T00:00:00-03:00","description":"Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele.","headline":"Quando o shell-init do Lowfat colide com um alias de grep no Zsh","image":{"alt":"Janelas azuis de terminal sobrepostas com comandos e saídas de texto.","width":1280,"height":733,"url":"https://www.gpupo.com/assets/images/lowfat-alias-grep-zsh/unix-shell.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/lowfat-alias-grep-zsh/"},"url":"https://www.gpupo.com/posts/lowfat-alias-grep-zsh/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-13T00:00:00-03:00","datePublished":"2026-08-13T00:00:00-03:00","description":"Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat.","headline":"Quando o shell-init do Lowfat colide com um alias de grep no Zsh","image":{"alt":"Janelas azuis de terminal sobrepostas com comandos e saídas de texto.","width":1280,"height":733,"url":"https://www.gpupo.com/assets/images/lowfat-alias-grep-zsh/unix-shell.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/lowfat-alias-grep-zsh/"},"url":"https://www.gpupo.com/posts/lowfat-alias-grep-zsh/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -127,7 +128,7 @@
   "url": "https://www.gpupo.com/posts/lowfat-alias-grep-zsh/",
   "name": "Quando o shell-init do Lowfat colide com um alias de grep no Zsh",
   "headline": "Quando o shell-init do Lowfat colide com um alias de grep no Zsh",
-  "description": "Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele.",
+  "description": "Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-08-13T00:00:00-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Relato de um conflito entre o shell-init do Lowfat e um alias existente no meu Zsh, e da configuração que mantive depois dele.</p>
+    <p class="post-deck">Uma função, sete aliases e uma verificação do binário foram o que ficou no meu Zsh depois do erro de sintaxe com o Lowfat.</p>
     
   </header>
 
@@ -622,9 +631,7 @@ uma das opções, ao lado de hooks, plugins e uso direto. Meu resultado não mos
 que essa integração falha em qualquer instalação. Mostra apenas o que aconteceu
 quando o script gerado encontrou um alias <code class="language-plaintext highlighter-rouge">grep</code> que já existia no meu Zsh.</p>
 
-<p>Hoje o arquivo contém uma função, sete aliases e a verificação do binário. Abro
-o shell, os comandos passam pelo Lowfat e o erro de parsing não reaparece. É o
-estado que ficou depois daquele teste.</p>
+<p>Hoje o arquivo tem uma função, sete aliases e uma verificação do binário. Quando abro o Zsh, os comandos passam pelo Lowfat e o erro de sintaxe não volta.</p>
 
   </div>
 
@@ -984,6 +991,8 @@ estado que ficou depois daquele teste.</p>
         
       
         
+      
+        
           
           
         
@@ -1161,369 +1170,6 @@ estado que ficou depois daquele teste.</p>
     
       
         
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-          
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
       
         
       
@@ -2079,6 +1725,8 @@ estado que ficou depois daquele teste.</p>
         
       
         
+      
+        
           
           
         
@@ -2254,6 +1902,375 @@ estado que ficou depois daquele teste.</p>
         
       
     
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+          
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+      
+        
       
         
           
@@ -2832,6 +2849,14 @@ estado que ficou depois daquele teste.</p>
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

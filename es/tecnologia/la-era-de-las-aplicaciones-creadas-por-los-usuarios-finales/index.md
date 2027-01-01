@@ -85,14 +85,14 @@ Função no ouvido Te pide que escuches si un acorde se siente en reposo, mueve 
 
 Después de los ejercicios de inglés y de entrenamiento auditivo, me aventuré a componer. [*No quiero que la IA escriba mi música*](/es/musica/no-quiero-que-la-ia-escriba-mi-musica/).
 
-Auxiliary Verb — Resuelve el auxiliar introduce a Aux, el ladrón S, para ayudarte a practicar inglés.
+Auxiliary Verb — Resuelve el auxiliar introduce a Aux, el ladrón de la S, para ayudarte a practicar inglés.
 
 <a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Auxiliary Verb — Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a>
 
 
 <figure class="editorial-photo">
   <a href="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">
-    <img src="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, el ladrón S, por encima de una frase en inglés con un espacio en blanco y cuatro opciones de verbo auxiliar." width="1280" height="950" loading="lazy" decoding="async">
+    <img src="/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, el ladrón de la S, por encima de una frase en inglés con un espacio en blanco y cuatro opciones de verbo auxiliar." width="1280" height="950" loading="lazy" decoding="async">
   </a>
   <figcaption>Captura de pantalla de Verbo Auxiliar — Resuelve el verbo Auxiliar en Muse.</figcaption>
 </figure>

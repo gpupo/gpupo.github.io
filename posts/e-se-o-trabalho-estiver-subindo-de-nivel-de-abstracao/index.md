@@ -394,5 +394,4 @@ Provavelmente descobriremos no caminho.
 
 Enquanto isso, prefiro aprender a operar nos dois mundos:
 
-**entender profundamente o trabalho e, ao mesmo tempo, aprender a construir
-sistemas capazes de realizá-lo.**
+**conhecer o trabalho a ponto de conseguir fazê-lo e aprender a projetar os sistemas que vão executá-lo.**

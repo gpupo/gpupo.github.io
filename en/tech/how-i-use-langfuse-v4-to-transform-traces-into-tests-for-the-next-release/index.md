@@ -405,4 +405,4 @@ At this point, the question is no longer just “what did the model answer?” a
 
 > **How do we know if this system is getting better?**
 
-For me, this is one of the central questions of AI Engineering in 2026.
+That’s the question I want to answer before the next release.

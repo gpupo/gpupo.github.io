@@ -4,6 +4,8 @@
   
   
   
+  
+  
   <url>
     <loc>https://www.gpupo.com/about/</loc>
   </url>
@@ -184,6 +186,8 @@
   
   
   
+  
+  
   <url>
     <loc>https://www.gpupo.com/notas/</loc>
   </url>
@@ -304,6 +308,13 @@
     <loc>https://www.gpupo.com/en/authors/rosie/</loc>
   </url>
   
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
   
   
   
@@ -1638,6 +1649,62 @@
   
   
   
+  <url>
+    <loc>https://www.gpupo.com/notas/atacar-o-agente-pela-fatura/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/editar-video-conversando-com-o-agente/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/engenharia-reversa-da-musica/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/ia-contra-artistas/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/o-mesmo-agente-em-php-go-e-rust/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/o-som-precisa-de-sangue/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/um-livro-de-1974-instruindo-uma-ia/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/</loc>
+    <lastmod>2027-01-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
   
   <url>
     <loc>https://www.gpupo.com/escrita/o-que-murakami-mudou-na-minha-escrita/</loc>
@@ -1724,7 +1791,7 @@
   
   
   <url>
-    <loc>https://www.gpupo.com/escrita/a-sexta-feira-nao-sabe-o-que-aconteceu-na-terca/</loc>
+    <loc>https://www.gpupo.com/escrita/uma-agenda-para-folhear-as-notas-do-obsidian/</loc>
     <lastmod>2026-12-31T00:00:00-03:00</lastmod>
   </url>
   

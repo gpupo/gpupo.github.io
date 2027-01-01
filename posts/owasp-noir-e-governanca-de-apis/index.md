@@ -10,7 +10,7 @@ Tags: APIs, Segurança da informação, Governança, Engenharia de software, OWA
 
 ---
 
-Uma equipe troca a versão de uma API e atualiza o contrato. A versão antiga some da documentação. Isso não responde à pergunta operacional: alguém desligou a versão antiga em todos os ambientes?
+Uma equipe publica uma versão nova da API e retira a anterior da documentação. Quem confere se a versão antiga foi desligada em todos os ambientes?
 
 A pergunta também vale no sentido contrário. Uma rota pode existir no código, mas não estar ativa em produção. Pode depender de uma configuração, ficar atrás de um gateway ou pertencer a um serviço que nem está implantado naquele ambiente.
 
@@ -63,6 +63,6 @@ Em [Quando o atacante também tem um agente de IA](/posts/quando-o-atacante-tamb
 
 O Noir oferece contexto estruturado para revisão assistida por IA. Eu usaria um agente para resumir o que mudou, apontar o arquivo que sustenta cada observação e listar o que ainda falta confirmar. Começaria pelas regras estáticas, sem o recurso opcional de inferir rotas com um modelo. Caso precisasse desse recurso para um framework pouco coberto, manteria os resultados inferidos separados dos extraídos e verificaria o que seria enviado ao provedor antes de usar código privado. A documentação [detalha o que é enviado ao provedor](https://owasp-noir.github.io/noir/get_started/ai_power/#what-gets-sent), incluindo o conteúdo completo dos arquivos selecionados, e lista os [provedores disponíveis](https://owasp-noir.github.io/noir/usage/ai_providers/).
 
-Meu critério para adotar a ferramenta é simples: ela precisa ajudar alguém a tomar uma decisão melhor sobre uma mudança concreta. Se o resultado for só um inventário maior para manter, a equipe ganhou mais uma fila. Se uma mudança de acesso chega ao revisor com evidência suficiente para ele decidir antes do deploy, o inventário passou a servir à revisão.
+Eu adotaria a ferramenta se o relatório ajudasse o revisor a decidir, antes do deploy, o que fazer com uma mudança de acesso. Se a equipe só ganhar mais um inventário para manter, prefiro parar no teste.
 
 *Este texto se baseia na documentação dos projetos e da OWASP. Não executei as ferramentas para este artigo; o exemplo de exportação é hipotético.*

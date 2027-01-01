@@ -65,4 +65,4 @@ Before approving the next integration, I would start with one component and ask 
 > If it stops being reliable today, where does the incident first meet
 > real limit?
 
-If the answer isn't in the diagram, the policy, and a test, perhaps this is the security effort we already need to put into the 2027 plan.
+I’d look for the answer in the diagram, the access policy and a test. Any gap gives me a starting point for the 2027 security plan.

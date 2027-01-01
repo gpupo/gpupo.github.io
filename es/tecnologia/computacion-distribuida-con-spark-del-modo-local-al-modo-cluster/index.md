@@ -15,11 +15,11 @@ Tags: Datos, Arquitectura, Apache Spark
 
 ---
 
-La división del procesamiento en varias máquinas puede aumentar la capacidad, pero también introduce la coordinación, la transferencia de datos y nuevos modos de falla. Para grupos pequeños, un programa local a menudo termina antes de que un clúster pueda distribuir el trabajo.
+La división del procesamiento en varias máquinas puede aumentar la capacidad, pero también introduce la coordinación, la transferencia de datos y nuevos modos de fallo. Para conjuntos de datos pequeños, un programa local a menudo termina antes de que un clúster pueda distribuir el trabajo.
 
 <figure class="editorial-photo">
   <img src="/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp" alt="Los técnicos trabajan en un pasillo entre filas de gabinetes de ordenador conectados." width="800" height="543" loading="lazy" decoding="async">
-  <figcaption>Un clúster de ordenadores MEMWARE. MEMWARE Computer GmbH / <a href="https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+  <figcaption>Un clúster de ordenadores MEGWARE. MEGWARE Computer GmbH / <a href="https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
 La computación distribuida tiene sentido cuando la carga excede de forma recurrente los recursos de una máquina, cuando el tiempo disponible requiere paralelismo o cuando los datos ya están almacenados de forma distribuida. No es automáticamente sinónimo de velocidad, disponibilidad o procesamiento en tiempo real.
@@ -28,7 +28,7 @@ Apache Spark ayuda a hacer visibles estas diferencias porque el mismo programa p
 
 ## Qué cambia cuando se distribuye el trabajo
 
-Una aplicación Spark tiene un proceso de coordinación, el **conductor**, procesos que ejecutan tareas, la **ejecutores**. En un clúster, un gestor como Kubernetes, YARN o Spark asigna estos procesos. El [documentación de arquitectura][1] describe cómo el conductor envía el código y las tareas a los ejecutores.
+En una aplicación de Spark, el **driver** coordina el trabajo y los **executors** ejecutan las tareas. En un clúster, Kubernetes, YARN o el gestor integrado de Spark en modo standalone asignan los recursos para estos procesos. La [documentación de arquitectura][1] explica cómo envía el driver el código y las tareas a los ejecutores.
 
 ```text
                  agenda tarefas
@@ -49,7 +49,7 @@ Este diseño añade costes:
 * serializar datos y funciones;
 * mover datos entre ejecutores;
 * registrar los puntos de control y los resultados;
-* repetir tareas después de fallas;
+* repetir tareas después de fallos;
 * observar la capacidad, las colas y el uso de memoria.
 
 Una arquitectura distribuida necesita justificar estos costes con volumen, tiempo de procesamiento, continuidad o aislamiento operativo.
@@ -79,7 +79,7 @@ contagem.show(20, truncate=False)
 spark.stop()
 ```
 
-La primera versión de este artículo importó `SparkContex`, un nombre que no existe, y luego usó `SparkContext`. El ejemplo también corrigió el maestro como `local`, a pesar de presentarlo como una demostración de un clúster.
+La primera versión de este artículo importó `SparkContex`, un nombre que no existe, y luego usó `SparkContext`. El ejemplo también fijaba el valor de master en `local`, a pesar de presentarlo como una demostración de un clúster.
 
 El nuevo código deja la elección del entorno a `spark-submit`.
 
@@ -97,36 +97,36 @@ Este límite debe hacerse explícito: la ejecución de una biblioteca distribuid
 
 ## Luego en un cluster
 
-En el clúster, el mismo programa debe enviarse al administrador elegido. Además de la dirección maestra, hay decisiones que el ejemplo local no cubre:
+En el clúster, el mismo programa debe enviarse al administrador elegido. Además de la dirección del master, hay decisiones que el ejemplo local no cubre:
 
-* donde se almacena el archivo `dados/*.txt`;
+* dónde se almacenan los archivos que coinciden con `dados/*.txt`;
 * cómo acceden todos los ejecutores a la entrada;
 * cuántas particiones se crearán;
-* Cuánta CPU y memoria recibe cada ejecutor;
-* donde se mantendrán los registros y los resultados;
+* cuánta CPU y memoria recibe cada ejecutor;
+* dónde se guardarán los registros y los resultados;
 * cómo se distribuyen las credenciales;
-* ¿Qué sucede cuando el conductor o el ejecutor falla?
+* qué ocurre si falla el driver o un ejecutor.
 
-[Guía del clúster de chispas][1] muestra los administradores y el ciclo de asignación del ejecutor compatibles. El comando exacto depende del entorno. Copiar una `--master` sin explicar el almacenamiento, la red y las credenciales produce una configuración que parece distribuida pero puede no ser operable.
+La [guía de clústeres de Spark][1] describe los gestores compatibles y el ciclo de asignación de los ejecutores. El comando exacto depende del entorno. Copiar un `--master` sin explicar el almacenamiento, la red y las credenciales produce una configuración que parece distribuida pero puede no ser operable.
 
 ## La tolerancia a fallos tiene condiciones
 
-Spark puede recalcular particiones perdidas de un RDD a partir de las transformaciones que las originaron, como se documenta en el [Guía de RDD][2]. Esto no significa que cualquier fallo será transparente.
+Spark puede recalcular particiones perdidas de un RDD a partir de las transformaciones que las originaron, como se documenta en la [guía de RDD][2]. Esto no significa que cualquier fallo será transparente.
 
 Existen diferentes situaciones:
 
 * una tarea puede repetirse después de la pérdida de un ejecutor;
-* el conductor puede cerrar y llevar la aplicación con él;
-* la fuente no puede permitir la relectura;
-* escritura externa puede producir efectos duplicados;
-* los datos mantenidos justo fuera de la secuencia reproducible pueden perderse;
+* si el driver se detiene, puede terminar la aplicación;
+* es posible que la fuente no permita volver a leer los datos;
+* repetir una escritura en un sistema externo puede producir efectos duplicados;
+* los datos que solo se conservan fuera del proceso reproducible pueden perderse;
 * un clúster sin capacidad disponible puede no estar disponible incluso con reintento automático.
 
-Las garantías dependen de la fuente, operación, destino y configuración de recuperación. “Distribuido” describe dónde ocurre el trabajo; “tolerante a fallos” describe cómo reacciona el sistema a fallas específicas.
+Las garantías dependen de la fuente, operación, destino y configuración de recuperación. “Distribuido” describe dónde ocurre el trabajo; “tolerante a fallos” describe cómo reacciona el sistema a fallos específicos.
 
 ## Streaming no significa tiempo real
 
-El Streaming estructurado le permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.
+Structured Streaming permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.
 
 [La documentación de Structured Streaming][3] distingue las fuentes que permiten recuperar los offsets de las que solo sirven para hacer pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia a fallos de extremo a extremo.
 
@@ -140,18 +140,19 @@ evento disponible en el origen
 
 Según el margen sea de segundos, minutos u horas, elegiría soluciones distintas. Distribuir el procesamiento puede aumentar la capacidad, pero no determina por sí solo la latencia.
 
-## ¿Cuándo empezaría sin el Cluster?
+## ¿Cuándo empezaría sin un clúster?
+{: id="cuándo-empezaría-sin-el-cluster"}
 
-Seguiría procesando localmente mientras:
+Mantendría el procesamiento local mientras se cumplan estas condiciones:
 
-* los datos encajan con margen en una máquina;
-* el tiempo de ejecución cumple con la ventana disponible;
-* un fallo puede resolverse repitiendo el trabajo;
-* El costo de operación del clúster excede el costo de la carga.
+* los datos quepan con margen en una máquina;
+* el tiempo de ejecución cumpla con la ventana disponible;
+* un fallo pueda resolverse repitiendo el trabajo;
+* el coste de operar el clúster supere el coste de la carga.
 
 Migraría cuando las mediciones muestren un límite recurrente y haya un límite claro para particionar los datos. Antes de eso, optimizar la lectura, el formato, los filtros y las consultas puede resolver el problema con menos componentes.
 
-El siguiente paso práctico es ejecutar el mismo trabajo con un conjunto representativo, duración de grabación, lectura de volumen, datos movidos y memoria utilizada. Estos números permiten decidir si la distribución resuelve un límite real o simplemente agrega infraestructura.
+El siguiente paso es ejecutar el mismo trabajo con datos representativos y registrar cuánto tarda, qué volumen de datos lee y mueve y cuánta memoria consume. Con esas cifras puedes decidir si distribuir el trabajo resuelve un problema de capacidad o solo añade infraestructura.
 
 [1]: https://spark.apache.org/docs/latest/cluster-overview.html "Resumen del modo clúster: Apache Spark"
 [2]: https://spark.apache.org/docs/latest/rdd-programming-guide.html "Guía de programación RDD — Apache Spark"

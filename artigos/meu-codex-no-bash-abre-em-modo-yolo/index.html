@@ -61,8 +61,8 @@
 <meta property="og:title" content="Meu Codex no Bash abre em modo YOLO" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação." />
-<meta property="og:description" content="A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação." />
+<meta name="description" content="O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção." />
+<meta property="og:description" content="O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção." />
 <link rel="canonical" href="https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/" />
 <meta property="og:url" content="https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-09-15T00:00:00-03:00","datePublished":"2026-09-15T00:00:00-03:00","description":"A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação.","headline":"Meu Codex no Bash abre em modo YOLO","image":{"alt":"Terminal de mesa bege com teclado e texto claro sobre tela escura.","width":1280,"height":1136,"url":"https://www.gpupo.com/assets/images/meu-codex-no-bash-abre-em-modo-yolo/computer-terminal.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/"},"url":"https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-09-15T00:00:00-03:00","datePublished":"2026-09-15T00:00:00-03:00","description":"O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção.","headline":"Meu Codex no Bash abre em modo YOLO","image":{"alt":"Terminal de mesa bege com teclado e texto claro sobre tela escura.","width":1280,"height":1136,"url":"https://www.gpupo.com/assets/images/meu-codex-no-bash-abre-em-modo-yolo/computer-terminal.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/"},"url":"https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -127,7 +128,7 @@
   "url": "https://www.gpupo.com/artigos/meu-codex-no-bash-abre-em-modo-yolo/",
   "name": "Meu Codex no Bash abre em modo YOLO",
   "headline": "Meu Codex no Bash abre em modo YOLO",
-  "description": "A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação.",
+  "description": "O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-09-15T00:00:00-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">A função no meu .bashrc que sobrecarrega o comando codex com acesso pleno e sem pedidos de aprovação.</p>
+    <p class="post-deck">O que acontece quando digito codex numa sessão que carrega meu .bashrc e por que o alcance dos comandos merece atenção.</p>
     
   </header>
 
@@ -538,10 +547,7 @@ a <a href="https://learn.chatgpt.com/docs/developer-commands?surface=cli">docume
 É o que costumo chamar de modo YOLO: o Codex pode agir no ambiente sem me pedir
 licença a cada comando.</p>
 
-<p>Essa sobrecarga vale para as sessões Bash que carregam meu <code class="language-plaintext highlighter-rouge">~/.bashrc</code>. Num novo
-terminal, <code class="language-plaintext highlighter-rouge">codex</code> já passa pela função; as demais opções que eu digitar continuam
-chegando ao executável. Como o acesso é amplo, o pedido que faço ao agente e os
-arquivos disponíveis naquela sessão continuam importando.</p>
+<p>A função vale nas sessões do Bash que carregam meu <code class="language-plaintext highlighter-rouge">~/.bashrc</code>. Quando digito <code class="language-plaintext highlighter-rouge">codex</code>, as demais opções que eu passar chegam ao executável. Com esse acesso, preciso prestar atenção tanto ao pedido que faço quanto aos arquivos disponíveis na sessão.</p>
 
   </div>
 
@@ -707,6 +713,8 @@ arquivos disponíveis naquela sessão continuam importando.</p>
     <ul>
       
     
+      
+        
       
         
           
@@ -1458,7 +1466,11 @@ arquivos disponíveis naquela sessão continuam importando.</p>
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -2009,6 +2021,14 @@ arquivos disponíveis naquela sessão continuam importando.</p>
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

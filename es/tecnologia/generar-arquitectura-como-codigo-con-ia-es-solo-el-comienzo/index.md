@@ -225,4 +225,4 @@ Pero el salto más importante no ocurre cuando ponemos más IA en el proceso.
 
 Esto sucede cuando podemos combinar **IA para lidiar con la ambigüedad, software para verificar los hechos y personas para asumir la responsabilidad de las decisiones**.
 
-Tal vez es esta combinación la que separa un experimento interesante de una verdadera capacidad operativa.
+Para mí, la prueba llega cuando alguien vuelve a modificar el diagrama. Si el cambio infringe una regla, ¿quién lo detecta y qué ocurre después?

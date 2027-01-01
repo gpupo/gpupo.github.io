@@ -64,7 +64,7 @@ No build, verifico se cada artigo elegível tem seu Markdown, se a alternativa a
 
 Se eu estivesse montando outro site editorial, começaria por um artigo e testaria o caminho completo. Abriria o HTML pelo endereço público, seguiria a alternativa Markdown anunciada e conferiria se ela dá informação suficiente para citar o texto. O índice ajuda quando há vários caminhos a percorrer. O formulário faz sentido quando quero dar ao visitante a opção de começar por uma pergunta.
 
-No gpupo.com, a pergunta pode passar por um agente e atravessar vários textos. Quando uma resposta atribuir algo a mim, quero que o leitor consiga abrir a página de onde a afirmação saiu e conferir o que escrevi.
+Uma resposta pode reunir trechos de vários artigos meus. Quando o agente atribui uma afirmação a mim, quero que o leitor possa abrir a página certa e conferir o que escrevi.
 
 [inicio]: /#ask-my-texts-home-title
 [cloudflare-markdown]: https://blog.cloudflare.com/markdown-for-agents/

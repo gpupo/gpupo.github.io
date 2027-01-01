@@ -197,4 +197,4 @@ Também forneci três contratos anteriores como referência. Os PDFs foram prese
 
 O Markdown fica como versão editável; o HTML independente é destinado à impressão em A4. Os modelos não reaproveitam automaticamente dados pessoais dos exemplos, e um recibo depende da confirmação de recebimento.
 
-Hoje consigo pedir a preparação de um anúncio apontando para sua ficha e confirmar os dados que faltam. O agente transforma essas informações em arquivos que posso ler, revisar e manter. Eu continuo fotografando os equipamentos, decidindo as condições e conversando com os interessados.
+Hoje, para preparar um anúncio, aponto o agente para a ficha do equipamento e confirmo os dados que faltam. Recebo arquivos que consigo revisar e atualizar. As fotos, as condições de venda e a conversa com quem se interessou continuam comigo.

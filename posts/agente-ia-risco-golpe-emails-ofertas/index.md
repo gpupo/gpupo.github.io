@@ -1,4 +1,4 @@
-# Usando um agente de IA para avaliar o risco de golpe em e-mails de ofertas
+# Como avaliei com IA uma proposta de emprego que me pareceu suspeita
 
 Published: 2026-11-18
 Author: Gilmar Pupo
@@ -160,7 +160,7 @@ Não precisei demonstrar que a mensagem era fraudulenta para tomar essa decisão
 
 Na época da IA, em que uma mensagem convincente pode nos deixar em dúvida sobre o que é real, vejo cada vez mais espaço para assistentes digitais nos ajudarem a verificar o que recebemos. Neste caso, o agente me ajudou a pesquisar, comparar informações e perceber o que ainda não estava comprovado.
 
-Quero esse tipo de ajuda por perto: um assistente que me ajude a fazer perguntas melhores e buscar evidências antes de confiar. Inclusive quando a resposta que precisa ser conferida é a da própria IA.
+É para isso que quero um agente por perto. Ele me ajuda a formular perguntas e procurar evidências antes de confiar, inclusive quando a resposta que preciso conferir é a dele.
 
 
 

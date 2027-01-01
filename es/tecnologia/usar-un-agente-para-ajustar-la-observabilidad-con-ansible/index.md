@@ -15,22 +15,22 @@ Tags: Observabilidad, AI, Ansible, Grafana, Operaciones
 
 ---
 
-La configuración de la observabilidad a menudo requiere un ciclo agotador: cambiar una configuración, publicar, acceder a la máquina, observar el resultado y repetir. Encontré un flujo de trabajo más rápido al dar al agente de IA Ansible y al proyecto, lo que le permite ajustar los registros mientras observé la salida a través de SSH.
+Cada ajuste de los registros me obligaba a cambiar la configuración, desplegarla, conectarme al equipo y comprobar el resultado. Encontré una forma más rápida. Di al agente de IA acceso a Ansible y al proyecto para que ajustara los registros mientras yo seguía la salida por SSH.
 
 <figure class="editorial-photo">
   <img src="/assets/images/observabilidade-com-agente-e-ansible/control-room.webp" alt="Una fotografía en blanco y negro de los operadores que monitorean los instrumentos en un panel curvo." width="1280" height="789" loading="lazy" decoding="async">
   <figcaption>La sala de control de la central eléctrica de Lucens en 1968. Josef Schmid / <a href="https://commons.wikimedia.org/wiki/File:Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-El agente podía trabajar en la configuración de la aleación, los paneles de Grafana y la configuración de la aplicación. La ventaja era no permitir ningún cambio. Se trataba de reducir el tiempo entre una hipótesis y la evidencia en el entorno.
+El agente podía modificar la configuración de Alloy y de las aplicaciones, además de los paneles de Grafana. Lo que me ahorraba tiempo era poder contrastar enseguida una hipótesis con los datos del entorno. Para eso no hacía falta darle carta blanca.
 
 ## El bucle de retroalimentación
 
 Organizaría el trabajo así:
 
-1. describir el síntoma y el signo que necesito observar;
+1. describir el síntoma y la señal que necesito observar;
 2. pedir al agente un pequeño cambio;
-3. ejecutar el libro de jugadas en un objetivo controlado;
+3. ejecutar el playbook en un entorno controlado;
 4. monitorear registros y métricas a través de SSH;
 5. comparar el resultado con la hipótesis;
 6. mantener o revertir el cambio.
@@ -41,19 +41,19 @@ Ansible es importante porque convierte el cambio en algo repetible. El agente pu
 
 Darle a un agente acceso operativo sin restricciones es una forma rápida de crear un incidente. Comenzaría con permisos de lectura y recopilación. Para cambios requeriría:
 
-- un entorno de prueba u objetivo explícitamente seleccionados;
-- credenciales con menos privilegios;
-- antes de la ejecución;
-- validación de sintaxis y pruebas de libro de jugadas;
+- un entorno de pruebas o un destino elegido expresamente;
+- credenciales con los privilegios mínimos necesarios;
+- revisar el diff antes de la ejecución;
+- validación de sintaxis y pruebas del playbook;
 - registro de acciones;
 - confirmación humana de cambios de red, datos o disponibilidad.
 
-También separaría al agente que investiga del agente u operador que solicita la autorización, lo que reduce la posibilidad de que una mala interpretación se convierta en un cambio permanente.
+También separaría al agente que investiga del agente u operador que aplica el cambio, lo que reduce la posibilidad de que una mala interpretación se convierta en un cambio permanente.
 
 ## ¿Qué se gana con esto?
 
-El ahorro de tiempo aparece en la solución de problemas repetitiva: ajustar una consulta, agregar un campo, corregir una etiqueta o mejorar un panel de control. El agente puede realizar varias iteraciones mientras el operador observa el efecto.
+El ahorro de tiempo aparece en las tareas repetitivas de diagnóstico: ajustar una consulta, agregar un campo, corregir una etiqueta o mejorar un panel de control. El agente puede realizar varias iteraciones mientras el operador observa el efecto.
 
-Esto no sustituye el conocimiento de observabilidad, sino que sigue siendo necesario saber qué señal representa el comportamiento del sistema, distinguir la ausencia de datos de la ausencia de un problema y evitar cuadros de mando que simplemente acumulan gráficos.
+Sigue siendo necesario saber qué señal representa el comportamiento del sistema, distinguir la ausencia de datos de la ausencia de un problema y evitar cuadros de mando que simplemente acumulan gráficos.
 
-Un buen flujo de trabajo hace que la operación sea más rápida sin opacarla. Agente para explorar, Posibilidad de iterar, observabilidad para verificar y una persona para decidir cuándo el cambio debe permanecer.
+Usaría el agente para explorar soluciones, Ansible para repetir los cambios y los datos de observabilidad para comprobar el resultado. Una persona decide si se mantiene el cambio.

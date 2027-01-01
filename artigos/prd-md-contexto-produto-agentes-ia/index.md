@@ -209,4 +209,4 @@ Detalhes de implementação que não alteram o comportamento do produto não exi
 
 A IA pode ajudar a organizar entrevistas, tickets, regras existentes e decisões anteriores em uma primeira versão. Ela também pode apontar lacunas. Prioridade, escopo e critérios de sucesso, porém, continuam sendo decisões pelas quais o time precisa assumir responsabilidade. Gerar um documento bem estruturado não valida automaticamente o conteúdo dele.
 
-Para começar, escolha uma funcionalidade com ambiguidade recorrente e registre apenas problema, objetivo, fora do escopo e critérios de aceitação. Depois, instrua o agente a ler esse arquivo antes da próxima alteração e observe quais decisões ainda precisaram ser tomadas durante a implementação. Essas lacunas indicam o que vale acrescentar ao PRD; não a existência de um template maior.
+Eu começaria com uma mudança pequena. Registraria o problema, o público, o escopo e os critérios de aceitação. Pediria ao agente que lesse o arquivo antes de implementar a mudança. As decisões que ele ainda tiver de tomar por conta própria indicam o que falta no PRD.

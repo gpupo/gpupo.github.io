@@ -1,4 +1,4 @@
-# How I manage my personal notes in 2026 Q3: the basics of taking notes and keeping records
+# How I organize my notes and source summaries in Obsidian in Q3 2026
 
 Published: 2026-09-11
 Author: Gilmar Pupo

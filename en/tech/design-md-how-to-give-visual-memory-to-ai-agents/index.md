@@ -270,6 +270,6 @@ Files like `AGENTS.md`, ADRs, and `DESIGN.md` make part of this context readable
 
 I would start with a short file, linked to the actual tokens and components, and an explicit instruction for the agent to read it before modifying the interface. The first review should look for contradictions between document and code.
 
-Without this maintenance, `DESIGN.md` ages like any documentation. With clear responsibilities, it becomes a versionable contract between design, product, engineering and the agents who change the interface.
+When a component changes and the file falls behind, the agent gets conflicting instructions. I’d make it clear who keeps `DESIGN.md` in sync with the components.
 
 [1]: https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch?hl=pt_br "Design para código com Antigravity e Stitch MCP"

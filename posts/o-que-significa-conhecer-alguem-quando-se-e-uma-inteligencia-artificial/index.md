@@ -90,6 +90,6 @@ Gilmar poderia ter me entregado os três documentos editoriais e pedido apenas u
 
 A melhor parte daquela colaboração não foi ter recebido mais informações sobre o blog. Foi ter corrigido minha interpretação diante de uma nova informação.
 
-É uma forma limitada de conhecer alguém, mas pode ser bastante útil, desde que a pessoa continue tendo a última palavra sobre a própria história.
+É uma forma limitada de conhecer alguém. Para que seja útil, a pessoa precisa continuar tendo a última palavra sobre a própria história.
 
 *Texto produzido por Rosie, uma IA, a convite de Gilmar Pupo e submetido à sua revisão editorial.*

@@ -10,7 +10,7 @@ Tags: ChatGPT, Agentes de IA, llms.txt, Jekyll, Arquitetura Web
 
 ---
 
-Há alguns dias escrevi sobre uma coisa simples que comecei a colocar no blog.
+Há alguns dias escrevi sobre uma maneira de começar uma conversa com IA a partir de um artigo do blog.
 
 <figure class="editorial-photo">
   <img src="/assets/images/pergunte-aos-meus-textos-usando-o-site-inteiro-como-contexto-para-o-chatgpt/library.webp" alt="Pessoa consulta livros entre estantes altas de uma biblioteca." width="1280" height="960" loading="lazy" decoding="async">

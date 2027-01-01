@@ -52,7 +52,7 @@ This question already appeared when I wrote about [the hypothesis that part of t
 
 For now, creative destruction seems like a better lens to me than the two extremes: “AI will wipe out everything” and “it’s always been this way, so there’s nothing new.” It helps to ask what is being created, what is losing value, and who absorbs the costs of the transition.
 
-The next question is less historical and more operational: if change is underway, how does an organization transform new technology into innovation? This is the subject of the next text in the sequence: [Peter Drucker and AI: innovation begins after demonstration](/en/tech/peter-drucker-and-ai-innovation-starts-after-the-demonstration/). In the third part, I apply both readings to the question about [where is the value when software becomes cheaper to build](/en/tech/cheaper-software-value-can-move-from-the-interface-to-operations/).
+The next question is less historical and more operational: if change is underway, how does an organization transform new technology into innovation? This is the subject of the next text in the sequence: [Peter Drucker and AI: innovation begins after demonstration](/en/tech/peter-drucker-and-ai-innovation-starts-after-the-demonstration/). In the third part, I apply both readings to the question about [where the value lies when software becomes cheaper to build](/en/tech/cheaper-software-value-can-move-from-the-interface-to-operations/).
 
 ## Reference
 

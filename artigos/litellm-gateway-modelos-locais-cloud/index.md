@@ -1,4 +1,4 @@
-# Um endpoint para modelos locais e cloud: por que usei LiteLLM como gateway
+# Por que usei o LiteLLM para acessar modelos locais e na nuvem pelo mesmo endpoint
 
 Published: 2026-05-14
 Author: Gilmar Pupo
@@ -10,7 +10,7 @@ Tags: IA, LiteLLM, LLM, Arquitetura, Infraestrutura
 
 ---
 
-Quando uma aplicação chama um único modelo, apontar diretamente para o provedor parece a solução mais simples. O problema começa quando o mesmo ambiente passa a combinar um modelo local para tarefas baratas, um serviço remoto para demandas maiores e um provedor cloud para casos em que qualidade ou capacidade importam mais que o custo.
+Para uma aplicação que usa um só modelo, eu começaria chamando o provedor diretamente. No meu homelab, precisava combinar um modelo local para tarefas de baixo custo, um serviço remoto para demandas maiores e um provedor na nuvem para os casos em que a qualidade ou a capacidade pesavam mais que o preço.
 
 <figure class="editorial-photo">
   <img src="/assets/images/litellm-gateway-modelos-locais-cloud/router-computing.webp" alt="Cabos amarelos conectados a módulos de rede em um gabinete." width="1280" height="960" loading="lazy" decoding="async">
@@ -29,7 +29,7 @@ Aplicações, scripts e ferramentas
 modelo local  gateway remoto  provedor cloud
 ```
 
-O objetivo não era esconder a infraestrutura por completo. Era concentrar decisões que não deveriam estar espalhadas por cada cliente: qual modelo usar, onde ele está, quem pode chamá-lo, quanto custa e como observar o que está acontecendo.
+Queria decidir em um só lugar qual modelo atende a cada pedido, quem pode usá-lo e como acompanhar o custo e as falhas.
 
 ## O acoplamento aparece antes de percebermos
 
@@ -80,7 +80,7 @@ raciocinio
 embedding-local
 ```
 
-O alias é uma promessa operacional. `chat-rapido`, por exemplo, pode priorizar custo e tempo de resposta. Se o backend mudar, a promessa precisa continuar válida ou o alias deve ganhar uma nova versão.
+Quem pede `chat-rapido`, por exemplo, pode estar contando com uma resposta barata e rápida. Se eu trocar o modelo por trás desse nome, preciso manter essas condições ou criar uma nova versão do alias.
 
 ## Um arquivo de configuração torna a decisão visível
 
@@ -157,7 +157,7 @@ Isso também ajuda quando ferramentas antigas já entendem o protocolo OpenAI, m
 
 ## Fallback não é sinônimo de trocar qualquer modelo
 
-Um dos recursos mais atraentes de um gateway é poder configurar fallback. Quando um modelo fica indisponível, o proxy pode tentar outro destino. Essa capacidade é útil, mas precisa ser aplicada com critério.
+Se um modelo ficar indisponível, o proxy pode tentar outro destino. Antes de habilitar esse fallback, eu perguntaria o que o cliente aceita receber no lugar da resposta esperada.
 
 Eu separaria as tarefas em dois grupos.
 
@@ -203,7 +203,7 @@ Eu acompanharia, por alias e por consumidor:
 * concentração de uso em um único modelo;
 * falhas por limite de taxa ou timeout.
 
-Esses dados tornam uma conversa abstrata em uma decisão operacional. Se `chat-rapido` começa a receber solicitações que exigem contexto maior ou ferramentas indisponíveis localmente, isso aparece como erro, fallback ou latência. A resposta pode ser ajustar o alias, criar outro mais específico ou orientar o cliente a escolher uma capacidade diferente.
+Se `chat-rapido` começar a receber pedidos que exigem mais contexto ou ferramentas indisponíveis localmente, eu procuraria sinais nos erros, nos fallbacks e na latência. Dependendo do que encontrar, posso ajustar o alias, criar outro mais específico ou orientar o cliente a escolher um modelo com os recursos de que precisa.
 
 ## Quando eu não criaria esse gateway
 
@@ -225,4 +225,4 @@ O LiteLLM resolveu um problema de organização: separar o que a aplicação que
 
 Para começar, eu exporia dois ou três aliases com finalidades bem definidas, manteria as credenciais de provedores dentro do gateway e instrumentaria latência, erro e custo desde o primeiro cliente. Depois de observar o uso real, adicionaria roteamento, fallback ou novos destinos quando houvesse uma necessidade clara.
 
-O endpoint único não elimina as escolhas de IA. Ele as coloca em um lugar onde podem ser revisadas, testadas e operadas sem modificar cada aplicação a cada mudança de modelo.
+Quando preciso trocar um modelo, consigo revisar e testar a mudança no gateway sem editar cada aplicação.

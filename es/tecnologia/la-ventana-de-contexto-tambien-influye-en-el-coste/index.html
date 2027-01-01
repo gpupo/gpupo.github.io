@@ -61,8 +61,8 @@
 <meta property="og:title" content="La ventana de contexto también influye en el coste" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="La medición del tamaño del contexto real le ayuda a controlar los costes de LLM y decidir cuándo compactar o reiniciar una sesión de trabajo." />
-<meta property="og:description" content="La medición del tamaño del contexto real le ayuda a controlar los costes de LLM y decidir cuándo compactar o reiniciar una sesión de trabajo." />
+<meta name="description" content="Cómo uso el tamaño real de las solicitudes para decidir si conviene compactar el historial, abrir otra sesión o seguir pagando por el contexto acumulado." />
+<meta property="og:description" content="Cómo uso el tamaño real de las solicitudes para decidir si conviene compactar el historial, abrir otra sesión o seguir pagando por el contexto acumulado." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-25T13:38:32-03:00","datePublished":"2026-04-25T13:38:32-03:00","description":"La medición del tamaño del contexto real le ayuda a controlar los costes de LLM y decidir cuándo compactar o reiniciar una sesión de trabajo.","headline":"La ventana de contexto también influye en el coste","image":{"alt":"Dibujo en blanco y negro de un ábaco con hileras numeradas de cuentas.","width":1280,"height":904,"url":"https://www.gpupo.com/assets/images/custo-da-janela-de-contexto/abacus.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/"},"url":"https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-25T13:38:32-03:00","datePublished":"2026-04-25T13:38:32-03:00","description":"Cómo uso el tamaño real de las solicitudes para decidir si conviene compactar el historial, abrir otra sesión o seguir pagando por el contexto acumulado.","headline":"La ventana de contexto también influye en el coste","image":{"alt":"Dibujo en blanco y negro de un ábaco con hileras numeradas de cuentas.","width":1280,"height":904,"url":"https://www.gpupo.com/assets/images/custo-da-janela-de-contexto/abacus.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/"},"url":"https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/la-ventana-de-contexto-tambien-influye-en-el-coste/",
   "name": "La ventana de contexto también influye en el coste",
   "headline": "La ventana de contexto también influye en el coste",
-  "description": "La medición del tamaño del contexto real le ayuda a controlar los costes de LLM y decidir cuándo compactar o reiniciar una sesión de trabajo.",
+  "description": "Cómo uso el tamaño real de las solicitudes para decidir si conviene compactar el historial, abrir otra sesión o seguir pagando por el contexto acumulado.",
   "inLanguage": "es-ES",
   "datePublished": "2026-04-25T13:38:32-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">La medición del tamaño del contexto real le ayuda a controlar los costes de LLM y decidir cuándo compactar o reiniciar una sesión de trabajo.</p>
+    <p class="post-deck" itemprop="description">Cómo uso el tamaño real de las solicitudes para decidir si conviene compactar el historial, abrir otra sesión o seguir pagando por el contexto acumulado.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/custo-da-janela-de-contexto/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -404,7 +404,7 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Mientras se trabaja con LLMs en producción, una cosa quedó clara: el coste de una ejecución no solo depende del modelo elegido. El tamaño de la ventana de contexto también cambia la cuenta.</p>
+    <p>Al trabajar con modelos de lenguaje en producción, comprobé que el coste podía variar incluso con el mismo modelo según la cantidad de contexto que enviaba.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/custo-da-janela-de-contexto/abacus.webp" alt="Dibujo en blanco y negro de un ábaco con hileras numeradas de cuentas." width="1280" height="904" loading="lazy" decoding="async" />
@@ -421,11 +421,11 @@
 </h2>
     
 
-<p>En una configuración que utilicé, algunos modelos tuvieron un salto de precio cuando la entrada superó un cierto umbral, cerca de 200 mil tokens. Este valor no debe tratarse como una regla universal: los precios, los modelos y los métodos de carga cambian.</p>
+<p>En una configuración que utilicé, algunos modelos tuvieron un salto de precio cuando la entrada superó un cierto umbral, cerca de 200 mil tokens. Este valor no debe tratarse como una regla universal: los precios, los modelos y los métodos de facturación cambian.</p>
 
-<p>El principio sigue siendo válido. Si el sistema no muestra el tamaño real de la solicitud, el equipo solo averigua el coste de la factura.</p>
+<p>El principio sigue siendo válido. Si el sistema no muestra el tamaño real de la solicitud, el equipo solo descubre el coste cuando llega la factura.</p>
 
-<p>He añadido una alerta a mi agente de codificación para avisar cuando la sesión cruza un umbral configurado. La alerta no deja de funcionar automáticamente. Te permite decidir si vale la pena comprimir el historial, abrir una nueva sesión o continuar pagando por el contexto acumulado.</p>
+<p>He añadido una alerta a mi agente de codificación para avisar cuando la sesión cruza un umbral configurado. La alerta no interrumpe el trabajo. Me permite decidir si vale la pena comprimir el historial, abrir una nueva sesión o continuar pagando por el contexto acumulado.</p>
 <h2 id="qué-medir">
   
   
@@ -435,18 +435,18 @@
 </h2>
     
 
-<p>Para controlar los costos, haría un seguimiento de:</p>
+<p>Para controlar los costes, haría un seguimiento de:</p>
 
 <ul>
   <li>tokens de entrada por llamada;</li>
   <li>tokens de salida;</li>
   <li>el contexto acumulado en la sesión;</li>
-  <li>costo estimado por tarea;</li>
+  <li>coste estimado por tarea;</li>
   <li>número de compresiones y reinicios;</li>
   <li>resultado obtenido después de la reducción del contexto.</li>
 </ul>
 
-<p>También separaría el contexto necesario del contexto conveniente. Un repositorio completo puede parecer útil, pero las declaraciones irrelevantes, los registros antiguos y las respuestas repetidas aumentan el volumen sin mejorar la decisión.</p>
+<p>También separaría el contexto necesario del contexto conveniente. Un repositorio completo puede parecer útil, pero las instrucciones irrelevantes, los registros antiguos y las respuestas repetidas aumentan el volumen sin mejorar la decisión.</p>
 
 <p>Además del volumen, <a href="https://www.bpstrat.com.br/post/longer-context/">la capacidad efectiva de un contexto largo</a> necesita ser probada en la tarea real: el límite anunciado no garantiza que el modelo encontrará y usará cada pieza de información con la misma calidad.</p>
 <h2 id="comprimir-sin-perder-la-tarea">
@@ -458,11 +458,11 @@
 </h2>
     
 
-<p>La compresión no debería ser solo cortar mensajes antiguos. Conservaría el objetivo, las restricciones, las decisiones ya tomadas, los archivos cambiados, las pruebas ejecutadas y los problemas aún abiertos. El resumen debe ser un artefacto verificable, no una nueva fuente de ambigüedad.</p>
+<p>Al compactar el historial, no me limitaría a borrar mensajes antiguos. Conservaría el objetivo, las restricciones, las decisiones ya tomadas, los archivos cambiados, las pruebas ejecutadas y los problemas aún abiertos. El resumen debe ser un artefacto verificable, no una nueva fuente de ambigüedad.</p>
 
-<p>En tareas con una base de código grande, el coste del contexto debe incluirse en el diseño del flujo de trabajo. Antes de poner una automatización en producción, medía el tamaño típico de las solicitudes y establecía un presupuesto por tarea.</p>
+<p>En tareas con una base de código grande, el coste del contexto debe incluirse en el diseño del flujo de trabajo. Antes de poner una automatización en producción, mediría el tamaño habitual de las solicitudes y fijaría un presupuesto por tarea.</p>
 
-<p>El modelo es parte del costo. El contexto que le enviamos también es una decisión de ingeniería.</p>
+<p>El modelo es parte del coste. El contexto que le enviamos también es una decisión de ingeniería.</p>
 
   </div>
 

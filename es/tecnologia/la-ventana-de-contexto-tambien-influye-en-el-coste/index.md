@@ -15,7 +15,7 @@ Tags: LLM, AI, Costes, Desarrollo, Observabilidad
 
 ---
 
-Mientras se trabaja con LLMs en producción, una cosa quedó clara: el coste de una ejecución no solo depende del modelo elegido. El tamaño de la ventana de contexto también cambia la cuenta.
+Al trabajar con modelos de lenguaje en producción, comprobé que el coste podía variar incluso con el mismo modelo según la cantidad de contexto que enviaba.
 
 <figure class="editorial-photo">
   <img src="/assets/images/custo-da-janela-de-contexto/abacus.webp" alt="Dibujo en blanco y negro de un ábaco con hileras numeradas de cuentas." width="1280" height="904" loading="lazy" decoding="async">
@@ -26,31 +26,31 @@ Una sesión de desarrollo puede acumular archivos, historial, instrucciones, sal
 
 ## El límite debe ser visible
 
-En una configuración que utilicé, algunos modelos tuvieron un salto de precio cuando la entrada superó un cierto umbral, cerca de 200 mil tokens. Este valor no debe tratarse como una regla universal: los precios, los modelos y los métodos de carga cambian.
+En una configuración que utilicé, algunos modelos tuvieron un salto de precio cuando la entrada superó un cierto umbral, cerca de 200 mil tokens. Este valor no debe tratarse como una regla universal: los precios, los modelos y los métodos de facturación cambian.
 
-El principio sigue siendo válido. Si el sistema no muestra el tamaño real de la solicitud, el equipo solo averigua el coste de la factura.
+El principio sigue siendo válido. Si el sistema no muestra el tamaño real de la solicitud, el equipo solo descubre el coste cuando llega la factura.
 
-He añadido una alerta a mi agente de codificación para avisar cuando la sesión cruza un umbral configurado. La alerta no deja de funcionar automáticamente. Te permite decidir si vale la pena comprimir el historial, abrir una nueva sesión o continuar pagando por el contexto acumulado.
+He añadido una alerta a mi agente de codificación para avisar cuando la sesión cruza un umbral configurado. La alerta no interrumpe el trabajo. Me permite decidir si vale la pena comprimir el historial, abrir una nueva sesión o continuar pagando por el contexto acumulado.
 
 ## Qué medir
 
-Para controlar los costos, haría un seguimiento de:
+Para controlar los costes, haría un seguimiento de:
 
 - tokens de entrada por llamada;
 - tokens de salida;
 - el contexto acumulado en la sesión;
-- costo estimado por tarea;
+- coste estimado por tarea;
 - número de compresiones y reinicios;
 - resultado obtenido después de la reducción del contexto.
 
-También separaría el contexto necesario del contexto conveniente. Un repositorio completo puede parecer útil, pero las declaraciones irrelevantes, los registros antiguos y las respuestas repetidas aumentan el volumen sin mejorar la decisión.
+También separaría el contexto necesario del contexto conveniente. Un repositorio completo puede parecer útil, pero las instrucciones irrelevantes, los registros antiguos y las respuestas repetidas aumentan el volumen sin mejorar la decisión.
 
 Además del volumen, [la capacidad efectiva de un contexto largo](https://www.bpstrat.com.br/post/longer-context/) necesita ser probada en la tarea real: el límite anunciado no garantiza que el modelo encontrará y usará cada pieza de información con la misma calidad.
 
 ## Comprimir sin perder la tarea
 
-La compresión no debería ser solo cortar mensajes antiguos. Conservaría el objetivo, las restricciones, las decisiones ya tomadas, los archivos cambiados, las pruebas ejecutadas y los problemas aún abiertos. El resumen debe ser un artefacto verificable, no una nueva fuente de ambigüedad.
+Al compactar el historial, no me limitaría a borrar mensajes antiguos. Conservaría el objetivo, las restricciones, las decisiones ya tomadas, los archivos cambiados, las pruebas ejecutadas y los problemas aún abiertos. El resumen debe ser un artefacto verificable, no una nueva fuente de ambigüedad.
 
-En tareas con una base de código grande, el coste del contexto debe incluirse en el diseño del flujo de trabajo. Antes de poner una automatización en producción, medía el tamaño típico de las solicitudes y establecía un presupuesto por tarea.
+En tareas con una base de código grande, el coste del contexto debe incluirse en el diseño del flujo de trabajo. Antes de poner una automatización en producción, mediría el tamaño habitual de las solicitudes y fijaría un presupuesto por tarea.
 
-El modelo es parte del costo. El contexto que le enviamos también es una decisión de ingeniería.
+El modelo es parte del coste. El contexto que le enviamos también es una decisión de ingeniería.

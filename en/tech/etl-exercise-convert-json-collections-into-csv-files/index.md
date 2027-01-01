@@ -21,7 +21,7 @@ This introductory exercise takes a JSON file with two collections and generates 
 
 - **extraction:** how the JSON will be read;
 - **transformation:** which structures are accepted and how the columns will be defined;
-- **load:** where the CSVs will be written and how to avoid overwriting.
+- **load:** where the CSVs will be written and how to avoid overwriting existing files.
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Etl-prozess.svg">
@@ -80,7 +80,7 @@ Define the exercise contract. In this case:
 3. each collection must be a list of objects;
 4. the values of each record must be scalar or null;
 5. an empty collection generates an empty file, as there are no columns to infer;
-6. An existing file should not be silently overwritten.
+6. an existing file should not be silently overwritten.
 
 These rules are choices of this implementation. Another pipeline could take a separate schema, serialize nested objects, or allow overwriting.
 
@@ -205,7 +205,7 @@ The first example of this exercise got the header with the keys from the first r
 
 ## Cases that the exercise should test
 
-After the main example, try it deliberately:
+Once the example works, try the following changes one at a time:
 
 - change the order of fields in a record;
 - remove `cidade` from a person;
@@ -214,7 +214,7 @@ After the main example, try it deliberately:
 - leave an empty collection;
 - run the program twice in the same directory.
 
-The first three cases check the transformation of the columns. The others check whether the contract visibly fails or preserves the defined decision.
+In the first three cases, check that each value lands in the right column. The other tests should produce a clear error for a nested list, an empty file for an empty collection and a refusal to overwrite existing files.
 
 ## Limitations
 

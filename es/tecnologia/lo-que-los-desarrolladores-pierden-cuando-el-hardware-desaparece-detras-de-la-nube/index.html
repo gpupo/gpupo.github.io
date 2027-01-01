@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -402,9 +402,9 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Al principio de mi experiencia con Linux, instalar y configurar una máquina requería conocer el hardware. Era necesario entender las limitaciones de memoria, discos, controladores y equipos para lograr un sistema eficiente.</p>
+    <p>Cuando empecé a usar Linux, para configurar bien un equipo tenía que conocer sus componentes. Necesitaba entender cómo funcionaban la memoria, los discos y las controladoras, y cuáles eran los límites de la máquina.</p>
 
-<p>Hoy en día, un servidor puede nacer con un comando o una llamada API. La abstracción es valiosa: reduce el trabajo operativo y le permite probar rápidamente ideas. Pero también oculta las decisiones que continúan existiendo debajo de la interfaz.</p>
+<p>Hoy puedo crear un servidor con un comando o una llamada a una API. Eso me ahorra trabajo y me permite probar ideas enseguida. También oculta algunas decisiones que sigo teniendo que tomar.</p>
 <h2 id="la-nube-sigue-siendo-hardware">
   
   
@@ -414,16 +414,16 @@
 </h2>
     
 
-<p>Una nube no elimina la infraestructura física. Centraliza los recursos y ofrece abstracciones sobre servidores, redes, almacenamiento y virtualización. El usuario intercambia el trabajo de operar cada componente para la responsabilidad de elegir un servicio, pagar por él y comprender sus límites.</p>
+<p>La nube centraliza los recursos y ofrece abstracciones sobre los servidores, la red, el almacenamiento y la virtualización. Dejo de administrar cada componente, pero me corresponde elegir el servicio, pagarlo y entender sus límites.</p>
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">
     <img src="/assets/images/referencias-wikipedia/data-center.jpg" alt="Servidores y un técnico en el centro de datos del Observatorio Gemini Sur, vistos con una lente ojo de pez a través de una cuadrícula." width="1100" height="1100" loading="lazy" decoding="async" />
   </a>
-  <figcaption>Centro de datos del Observatorio Gemini Sur, en Chile, fotografiado con un lente ojo de pez. Un ejemplo de la infraestructura física detrás de los servicios computacionales; No es el laboratorio de origen del autor. Autoría: Observatorio Gemini Internacional / NOIRLab / NSF / AURA / Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Copia optimizada.</figcaption>
+  <figcaption>Centro de datos del Observatorio Gemini Sur, en Chile, fotografiado con un objetivo de ojo de pez. La foto ilustra la infraestructura física de los servicios informáticos. Muestra las instalaciones del observatorio, ajenas al laboratorio doméstico del autor. Foto de International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Copia optimizada.</figcaption>
 </figure>
 
-<p>Cuando una aplicación necesita más memoria, la interfaz puede ofrecer un nuevo tamaño de máquina. Aún así, todavía hay costes de memoria, ancho de banda, latencia, E/S, uso compartido de recursos y fallas de hardware.</p>
+<p>Si una aplicación necesita más memoria, la consola puede ofrecerme una instancia mayor. Aun así, tengo que valorar el coste de la memoria, el ancho de banda, la latencia, la E/S, el uso compartido de recursos y los fallos de hardware.</p>
 
 <p>Ignorar estos factores es a menudo cómodo hasta la primera factura inesperada o interrupción causada por un recurso compartido.</p>
 <h2 id="preguntas-antes-de-elegir-la-plataforma">
@@ -435,19 +435,19 @@
 </h2>
     
 
-<p>Antes de poner un sistema en la nube, trataría de responder:</p>
+<p>Antes de llevar un sistema a la nube, me haría estas preguntas.</p>
 
 <ul>
-  <li>la carga es estable o tiene picos impredecibles;</li>
-  <li>el cuello de botella se encuentra en la CPU, memoria, red o almacenamiento;</li>
-  <li>cuánto cuesta transferir datos fuera de la plataforma;</li>
-  <li>qué latencia admite la aplicación;</li>
+  <li>¿La carga es estable o tiene picos imprevisibles?</li>
+  <li>¿Dónde está el cuello de botella? ¿En la CPU, la memoria, la red o el almacenamiento?</li>
+  <li>¿Cuánto cuesta sacar los datos de la plataforma?</li>
+  <li>¿Qué latencia tolera la aplicación?</li>
   <li>¿Qué sucede si una zona o proveedor no está disponible?</li>
-  <li>cómo se eliminarán los datos y la aplicación del servicio;</li>
-  <li>el equipo tiene el conocimiento para operar la alternativa elegida.</li>
+  <li>¿Cómo migraríamos la aplicación y los datos si dejáramos el servicio?</li>
+  <li>¿Sabe el equipo administrar la opción elegida?</li>
 </ul>
 
-<p>La respuesta no tiene que ser tu propia nube o centro de datos. Los servidores dedicados, la ubicación, el laboratorio local y una arquitectura híbrida pueden tener sentido dependiendo del patrón de uso.</p>
+<p>Entre la nube y un centro de datos propio hay otras posibilidades. Según el uso, consideraría servidores dedicados, alojamiento de equipos propios en un centro de datos externo (colocation), un laboratorio local o una arquitectura híbrida.</p>
 <h2 id="volver-a-lo-básico">
   
   
@@ -457,9 +457,9 @@
 </h2>
     
 
-<p>No abogo por que cada desarrollador necesite configurar un servidor. Sostengo que la abstracción no reemplaza los compromisos de comprensión. Una simple prueba en una máquina antigua puede enseñarte más sobre memoria, disco y redes que una secuencia de pantallas en una consola.</p>
+<p>Para entender qué se gana y qué se pierde con cada opción, no hace falta que todos los desarrolladores monten un servidor. Una prueba sencilla en un equipo antiguo puede enseñar más sobre memoria, discos y redes que recorrer las pantallas de una consola.</p>
 
-<p>Conocer la capa física ayuda a interpretar las métricas de la capa de aplicación y también ayuda a cuestionar una opción aparentemente conveniente cuando el costo, la latencia o la capacidad de recuperación no coinciden con el diseño.</p>
+<p>Conocer la capa física ayuda a interpretar las métricas de la capa de aplicación y también ayuda a cuestionar una opción aparentemente conveniente cuando el coste, la latencia o la capacidad de recuperación no coinciden con el diseño.</p>
 
 <p>Incluso cuando no controlamos el hardware, vale la pena saber en qué plataforma se ejecutará el próximo sistema. La nube simplifica el acceso. No simplifica automáticamente la decisión.</p>
 

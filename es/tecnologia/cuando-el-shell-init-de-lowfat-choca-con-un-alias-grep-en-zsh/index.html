@@ -61,8 +61,8 @@
 <meta property="og:title" content="Cuando el shell-init de Lowfat choca con un alias grep en Zsh" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Informe de un conflicto entre el shell-init de Lowfat y un alias existente en mi Zsh, y la configuración que guardé después de él." />
-<meta property="og:description" content="Informe de un conflicto entre el shell-init de Lowfat y un alias existente en mi Zsh, y la configuración que guardé después de él." />
+<meta name="description" content="Tras un error de sintaxis en Zsh, me quedé con una función, siete alias y una comprobación de que el binario de Lowfat esté disponible." />
+<meta property="og:description" content="Tras un error de sintaxis en Zsh, me quedé con una función, siete alias y una comprobación de que el binario de Lowfat esté disponible." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-13T00:00:00-03:00","datePublished":"2026-08-13T00:00:00-03:00","description":"Informe de un conflicto entre el shell-init de Lowfat y un alias existente en mi Zsh, y la configuración que guardé después de él.","headline":"Cuando el shell-init de Lowfat choca con un alias grep en Zsh","image":{"alt":"Superpuestos los comandos de visualización de las ventanas azules de terminales y su salida.","width":1280,"height":733,"url":"https://www.gpupo.com/assets/images/lowfat-alias-grep-zsh/unix-shell.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/"},"url":"https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-13T00:00:00-03:00","datePublished":"2026-08-13T00:00:00-03:00","description":"Tras un error de sintaxis en Zsh, me quedé con una función, siete alias y una comprobación de que el binario de Lowfat esté disponible.","headline":"Cuando el shell-init de Lowfat choca con un alias grep en Zsh","image":{"alt":"Superpuestos los comandos de visualización de las ventanas azules de terminales y su salida.","width":1280,"height":733,"url":"https://www.gpupo.com/assets/images/lowfat-alias-grep-zsh/unix-shell.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/"},"url":"https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/cuando-el-shell-init-de-lowfat-choca-con-un-alias-grep-en-zsh/",
   "name": "Cuando el shell-init de Lowfat choca con un alias grep en Zsh",
   "headline": "Cuando el shell-init de Lowfat choca con un alias grep en Zsh",
-  "description": "Informe de un conflicto entre el shell-init de Lowfat y un alias existente en mi Zsh, y la configuración que guardé después de él.",
+  "description": "Tras un error de sintaxis en Zsh, me quedé con una función, siete alias y una comprobación de que el binario de Lowfat esté disponible.",
   "inLanguage": "es-ES",
   "datePublished": "2026-08-13T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Informe de un conflicto entre el shell-init de Lowfat y un alias existente en mi Zsh, y la configuración que guardé después de él.</p>
+    <p class="post-deck" itemprop="description">Tras un error de sintaxis en Zsh, me quedé con una función, siete alias y una comprobación de que el binario de Lowfat esté disponible.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/lowfat-alias-grep-zsh/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -474,7 +474,7 @@ parse error near `()'
 
 <p>La documentación actual del proyecto sigue presentando <code class="language-plaintext highlighter-rouge">shell-init</code> con <code class="language-plaintext highlighter-rouge">eval</code> como una de las opciones, junto a hooks, plugins y uso directo. Mi resultado no muestra que esta integración falle en ninguna instalación. Solo muestra lo que sucedió cuando el script generado encontró un alias <code class="language-plaintext highlighter-rouge">grep</code> que ya existía en mi Zsh.</p>
 
-<p>Hoy el archivo contiene una función, siete alias y una comprobación de que el binario está disponible. Al abrir el shell, los comandos pasan por Lowfat y el error de sintaxis ya no aparece. Así quedó la configuración después de aquella prueba.</p>
+<p>El archivo contiene una función, siete alias y una comprobación del binario. Al abrir Zsh, los comandos pasan por Lowfat y el error de sintaxis ya no aparece.</p>
 
   </div>
 

@@ -80,7 +80,7 @@ Esta revisión no necesita tener el mismo peso para cada cambio. Un cambio peque
 
 Cada vez podemos automatizar más la producción. La responsabilidad de la coherencia, los límites y la dirección recae en quien decide encarnar el cambio.
 
-Antes de otro **siguiente**, Alguien todavía tiene que cuidarlo.
+Antes de volver a escribir **next**, quiero mirar otra vez el sistema en su conjunto.
 
 ## Referencia
 

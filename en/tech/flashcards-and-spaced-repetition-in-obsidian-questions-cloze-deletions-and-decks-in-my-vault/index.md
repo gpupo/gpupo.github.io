@@ -129,4 +129,4 @@ To test the flow without reorganizing an entire vault, I would start with a shor
 6. Rate the recall honestly and let the plugin record the next review.
 7. Rewrite cards that remain ambiguous, easy due to accidental clues, or too large for a clear answer.
 
-The plugin also offers review of entire notes with the tag `#review`. This possibility is officially documented, but I found no evidence of its use in my notes. For my observed material, the most useful distinction remains this: the note preserves the explanation and its relations; the flashcard selects a small part that is worth trying to recover in the future.
+The plugin documentation also describes how to review entire notes with the `#review` tag. I found no sign of that in my vault. I keep the explanation and links together in my English notes and put only the part I want to recall on a flashcard.

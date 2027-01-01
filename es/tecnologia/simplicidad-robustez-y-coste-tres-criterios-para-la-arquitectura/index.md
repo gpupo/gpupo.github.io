@@ -15,43 +15,44 @@ Tags: Arquitectura, Infraestructura, Costes, Operaciones
 
 ---
 
-Los microservicios, sin servidor, Big Data y escala web pueden ser excelentes opciones. El problema comienza cuando la tecnología se convierte en un requisito previo para que un sistema parezca importante.
+Los microservicios, las arquitecturas serverless, el big data y los sistemas a escala web pueden ser excelentes opciones. El problema comienza cuando la tecnología se convierte en un requisito previo para que un sistema parezca importante.
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Las vigas metálicas forman una serie de triángulos a lo largo de un puente sobre un río." width="800" height="400" loading="lazy" decoding="async">
   <figcaption>Un puente de celosía. Leonard G. / <a href="https://commons.wikimedia.org/wiki/File:RRTrussBridgeSideView.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:RRTrussBridgeSideView.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Antes de elegir una arquitectura, trataría de equilibrar tres criterios: simplicidad, robustez y costo. No producen la misma respuesta para cada proyecto, pero ayudan a que la decisión sea explícita.
+Antes de elegir una arquitectura, trataría de equilibrar tres criterios: simplicidad, robustez y coste. No producen la misma respuesta para cada proyecto, pero ayudan a que la decisión sea explícita.
 
 ## La simplicidad reduce el coste de cambiar
 
-La complejidad accidental es una complejidad que no pertenece al problema original, sino que fue creada por la solución. Cada servicio, cola, protocolo e integración agrega contexto que alguien necesitará comprender, probar y operar.
+La propia solución puede introducir complejidad que el problema original no tenía. Cada servicio, cola, protocolo e integración añade algo que el equipo tendrá que entender, probar y mantener.
 
-Una arquitectura simple reduce el tiempo para que una nueva persona contribuya, facilita el diagnóstico de una falla y reduce el número de lugares que deben cambiarse para un pequeño cambio.
+Con una arquitectura sencilla, quien se incorpora al equipo puede contribuir antes. También resulta más fácil diagnosticar un fallo y hay que tocar menos partes del sistema para hacer un cambio pequeño.
 
 Antes de añadir una tecnología, la pregunta que me hago es: “¿hace esto que el sistema sea fundamentalmente más simple a largo plazo?” Si la respuesta depende de una promesa que es difícil de medir, el coste ya merece ser tratado como un riesgo.
 
-## La robustez no es la ausencia de defectos
+## La robustez no es la ausencia de fallos
+{: id="la-robustez-no-es-la-ausencia-de-defectos"}
 
-Un sistema robusto no es aquel que nunca falla, es aquel en el que las fallas son comprendidas, detectadas y contenidas.
+Para evaluar la robustez, me fijaría en la capacidad del equipo para entender, detectar y contener los fallos.
 
-Cuantos más componentes y conexiones haya, más combinaciones de fallas aparecerán. Un monolito bien probado y bien operado en una máquina puede tener un comportamiento más predecible que docenas de servicios distribuidos que el equipo no domina.
+Cuantos más componentes y conexiones haya, más combinaciones de fallos aparecerán. Un monolito bien probado y bien operado en una máquina puede tener un comportamiento más predecible que docenas de servicios distribuidos que el equipo no domina.
 
-Quisiera señalar:
+Revisaría estos puntos.
 
 - cómo una dependencia no disponible afecta el flujo;
 - si una operación puede repetirse sin duplicar los efectos;
 - cómo el sistema vuelve a un estado conocido;
-- que recibe la alerta y sabe cómo actuar;
+- quién recibe la alerta y sabe cómo actuar;
 - qué parte continúa funcionando durante el fallo.
 
 ## La infraestructura también es una decisión de producto
 
-La nube es valiosa cuando vale la pena el precio de la elasticidad, los servicios administrados o la variabilidad del uso. Para cargas estables y pesadas, un servidor dedicado puede ser más predecible. La colocación o una arquitectura híbrida también pueden ser alternativas.
+La nube puede compensar por la elasticidad, los servicios gestionados o las variaciones en la demanda. Para una carga intensa y estable, un servidor dedicado puede resultar más predecible. También consideraría alojar equipos propios en un centro de datos externo (colocation) o usar una arquitectura híbrida.
 
-No es una decisión entre “nube” y “auto-servidor” para siempre. Es una comparación del coste total, incluyendo operación, transferencia de datos, disponibilidad, conocimiento del equipo y esfuerzo para cambiar las plataformas.
+La elección entre la nube y un servidor propio puede cambiar con el tiempo. Al comparar el coste total, tendría en cuenta la operación, la transferencia de datos, la disponibilidad, los conocimientos del equipo y el esfuerzo de migrar a otra plataforma.
 
-Cuando las compensaciones también involucran objetivos de dominio, estructura de equipo y negocios, el trabajo de [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) conecta estas decisiones con la evolución técnica del sistema.
+Cuando las compensaciones también involucran el dominio, la estructura de los equipos y los objetivos de negocio, el trabajo de [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) conecta estas decisiones con la evolución técnica del sistema.
 
-La simplicidad, robustez y coste no siempre se mueven en la misma dirección. La redundancia puede aumentar la robustez y el costo; un servicio administrado puede reducir el trabajo operativo y aumentar el precio o la dependencia. La arquitectura que elegiría es la que hace que estos conflictos sean explícitos para el contexto real, incluso cuando no es la opción más nueva.
+La redundancia puede aumentar tanto la robustez como el coste. Un servicio gestionado puede ahorrar trabajo y a la vez encarecer la factura o aumentar la dependencia del proveedor. Elegiría la arquitectura que deje claras esas contrapartidas para el proyecto concreto, aunque use tecnología más antigua.

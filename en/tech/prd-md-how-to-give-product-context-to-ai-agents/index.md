@@ -213,4 +213,4 @@ Implementation details that do not change product behavior do not require a PRD 
 
 AI can help organize interviews, tickets, existing rules, and previous decisions into a first draft. It can also point out gaps. Priority, scope and success criteria, however, remain decisions for which the team needs to take responsibility. Generating a well-structured document does not automatically validate its content.
 
-To start, choose a feature with recurring ambiguity and record only problem, objective, out-of-scope, and acceptance criteria. Then, instruct the agent to read this file before the next change and note what decisions still needed to be made during implementation. These gaps indicate what is worth adding to the PRD; not the existence of a larger template.
+I’d start with a small change. I’d document the problem, audience, scope and acceptance criteria, then ask the agent to read the file before coding. The decisions it still has to make on its own tell me what the PRD is missing.

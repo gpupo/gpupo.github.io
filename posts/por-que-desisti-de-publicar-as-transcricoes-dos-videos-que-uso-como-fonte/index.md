@@ -116,7 +116,6 @@ Adotei uma regra simples para a Biblioteca:
 
 A decisão reduz o material exposto e mantém o site alinhado ao objetivo que motivou a Biblioteca: referenciar fontes, registrar o que aprendi e acrescentar uma camada própria de interpretação.
 
-A fonte continua onde foi publicada por seu autor. No gpupo.com, fica a minha
-contribuição e o caminho de volta até ela.
+Quem quiser conferir o vídeo pode seguir o link até a publicação do autor. No gpupo.com, fica o que escrevi a partir dele.
 
 **Processamento é transitório. Publicação é deliberada. Retenção é mínima.**

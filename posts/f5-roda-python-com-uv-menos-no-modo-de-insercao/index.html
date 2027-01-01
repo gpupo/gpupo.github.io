@@ -61,8 +61,8 @@
 <meta property="og:title" content="Neovim: o mesmo F5 usa uv em um modo e python3 em outro" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real." />
-<meta property="og:description" content="Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real." />
+<meta name="description" content="No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto." />
+<meta property="og:description" content="No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto." />
 <link rel="canonical" href="https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real.","headline":"Neovim: o mesmo F5 usa uv em um modo e python3 em outro","image":{"alt":"Teclado preto com fio e fileira de teclas de função na parte superior.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/"},"url":"https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-25T00:00:00-03:00","datePublished":"2026-08-25T00:00:00-03:00","description":"No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto.","headline":"Neovim: o mesmo F5 usa uv em um modo e python3 em outro","image":{"alt":"Teclado preto com fio e fileira de teclas de função na parte superior.","width":1280,"height":848,"url":"https://www.gpupo.com/assets/images/f5-roda-python-com-uv-menos-no-modo-de-insercao/computer-keyboard.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/"},"url":"https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -127,7 +128,7 @@
   "url": "https://www.gpupo.com/posts/f5-roda-python-com-uv-menos-no-modo-de-insercao/",
   "name": "Neovim: o mesmo F5 usa uv em um modo e python3 em outro",
   "headline": "Neovim: o mesmo F5 usa uv em um modo e python3 em outro",
-  "description": "Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real.",
+  "description": "No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-08-25T00:00:00-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Um atalho curto transformou o Neovim num runner de scripts, mas dois mapeamentos quase iguais preservaram uma inconsistência real.</p>
+    <p class="post-deck">No modo normal, F5 executa o script com uv. No modo de inserção, chama python3. A diferença aparece quando o script precisa de um pacote do projeto.</p>
     
   </header>
 
@@ -670,9 +679,7 @@ o arquivo” envolve salvar, escolher interpretador, descobrir ambiente, instala
 ou sincronizar dependências, definir diretório e preservar a saída. Duas linhas
 quase idênticas conseguiram discordar num desses contratos.</p>
 
-<p>O próximo ajuste não é adicionar mais uma camada ao editor. É decidir se a
-diferença entre <code class="language-plaintext highlighter-rouge">uv</code> e <code class="language-plaintext highlighter-rouge">python3</code> ainda tem propósito. Se não tiver, a melhor
-documentação será fazer os dois modos executarem exatamente a mesma função.</p>
+<p>Antes de mexer nos atalhos, quero saber se ainda preciso dessa diferença entre <code class="language-plaintext highlighter-rouge">uv</code> e <code class="language-plaintext highlighter-rouge">python3</code>. Se não precisar, vou fazer os dois mapeamentos chamarem a mesma função.</p>
 
   </div>
 
@@ -992,6 +999,8 @@ documentação será fazer os dois modos executarem exatamente a mesma função.
         
       
         
+      
+        
           
           
         
@@ -1207,6 +1216,8 @@ documentação será fazer os dois modos executarem exatamente a mesma função.
         
       
     
+      
+        
       
         
       
@@ -1961,6 +1972,8 @@ documentação será fazer os dois modos executarem exatamente a mesma função.
       
         
       
+        
+      
     
       
         
@@ -2323,7 +2336,11 @@ documentação será fazer os dois modos executarem exatamente a mesma função.
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -2874,6 +2891,14 @@ documentação será fazer os dois modos executarem exatamente a mesma função.
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

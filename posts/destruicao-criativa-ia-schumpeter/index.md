@@ -44,9 +44,7 @@ uma interface. Se a IA mudar o custo de executar determinadas atividades, ela
 também pode mudar como o trabalho é dividido, quais serviços se tornam viáveis
 e onde empresas conseguem sustentar uma vantagem.
 
-Isso é uma interpretação, não uma previsão de quais empresas ou profissões
-serão substituídas. O conceito organiza a pergunta, mas não fornece sozinho a
-resposta para cada setor.
+É assim que leio a mudança. Para saber quais empresas ou profissões podem perder espaço, eu precisaria olhar o que está acontecendo em cada setor.
 
 ## Onde a analogia ainda me deixa em dúvida
 

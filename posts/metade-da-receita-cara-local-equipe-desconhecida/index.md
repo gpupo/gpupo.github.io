@@ -118,6 +118,4 @@ Eu observaria com cuidado uma combinação como esta:
 
 Nesse caso, não respondi. Marquei a mensagem como spam e segui o dia.
 
-Talvez eu tenha recusado a oportunidade de receber metade da receita de vários
-projetos sem fazer quase nada. Prefiro correr esse risco a descobrir tarde
-demais que o produto era a confiança vinculada ao meu nome.
+Talvez eu tenha deixado passar a chance de receber metade da receita de vários projetos sem fazer quase nada. Prefiro correr esse risco a descobrir tarde demais que o produto era a confiança que as pessoas depositam em mim.

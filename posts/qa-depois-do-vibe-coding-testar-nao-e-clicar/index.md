@@ -938,7 +938,7 @@ Talvez tenha ficado ainda mais importante.
 
 Afinal, agora conseguimos produzir muito mais software.
 
-Precisamos também ficar melhores em descobrir quando ele está errado.
+Precisamos melhorar também a nossa capacidade de descobrir onde ele falha.
 
 Leia a série desde o início: [Vibe coding não elimina
 engenharia](/posts/vibe-coding-nao-elimina-engenharia/).

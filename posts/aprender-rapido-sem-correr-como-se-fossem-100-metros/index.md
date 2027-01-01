@@ -233,4 +233,4 @@ Mas estou cada vez mais confortável com isso.
 
 **Não são 100 metros.**
 
-E pretendo chegar bem ao próximo checkpoint.
+Quero chegar ao próximo checkpoint com disposição para continuar aprendendo.

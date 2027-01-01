@@ -1,4 +1,4 @@
-# La tecnología del 2025
+# Lo que subestimé en 2023 sobre la tecnología de 2025
 
 Published: 2025-06-12
 Author: Gilmar Pupo
@@ -15,20 +15,21 @@ Tags: Tecnología, AI, Seguridad
 
 ---
 
-En marzo de 2023 escribí un texto sobre las tendencias tecnológicas que estaban dando forma al mercado en ese momento. Ahora, al revisar esas predicciones en 2025, la pregunta es más útil que simplemente contar éxitos y errores: ¿qué ideas cambiaron las decisiones de producto, arquitectura o seguridad, y cuáles permanecieron como una promesa?
+En marzo de 2023 escribí sobre las tendencias tecnológicas que veía en el mercado. Al releer el artículo en 2025, me di cuenta del poco espacio que dediqué al cambio que más pesaba en mi valoración dos años después. La IA generativa ya formaba parte del desarrollo de software, el análisis de datos y la atención al cliente.
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-tecnologia-de-2025/microprocessor.webp" alt="Un pequeño circuito integrado con pines metálicos y la marca C4004." width="800" height="599" loading="lazy" decoding="async">
   <figcaption>El microprocesador Intel 4004. Peter1912 / <a href="https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-El principal cambio que no había destacado era la entrada de la IA generativa en el centro de la tecnología, que cambió la forma de trabajar con software, datos y servicios y también cambió los criterios para evaluar otras tendencias: una idea empezó a valer más cuando logró llegar a la operación.
+En vez de contar aciertos y errores, me pregunté qué tendencias habían cambiado alguna decisión de producto, arquitectura o seguridad. ¿Cuáles llegaron a producción y cuáles se quedaron en promesas?
 
-## Lo que se confirmó
+## En qué acerté y dónde me quedé corto
+{: id="lo-que-se-confirmó"}
 
 ### La privacidad y la seguridad ganaron peso
 
-Con la expansión de la IA generativa, el control sobre los datos, el cifrado y el cumplimiento normativo han recibido más atención. LGPD y GDPR ya no son solo referencias legales y han tomado decisiones sobre productos, integraciones y almacenamiento.
+Con la expansión de la IA generativa, el control sobre los datos, el cifrado y el cumplimiento normativo han recibido más atención. La LGPD y el RGPD (GDPR en inglés) empezaron a influir en las decisiones sobre productos, integraciones y almacenamiento.
 
 Para mí, esta predicción se confirmó porque la privacidad y la seguridad comenzaron a afectar directamente la elección de los proveedores, la arquitectura de las aplicaciones y el lugar donde se pueden procesar los datos.
 
@@ -40,7 +41,7 @@ El uso natural de la tecnología comenzó a ocurrir principalmente a través del
 
 ### La automatización ha avanzado más que la robótica física
 
-Las empresas tienen tareas automatizadas con IA, bots, RPA y modelos generativos. La robótica física también ha evolucionado, pero el impacto más inmediato ha venido de la automatización digital y las herramientas que ayudan a las personas a analizar, decidir y producir.
+Las empresas han automatizado tareas con IA, bots, RPA y modelos generativos. La robótica física también ha evolucionado, pero el impacto más inmediato ha venido de la automatización digital y las herramientas que ayudan a las personas a analizar, decidir y producir.
 
 Esta diferencia es importante porque la automatización digital generalmente requiere menos inversión inicial y puede incorporarse gradualmente a los procesos existentes.
 
@@ -60,15 +61,17 @@ Las aplicaciones de Blockchain en salud, logística y trazabilidad no han visto 
 
 El resultado refuerza un criterio simple: una tecnología necesita resolver un problema existente mejor que las alternativas ya disponibles. El uso de una estructura distribuida, en sí mismo, no crea valor.
 
-## El pronóstico que estaba fuera del centro
+## Lo que subestimé de la IA generativa
+{: id="el-pronóstico-que-estaba-fuera-del-centro"}
 
-La llegada masiva de la IA generativa fue el cambio más relevante que no recibió suficiente énfasis en el texto de 2023. La tecnología abandonó el espacio de demostración y comenzó a aparecer en flujos de trabajo, productos, servicios, análisis de datos y desarrollo de software.
+Al revisar las previsiones en 2025, me llamó la atención la distancia entre demostrar que un modelo funciona e incorporarlo a un producto.
 
-El impacto no solo se produjo a partir de las capacidades de los modelos, sino también a partir de la combinación de modelos, datos, herramientas, interfaces y procesos de validación. Esta combinación también explica por qué un mismo modelo puede producir resultados muy diferentes en proyectos con diferentes contextos y restricciones.
+Creo que parte de la explicación está en los datos disponibles, las herramientas, la interfaz y la forma de validar cada respuesta. Si cambian esas condiciones, un mismo modelo puede dar resultados muy distintos.
 
 ## Fuerzas que seguiría en 2025
 
-### La IA generativa en la producción
+### IA generativa en producción
+{: id="la-ia-generativa-en-la-producción"}
 
 Los modelos de lenguaje comenzaron a incorporarse en los flujos de trabajo, productos y sistemas internos. El desafío ya no es demostrar que un modelo puede generar una respuesta, sino definir dónde puede actuar, cómo se validará su salida y qué coste aceptará la operación.
 
@@ -76,21 +79,21 @@ Empezaría con una tarea delimitada, con un resultado medible y la posibilidad d
 
 ### IA privada y enfocada
 
-Los modelos más pequeños, la ejecución local y la capacitación con datos internos tienen sentido cuando la privacidad, la latencia o el coste son más importantes que la capacidad general del modelo más grande disponible.
+Los modelos más pequeños, la ejecución local y el entrenamiento con datos internos tienen sentido cuando la privacidad, la latencia o el coste son más importantes que la capacidad general del modelo más grande disponible.
 
-Las pasarelas privadas, las plantillas especializadas y el ajuste interno pueden reducir la dependencia de las API públicas. Esta elección requiere medir la calidad lograda y el coste de mantener la infraestructura, no solo asumiendo que el control adicional será ventajoso.
+Las pasarelas privadas, los modelos especializados y el ajuste interno pueden reducir la dependencia de las API públicas. Esta elección requiere medir la calidad lograda y el coste de mantener la infraestructura, sin dar por hecho que un mayor control siempre compensa.
 
 ### Observabilidad como trazabilidad
 
-Los registros, las métricas y el rastreo siguen siendo necesarios, pero no solo explican por qué un sistema basado en IA tomó una determinada decisión. En aplicaciones de este tipo, también registraría el contexto utilizado, las herramientas llamadas, la versión del modelo, la latencia, el coste y las acciones realizadas.
+Los registros, las métricas y el rastreo siguen siendo necesarios, pero por sí solos no explican por qué un sistema basado en IA tomó una determinada decisión. En aplicaciones de este tipo, también registraría el contexto utilizado, las herramientas llamadas, la versión del modelo, la latencia, el coste y las acciones realizadas.
 
-OpenTelemetry, Jaeger y Grafana pueden formar parte de este marco, el punto central es poder reconstruir una ejecución e identificar si el problema proviene del modelo, los datos, la integración o la propia aplicación.
+OpenTelemetry, Jaeger y Grafana pueden formar parte de este marco. El punto central es poder reconstruir una ejecución e identificar si el problema proviene del modelo, los datos, la integración o la propia aplicación.
 
 ### Arquitecturas compuestas y orientadas a eventos
 
-Las plataformas modulares, la comunicación de eventos y los servicios componibles ayudan a separar las responsabilidades y reemplazar partes del sistema. Kafka, NATS, Prefecto y Airflow son ejemplos de herramientas que pueden apoyar este enfoque, dependiendo del tipo de flujo y la capacidad operativa del equipo.
+Las plataformas modulares, la comunicación de eventos y los servicios componibles ayudan a separar las responsabilidades y reemplazar partes del sistema. Kafka, NATS, Prefect y Airflow son ejemplos de herramientas que pueden apoyar este enfoque, dependiendo del tipo de flujo y la capacidad operativa del equipo.
 
-La flexibilidad viene con más puntos de falla: contratos, versiones, idempotente, observabilidad y manejo de errores deben definirse antes de que el desacoplamiento se convierta en una complejidad distribuida.
+La flexibilidad también introduce puntos de fallo. Para evitar que el desacoplamiento solo distribuya la complejidad, hay que definir los contratos, el control de versiones, la idempotencia, la observabilidad y la gestión de errores.
 
 ### Tecnología con responsabilidad
 
@@ -114,10 +117,10 @@ Por lo tanto, la interfaz invisible no elimina la interfaz visual. En operacione
 
 Las predicciones de 2023 fueron útiles cuando ayudaron a identificar problemas concretos y guiar las opciones. Para evaluar una tecnología en 2025, comenzaría con cinco preguntas:
 
-- qué producto u operación restringe;
+- qué limitación del producto o de la operación ayuda a superar;
 - cómo se medirá el resultado;
 - qué datos y permisos se requerirán;
 - qué costes de operación y mantenimiento puede absorber el equipo;
 - cómo detener o revertir el comportamiento cuando algo sale mal.
 
-Este enfoque mantiene la curiosidad sobre las nuevas tecnologías pero evita que el interés en la novedad reemplace la evaluación de la utilidad. Para mí, una tecnología entra en la hoja de ruta cuando reduce una restricción observable, se ajusta a la capacidad operativa del equipo y permite que la decisión sea revisada con evidencia.
+Incluiría una tecnología en la hoja de ruta cuando pudiera explicar qué limitación reduce, quién va a administrarla y qué pruebas me harían reconsiderar la decisión.

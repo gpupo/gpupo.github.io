@@ -37,7 +37,7 @@ Uma leitura, por exemplo, pode deixar rastros durante meses. Primeiro, peço a a
   <figcaption>No esboço do Twitter que Jack Dorsey fez em 2006, o exemplo de status é <em>reading</em> (lendo). Imagem de <a href="https://commons.wikimedia.org/wiki/File:Twttr_sketch-Dorsey-2006.jpg">Jack Dorsey, via Wikimedia Commons</a>, sob licença <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduzida e convertida para WebP.</figcaption>
 </figure>
 
-O Codex procurou essas conexões e eu fui conferindo os achados. Às vezes, bastava acrescentar uma linha a uma nota existente. Outras vezes, uma sequência de publicações rendia uma história inteira. Guardamos as datas e os links para que eu pudesse voltar ao que escrevi na época.
+O Codex procurou essas conexões e eu fui conferindo os achados. Às vezes, bastava acrescentar uma linha a uma nota existente. Outras vezes, uma sequência de publicações rendia uma história inteira. Guardamos as datas e os links para que eu pudesse voltar ao que escrevi na época. Hoje também posso [folhear as notas datadas, semana a semana](/escrita/uma-agenda-para-folhear-as-notas-do-obsidian/).
 
 Aos poucos, fomos reunindo também registros de viagens, música, cinema e experiências com tecnologia.
 

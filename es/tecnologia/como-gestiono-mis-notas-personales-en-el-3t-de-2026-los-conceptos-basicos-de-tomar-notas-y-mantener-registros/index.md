@@ -1,4 +1,4 @@
-# Cómo gestiono mis notas personales en el 3T de 2026: los conceptos básicos de tomar notas y mantener registros
+# Cómo organizo mis notas y fichas de lectura en Obsidian en el tercer trimestre de 2026
 
 Published: 2026-09-11
 Author: Gilmar Pupo

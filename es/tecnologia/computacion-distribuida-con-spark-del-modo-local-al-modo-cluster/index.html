@@ -61,8 +61,8 @@
 <meta property="og:title" content="Computación distribuida con Spark: del modo local al modo clúster" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Un ejemplo de PySpark que separa la ejecución local, el paralelismo y la distribución, con los costes y límites de operar un clúster." />
-<meta property="og:description" content="Un ejemplo de PySpark que separa la ejecución local, el paralelismo y la distribución, con los costes y límites de operar un clúster." />
+<meta name="description" content="Un recuento de palabras en PySpark muestra qué puedes probar en una máquina y qué necesitas comprobar al repartir el trabajo entre varias." />
+<meta property="og:description" content="Un recuento de palabras en PySpark muestra qué puedes probar en una máquina y qué necesitas comprobar al repartir el trabajo entre varias." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-02-27T14:17:00-03:00","datePublished":"2023-02-27T14:17:00-03:00","description":"Un ejemplo de PySpark que separa la ejecución local, el paralelismo y la distribución, con los costes y límites de operar un clúster.","headline":"Computación distribuida con Spark: del modo local al modo clúster","image":{"alt":"Los técnicos trabajan en un pasillo entre filas de gabinetes de ordenador conectados.","width":800,"height":543,"url":"https://www.gpupo.com/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/"},"url":"https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2023-02-27T14:17:00-03:00","datePublished":"2023-02-27T14:17:00-03:00","description":"Un recuento de palabras en PySpark muestra qué puedes probar en una máquina y qué necesitas comprobar al repartir el trabajo entre varias.","headline":"Computación distribuida con Spark: del modo local al modo clúster","image":{"alt":"Los técnicos trabajan en un pasillo entre filas de gabinetes de ordenador conectados.","width":800,"height":543,"url":"https://www.gpupo.com/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/"},"url":"https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/computacion-distribuida-con-spark-del-modo-local-al-modo-cluster/",
   "name": "Computación distribuida con Spark: del modo local al modo clúster",
   "headline": "Computación distribuida con Spark: del modo local al modo clúster",
-  "description": "Un ejemplo de PySpark que separa la ejecución local, el paralelismo y la distribución, con los costes y límites de operar un clúster.",
+  "description": "Un recuento de palabras en PySpark muestra qué puedes probar en una máquina y qué necesitas comprobar al repartir el trabajo entre varias.",
   "inLanguage": "es-ES",
   "datePublished": "2023-02-27T14:17:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Un ejemplo de PySpark que separa la ejecución local, el paralelismo y la distribución, con los costes y límites de operar un clúster.</p>
+    <p class="post-deck" itemprop="description">Un recuento de palabras en PySpark muestra qué puedes probar en una máquina y qué necesitas comprobar al repartir el trabajo entre varias.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,17 +398,17 @@
   
 </h2>
     
-    <ul><li><a href="#qué-cambia-cuando-se-distribuye-el-trabajo">Qué cambia cuando se distribuye el trabajo</a></li><li><a href="#un-contador-de-palabras-corregido">Un contador de palabras corregido</a></li><li><a href="#primero-en-modo-local">Primero en modo local</a></li><li><a href="#luego-en-un-cluster">Luego en un cluster</a></li><li><a href="#la-tolerancia-a-fallos-tiene-condiciones">La tolerancia a fallos tiene condiciones</a></li><li><a href="#streaming-no-significa-tiempo-real">Streaming no significa tiempo real</a></li><li><a href="#cuándo-empezaría-sin-el-cluster">¿Cuándo empezaría sin el Cluster?</a></li></ul>
+    <ul><li><a href="#qué-cambia-cuando-se-distribuye-el-trabajo">Qué cambia cuando se distribuye el trabajo</a></li><li><a href="#un-contador-de-palabras-corregido">Un contador de palabras corregido</a></li><li><a href="#primero-en-modo-local">Primero en modo local</a></li><li><a href="#luego-en-un-cluster">Luego en un cluster</a></li><li><a href="#la-tolerancia-a-fallos-tiene-condiciones">La tolerancia a fallos tiene condiciones</a></li><li><a href="#streaming-no-significa-tiempo-real">Streaming no significa tiempo real</a></li><li><a href="#cuándo-empezaría-sin-el-cluster">¿Cuándo empezaría sin un clúster?</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>La división del procesamiento en varias máquinas puede aumentar la capacidad, pero también introduce la coordinación, la transferencia de datos y nuevos modos de falla. Para grupos pequeños, un programa local a menudo termina antes de que un clúster pueda distribuir el trabajo.</p>
+    <p>La división del procesamiento en varias máquinas puede aumentar la capacidad, pero también introduce la coordinación, la transferencia de datos y nuevos modos de fallo. Para conjuntos de datos pequeños, un programa local a menudo termina antes de que un clúster pueda distribuir el trabajo.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/computacao-distribuidah-processando-grandes-volumes-de-dados-em-larga-escala/computer-cluster.webp" alt="Los técnicos trabajan en un pasillo entre filas de gabinetes de ordenador conectados." width="800" height="543" loading="lazy" decoding="async" />
-  <figcaption>Un clúster de ordenadores MEMWARE. MEMWARE Computer GmbH / <a href="https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
+  <figcaption>Un clúster de ordenadores MEGWARE. MEGWARE Computer GmbH / <a href="https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
 <p>La computación distribuida tiene sentido cuando la carga excede de forma recurrente los recursos de una máquina, cuando el tiempo disponible requiere paralelismo o cuando los datos ya están almacenados de forma distribuida. No es automáticamente sinónimo de velocidad, disponibilidad o procesamiento en tiempo real.</p>
@@ -423,7 +423,7 @@
 </h2>
     
 
-<p>Una aplicación Spark tiene un proceso de coordinación, el <strong>conductor</strong>, procesos que ejecutan tareas, la <strong>ejecutores</strong>. En un clúster, un gestor como Kubernetes, YARN o Spark asigna estos procesos. El <a href="https://spark.apache.org/docs/latest/cluster-overview.html" title="Resumen del modo clúster: Apache Spark">documentación de arquitectura</a> describe cómo el conductor envía el código y las tareas a los ejecutores.</p>
+<p>En una aplicación de Spark, el <strong>driver</strong> coordina el trabajo y los <strong>executors</strong> ejecutan las tareas. En un clúster, Kubernetes, YARN o el gestor integrado de Spark en modo standalone asignan los recursos para estos procesos. La <a href="https://spark.apache.org/docs/latest/cluster-overview.html" title="Resumen del modo clúster: Apache Spark">documentación de arquitectura</a> explica cómo envía el driver el código y las tareas a los ejecutores.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -452,7 +452,7 @@ cluster manager                 ┌────────┬──────
   <li>serializar datos y funciones;</li>
   <li>mover datos entre ejecutores;</li>
   <li>registrar los puntos de control y los resultados;</li>
-  <li>repetir tareas después de fallas;</li>
+  <li>repetir tareas después de fallos;</li>
   <li>observar la capacidad, las colas y el uso de memoria.</li>
 </ul>
 
@@ -506,7 +506,7 @@ cluster manager                 ┌────────┬──────
 <span class="n">spark</span><span class="p">.</span><span class="nf">stop</span><span class="p">()</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>La primera versión de este artículo importó <code class="language-plaintext highlighter-rouge">SparkContex</code>, un nombre que no existe, y luego usó <code class="language-plaintext highlighter-rouge">SparkContext</code>. El ejemplo también corrigió el maestro como <code class="language-plaintext highlighter-rouge">local</code>, a pesar de presentarlo como una demostración de un clúster.</p>
+<p>La primera versión de este artículo importó <code class="language-plaintext highlighter-rouge">SparkContex</code>, un nombre que no existe, y luego usó <code class="language-plaintext highlighter-rouge">SparkContext</code>. El ejemplo también fijaba el valor de master en <code class="language-plaintext highlighter-rouge">local</code>, a pesar de presentarlo como una demostración de un clúster.</p>
 
 <p>El nuevo código deja la elección del entorno a <code class="language-plaintext highlighter-rouge">spark-submit</code>.</p>
 <h2 id="primero-en-modo-local">
@@ -536,19 +536,19 @@ cluster manager                 ┌────────┬──────
 </h2>
     
 
-<p>En el clúster, el mismo programa debe enviarse al administrador elegido. Además de la dirección maestra, hay decisiones que el ejemplo local no cubre:</p>
+<p>En el clúster, el mismo programa debe enviarse al administrador elegido. Además de la dirección del master, hay decisiones que el ejemplo local no cubre:</p>
 
 <ul>
-  <li>donde se almacena el archivo <code class="language-plaintext highlighter-rouge">dados/*.txt</code>;</li>
+  <li>dónde se almacenan los archivos que coinciden con <code class="language-plaintext highlighter-rouge">dados/*.txt</code>;</li>
   <li>cómo acceden todos los ejecutores a la entrada;</li>
   <li>cuántas particiones se crearán;</li>
-  <li>Cuánta CPU y memoria recibe cada ejecutor;</li>
-  <li>donde se mantendrán los registros y los resultados;</li>
+  <li>cuánta CPU y memoria recibe cada ejecutor;</li>
+  <li>dónde se guardarán los registros y los resultados;</li>
   <li>cómo se distribuyen las credenciales;</li>
-  <li>¿Qué sucede cuando el conductor o el ejecutor falla?</li>
+  <li>qué ocurre si falla el driver o un ejecutor.</li>
 </ul>
 
-<p><a href="https://spark.apache.org/docs/latest/cluster-overview.html" title="Resumen del modo clúster: Apache Spark">Guía del clúster de chispas</a> muestra los administradores y el ciclo de asignación del ejecutor compatibles. El comando exacto depende del entorno. Copiar una <code class="language-plaintext highlighter-rouge">--master</code> sin explicar el almacenamiento, la red y las credenciales produce una configuración que parece distribuida pero puede no ser operable.</p>
+<p>La <a href="https://spark.apache.org/docs/latest/cluster-overview.html" title="Resumen del modo clúster: Apache Spark">guía de clústeres de Spark</a> describe los gestores compatibles y el ciclo de asignación de los ejecutores. El comando exacto depende del entorno. Copiar un <code class="language-plaintext highlighter-rouge">--master</code> sin explicar el almacenamiento, la red y las credenciales produce una configuración que parece distribuida pero puede no ser operable.</p>
 <h2 id="la-tolerancia-a-fallos-tiene-condiciones">
   
   
@@ -558,20 +558,20 @@ cluster manager                 ┌────────┬──────
 </h2>
     
 
-<p>Spark puede recalcular particiones perdidas de un RDD a partir de las transformaciones que las originaron, como se documenta en el <a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" title="Guía de programación RDD — Apache Spark">Guía de RDD</a>. Esto no significa que cualquier fallo será transparente.</p>
+<p>Spark puede recalcular particiones perdidas de un RDD a partir de las transformaciones que las originaron, como se documenta en la <a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" title="Guía de programación RDD — Apache Spark">guía de RDD</a>. Esto no significa que cualquier fallo será transparente.</p>
 
 <p>Existen diferentes situaciones:</p>
 
 <ul>
   <li>una tarea puede repetirse después de la pérdida de un ejecutor;</li>
-  <li>el conductor puede cerrar y llevar la aplicación con él;</li>
-  <li>la fuente no puede permitir la relectura;</li>
-  <li>escritura externa puede producir efectos duplicados;</li>
-  <li>los datos mantenidos justo fuera de la secuencia reproducible pueden perderse;</li>
+  <li>si el driver se detiene, puede terminar la aplicación;</li>
+  <li>es posible que la fuente no permita volver a leer los datos;</li>
+  <li>repetir una escritura en un sistema externo puede producir efectos duplicados;</li>
+  <li>los datos que solo se conservan fuera del proceso reproducible pueden perderse;</li>
   <li>un clúster sin capacidad disponible puede no estar disponible incluso con reintento automático.</li>
 </ul>
 
-<p>Las garantías dependen de la fuente, operación, destino y configuración de recuperación. “Distribuido” describe dónde ocurre el trabajo; “tolerante a fallos” describe cómo reacciona el sistema a fallas específicas.</p>
+<p>Las garantías dependen de la fuente, operación, destino y configuración de recuperación. “Distribuido” describe dónde ocurre el trabajo; “tolerante a fallos” describe cómo reacciona el sistema a fallos específicos.</p>
 <h2 id="streaming-no-significa-tiempo-real">
   
   
@@ -581,7 +581,7 @@ cluster manager                 ┌────────┬──────
 </h2>
     
 
-<p>El Streaming estructurado le permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.</p>
+<p>Structured Streaming permite manejar entradas continuas con las API de DataFrame. De forma predeterminada, Spark procesa estos datos en microlotes. La frecuencia depende del desencadenador, el volumen, la capacidad del clúster y el tiempo para cada lote.</p>
 
 <p><a href="https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html" title="Guía de programación de streaming estructurado — Apache Spark">La documentación de Structured Streaming</a> distingue las fuentes que permiten recuperar los offsets de las que solo sirven para hacer pruebas. La fuente de socket, por ejemplo, no garantiza la tolerancia a fallos de extremo a extremo.</p>
 
@@ -599,24 +599,24 @@ cluster manager                 ┌────────┬──────
 <h2 id="cuándo-empezaría-sin-el-cluster">
   
   
-    <a href="#cuándo-empezaría-sin-el-cluster" class="anchor-heading" aria-labelledby="cuándo-empezaría-sin-el-cluster"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Cuándo empezaría sin el Cluster?
+    <a href="#cuándo-empezaría-sin-el-cluster" class="anchor-heading" aria-labelledby="cuándo-empezaría-sin-el-cluster"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Cuándo empezaría sin un clúster?
   
   
 </h2>
     
 
-<p>Seguiría procesando localmente mientras:</p>
+<p>Mantendría el procesamiento local mientras se cumplan estas condiciones:</p>
 
 <ul>
-  <li>los datos encajan con margen en una máquina;</li>
-  <li>el tiempo de ejecución cumple con la ventana disponible;</li>
-  <li>un fallo puede resolverse repitiendo el trabajo;</li>
-  <li>El costo de operación del clúster excede el costo de la carga.</li>
+  <li>los datos quepan con margen en una máquina;</li>
+  <li>el tiempo de ejecución cumpla con la ventana disponible;</li>
+  <li>un fallo pueda resolverse repitiendo el trabajo;</li>
+  <li>el coste de operar el clúster supere el coste de la carga.</li>
 </ul>
 
 <p>Migraría cuando las mediciones muestren un límite recurrente y haya un límite claro para particionar los datos. Antes de eso, optimizar la lectura, el formato, los filtros y las consultas puede resolver el problema con menos componentes.</p>
 
-<p>El siguiente paso práctico es ejecutar el mismo trabajo con un conjunto representativo, duración de grabación, lectura de volumen, datos movidos y memoria utilizada. Estos números permiten decidir si la distribución resuelve un límite real o simplemente agrega infraestructura.</p>
+<p>El siguiente paso es ejecutar el mismo trabajo con datos representativos y registrar cuánto tarda, qué volumen de datos lee y mueve y cuánta memoria consume. Con esas cifras puedes decidir si distribuir el trabajo resuelve un problema de capacidad o solo añade infraestructura.</p>
 
 
   </div>

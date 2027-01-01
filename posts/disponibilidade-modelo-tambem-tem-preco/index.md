@@ -212,7 +212,4 @@ Estamos deixando de administrar uma chamada isolada a um modelo. Estamos
 começando a administrar um portfólio de capacidade computacional para
 inferência.
 
-A pequena mensagem dizendo que o sistema está pensando um pouco mais não explica
-por que a espera aconteceu. Mas lembra que qualidade, velocidade e
-disponibilidade usam recursos finitos — e que decidir como distribuí-los já é
-parte do produto.
+A mensagem não me diz por que precisei esperar. Diz que alguém decidiu me dar a opção de trocar de modelo. Essa escolha já faz parte do produto.

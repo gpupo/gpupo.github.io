@@ -61,8 +61,8 @@
 <meta property="og:title" content="Ctrl+s para sesiones y Ctrl+g para herramientas en tmux" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Ctrl+s abre las acciones de la sesión; Ctrl+g abre las herramientas. Agrupar reduce las combinaciones generales, pero crea nuevos estados y conflictos a los que tener cuidado." />
-<meta property="og:description" content="Ctrl+s abre las acciones de la sesión; Ctrl+g abre las herramientas. Agrupar reduce las combinaciones generales, pero crea nuevos estados y conflictos a los que tener cuidado." />
+<meta name="description" content="Separé los atajos de sesiones y herramientas en dos tablas de teclas. ¿Qué pasa si el terminal intercepta Ctrl+s antes que tmux?" />
+<meta property="og:description" content="Separé los atajos de sesiones y herramientas en dos tablas de teclas. ¿Qué pasa si el terminal intercepta Ctrl+s antes que tmux?" />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -77,7 +77,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-29T00:00:00-03:00","datePublished":"2026-08-29T00:00:00-03:00","description":"Ctrl+s abre las acciones de la sesión; Ctrl+g abre las herramientas. Agrupar reduce las combinaciones generales, pero crea nuevos estados y conflictos a los que tener cuidado.","headline":"Ctrl+s para sesiones y Ctrl+g para herramientas en tmux","image":{"alt":"Gilmar Pupo","url":"https://www.gpupo.com/android-chrome-512x512.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/"},"url":"https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-29T00:00:00-03:00","datePublished":"2026-08-29T00:00:00-03:00","description":"Separé los atajos de sesiones y herramientas en dos tablas de teclas. ¿Qué pasa si el terminal intercepta Ctrl+s antes que tmux?","headline":"Ctrl+s para sesiones y Ctrl+g para herramientas en tmux","image":{"alt":"Gilmar Pupo","url":"https://www.gpupo.com/android-chrome-512x512.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/"},"url":"https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -137,7 +137,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/ctrl-s-para-sesiones-y-ctrl-g-para-herramientas-en-tmux/",
   "name": "Ctrl+s para sesiones y Ctrl+g para herramientas en tmux",
   "headline": "Ctrl+s para sesiones y Ctrl+g para herramientas en tmux",
-  "description": "Ctrl+s abre las acciones de la sesión; Ctrl+g abre las herramientas. Agrupar reduce las combinaciones generales, pero crea nuevos estados y conflictos a los que tener cuidado.",
+  "description": "Separé los atajos de sesiones y herramientas en dos tablas de teclas. ¿Qué pasa si el terminal intercepta Ctrl+s antes que tmux?",
   "inLanguage": "es-ES",
   "datePublished": "2026-08-29T00:00:00-03:00",
   
@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -380,7 +380,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Ctrl+s abre las acciones de la sesión; Ctrl+g abre las herramientas. Agrupar reduce las combinaciones generales, pero crea nuevos estados y conflictos a los que tener cuidado.</p>
+    <p class="post-deck" itemprop="description">Separé los atajos de sesiones y herramientas en dos tablas de teclas. ¿Qué pasa si el terminal intercepta Ctrl+s antes que tmux?</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/duas-tabelas-de-teclas-no-tmux/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -500,7 +500,7 @@ tool-window.sh Yazi    yazi    "#{pane_current_path}"
 
 <p>La configuración expresa dos categorías estables y evita ocupar una combinación global para cada acción. El diseño tiene sentido siempre y cuando las categorías sigan siendo pequeñas y distintas.</p>
 
-<p>Si aparecen submodos, excepciones y teclas con tres significados, la ganancia se pierde. En este punto preferiría eliminar acciones poco utilizadas o dejarlas en la paleta de comandos tmux. Un diagrama de teclas es útil como un vocabulario corto; se convierte en un lenguaje privado cuando intenta contener todo.</p>
+<p>Si tengo que recordar tres significados para una misma tecla, el atajo pierde la gracia. Sacaría de la tabla los comandos que apenas uso y los dejaría en la paleta de comandos de tmux.</p>
 
   </div>
 

@@ -1,4 +1,4 @@
-# Uma esteira local para filtrar ruído técnico
+# Como filtrei notícias técnicas no homelab com Miniflux e um modelo local
 
 Published: 2026-06-10
 Author: Gilmar Pupo
@@ -10,7 +10,7 @@ Tags: IA, Homelab, Automação, Curadoria, Miniflux
 
 ---
 
-Eu não precisava de mais uma fonte de notícias. Precisava gastar menos atenção filtrando conteúdo que não tinha relação com os problemas técnicos que estou tentando resolver.
+Eu já tinha fontes de notícias suficientes. Queria gastar menos tempo separando o que valia a leitura para os problemas técnicos que estou tentando resolver.
 
 <figure class="editorial-photo">
   <img src="/assets/images/curadoria-tecnica-local-com-ia/sieve.webp" alt="Três peneiras de laboratório com aros metálicos sobre uma bancada." width="1200" height="900" loading="lazy" decoding="async">
@@ -29,9 +29,9 @@ O processamento segue uma sequência simples:
 4. o item é marcado como processado;
 5. somente os aprovados seguem para o Mattermost.
 
-Na primeira execução em produção, 23 notícias foram analisadas. Nove foram aprovadas e 14 descartadas. Isso representou uma redução de 60,8% no volume que chegaria à minha caixa de entrada.
+Na primeira execução em produção, o modelo analisou 23 notícias. Nove chegaram ao Mattermost e 14 ficaram de fora, uma redução de aproximadamente 60,9% no volume que eu receberia.
 
-O objetivo era aplicar meus próprios critérios antes de eu gastar tempo lendo.
+Esse número mede o volume que deixei de receber. Para saber se o filtro escolheu bem, preciso olhar também as 14 notícias descartadas.
 
 ## O que foi descartado
 
@@ -53,4 +53,4 @@ Eu acompanharia pelo menos três sinais:
 
 Também separaria o trabalho determinístico da interpretação. Coletar, marcar como lido e publicar são tarefas que podem seguir regras. Resumir e julgar relevância são tarefas onde o modelo pode ajudar, mas precisam de observação.
 
-O resultado é mais do que um agregador. É uma camada local de filtragem da atenção. O ganho não está em receber mais conteúdo, mas em decidir onde vale a pena olhar.
+Se uma notícia importante ficar de fora, quero conseguir recuperá-la e entender que parte da instrução vale a pena rever.

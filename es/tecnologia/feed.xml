@@ -285,7 +285,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Tecnología</category>
-      <description>Mi experiencia usando agentes de IA para procesar documentos, conciliar cuentas, retener contexto y automatizar el trabajo de contabilidad rutinario, con controles sobre el acceso y la revisión.</description>
+      <description>El agente pudo cotejar más de mil registros. Para saber si ahorra trabajo en contabilidad, aún tengo que medir el tiempo de revisión y los errores.</description>
       <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-23T00:00:00-03:00">2026-12-23</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil/" hreflang="pt-BR">Original en portugués</a>.</p><p>He estado ayudando a personas de pequeñas y medianas empresas a incorporar agentes de IA en sus rutinas administrativas y financieras, utilizando herramientas como Codex en la terminal.</p>
 
 <p>El trabajo incluye la organización de documentos, la revisión de facturas, la clasificación de facturas fiscales y la comprobación de los detalles contra los registros en los sistemas de gestión empresarial.</p>
@@ -554,7 +554,7 @@
 
 <p>Algunas piezas de escritura tienen una decisión oculta dentro de ellas. Se hace obvio cuando alguien tiene que hacerlo con una partitura en la pantalla.</p>
 
-<p>Hoy empecé el siguiente. Un guión mío, con melodías MIDI que compuse, se está convirtiendo en un juego de campaña sobre un tordo y una canción que aún no existe. En <a href="https://www.gpupo.com/es/musica/no-quiero-que-la-ia-escriba-mi-musica/"><em>No quiero que IA escriba mi música</em></a>, cuento la historia de cómo mi búsqueda de repertorio e ideas para una canción se convirtió en la aventura del pájaro. Si la semana pasada se trataba de transformar lo que ya había escrito, tal vez la próxima semana escribiré con un ojo en lo que alguien podría tocar.</p>
+<p>Hoy empecé el siguiente. Un guión mío, con melodías MIDI que compuse, se está convirtiendo en un juego de campaña sobre un tordo y una canción que aún no existe. En <a href="https://www.gpupo.com/es/musica/no-quiero-que-la-ia-escriba-mi-musica/"><em>No quiero que IA escriba mi música</em></a>, cuento la historia de cómo mi búsqueda de repertorio e ideas para una canción se convirtió en la aventura del pájaro. Si la semana pasada se trataba de transformar lo que ya había escrito, quizá la próxima semana escriba pensando ya en lo que se podría convertir en un juego.</p>
 
 <p>Eso fue divertido.</p>
 ]]></content:encoded>
@@ -568,7 +568,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Tecnología</category>
-      <description>Casi 5.000 habilidades sospechosas en skills.sh exponen un riesgo de cadena de suministro de software. Las instrucciones de lenguaje natural pueden llevar a un agente a ejecutar código malicioso.</description>
+      <description>Una skill llamada security-audit ofrecía ayuda con una auditoría. El análisis de JFrog mostró cómo seguir sus instrucciones de instalación podía poner en riesgo los datos del usuario.</description>
       <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" hreflang="pt-BR">Original en portugués</a>.</p><p>Durante las últimas semanas, he estado experimentando con la expansión de lo que mis agentes de IA pueden hacer a través de habilidades. Me permiten reutilizar procedimientos para desarrollar software, producir documentos, editar vídeo y automatizar tareas.</p>
 
 <p>Una habilidad que llamó la atención de los investigadores de JFrog se anunció como una herramienta de auditoría de seguridad. Se llamaba <code class="language-plaintext highlighter-rouge">security-audit</code>. Las instrucciones iniciales pedían al usuario que ejecutara un script. Ese fue el primer paso para instalar un ladrón de información.</p>
@@ -968,7 +968,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Tecnología</category>
-      <description>Mi profesor de inglés y yo construimos un juego sobre verbos auxiliares con IA durante la clase. La primera ronda mostró dónde el juego necesitaba el juicio de un maestro.</description>
+      <description>Mi profesor y yo creamos un juego en clase de inglés. En la primera ronda rechazó una respuesta que él aceptaría en el contexto adecuado.</description>
       <content:encoded><![CDATA[<p>Publicación original: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. Traducción al español: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" hreflang="pt-BR">Original en portugués</a>.</p><p>Durante una clase de inglés, mi profesor Marcel y yo escogimos una pregunta sobre verbos auxiliares, le pedimos a un agente de inteligencia artificial que construyera un juego y abrimos la aplicación en nuestros ordenadores antes de que terminara la clase. En la primera ronda, Marcel vio respuestas incorrectas al juego marcado que tendrían sentido en la conversación.</p>
 
 <h2 id="de-la-conversación-al-juego">De la conversación al juego</h2>
@@ -1040,13 +1040,13 @@
 
 <p>Después de los ejercicios de inglés y de entrenamiento auditivo, me aventuré a componer. <a href="https://www.gpupo.com/es/musica/no-quiero-que-la-ia-escriba-mi-musica/"><em>No quiero que la IA escriba mi música</em></a>.</p>
 
-<p>Auxiliary Verb — Resuelve el auxiliar introduce a Aux, el ladrón S, para ayudarte a practicar inglés.</p>
+<p>Auxiliary Verb — Resuelve el auxiliar introduce a Aux, el ladrón de la S, para ayudarte a practicar inglés.</p>
 
 <p><a data-component="UI-003" class="btn game-link" href="https://muse.ai/s/auxiliary-verb-xlxt6xvxuv6txmvxl/sdZVWLvUKhdrruA7Ma3fdmc7BmxqceAv0d9QxbaME74" target="_blank" rel="noopener noreferrer"><span class="game-link-title">Jugar a Auxiliary Verb — Resolve the Auxiliary</span><span aria-hidden="true">↗</span><span class="sr-only"> (se abre en otra pestaña)</span></a></p>
 
 <figure class="editorial-photo">
   <a href="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp">
-    <img src="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, el ladrón S, por encima de una frase en inglés con un espacio en blanco y cuatro opciones de verbo auxiliar." width="1280" height="950" loading="lazy" decoding="async" />
+    <img src="https://www.gpupo.com/assets/images/a-era-dos-aplicativos-feitos-pelo-usuario-final/auxiliary-verb.webp" alt="Aux, el ladrón de la S, por encima de una frase en inglés con un espacio en blanco y cuatro opciones de verbo auxiliar." width="1280" height="950" loading="lazy" decoding="async" />
   </a>
   <figcaption>Captura de pantalla de Verbo Auxiliar — Resuelve el verbo Auxiliar en Muse.</figcaption>
 </figure>

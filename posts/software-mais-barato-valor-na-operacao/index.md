@@ -171,11 +171,7 @@ alterar ou interromper](/artigos/startups-antes-do-product-market-fit-(pmf)/).
 Se esses indicadores não melhorarem, talvez o software tenha ficado mais fácil
 de construir sem que a operação tenha ficado melhor.
 
-Schumpeter ajuda a enxergar o deslocamento. Drucker lembra que a oportunidade
-precisa virar trabalho adotável. A provocação final, por enquanto, permanece
-como hipótese: a próxima vantagem de algumas empresas de tecnologia pode estar
-menos em “temos um software” e mais em “sabemos executar esta operação, e
-software e IA fazem parte de como conseguimos fazê-la”.
+Schumpeter me ajuda a enxergar o que perde espaço. Com Drucker, volto à pergunta sobre quem vai adotar a novidade. Minha hipótese é que, para algumas empresas, saber executar a operação com software e IA pode valer mais do que vender o acesso à interface.
 
 ## Referências
 

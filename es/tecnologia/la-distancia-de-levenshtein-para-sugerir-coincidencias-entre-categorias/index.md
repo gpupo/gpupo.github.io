@@ -15,26 +15,27 @@ Tags: Gists, Datos
 
 ---
 
-ID de la lista: 15d7634f81ced00d26423841bac9efc3
+ID de Gist: 15d7634f81ced00d26423841bac9efc3
 
-Cuando dos catálogos usan nombres diferentes para categorías similares, la distancia Levenshtein puede ayudarte a clasificar posibles coincidencias. Mide cuántas inserciones, eliminaciones y sustituciones son necesarias para transformar una secuencia en otra.
+Cuando dos catálogos usan nombres diferentes para categorías similares, la distancia de Levenshtein puede ayudarte a clasificar posibles coincidencias. Mide cuántas inserciones, eliminaciones y sustituciones son necesarias para transformar una secuencia en otra.
 
 <figure class="editorial-photo">
   <img src="/assets/images/uso-de-distancia-de-levenshtein-para-calcular-a-similaridade-entre-as-categorias-entre-dois-arquivos-csv/database.webp" alt="Una terminal lista los títulos y precios de las películas en columnas sobre un fondo oscuro." width="968" height="839" loading="lazy" decoding="async">
   <figcaption>Una consulta de ejemplo contra un catálogo de alquiler de películas. BernardoSulzbach / <a href="https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Esto produce un **similitud textual**, no una confirmación de equivalencia. “Aceite del motor” y “filtro de aceite” comparten caracteres pero representan diferentes categorías. El resultado de este ejemplo debe entrar en una cola de revisión, nunca se aplicará automáticamente al catálogo.
+La puntuación mide la **similitud textual**. «Aceite de motor» y «filtro de aceite» comparten caracteres, pero representan categorías distintas. Envía las sugerencias a una cola de revisión. Nunca las apliques automáticamente al catálogo.
 
-## El primer problema de script
+## El problema del primer script
+{:#el-primer-problema-de-script}
 
-La versión anterior siempre elegía la categoría con la puntuación más alta y registraba su identificador como resultado. No registraba la puntuación, no comparaba la primera opción con la segunda y no predecía un estado no concluyente. Por lo tanto, incluso se presentaba una mala coincidencia como respuesta.
+La versión anterior siempre elegía la categoría con la puntuación más alta y registraba su identificador como resultado. No registraba la puntuación, no comparaba la primera opción con la segunda y no permitía marcar el resultado como inconcluso. Por lo tanto, incluso se presentaba una mala coincidencia como respuesta.
 
 También había supuestos implícitos sobre la posición de las columnas en los archivos CSV. La revisión a continuación usa nombres de columna, normaliza solo las diferencias tipográficas simples y retiene suficiente evidencia para la revisión.
 
 ## Una versión que genera candidatos
 
-El script solo utiliza la librería estándar Python. Los límites mínimos de puntuación y diferencia para la segunda opción son parámetros obligatorios: deben calibrarse con ejemplos ya clasificados en el catálogo, no elegidos por conveniencia.
+El script solo usa la biblioteca estándar de Python. Hay que indicar tanto la puntuación mínima como la diferencia mínima entre las dos mejores puntuaciones. Calibra ambos umbrales con ejemplos ya clasificados en el catálogo.
 
 ```python
 from __future__ import annotations
@@ -251,12 +252,12 @@ Los valores `0.80` y `0.10` son solo ejemplos de uso de la interfaz. No constitu
 
 ## Cómo interpretar el resultado
 
-`candidate_score` es la similitud calculada por esta implementación, no una probabilidad de éxito. `runner_up_score` muestra la fuerza de la segunda opción y `score_margin`, Un margen pequeño indica ambigüedad incluso cuando la puntuación más alta parece alta.
+`candidate_score` mide la similitud de los nombres. No indica la probabilidad de acierto. `runner_up_score` es la segunda puntuación más alta y `score_margin` es la diferencia entre la primera y la segunda. Un margen pequeño indica ambigüedad incluso si la primera puntuación es alta.
 
-El estado `candidate` solo significa que el registro ha excedido los límites configurados. La aprobación sigue siendo una decisión de catálogo. Para medir la calidad del proceso, separe un conjunto de pares revisados previamente y calcule cuántas sugerencias correctas e incorrectas produce cada configuración.
+El estado `candidate` solo significa que el registro cumple los mínimos configurados. La aprobación sigue siendo una decisión de catálogo. Para medir la calidad del proceso, reserva un conjunto de pares revisados previamente y calcula cuántas sugerencias correctas e incorrectas produce cada configuración.
 
 ## Limitaciones
 
-La comparación considera la ortografía, no el significado de las categorías. Los sinónimos pueden recibir puntuaciones bajas; Las categorías semánticamente distintas pueden tener ortografías similares. Además, comparar cada fuente con todas las categorías de referencia se vuelve costoso a medida que crecen los archivos. Los catálogos grandes requieren un paso anterior de bloqueo por idioma, rama de taxonomía u otros atributos.
+La comparación considera la ortografía, no el significado de las categorías. Los sinónimos pueden recibir puntuaciones bajas. Las categorías semánticamente distintas pueden tener ortografías similares. Además, comparar cada fuente con todas las categorías de referencia se vuelve costoso a medida que crecen los archivos. Los catálogos grandes requieren un paso anterior de bloqueo por idioma, rama de taxonomía u otros atributos.
 
-El módulo [`csv`](https://docs.python.org/3/library/csv.html) documenta las clases `DictReader` y `DictWriter` La definición histórica de distancia puede ser consultada en el artículo de Vladimir Levenshtein, que se encuentra en el artículo anterior. [*Códigos binarios capaces de corregir deleciones, inserciones y reversiones*](https://www.mathnet.ru/eng/dan31411).
+El módulo [`csv`](https://docs.python.org/3/library/csv.html) documenta las clases `DictReader` y `DictWriter` que usa el ejemplo. Vladimir Levenshtein definió la distancia en su artículo [*Binary Codes Capable of Correcting Deletions, Insertions and Reversals*](https://www.mathnet.ru/eng/dan31411).

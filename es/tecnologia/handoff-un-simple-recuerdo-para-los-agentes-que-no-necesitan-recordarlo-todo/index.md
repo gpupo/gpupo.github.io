@@ -180,4 +180,4 @@ Para trabajos con un comienzo reconocible, estado actual y siguiente paso, comen
 
 El objetivo no es hacer que el agente recuerde todo, es asegurarse de que lo sepa. **donde estamos y a donde tenemos que ir**.
 
-A veces, un buen recuerdo no es el que lo tiene todo, sino el que registra lo que es necesario y deja claro lo que se puede olvidar.
+Para comprobar si el traspaso sirve, abriría otra sesión. ¿Puedo saber qué se ha comprobado y qué toca hacer sin releer toda la conversación?

@@ -240,4 +240,4 @@ Sometimes the most helpful response to someone who thinks differently than us is
 
 **“I see this issue in another way. But I want to understand what you are experiencing, because if the way we are working is making you lose pleasure, autonomy or connection with what you do well, that is also my problem as a manager.”**
 
-This conversation probably teaches more about responsible AI adoption than a dashboard showing how many tokens the team consumed that month.
+The dashboard tells me how many tokens the team used this month. To learn what changed about the way someone feels about their work, I have to listen.

@@ -99,4 +99,4 @@ Me gustaría observar cuidadosamente para una combinación como esta:
 
 En ese caso, no respondí. Marcaba el mensaje como spam y continuaba con mi día.
 
-Tal vez rechacé la oportunidad de recibir la mitad de los ingresos de varios proyectos sin hacer casi nada. Prefiero correr ese riesgo antes que descubrir demasiado tarde que el producto era el fideicomiso adjunto a mi nombre.
+Quizá dejé pasar la oportunidad de cobrar la mitad de los ingresos de varios proyectos sin hacer casi nada. Prefiero correr ese riesgo a descubrir demasiado tarde que el producto era la confianza que la gente deposita en mí.

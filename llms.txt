@@ -81,7 +81,12 @@ advisory trata de decisões que a empresa ainda não anunciou.
 - [Posts](https://www.gpupo.com/posts/)
 - [Autores — HTML](https://www.gpupo.com/autores/)
 - [Autores — Markdown](https://www.gpupo.com/autores/index.md)
-- [Notas](https://www.gpupo.com/notas/)
+- [Notas](https://www.gpupo.com/notas/) inclui o microblog de Gilmar Pupo. Consulte o [inventário completo](https://www.gpupo.com/llms-full.txt) ou o [RSS das notas](https://www.gpupo.com/notas/rss.xml).
+  - [Você arriscaria a vida por essa recomendação?](https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/)
+  - [Um livro de 1974 instruindo uma IA](https://www.gpupo.com/notas/um-livro-de-1974-instruindo-uma-ia/)
+  - [O som precisa de sangue](https://www.gpupo.com/notas/o-som-precisa-de-sangue/)
+  - [O mesmo agente em PHP, Go e Rust](https://www.gpupo.com/notas/o-mesmo-agente-em-php-go-e-rust/)
+  - [IA contra artistas](https://www.gpupo.com/notas/ia-contra-artistas/)
 - [Cultura — HTML](https://www.gpupo.com/cultura/)
 - [Cultura — Markdown](https://www.gpupo.com/cultura/index.md)
 - [Escrita — HTML](https://www.gpupo.com/escrita/)

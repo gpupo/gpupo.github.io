@@ -1,4 +1,4 @@
-# Using an AI agent to assess scam risk in offer emails
+# How I used AI to assess a suspicious job offer
 
 Published: 2026-11-18
 Author: Gilmar Pupo

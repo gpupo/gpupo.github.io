@@ -199,6 +199,6 @@ The authors carried out additional controls, including an evaluation with texts 
 
 Still, the paper does not offer a recipe for “humanizing” content. Trying to add ambiguities, cultural references, flaws, or temporal changes at random would just create another artificial pattern.
 
-The most useful application is in the opposite direction: preserving the irregularities that already exist in the material and preventing the agent from removing them to produce a cleaner story.
+When reviewing a story, I’d look for the doubts, failed attempts and changes of mind already in the original. I want the agent to keep them, even when they make the story less tidy.
 
 [1]: https://arxiv.org/pdf/2604.03136 "StoryScope: Investigating idiosyncrasies in AI fiction"

@@ -125,7 +125,7 @@ Quero continuar cuidando do caminho que vai de uma resposta de um agente até o 
 
 Para o software, os dois textos de dezembro que mais me ajudam a pensar no próximo ano são sobre o trabalho de manter sistemas e o descompasso entre encontrar problemas e corrigi-los. Quero dedicar mais tempo à correção e às decisões de segurança que exigem atenção humana. Foi uma preocupação que já tinha aparecido em agosto. [Fazer software ficou fácil. Manter software continua difícil][manutencao] · [Encontrar problemas deixou de ser o problema][diagnostico] · [Em 2027, nosso esforço em segurança vai aumentar][seguranca]
 
-Em 2026, aprendi a delegar parte da execução e a preservar as decisões que quero tomar. Em 2027, quero voltar com mais frequência ao que já publiquei, ao que já tenho para ouvir e aos sistemas que já estão em uso.
+Em 2026, aprendi a delegar parte da execução sem abrir mão das decisões que quero tomar. Em 2027, quero voltar mais vezes ao que publiquei, ao que já tenho para ouvir e aos sistemas que já estão em uso.
 
 O que o seu 2026 deixou pendente para 2027?
 

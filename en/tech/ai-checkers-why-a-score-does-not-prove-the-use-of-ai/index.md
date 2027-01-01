@@ -216,4 +216,4 @@ It's not provenance.
 
 It's not plagiarism.
 
-And it definitely shouldn't be treated as evidence.
+A score alone can’t establish who wrote the text.

@@ -143,4 +143,4 @@ Antes de usar o resultado, eu faria três verificações: mover um cartão por v
 
 Esse fluxo faz sentido quando a decisão se beneficia da comparação visual, mas a atualização depende de alguém ou de um agente com acesso aos registros. Há um custo: a página pode ficar desatualizada, e copiar o texto é uma etapa adicional. Para uma mudança isolada que já cabe numa frase clara, abrir um dashboard pode dar mais trabalho.
 
-O que eu projetaria primeiro é o texto de saída. Se ele identifica o registro, delimita a mudança e permite conferir o estado anterior, fica mais fácil decidir quais gestos a interface precisa oferecer. O cartão se move em segundos; a instrução precisa conservar o significado dessa decisão até chegar ao arquivo.
+Eu desenharia primeiro o texto que sai do painel. Ele precisa identificar a tarefa e mostrar a prioridade anterior e a nova. Se o agente encontrar outro valor no arquivo, já sabe que precisa conferir a mudança antes de aplicá-la.

@@ -312,5 +312,4 @@ vivendo, porque, se a forma como estamos trabalhando está fazendo você perder 
 prazer, a autonomia ou a conexão com aquilo que faz bem, isso também é um
 problema meu como gestor.”**
 
-Essa conversa provavelmente ensina mais sobre adoção responsável de IA do que
-um dashboard mostrando quantos tokens o time consumiu naquele mês.
+O consumo mensal de tokens aparece no painel. Para descobrir o que mudou na relação daquela pessoa com o próprio trabalho, eu preciso ouvi-la.

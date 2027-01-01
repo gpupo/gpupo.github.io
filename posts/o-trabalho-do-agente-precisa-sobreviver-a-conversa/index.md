@@ -113,4 +113,4 @@ Na prática, encerrar uma etapa inclui salvar a entrega, registrar as decisões 
 
 Se eu preciso reconstruir as mesmas orientações a cada sessão, tenho um sinal de que falta registrar alguma coisa ou preparar melhor sua recuperação.
 
-Quero conseguir abrir o projeto, entender onde paramos e continuar. Esse é o resultado que procuro quando digo que o trabalho do agente precisa sobreviver à conversa.
+O teste vem no dia seguinte. Abro o projeto e consigo continuar de onde paramos?

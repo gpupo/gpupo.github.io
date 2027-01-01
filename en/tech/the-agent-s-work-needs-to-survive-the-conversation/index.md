@@ -118,4 +118,4 @@ In practice, closing a step includes saving the delivery, recording the decision
 
 If I need to reconstruct the same guidelines each session, I have a sign that something needs to be recorded or better prepared for recovery.
 
-I want to be able to open the project, understand where we left off and continue. This is the result I'm looking for when I say that the agent's work needs to survive the conversation.
+The test comes the next day. Can I open the project and pick up where we left off?

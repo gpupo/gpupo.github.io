@@ -211,4 +211,4 @@ Não é procedência.
 
 Não é plágio.
 
-E definitivamente não deveria ser tratado como prova.
+Um score, sozinho, não prova quem escreveu o texto.

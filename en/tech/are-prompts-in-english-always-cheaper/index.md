@@ -15,7 +15,7 @@ Tags: AI, LLM, Costs, Prompt Engineering
 
 ---
 
-The number of tokens in a prompt is not a property of the language alone. It depends on the text, vocabulary, and tokenization algorithm used by the model. Two instructions with similar meaning, one in English and one in Portuguese, can produce different counts. The direction and size of this difference needs to be measured in the chosen model.
+Two prompts that say much the same thing in English and Portuguese can have different token counts. Which one uses fewer tokens, and by how much? That depends on the wording, the model’s vocabulary and its tokenization algorithm. I’d measure both on the model I plan to use.
 
 <figure class="editorial-photo">
   <img src="/assets/images/prompts-em-ingles-e-tokenizacao/translation.webp" alt="Four illuminated scenes show figures in blue and red robes holding books." width="278" height="265" loading="lazy" decoding="async">
@@ -26,20 +26,21 @@ Hugging Face's documentation on [tokenization algorithms](https://huggingface.co
 
 ## When it matters
 
-In an isolated call, reducing a few tokens may not change any decisions. In a high volume flow, a recurring difference can affect the budget. The impact needs to be calculated with the actual number of requests and the current price list.
+In an isolated call, reducing a few tokens may not change any decisions. In a high-volume workflow, a recurring difference can affect the budget. The impact needs to be calculated with the actual number of requests and the current price list.
 
 The calculation needs to consider more than the language of the prompt:
 
 - number of calls;
 - amount of context sent;
-- entry and exit tokens;
+- input and output tokens;
 - model price;
 - translation or revision cost;
 - impact on the quality of the response.
 
 Translating everything into English can also change domain terms. A product name, legal rule, or operating instruction can lose precision when rewritten just to save tokens. Therefore, count and quality need to be part of the same test.
 
-## How would I measure
+## How I’d compare the two prompts
+{:#how-would-i-measure}
 
 Before changing the language of the prompts, I would create a set of real examples and compare the two versions on the same model. The test should measure:
 
@@ -53,4 +54,4 @@ A tokenizer can be used to estimate the size, but the final price must be calcul
 
 It's also worth testing mixed prompts. Technical terms, API names and commands can remain in the language used by the documentation, while the explanation and output remain in Portuguese. This option must meet the same quality and cost criteria.
 
-The point is not to declare a winning language. Tokens are a unit of cost, but the language should only be changed after the comparison shows savings without material loss of quality.
+I’d switch languages only if the comparison showed savings without a meaningful drop in answer quality.

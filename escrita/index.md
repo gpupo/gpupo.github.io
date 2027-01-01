@@ -25,10 +25,10 @@ Ensaios sobre leitura, processo criativo e o trabalho de escrever.
       
       <div>
         
-        <h2 class="no_anchor"><a href="/escrita/a-sexta-feira-nao-sabe-o-que-aconteceu-na-terca/">Uma agenda para folhear as notas do Obsidian</a> </h2>
+        <h2 class="no_anchor"><a href="/escrita/uma-agenda-para-folhear-as-notas-do-obsidian/">Uma agenda para folhear as notas do Obsidian</a> </h2>
         
         
-        <p>Como fiz uma agenda no navegador para folhear as notas do Obsidian no formato do meu caderno, com duas páginas por semana.</p>
+        <p>Para fazer uma retrospectiva, posso folhear as notas do Obsidian semana a semana e reencontrar até o que eu não lembraria de procurar.</p>
         
       </div>
     </article>

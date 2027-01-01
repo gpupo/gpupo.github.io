@@ -79,4 +79,4 @@ Agent → Allow
 
 If someone asks an assistant how I organize my personal notes, I want the agent to be able to find the relevant texts, query the material, and attribute the answer to the corpus. This is different from incorporating all of my texts into the weights of a model.
 
-Blocking agents would contradict the work I've done to make the site software-readable. Releasing them, on the other hand, doesn't require me to treat training as the same type of access.
+I made the site readable by agents so someone could ask one to look up an article. I want to allow that request and make a separate choice about model training.

@@ -1,4 +1,4 @@
-# Janela de contexto e a superfície da mesa de trabalho
+# O que cabe na janela de contexto de um agente?
 
 Published: 2026-11-24
 Author: Gilmar Pupo
@@ -95,7 +95,7 @@ Depois de registrar as orientações aprovadas, a etapa de produção poderia co
 
 É assim que procuro organizar o trabalho com agentes: definir o que precisa estar sobre a mesa agora, registrar o que foi decidido e preparar a próxima etapa.
 
-Antes de procurar uma mesa maior, vale olhar para os papéis que deixei espalhados.
+Antes de procurar uma mesa maior, eu olharia de novo para os papéis que deixei espalhados.
 
 ## Referências técnicas
 

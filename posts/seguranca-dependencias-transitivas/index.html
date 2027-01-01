@@ -61,8 +61,8 @@
 <meta property="og:title" content="A vulnerabilidade pode estar na dependência que você não declarou" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python." />
-<meta property="og:description" content="Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python." />
+<meta name="description" content="Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação." />
+<meta property="og:description" content="Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação." />
 <link rel="canonical" href="https://www.gpupo.com/posts/seguranca-dependencias-transitivas/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/seguranca-dependencias-transitivas/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-11T00:02:46-03:00","datePublished":"2026-06-11T00:02:46-03:00","description":"Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python.","headline":"A vulnerabilidade pode estar na dependência que você não declarou","image":{"alt":"Elos metálicos interligados em diagonal, com as extremidades desfocadas.","width":800,"height":600,"url":"https://www.gpupo.com/assets/images/seguranca-dependencias-transitivas/chain.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/seguranca-dependencias-transitivas/"},"url":"https://www.gpupo.com/posts/seguranca-dependencias-transitivas/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-06-11T00:02:46-03:00","datePublished":"2026-06-11T00:02:46-03:00","description":"Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação.","headline":"A vulnerabilidade pode estar na dependência que você não declarou","image":{"alt":"Elos metálicos interligados em diagonal, com as extremidades desfocadas.","width":800,"height":600,"url":"https://www.gpupo.com/assets/images/seguranca-dependencias-transitivas/chain.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/seguranca-dependencias-transitivas/"},"url":"https://www.gpupo.com/posts/seguranca-dependencias-transitivas/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -127,7 +128,7 @@
   "url": "https://www.gpupo.com/posts/seguranca-dependencias-transitivas/",
   "name": "A vulnerabilidade pode estar na dependência que você não declarou",
   "headline": "A vulnerabilidade pode estar na dependência que você não declarou",
-  "description": "Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python.",
+  "description": "Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-06-11T00:02:46-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Uma auditoria com uv mostrou por que lockfiles, atualização controlada, testes e CI precisam fazer parte da segurança de uma aplicação Python.</p>
+    <p class="post-deck">Encontrei pacotes vulneráveis em produção com uv audit. A correção passou pelo lockfile e pelos testes, sem mudar o código da aplicação.</p>
     
   </header>
 
@@ -525,14 +534,14 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Segurança de software não termina no código que escrevemos. Muitas vezes, o risco está em uma dependência transitiva: um pacote que não aparece no arquivo principal, mas entra na aplicação por meio de outra biblioteca.</p>
+    <p>Uma biblioteca que a gente instala pode trazer outros pacotes. São as dependências transitivas. Algumas delas chegam à produção sem que o nome apareça na lista de dependências diretas do projeto.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/seguranca-dependencias-transitivas/chain.webp" alt="Elos metálicos interligados em diagonal, com as extremidades desfocadas." width="800" height="600" loading="lazy" decoding="async" />
   <figcaption>Detalhe de uma corrente. Toni Lozano / <a href="https://commons.wikimedia.org/wiki/File:Broad_chain_closeup.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-<p>Em uma auditoria de rotina com <code class="language-plaintext highlighter-rouge">uv audit</code>, encontrei vulnerabilidades no ecossistema Python. Elas estavam presentes no ambiente de produção, embora não tivessem sido adicionadas diretamente ao <code class="language-plaintext highlighter-rouge">pyproject.toml</code>.</p>
+<p>Numa verificação de rotina com <code class="language-plaintext highlighter-rouge">uv audit</code>, encontrei pacotes Python vulneráveis em produção que eu não tinha declarado diretamente no <code class="language-plaintext highlighter-rouge">pyproject.toml</code>.</p>
 <h2 id="a-correção-não-exigiu-código-novo">
   
   
@@ -542,7 +551,7 @@
 </h2>
     
 
-<p>O primeiro impulso poderia ser alterar a aplicação. Não era necessário. O ajuste foi atualizar, de forma controlada, as versões resolvidas no lockfile, sincronizar o ambiente e executar novamente as verificações.</p>
+<p>Pude manter o código da aplicação como estava. Atualizei de forma controlada as versões no lockfile, sincronizei o ambiente e repeti as verificações.</p>
 
 <p>O fluxo foi:</p>
 
@@ -555,7 +564,7 @@
   <li>observar o comportamento da aplicação antes de promover a mudança.</li>
 </ol>
 
-<p>Na execução que registrei, 53 pacotes foram analisados, a auditoria terminou sem vulnerabilidades ativas e 199 testes automatizados passaram. Esses números descrevem aquele projeto e aquela execução, não uma garantia para qualquer aplicação Python.</p>
+<p>Na execução que registrei depois da atualização, a auditoria analisou 53 pacotes e não apontou vulnerabilidades ativas. Os 199 testes automatizados passaram.</p>
 <h2 id="o-lockfile-é-parte-da-operação">
   
   
@@ -579,7 +588,7 @@
 
 <p>Também vale observar o contexto do alerta. Uma vulnerabilidade em uma biblioteca pode exigir uma configuração específica para ser explorável, mas isso não é motivo para ignorar a atualização. É motivo para documentar o risco e decidir com evidência.</p>
 
-<p>Dependências transitivas não são invisíveis para o sistema. Elas só ficam invisíveis para quem olha apenas os arquivos escritos diretamente pela equipe. Segurança contínua exige olhar para a árvore inteira, automatizar a verificação e validar a aplicação depois da correção.</p>
+<p>Se eu revisar só os arquivos escritos pela equipe, deixo de fora parte do que roda em produção. Por isso, automatizaria a verificação da árvore inteira e testaria a aplicação depois de cada correção.</p>
 
   </div>
 
@@ -749,6 +758,8 @@
     <ul>
       
     
+      
+        
       
         
       
@@ -1500,6 +1511,8 @@
       
         
       
+        
+      
     
       
         
@@ -1862,6 +1875,8 @@
       
         
       
+        
+      
     
       
         
@@ -2224,7 +2239,11 @@
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -2775,6 +2794,14 @@
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

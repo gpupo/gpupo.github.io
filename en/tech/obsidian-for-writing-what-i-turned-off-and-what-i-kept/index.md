@@ -61,4 +61,4 @@ One pitfall when documenting personal configuration is turning state into doctri
 
 There are also choices that deserve independent review. `file-recovery` is off, for example. A vault backup can reduce some of the risk, but it does not necessarily replace local recovery of a recent edit.
 
-If I were to rebuild the environment on another machine, I would start with the active resources in the JSON, not the recommendations note. Then I would add a function only when faced with a task that it solves. The value of this inventory is not in teaching the “right” Obsidian setup. It's about remembering that the effective writing application is the set that stays connected, not the set that once seemed interesting in a note.
+On a new machine, I’d start with the features enabled in the JSON file. I’d go back to my list of recommendations when I ran into a task the current setup couldn’t handle.

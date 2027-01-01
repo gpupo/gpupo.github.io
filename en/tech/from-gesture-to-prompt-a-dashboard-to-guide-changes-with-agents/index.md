@@ -148,4 +148,4 @@ Before using the result, I would do three checks: move a card through several co
 
 This flow makes sense when the decision benefits from visual comparison, but the update depends on someone or an agent having access to the records. There is a cost: the page may become outdated, and copying the text is an additional step. For an isolated change that already fits into a clear sentence, opening a dashboard can require more work.
 
-What I would design first is the output text. If it identifies the record, delimits the change and allows you to check the previous state, it becomes easier to decide which gestures the interface needs to offer. The card moves in seconds; the instruction needs to retain the meaning of that decision until it reaches the file.
+I’d start with the text the dashboard produces. It needs to identify the task and show both the old and new priorities. If the agent finds a different value in the file, it knows to check before applying the change.

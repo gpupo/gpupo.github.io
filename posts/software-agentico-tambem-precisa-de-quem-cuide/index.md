@@ -97,7 +97,7 @@ aceitar o resultado e seguir.
 Podemos automatizar cada vez mais a produção. A responsabilidade por coerência,
 limites e direção continua com quem decide incorporar a mudança.
 
-Antes de mais um **next**, alguém ainda precisa cuidar.
+Antes de pedir mais um **next**, quero olhar de novo para o conjunto.
 
 ## Referência
 

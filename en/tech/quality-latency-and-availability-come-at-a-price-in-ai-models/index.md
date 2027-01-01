@@ -171,4 +171,4 @@ My recommendation is to start with task classes, not a template hierarchy. First
 
 We are moving away from managing an isolated call to a model. We are beginning to manage a portfolio of computing power for inference.
 
-The little message saying the system is thinking some more doesn't explain why the wait happened. But remember that quality, speed and availability use finite resources — and that deciding how to distribute them is already part of the product.
+The message doesn’t tell me why I had to wait. It does tell me someone decided to let me switch models. That choice is part of the product.

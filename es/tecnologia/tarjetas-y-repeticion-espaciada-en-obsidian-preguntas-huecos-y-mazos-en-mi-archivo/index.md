@@ -129,4 +129,4 @@ Para probar el flujo sin reorganizar una bóveda entera, comenzaría con una not
 6. Califique el retiro con honestidad y deje que el plugin registre la siguiente revisión.
 7. Reescribe cartas que permanezcan ambiguas, fáciles debido a pistas accidentales o demasiado grandes para una respuesta clara.
 
-El plugin también ofrece una revisión de notas enteras con la etiqueta `#review`. Esta posibilidad está oficialmente documentada, pero no encontré evidencia de su uso en mis notas. Para mi material observado, la distinción más útil sigue siendo esta: la nota conserva la explicación y sus relaciones; la tarjeta flash selecciona una pequeña parte que vale la pena tratar de recuperar en el futuro.
+La documentación del complemento también explica cómo repasar notas enteras con la etiqueta `#review`. No encontré ese uso en mi bóveda. En mis notas de inglés conservo la explicación y los enlaces. Para la tarjeta elijo solo el fragmento que quiero recordar después.

@@ -61,8 +61,8 @@
 <meta property="og:title" content="Using an agent to adjust observability with Ansible" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="A rapid feedback workflow uses Ansible, SSH, and an AI agent to tune logs and dashboards, with thresholds to reduce operational risk." />
-<meta property="og:description" content="A rapid feedback workflow uses Ansible, SSH, and an AI agent to tune logs and dashboards, with thresholds to reduce operational risk." />
+<meta name="description" content="How I used Ansible and an AI agent to adjust logging while watching the results over SSH, and the limits I’d set on the agent’s access." />
+<meta property="og:description" content="How I used Ansible and an AI agent to adjust logging while watching the results over SSH, and the limits I’d set on the agent’s access." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-05-20T16:51:59-03:00","datePublished":"2026-05-20T16:51:59-03:00","description":"A rapid feedback workflow uses Ansible, SSH, and an AI agent to tune logs and dashboards, with thresholds to reduce operational risk.","headline":"Using an agent to adjust observability with Ansible","image":{"alt":"A black-and-white photograph of operators monitoring instruments on a curved panel.","width":1280,"height":789,"url":"https://www.gpupo.com/assets/images/observabilidade-com-agente-e-ansible/control-room.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/"},"url":"https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-05-20T16:51:59-03:00","datePublished":"2026-05-20T16:51:59-03:00","description":"How I used Ansible and an AI agent to adjust logging while watching the results over SSH, and the limits I’d set on the agent’s access.","headline":"Using an agent to adjust observability with Ansible","image":{"alt":"A black-and-white photograph of operators monitoring instruments on a curved panel.","width":1280,"height":789,"url":"https://www.gpupo.com/assets/images/observabilidade-com-agente-e-ansible/control-room.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/"},"url":"https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/using-an-agent-to-adjust-observability-with-ansible/",
   "name": "Using an agent to adjust observability with Ansible",
   "headline": "Using an agent to adjust observability with Ansible",
-  "description": "A rapid feedback workflow uses Ansible, SSH, and an AI agent to tune logs and dashboards, with thresholds to reduce operational risk.",
+  "description": "How I used Ansible and an AI agent to adjust logging while watching the results over SSH, and the limits I’d set on the agent’s access.",
   "inLanguage": "en",
   "datePublished": "2026-05-20T16:51:59-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">A rapid feedback workflow uses Ansible, SSH, and an AI agent to tune logs and dashboards, with thresholds to reduce operational risk.</p>
+    <p class="post-deck" itemprop="description">How I used Ansible and an AI agent to adjust logging while watching the results over SSH, and the limits I’d set on the agent’s access.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/observabilidade-com-agente-e-ansible/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,20 +397,20 @@
   
 </h2>
     
-    <ul><li><a href="#the-feedback-loop">The feedback loop</a></li><li><a href="#limits-i-would-maintain">Limits I would maintain</a></li><li><a href="#where-is-the-gain">Where is the gain</a></li></ul>
+    <ul><li><a href="#the-feedback-loop">The feedback loop</a></li><li><a href="#limits-i-would-maintain">Limits I would maintain</a></li><li><a href="#where-is-the-gain">Where I save time</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Setting up observability often requires a tiring cycle: change a configuration, publish, access the machine, observe the result, and repeat. I found a faster workflow by giving the AI agent Ansible and the project, allowing it to adjust the logs while I watched the output via SSH.</p>
+    <p>Every change to a logging configuration meant deploying it, logging in to the machine and checking the result. I found a faster way. I gave the AI agent access to Ansible and the project so it could adjust logging while I watched the output over SSH.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/observabilidade-com-agente-e-ansible/control-room.webp" alt="A black-and-white photograph of operators monitoring instruments on a curved panel." width="1280" height="789" loading="lazy" decoding="async" />
   <figcaption>The control room at the Lucens power plant in 1968. Josef Schmid / <a href="https://commons.wikimedia.org/wiki/File:Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>The agent could work on Alloy configuration, Grafana dashboards and application setup. The advantage was not allowing any changes. It was about reducing the time between a hypothesis and the evidence in the environment.</p>
+<p>The agent could adjust Alloy settings, Grafana dashboards and application configuration. What saved time was how quickly I could check a hypothesis against live data. That didn’t require unrestricted access.</p>
 <h2 id="the-feedback-loop">
   
   
@@ -423,7 +423,7 @@
 <p>I would organize the work like this:</p>
 
 <ol>
-  <li>describe the symptom and sign that I need to observe;</li>
+  <li>describe the symptom and the signal that I need to observe;</li>
   <li>ask the agent for a small change;</li>
   <li>run the playbook on a controlled target;</li>
   <li>monitor logs and metrics via SSH;</li>
@@ -431,7 +431,7 @@
   <li>keep or revert the change.</li>
 </ol>
 
-<p>Ansible is important because it turns change into something repeatable. The agent can propose the change, but the application should take place using a versioned definition, with diff and the possibility of rollback.</p>
+<p>Ansible makes the change repeatable. I’d let the agent propose a change and apply it through a version-controlled playbook so I could review the diff and roll it back if needed.</p>
 <h2 id="limits-i-would-maintain">
   
   
@@ -441,32 +441,32 @@
 </h2>
     
 
-<p>Giving an agent operational access without restrictions is a quick way to create an incident. I would start with read and collect permissions. For changes it would require:</p>
+<p>Giving an agent operational access without restrictions is a quick way to create an incident. I would start with permission to read and collect data. For changes I’d require:</p>
 
 <ul>
   <li>explicitly selected test environment or target;</li>
   <li>credentials with least privilege;</li>
   <li>diff before execution;</li>
   <li>syntax validation and playbook testing;</li>
-  <li>registration of shares;</li>
+  <li>a log of each action;</li>
   <li>human confirmation for network, data or availability changes.</li>
 </ul>
 
-<p>It would also separate the agent who investigates from the agent or operator who applies. This separation reduces the chance of a misinterpretation becoming a permanent change.</p>
+<p>I’d also keep the agent investigating the problem separate from the agent or operator applying the change. That reduces the risk of turning a misinterpretation into a permanent change.</p>
 <h2 id="where-is-the-gain">
   
   
-    <a href="#where-is-the-gain" class="anchor-heading" aria-labelledby="where-is-the-gain"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Where is the gain
+    <a href="#where-is-the-gain" class="anchor-heading" aria-labelledby="where-is-the-gain"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Where I save time
   
   
 </h2>
     
 
-<p>The time savings appear in repetitive troubleshooting: adjusting a query, adding a field, correcting a label or improving a dashboard. The agent can make several iterations while the operator observes the effect.</p>
+<p>I save time on repetitive troubleshooting tasks like adjusting a query, adding a field, correcting a label or improving a dashboard. The agent can make several iterations while the operator observes the effect.</p>
 
-<p>This does not replace observability knowledge. It is still necessary to know which signal represents the system’s behavior, distinguish the absence of data from the absence of a problem and avoid dashboards that simply accumulate graphs.</p>
+<p>You still need to know which signal represents the system’s behavior, distinguish the absence of data from the absence of a problem and avoid dashboards that simply accumulate graphs.</p>
 
-<p>A good workflow makes the operation faster without making it opaque. Agent to explore, Ansible to iterate, observability to verify, and one person to decide when the change should stay.</p>
+<p>I’d use the agent to explore possible fixes, Ansible to reproduce them and observability data to check the results. A person decides whether to keep the change.</p>
 
   </div>
 

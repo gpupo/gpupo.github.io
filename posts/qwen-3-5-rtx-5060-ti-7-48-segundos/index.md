@@ -145,6 +145,4 @@ quantização, o servidor, o template, os parâmetros de geração e o estado do
 cache. Também registraria tokens por segundo, latência do primeiro token,
 memória e consumo de energia.
 
-Por enquanto, trato os **7,48 segundos** como um resultado operacional: ele
-mostra que esta configuração tornou o Qwen 3.5 9B adequado para interação local,
-mas não prova que a RTX 5060 Ti explique sozinha todo o ganho.
+Os **7,48 segundos** respondem à pergunta que me trouxe até aqui. Nessa configuração, já consigo usar o Qwen 3.5 9B para interação local. Quanto do ganho veio da RTX 5060 Ti continua em aberto.

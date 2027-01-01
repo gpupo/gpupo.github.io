@@ -61,8 +61,8 @@
 <meta property="og:title" content="Por que o Samba voltou sem reaparecer no Windows 11" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes." />
-<meta property="og:description" content="Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes." />
+<meta name="description" content="Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery." />
+<meta property="og:description" content="Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery." />
 <link rel="canonical" href="https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-18T00:00:00-03:00","datePublished":"2026-08-18T00:00:00-03:00","description":"Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes.","headline":"Por que o Samba voltou sem reaparecer no Windows 11","image":{"alt":"Duas fileiras de portas de rede no painel frontal de um equipamento.","width":868,"height":178,"url":"https://www.gpupo.com/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/"},"url":"https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-18T00:00:00-03:00","datePublished":"2026-08-18T00:00:00-03:00","description":"Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery.","headline":"Por que o Samba voltou sem reaparecer no Windows 11","image":{"alt":"Duas fileiras de portas de rede no painel frontal de um equipamento.","width":868,"height":178,"url":"https://www.gpupo.com/assets/images/samba-funciona-mas-desaparece-windows-explorer/ethernet-switch.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/"},"url":"https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -91,6 +91,7 @@
   
 
 <link type="application/atom+xml" rel="alternate" href="https://www.gpupo.com/feed.xml" title="Gilmar Pupo" />
+
 
 
 
@@ -127,7 +128,7 @@
   "url": "https://www.gpupo.com/posts/samba-funciona-mas-desaparece-windows-explorer/",
   "name": "Por que o Samba voltou sem reaparecer no Windows 11",
   "headline": "Por que o Samba voltou sem reaparecer no Windows 11",
-  "description": "Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes.",
+  "description": "Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-08-18T00:00:00-03:00",
   
@@ -162,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -371,6 +372,14 @@
     
     
       <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
+    
+      <li>
         <span>2026</span>
         
           
@@ -503,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Um share guest bloqueado pelo diretório-pai e um servidor invisível sem WS-Discovery pareciam uma falha única. Eram problemas diferentes, com testes diferentes.</p>
+    <p class="post-deck">Corrigi a permissão do diretório-pai e recuperei o acesso direto. Para o servidor aparecer em Rede no Windows 11, precisei investigar o WS-Discovery.</p>
     
   </header>
 
@@ -1482,6 +1491,8 @@ reativar um protocolo legado para corrigir uma permissão que estava em
         
       
         
+      
+        
           
           
         
@@ -1847,6 +1858,8 @@ reativar um protocolo legado para corrigir uma permissão que estava em
         
       
         
+      
+        
           
           
         
@@ -2042,6 +2055,8 @@ reativar um protocolo legado para corrigir uma permissão que estava em
         
       
     
+      
+        
       
         
       
@@ -2302,7 +2317,7 @@ reativar um protocolo legado para corrigir uma permissão que estava em
         
           
           
-            <li><a href="/posts/observabilidade-com-agente-e-ansible/">Usar um agente para ajustar observabilidade com Ansible</a> </li>
+            <li><a href="/posts/observabilidade-com-agente-e-ansible/">Como ajustei os logs com um agente de IA e Ansible</a> </li>
             
             
           
@@ -2421,6 +2436,8 @@ reativar um protocolo legado para corrigir uma permissão que estava em
         
       
     
+      
+        
       
         
       
@@ -3161,7 +3178,11 @@ reativar um protocolo legado para corrigir uma permissão que estava em
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -3712,6 +3733,14 @@ reativar um protocolo legado para corrigir uma permissão que estava em
   <ul class="sidebar-period-list sidebar-period-list--years list-style-none">
     
     
+    
+      <li>
+        <span>2027</span>
+        
+          
+          <a href="/posts/#posts-archive-2027-q1" aria-label="Q1 de 2027">Q1</a>
+        
+      </li>
     
       <li>
         <span>2026</span>

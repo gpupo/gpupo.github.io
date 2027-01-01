@@ -15,7 +15,7 @@ Tags: Bass guitar, Guitar, Music Recording, Music study, Agents, Python, FFmpeg
 
 ---
 
-During my music study, I play a phrase, repeat it with another intention, change the timbre, pick up the bass and return to the guitar. In the middle of this process an idea appears that deserves to be kept. Then another. Next thing I know, there are several minutes of recording. And then to find those few seconds that matter?
+When I practice, I play a phrase, try it a different way, change the tone, pick up the bass and go back to the guitar. I hear an idea worth keeping. Then another. Before I know it, I’ve recorded several minutes. How do I find those few seconds again?
 
 <figure class="editorial-photo">
   <img src="/assets/images/do-improviso-ao-acervo-um-agente-para-organizar-minhas-frases-de-baixo-e-guitarra/multitrack-recording.webp" alt="A tape recorder with two reels and a row of controls." width="980" height="726" loading="lazy" decoding="async">
@@ -55,4 +55,4 @@ This makes it easier to locate a session and distinguish bass ideas from guitar 
 
 The project also supports writes within subfolders. I can copy the folders created by the recorder to an input area called `INBOX`, maintaining the organization that came from the card.
 
-Instrument identification can come from the folder name or be assigned during processing. For the files that arrived without this information, I used a frequency analysis, performed separately, to infer whether they were bass or guitar. I then passed this classification to the script. In this material, the difference between timbres was clearly marked: the bass concentrated more energy in the bass.
+Sometimes the folder name identifies the instrument. For unlabeled recordings, I ran a separate frequency analysis and passed the classification to the script. On these recordings, the two instruments were easy to tell apart. The bass tracks had more energy at low frequencies.

@@ -126,7 +126,7 @@ Para quem já trabalha com Git e precisa manter apresentações técnicas próxi
 
 Eu começaria com um deck existente e um problema específico: um slide denso, uma passagem que não conecta duas ideias ou um diagrama difícil de explicar. Daria ao agente o objetivo e as fontes, revisaria o diff e abriria o resultado no navegador.
 
-O argumento e o ensaio continuam comigo. A alteração só merece ficar quando ajuda a explicar o assunto para aquele público, no tempo que tenho para apresentar.
+A decisão final vem no ensaio. Se a mudança me ajuda a explicar o assunto àquele público no tempo disponível, ela fica.
 
 
 

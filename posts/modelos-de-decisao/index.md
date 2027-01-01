@@ -511,9 +511,7 @@ risco e operação permanecessem dentro dos limites definidos.
 Registraria versão do modelo, esquema das perguntas, alternativas oferecidas,
 probabilidades, latência, política aplicada, fallback e resultado posterior.
 
-Também acompanharia mudança de distribuição. Uma decisão calibrada no mês do
-lançamento pode deixar de ser confiável depois de uma alteração de produto, de
-uma campanha comercial ou de uma nova estratégia de ataque.
+Depois do lançamento, eu acompanharia também a distribuição dos casos. Uma campanha comercial, uma mudança no produto ou uma nova estratégia de ataque podem tornar pouco confiável uma decisão que parecia bem calibrada no primeiro mês.
 
 ### Fontes consultadas
 

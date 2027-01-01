@@ -61,8 +61,8 @@
 <meta property="og:title" content="Simplicity, robustness and cost: three criteria for architecture" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="A proper architecture balances operational complexity, fault tolerance, and total cost rather than following the flashiest technology." />
-<meta property="og:description" content="A proper architecture balances operational complexity, fault tolerance, and total cost rather than following the flashiest technology." />
+<meta name="description" content="Before adding another service, I’d ask how it affects the next change, who can handle a failure and what the team will pay to run it." />
+<meta property="og:description" content="Before adding another service, I’d ask how it affects the next change, who can handle a failure and what the team will pay to run it." />
 <link rel="canonical" href="https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/" />
 <meta property="og:url" content="https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2025-08-04T21:27:00-03:00","datePublished":"2025-08-04T21:27:00-03:00","description":"A proper architecture balances operational complexity, fault tolerance, and total cost rather than following the flashiest technology.","headline":"Simplicity, robustness and cost: three criteria for architecture","image":{"alt":"Metal beams form a series of triangles along a bridge over a river.","width":800,"height":400,"url":"https://www.gpupo.com/assets/images/simplicidade-robustez-e-custo/truss.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/"},"url":"https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2025-08-04T21:27:00-03:00","datePublished":"2025-08-04T21:27:00-03:00","description":"Before adding another service, I’d ask how it affects the next change, who can handle a failure and what the team will pay to run it.","headline":"Simplicity, robustness and cost: three criteria for architecture","image":{"alt":"Metal beams form a series of triangles along a bridge over a river.","width":800,"height":400,"url":"https://www.gpupo.com/assets/images/simplicidade-robustez-e-custo/truss.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/"},"url":"https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/en/tech/simplicity-robustness-and-cost-three-criteria-for-architecture/",
   "name": "Simplicity, robustness and cost: three criteria for architecture",
   "headline": "Simplicity, robustness and cost: three criteria for architecture",
-  "description": "A proper architecture balances operational complexity, fault tolerance, and total cost rather than following the flashiest technology.",
+  "description": "Before adding another service, I’d ask how it affects the next change, who can handle a failure and what the team will pay to run it.",
   "inLanguage": "en",
   "datePublished": "2025-08-04T21:27:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -381,7 +381,7 @@
    · Translated on 2026-12-13
 </p>
   
-    <p class="post-deck" itemprop="description">A proper architecture balances operational complexity, fault tolerance, and total cost rather than following the flashiest technology.</p>
+    <p class="post-deck" itemprop="description">Before adding another service, I’d ask how it affects the next change, who can handle a failure and what the team will pay to run it.</p>
     <p class="post-meta">Translated with machine assistance. <a href="/posts/simplicidade-robustez-e-custo/" lang="pt-BR">Portuguese original</a> is the reference. Code and text inside illustrations retain their original language.</p>
   </header>
 
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#simplicity-reduces-the-cost-of-switching">Simplicity reduces the cost of switching</a></li><li><a href="#robustness-is-not-the-absence-of-flaws">Robustness is not the absence of flaws</a></li><li><a href="#infrastructure-is-also-a-product-decision">Infrastructure is also a product decision</a></li></ul>
+    <ul><li><a href="#simplicity-reduces-the-cost-of-switching">Simplicity reduces the cost of change</a></li><li><a href="#robustness-is-not-the-absence-of-flaws">Robustness is not the absence of failures</a></li><li><a href="#infrastructure-is-also-a-product-decision">Infrastructure is also a product decision</a></li></ul>
   </nav>
   
   
@@ -414,31 +414,31 @@
 <h2 id="simplicity-reduces-the-cost-of-switching">
   
   
-    <a href="#simplicity-reduces-the-cost-of-switching" class="anchor-heading" aria-labelledby="simplicity-reduces-the-cost-of-switching"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Simplicity reduces the cost of switching
+    <a href="#simplicity-reduces-the-cost-of-switching" class="anchor-heading" aria-labelledby="simplicity-reduces-the-cost-of-switching"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Simplicity reduces the cost of change
   
   
 </h2>
     
 
-<p>Accidental complexity is complexity that does not belong to the original problem, but was created by the solution. Each service, queue, protocol, and integration adds context that someone will need to understand, test, and operate.</p>
+<p>The solution can introduce complexity that the original problem never had. Every service, queue, protocol and integration adds something the team has to understand, test and operate.</p>
 
-<p>A simple architecture reduces the time for a new person to contribute, makes it easier to diagnose a failure, and reduces the number of places that need to be changed for a small change.</p>
+<p>With a simpler design, new team members can contribute sooner, failures are easier to diagnose and a small change touches fewer parts of the system.</p>
 
 <p>Before adding a technology, the question I would ask is: “does this make the system fundamentally simpler in the long run?” If the answer depends on a promise that is difficult to measure, the cost already deserves to be treated as a risk.</p>
 <h2 id="robustness-is-not-the-absence-of-flaws">
   
   
-    <a href="#robustness-is-not-the-absence-of-flaws" class="anchor-heading" aria-labelledby="robustness-is-not-the-absence-of-flaws"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Robustness is not the absence of flaws
+    <a href="#robustness-is-not-the-absence-of-flaws" class="anchor-heading" aria-labelledby="robustness-is-not-the-absence-of-flaws"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Robustness is not the absence of failures
   
   
 </h2>
     
 
-<p>A robust system is not one that never fails. It is one in which failures are understood, detected and contained.</p>
+<p>I’d judge robustness by how well the team understands, detects and contains failures.</p>
 
-<p>The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team doesn’t master.</p>
+<p>The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.</p>
 
-<p>I would note:</p>
+<p>I’d check the following.</p>
 
 <ul>
   <li>how an unavailable dependency affects the flow;</li>
@@ -456,13 +456,13 @@
 </h2>
     
 
-<p>The cloud is valuable when elasticity, managed services, or usage variability are worth the price. For stable, heavy load, a dedicated server may be more predictable. Colocation or a hybrid architecture may also be alternatives.</p>
+<p>The cloud is valuable when elasticity, managed services, or usage variability are worth the price. For a steady, heavy workload, a dedicated server may be more predictable. Colocation or a hybrid architecture may also be alternatives.</p>
 
-<p>It’s not a decision between “cloud” and “self-server” forever. It is a comparison of the total cost, including operation, data transfer, availability, team knowledge and effort to change platforms.</p>
+<p>I’d compare the total cost of cloud and self-hosted options, including operations, data transfer, availability, team expertise and the effort required to switch platforms. The choice can change over time.</p>
 
 <p>When trade-offs also involve domain, team structure and business objectives, the work of <a href="https://www.bpstrat.com.br/servicos/software-strategy.html">BP STRAT Software Strategy</a> connects these decisions to the technical evolution of the system.</p>
 
-<p>Simplicity, robustness and cost do not always move in the same direction. Redundancy can increase robustness and cost; a managed service can reduce operational work and increase price or dependency. The architecture I would choose is the one that makes these conflicts explicit to the real context, even when it’s not the newest option.</p>
+<p>Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. I’d choose the design that makes those trade-offs clear for this project, even if it uses older technology.</p>
 
   </div>
 

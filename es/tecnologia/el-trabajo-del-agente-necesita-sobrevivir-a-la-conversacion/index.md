@@ -118,4 +118,4 @@ En la práctica, cerrar un paso incluye guardar la entrega, registrar las decisi
 
 Si necesito reconstruir las mismas pautas cada sesión, tengo una señal de que algo necesita ser registrado o mejor preparado para la recuperación.
 
-Quiero poder abrir el proyecto, entender dónde lo dejamos y continuar. Este es el resultado que estoy buscando cuando digo que el trabajo del agente necesita sobrevivir a la conversación.
+La prueba llega al día siguiente. ¿Puedo abrir el proyecto y seguir donde lo dejamos?

@@ -15,9 +15,9 @@ Tags: Infrastructure, Cloud, Hardware, Architecture
 
 ---
 
-At the beginning of my experience with Linux, installing and configuring a machine required knowing the hardware. It was necessary to understand memory, disks, controllers and equipment limitations to achieve an efficient system.
+When I started using Linux, getting a machine to run well meant knowing what was inside it. I had to understand the memory, disks and controllers, and where the hardware fell short.
 
-Today, a server can be born with a command or an API call. Abstraction is valuable: it reduces operational work and allows you to quickly test ideas. But it also hides the decisions that continue to exist beneath the interface.
+Today I can spin up a server with a command or an API call. That saves work and lets me test ideas quickly. It also hides some of the decisions I still have to make.
 
 ## The cloud is still hardware
 
@@ -27,30 +27,30 @@ A cloud does not eliminate physical infrastructure. It centralizes resources and
   <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">
     <img src="/assets/images/referencias-wikipedia/data-center.jpg" alt="Servers and a technician at the Gemini South Observatory data center, viewed with a fisheye lens through a grid." width="1100" height="1100" loading="lazy" decoding="async">
   </a>
-  <figcaption>Data center at the Gemini South Observatory, in Chile, photographed with a fisheye lens. An example of the physical infrastructure behind computational services; It is not the author's homelab. Authorship: International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Optimized copy.</figcaption>
+  <figcaption>Data center at the Gemini South Observatory, in Chile, photographed with a fisheye lens. The photo illustrates the hardware behind computing services. It shows the observatory’s facilities, separate from the author’s home lab. Photo by International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes. <a href="https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Optimized copy.</figcaption>
 </figure>
 
-When an application needs more memory, the interface can offer a new machine size. Still, there are still costs of memory, bandwidth, latency, I/O, resource sharing and hardware failures.
+If an application needs more memory, the console may offer a larger instance. I still have to weigh the cost of memory, bandwidth, latency, I/O, contention for shared resources and the risk of hardware failure.
 
 Ignoring these factors is often comfortable until the first unexpected bill or outage caused by a shared resource.
 
 ## Questions before choosing the platform
 
-Before putting a system in the cloud, I would try to answer:
+Before moving a system to the cloud, I’d ask a few questions.
 
-- the load is stable or has unpredictable peaks;
-- the bottleneck is in CPU, memory, network or storage;
-- how much it costs to transfer data off the platform;
-- what latency the application supports;
-- what happens if a zone or provider becomes unavailable;
-- how the data and application will be removed from the service;
-- the team has the knowledge to operate the chosen alternative.
+- Is the workload steady or does it spike unexpectedly?
+- Is the bottleneck CPU, memory, networking or storage?
+- How much does it cost to move data off the platform?
+- How much latency can the application tolerate?
+- What happens if a zone or provider goes down?
+- How would we move the data and application off the service?
+- Can the team operate the option we choose?
 
-The answer doesn’t have to be your own cloud or data center. Dedicated servers, colocation, local lab and a hybrid architecture may make sense depending on the usage pattern.
+Between the cloud and running your own data center, there are other options. Depending on the workload, I’d consider dedicated servers, colocation, a local lab or a hybrid setup.
 
 ## Back to basics
 
-I don't advocate that every developer needs to set up a server. I argue that abstraction does not replace understanding commitments. A simple test on an old machine can teach you more about memory, disk, and networking than a sequence of screens on a console.
+Developers can learn the trade-offs without building a server from scratch. A simple test on an old machine can teach you more about memory, disks and networking than clicking through screens in a cloud console.
 
 Knowing the physical layer helps interpret application layer metrics. It also helps to question a seemingly convenient choice when the cost, latency, or recoverability don't match the design.
 

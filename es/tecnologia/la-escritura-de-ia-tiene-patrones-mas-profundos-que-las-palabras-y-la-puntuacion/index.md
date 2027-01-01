@@ -199,6 +199,6 @@ Los autores realizaron controles adicionales, incluida una evaluación con texto
 
 Aún así, el documento no ofrece una receta para el contenido “humanizante”, ya que tratar de agregar ambigüedades, referencias culturales, defectos o cambios temporales al azar solo crearía otro patrón artificial.
 
-La aplicación más útil es en la dirección opuesta: preservar las irregularidades que ya existen en el material y evitar que el agente las elimine para producir un piso más limpio.
+Al revisar un relato, buscaría las dudas, los intentos fallidos y los cambios de opinión que ya estaban en el original. Quiero que el agente los conserve, aunque compliquen la historia.
 
 [1]: https://arxiv.org/pdf/2604.03136 "StoryScope: Investigando las idiosincrasias en la ficción de IA"

@@ -117,6 +117,4 @@ que o agente possa localizar os textos relevantes, consultar o material e
 atribuir a resposta ao corpus. Isso é diferente de incorporar o conjunto dos
 meus textos aos pesos de um modelo.
 
-Bloquear agentes seria contraditório com o trabalho que fiz para tornar o site
-legível por software. Liberá-los, por outro lado, não exige que eu trate
-treinamento como o mesmo tipo de acesso.
+Preparei o site para que um agente possa consultar um artigo a pedido de alguém. Faz sentido permitir essa leitura e manter uma escolha separada para o treinamento de modelos.

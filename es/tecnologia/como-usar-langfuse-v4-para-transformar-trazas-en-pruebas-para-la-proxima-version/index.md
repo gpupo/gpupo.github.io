@@ -405,4 +405,4 @@ En este punto, la pregunta ya no es solo “¿qué respondió el modelo?” y co
 
 > **¿Cómo sabemos si este sistema está mejorando?**
 
-Para mí, esta es una de las preguntas centrales de la ingeniería de IA en 2026.
+Esa es la pregunta que quiero poder contestar antes de publicar la próxima versión.

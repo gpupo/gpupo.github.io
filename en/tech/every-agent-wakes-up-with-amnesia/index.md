@@ -145,7 +145,7 @@ The second question leads to a simpler architecture. It directs rules to instruc
 
 Any agent can wake up with amnesia.
 
-The problem starts when we let important knowledge sleep only within the session.
+If the conversation holds the only record of a decision, the next agent may have to make it all over again.
 
 
 

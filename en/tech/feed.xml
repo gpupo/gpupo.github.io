@@ -285,7 +285,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
-      <description>My experience using AI agents to process documents, reconcile accounts, retain context and automate routine accounting work, with controls over access and review.</description>
+      <description>The agent could cross-check more than a thousand records. To tell whether it saves work in accounting, I still need to measure review time and errors.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-23T00:00:00-03:00">2026-12-23</time>. English translation: <time datetime="2026-12-28T00:00:00-03:00">2026-12-28</time>. <a href="https://www.gpupo.com/posts/agentes-de-ia-na-rotina-contabil/" hreflang="pt-BR">Portuguese original</a>.</p><p>I’ve been helping people at small and medium-sized companies bring AI agents into their administrative and financial routines, using tools such as Codex in the terminal.</p>
 
 <p>The work includes organizing documents, reviewing bills, classifying tax invoices and checking the details against records in business management systems.</p>
@@ -568,7 +568,7 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
-      <description>Nearly 5,000 suspicious skills on skills.sh expose a software supply chain risk. Natural language instructions can lead an agent to run malicious code.</description>
+      <description>A skill called security-audit offered to help with an audit. JFrog’s analysis showed how following its setup instructions could put user data at risk.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-21T00:00:00-03:00">2026-12-21</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/quando-o-agente-de-ia-instala-o-proprio-atacante/" hreflang="pt-BR">Portuguese original</a>.</p><p>Over the past few weeks, I’ve been experimenting with expanding what my AI agents can do through skills. They let me reuse procedures for developing software, producing documents, editing video and automating tasks.</p>
 
 <p>One skill that caught the attention of JFrog researchers advertised itself as a security auditing tool. It was called <code class="language-plaintext highlighter-rouge">security-audit</code>. The getting-started instructions asked the user to run a script. That was the first step in installing an information stealer.</p>
@@ -858,7 +858,7 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 -0300</pubDate>
       <dc:creator>Gilmar Pupo</dc:creator>
       <category>Technology</category>
-      <description>My English teacher and I built a game about auxiliary verbs with AI during class. The first round showed where the game needed a teacher’s judgment.</description>
+      <description>My teacher and I made a game during an English lesson. In the first round it rejected an answer he’d accept in the right context.</description>
       <content:encoded><![CDATA[<p>Original publication: <time datetime="2026-12-17T00:00:00-03:00">2026-12-17</time>. English translation: <time datetime="2026-12-22T00:00:00-03:00">2026-12-22</time>. <a href="https://www.gpupo.com/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/" hreflang="pt-BR">Portuguese original</a>.</p><p>During an English lesson, my teacher Marcel and I picked a question about auxiliary verbs, asked an AI agent to build a game and opened the app on our computers before class was over. In the first round, Marcel spotted answers the game marked wrong that would make sense in conversation.</p>
 
 <h2 id="from-conversation-to-game">From conversation to game</h2>

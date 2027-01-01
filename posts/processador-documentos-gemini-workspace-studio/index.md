@@ -504,7 +504,7 @@ Esta POC testa a passagem de variáveis, a qualidade de algumas propostas e a c�
 
 A versão Python continua sendo uma alternativa para quem precisa controlar modelos, extração e integração fora do Workspace. O caminho Google pode reduzir a infraestrutura própria, mas continua exigindo operação, código e responsáveis.
 
-Eu escolheria entre os dois depois de um teste pequeno: o documento foi lido corretamente, a revisão ficou mais simples e a publicação pôde ser recuperada sem perda ou duplicação? Se essas respostas ainda não forem demonstráveis, conectar os sete drives apenas amplia o problema.
+Eu faria o mesmo teste pequeno nas duas alternativas. O documento foi lido corretamente? A revisão ficou mais simples? Foi possível recuperar a publicação sem perder nem duplicar arquivos? Enquanto eu não conseguir responder a essas perguntas, conectar os sete drives só amplia o problema.
 
 [studio-extensoes]: https://developers.google.com/workspace/add-ons/studio "Google — Extend Google Workspace Studio"
 [studio-acesso]: https://support.google.com/workspace-studio/answer/16782648?hl=pt-BR "Google — Acesso ao Workspace Studio"

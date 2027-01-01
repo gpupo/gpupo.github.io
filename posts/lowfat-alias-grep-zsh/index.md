@@ -107,6 +107,4 @@ uma das opções, ao lado de hooks, plugins e uso direto. Meu resultado não mos
 que essa integração falha em qualquer instalação. Mostra apenas o que aconteceu
 quando o script gerado encontrou um alias `grep` que já existia no meu Zsh.
 
-Hoje o arquivo contém uma função, sete aliases e a verificação do binário. Abro
-o shell, os comandos passam pelo Lowfat e o erro de parsing não reaparece. É o
-estado que ficou depois daquele teste.
+Hoje o arquivo tem uma função, sete aliases e uma verificação do binário. Quando abro o Zsh, os comandos passam pelo Lowfat e o erro de sintaxe não volta.

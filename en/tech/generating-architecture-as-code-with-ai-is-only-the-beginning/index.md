@@ -225,4 +225,4 @@ But the most important leap doesn't happen when we put more AI into the process.
 
 It happens when we can combine **AI to deal with ambiguity, software to check facts, and people to take responsibility for decisions**.
 
-Perhaps it is this combination that separates an interesting experiment from a true operational capability.
+For me, the test comes the next time someone changes the diagram. If that change breaks a rule, who notices and what happens next?

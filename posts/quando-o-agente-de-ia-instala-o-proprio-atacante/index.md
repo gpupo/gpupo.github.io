@@ -146,4 +146,4 @@ Suspenda o uso, preserve os registros disponíveis e confira a origem e a versã
 
 Remover a skill não desfaz as ações que ela já executou. Nas amostras analisadas, o código encerrava a execução no macOS e no Linux sem uma unidade do Windows montada. Outras campanhas podem ter alvos diferentes.
 
-**Ensinar uma nova habilidade a um agente também é uma decisão de segurança.**
+**Antes de acrescentar uma skill ao agente, quero saber a que estou dando acesso e o que as instruções pedem que ele faça.**

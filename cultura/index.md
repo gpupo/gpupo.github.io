@@ -27,7 +27,7 @@ escuto, estudo, uso e escrevo.
             <time datetime="2026-12-31T00:00:00-03:00">31 dez</time>
             <div class="culture-archive-entry-content">
               <a class="culture-archive-editorial" href="/escrita/" aria-label="Ver índice de Escrita">[Escrita]</a>
-              <h3 class="no_anchor"><a href="/escrita/a-sexta-feira-nao-sabe-o-que-aconteceu-na-terca/">Uma agenda para folhear as notas do Obsidian</a></h3>
+              <h3 class="no_anchor"><a href="/escrita/uma-agenda-para-folhear-as-notas-do-obsidian/">Uma agenda para folhear as notas do Obsidian</a></h3>
               
             </div>
           </article>

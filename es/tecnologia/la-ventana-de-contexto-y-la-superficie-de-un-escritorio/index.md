@@ -1,4 +1,4 @@
-# La ventana de contexto y la superficie de un escritorio
+# ¿Qué cabe en la ventana de contexto de un agente?
 
 Published: 2026-11-24
 Author: Gilmar Pupo
@@ -100,7 +100,7 @@ Tras registrar las directrices aprobadas, la etapa de producción podría comenz
 
 Así es como trato de organizar el trabajo con los agentes: definir lo que debe estar sobre la mesa ahora, registrar lo que se decidió y preparar el siguiente paso.
 
-Antes de buscar una mesa más grande, vale la pena mirar los papeles que dejé tirados.
+Antes de buscar una mesa más grande, volvería a mirar los papeles que he dejado encima.
 
 ## Referencias técnicas
 

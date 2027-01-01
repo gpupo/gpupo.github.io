@@ -60,4 +60,4 @@ operação real.
 Se você estivesse naquela mesa e tivesse um minuto para responder, **em que
 estágio diria que estão os projetos de IA da sua empresa?**
 
-E responderia pela empresa inteira ou escolheria um projeto específico?
+Você responderia pela empresa inteira ou escolheria um projeto específico?

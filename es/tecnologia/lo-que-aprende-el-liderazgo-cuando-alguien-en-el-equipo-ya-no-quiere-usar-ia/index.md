@@ -240,4 +240,4 @@ A veces la respuesta más útil a alguien que piensa diferente a nosotros no es 
 
 **“Veo este tema de otra manera, pero quiero entender lo que estás experimentando, porque si la forma en que estamos trabajando te hace perder el placer, la autonomía o la conexión con lo que haces bien, ese es también mi problema como gerente”.**
 
-Esta conversación probablemente enseña más sobre la adopción responsable de la IA que un tablero que muestra cuántas fichas consumió el equipo ese mes.
+El panel me dice cuántos tokens consumió el equipo este mes. Para entender qué ha cambiado en la relación de esa persona con su trabajo, tengo que escucharla.

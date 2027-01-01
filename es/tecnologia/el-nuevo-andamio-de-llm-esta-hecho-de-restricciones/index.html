@@ -61,8 +61,8 @@
 <meta property="og:title" content="Cómo dan estructura las restricciones al trabajo con modelos de lenguaje" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Los flujos de trabajo con LLM deben limitar el espacio de la solución con contexto, plantillas, herramientas y criterios de validación sin eliminar la exploración." />
-<meta property="og:description" content="Los flujos de trabajo con LLM deben limitar el espacio de la solución con contexto, plantillas, herramientas y criterios de validación sin eliminar la exploración." />
+<meta name="description" content="Cuándo dejar que un agente explore alternativas y qué límites pondría a las herramientas y los archivos que puede usar al ejecutar la tarea." />
+<meta property="og:description" content="Cuándo dejar que un agente explore alternativas y qué límites pondría a las herramientas y los archivos que puede usar al ejecutar la tarea." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-16T18:58:47-03:00","datePublished":"2026-04-16T18:58:47-03:00","description":"Los flujos de trabajo con LLM deben limitar el espacio de la solución con contexto, plantillas, herramientas y criterios de validación sin eliminar la exploración.","headline":"Cómo dan estructura las restricciones al trabajo con modelos de lenguaje","image":{"alt":"El andamio cubre la fachada de un edificio de esquina.","width":768,"height":1024,"url":"https://www.gpupo.com/assets/images/scaffolding-de-restricoes-para-llms/scaffolding.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/"},"url":"https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-16T18:58:47-03:00","datePublished":"2026-04-16T18:58:47-03:00","description":"Cuándo dejar que un agente explore alternativas y qué límites pondría a las herramientas y los archivos que puede usar al ejecutar la tarea.","headline":"Cómo dan estructura las restricciones al trabajo con modelos de lenguaje","image":{"alt":"El andamio cubre la fachada de un edificio de esquina.","width":768,"height":1024,"url":"https://www.gpupo.com/assets/images/scaffolding-de-restricoes-para-llms/scaffolding.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/"},"url":"https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/el-nuevo-andamio-de-llm-esta-hecho-de-restricciones/",
   "name": "Cómo dan estructura las restricciones al trabajo con modelos de lenguaje",
   "headline": "Cómo dan estructura las restricciones al trabajo con modelos de lenguaje",
-  "description": "Los flujos de trabajo con LLM deben limitar el espacio de la solución con contexto, plantillas, herramientas y criterios de validación sin eliminar la exploración.",
+  "description": "Cuándo dejar que un agente explore alternativas y qué límites pondría a las herramientas y los archivos que puede usar al ejecutar la tarea.",
   "inLanguage": "es-ES",
   "datePublished": "2026-04-16T18:58:47-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=1d4f994" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Los flujos de trabajo con LLM deben limitar el espacio de la solución con contexto, plantillas, herramientas y criterios de validación sin eliminar la exploración.</p>
+    <p class="post-deck" itemprop="description">Cuándo dejar que un agente explore alternativas y qué límites pondría a las herramientas y los archivos que puede usar al ejecutar la tarea.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/posts/scaffolding-de-restricoes-para-llms/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#la-restricción-no-es-una-falta-de-capacidad">La restricción no es una falta de capacidad</a></li><li><a href="#el-riesgo-de-restringir-demasiado">El riesgo de restringir demasiado</a></li><li><a href="#un-ciclo-que-usaría">Un ciclo que usaría</a></li></ul>
+    <ul><li><a href="#la-restricción-no-es-una-falta-de-capacidad">Qué necesita saber el agente</a></li><li><a href="#el-riesgo-de-restringir-demasiado">El riesgo de restringir demasiado</a></li><li><a href="#un-ciclo-que-usaría">Un ciclo que usaría</a></li></ul>
   </nav>
   
   
@@ -411,11 +411,11 @@
   <figcaption>Un andamio de tres niveles. Felalo / <a href="https://commons.wikimedia.org/wiki/File:Andamio_de_tres_cuerpos_de_Aneur.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>Este cambio nació de un problema práctico, la misma habilidad que permite al modelo encontrar un nuevo enfoque también puede producir un cambio inesperado, una dependencia innecesaria o una afirmación sin fundamento.</p>
+<p>El motivo es práctico. La misma capacidad que permite al modelo encontrar un nuevo enfoque también puede producir un cambio inesperado, una dependencia innecesaria o una afirmación sin fundamento.</p>
 <h2 id="la-restricción-no-es-una-falta-de-capacidad">
   
   
-    <a href="#la-restricción-no-es-una-falta-de-capacidad" class="anchor-heading" aria-labelledby="la-restricción-no-es-una-falta-de-capacidad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> La restricción no es una falta de capacidad
+    <a href="#la-restricción-no-es-una-falta-de-capacidad" class="anchor-heading" aria-labelledby="la-restricción-no-es-una-falta-de-capacidad"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué necesita saber el agente
   
   
 </h2>
@@ -428,11 +428,11 @@
   <li>qué herramientas están disponibles;</li>
   <li>qué formato debe tener el resultado;</li>
   <li>qué estándares arquitectónicos deben preservarse;</li>
-  <li>que los comandos validan la conclusión;</li>
-  <li>cuando el agente debe parar y pedir ayuda.</li>
+  <li>qué comandos permiten comprobar que la tarea ha terminado;</li>
+  <li>cuándo debe el agente parar y pedir ayuda.</li>
 </ul>
 
-<p>Plantillas, <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, esquemas, pruebas y comandos de validación forman una especie de rastro. El modelo todavía puede razonar, pero no necesita redescubrir toda la estructura del proyecto con cada tarea.</p>
+<p>Plantillas, <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, esquemas, pruebas y comandos de validación sirven de guía al agente. El modelo todavía puede razonar, pero no necesita redescubrir toda la estructura del proyecto con cada tarea.</p>
 <h2 id="el-riesgo-de-restringir-demasiado">
   
   
@@ -444,9 +444,9 @@
 
 <p>La previsibilidad tiene valor, especialmente en un entorno corporativo. Pero una organización que convierte cada tarea en una secuencia rígida puede perder la posibilidad de encontrar una mejor solución.</p>
 
-<p>Separaría dos formas de trabajar. En modo exploratorio, el agente puede proponer alternativas y exponer incertidumbres. En modo de ejecución, la solución debe respetar contratos, permisos y pruebas. Mezclar los dos hace que el equipo exija creatividad cuando necesitan consistencia, o bloquee el descubrimiento cuando aún no conocen el problema.</p>
+<p>Separaría dos formas de trabajar. En modo exploratorio, el agente puede proponer alternativas y exponer incertidumbres. En modo de ejecución, la solución debe respetar contratos, permisos y pruebas. Mezclar los dos hace que el equipo exija creatividad cuando necesita resultados previsibles, o bloquee el descubrimiento cuando aún no conoce el problema.</p>
 
-<p>También hay un riesgo a largo plazo: si el equipo acepta todas las sugerencias filtradas por plantillas sin entender el motivo de las restricciones, pierden el repertorio para reconocer una excepción importante. La automatización ayuda a estandarizar, pero no reemplaza la capacitación técnica.</p>
+<p>También hay un riesgo a largo plazo: si el equipo acepta todas las sugerencias filtradas por plantillas sin entender el motivo de las restricciones, puede perder la capacidad de reconocer una excepción importante. La automatización ayuda a estandarizar, pero no reemplaza la capacitación técnica.</p>
 <h2 id="un-ciclo-que-usaría">
   
   
@@ -460,11 +460,11 @@
   <li>explorar las posibilidades con límites claros;</li>
   <li>elegir un enfoque y registrar las suposiciones;</li>
   <li>transformar la decisión en una plantilla, prueba o regla;</li>
-  <li>realizar con herramientas limitadas;</li>
+  <li>ejecutar la tarea solo con las herramientas autorizadas;</li>
   <li>revisar los casos en que el estándar no era suficiente.</li>
 </ol>
 
-<p>El objetivo no es eliminar todo lo nuevo. Es decidir dónde se desea y dónde representa un riesgo. Para este tipo de flujo, las restricciones bien diseñadas pueden reducir la repetición, mientras que un espacio exploratorio permite cuestionar el patrón cuando el problema aún no está bien definido.</p>
+<p>Mientras el problema siga sin estar claro, dejaría margen para cuestionar el procedimiento habitual. Una vez elegido el enfoque, unos límites claros pueden evitar que el equipo tenga que repetir trabajo.</p>
 
   </div>
 

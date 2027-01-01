@@ -73,7 +73,7 @@ No começo, manter apenas as últimas mensagens pode ser suficiente para um uso 
 
 A analogia me ajuda a formular as perguntas antes de escolher a implementação: o que fica sobre a mesa, o que vai para o arquivo, o que merece uma fotografia temporária e quais etiquetas permitirão encontrar tudo isso depois?
 
-Quando o cliente disser “vamos voltar àquele assunto”, quero que o atendimento tenha um caminho para recuperar os documentos certos. Essa continuidade começa na maneira como organizamos o que vale a pena guardar.
+Quando o cliente disser “vamos voltar àquele assunto”, quero que a pessoa do outro lado saiba que gaveta abrir e quais documentos pôr de volta na mesa.
 
 
 

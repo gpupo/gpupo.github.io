@@ -1,4 +1,4 @@
-# Local LLM for product description: generate text without inventing attributes
+# Using a local LLM to draft product descriptions without letting it rewrite the specs
 
 Published: 2024-05-09
 Author: Gilmar Pupo
@@ -17,14 +17,14 @@ Tags: Gists, AI, LLMs, Product
 
 Gist ID: 4bf43c9e0ab47b6afc845dcb1312eedd
 
-In 2024, I tested a small model run with Ollama to rewrite the description of a cooling fan. The prompt contained name, two characteristics, and compatibility and incompatibility lists. The response added statements that were not in the entry.
+In 2024, I ran a small model in Ollama to rewrite a cooling fan description. I supplied the product name, two features and lists of compatible and incompatible products. The model added claims I hadn’t supplied.
 
 <figure class="editorial-photo">
   <img src="/assets/images/uso-de-um-llm-pequeno-para-melhoria-de-descricao-de-produto/computer-fan.webp" alt="Square black cooling fans with grilles and wires on a white background." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Examples of 80 mm computer fans. cappie2000 / <a href="https://commons.wikimedia.org/wiki/File:80mm_fan.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:80mm_fan.jpg#Licensing">public domain</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-The generated result was not preserved in the original post. Therefore, I can record that I observed unsupported information, but not reconstruct what it was or measure the frequency of the problem. This text reviews the design of the experiment, does not compare models.
+I didn’t save the output in the original post. I remember seeing unsupported claims, but I can’t reconstruct them or say how often this happened. What I can review is the experiment’s design.
 
 ## The error was not a lack of context
 
@@ -32,7 +32,7 @@ My first note suggested applying RAG as the next step. For this case, this is no
 
 [RAG combines generation with retrieval of external documents](https://www.bpstrat.com.br/post/rag-md/). The technique is useful when the system needs to locate information that does not fit or was not provided directly in the request. Lewis et al.'s paper, [*Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*](https://papers.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html), is a primary reference for this architecture.
 
-Retrieving more text does not guarantee that the answer will be restricted to the sources. In this experiment, the immediate problem was different: a free output was being treated as a publishable description.
+Retrieving more text does not guarantee that the answer will be restricted to the sources. In this experiment, the immediate problem was different: free-form text was being treated as a publishable description.
 
 ## Separate facts from generated text
 
@@ -186,13 +186,13 @@ export OLLAMA_MODEL='nome-do-modelo-instalado'
 python product_description.py
 ```
 
-The code does not fix a model because available names, versions, and hardware requirements change. The official [`ollama-python`](https://github.com/ollama/ollama-python) repository documents the client and states that Ollama must be installed and running.
+The code doesn’t hardcode a model because available names, versions, and hardware requirements change. The official [`ollama-python`](https://github.com/ollama/ollama-python) repository documents the client and states that Ollama must be installed and running.
 
 ## What this version controls
 
-Critical fields are copied from `FACTS` to the final output. The template cannot change the compatibility and incompatibility lists. The JSON Schema limits the format of the response and `facts_used` makes the claim explicit what facts support the summary.
+Critical fields are copied from `FACTS` to the final output. The model cannot change the compatibility and incompatibility lists. The JSON Schema limits the format of the response and `facts_used` lists the facts the model claims support the summary.
 
-This improves traceability, but does not prove that the sentence is accurate. A model can produce valid JSON, quote a permitted identifier, and still write a conclusion that the data does not support. Zero temperature reduces variation; is not a guarantee of veracity.
+This improves traceability, but does not prove that the sentence is accurate. A model can produce valid JSON, quote a permitted identifier, and still write a conclusion that the data does not support. Setting the temperature to zero reduces variation but doesn’t guarantee accuracy.
 
 ## Validation before publishing
 
@@ -202,10 +202,10 @@ My recommendation for this flow is:
 2. validate the response structure;
 3. render critical attributes directly from the source;
 4. compare the summary with the facts presented;
-5. disapprove any benefit or specification without evidence;
+5. reject any benefit or specification without evidence;
 6. maintain human review before publication;
-7. evaluate the system with a set of registered products and criteria.
+7. evaluate the system with a set of products and documented criteria.
 
-If facts are scattered across manuals, fact sheets and databases, a retrieval step can be added. In this case, each recovered section must preserve its origin and the evaluation must measure both recovery and generation fidelity.
+If facts are scattered across manuals, fact sheets and databases, a retrieval step can be added. In this case, each recovered section must preserve its origin and the evaluation must measure both retrieval quality and how faithfully the generated text reflects the sources.
 
-The learning from the experiment is limited but useful: an LLM can suggest writing; It should not, therefore, become the source of the product’s attributes.
+I’d let the LLM suggest wording and take the product attributes directly from the source.

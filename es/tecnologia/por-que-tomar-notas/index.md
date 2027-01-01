@@ -151,7 +151,7 @@ Escribir, para mí, es eso.
 
 No trata de quedarse con todo.
 
-No es forzar mi cabeza a seguir llevando algo que podría quedarse en otro lugar.
+Así puedo dejar de darle vueltas a lo que ya he guardado donde sé encontrarlo.
 
 
 

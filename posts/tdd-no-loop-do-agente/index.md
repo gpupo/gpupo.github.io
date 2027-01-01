@@ -171,7 +171,4 @@ mais útil é outra: uma prática criada e refinada para pessoas não deve entra
 loop de um agente por herança. Se ela adiciona instruções, turnos e custo, sua
 contribuição precisa aparecer em avaliações comparáveis.
 
-Talvez estejamos tentando ensinar agentes a trabalhar como humanos quando o
-desafio real é construir uma forma melhor de verificar um sistema que não
-trabalha como nós. Os testes continuam centrais. O que deixou de ser automático
-é a ideia de que o caminho até eles precisa continuar igual.
+O que me preocupa é o agente errar duas vezes de forma compatível, uma ao escrever o teste e outra ao implementar a solução. Continuo querendo os testes. Quero também saber de onde veio a expectativa que eles verificam.

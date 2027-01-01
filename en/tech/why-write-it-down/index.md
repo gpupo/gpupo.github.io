@@ -151,7 +151,7 @@ Writing down, for me, is that.
 
 It's not trying to keep everything.
 
-It's not forcing my head to continue carrying something that could stay elsewhere.
+That frees me to stop carrying around what I’ve already put somewhere I can find it.
 
 
 
