@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -568,9 +568,9 @@
 <ul>
   <li>quais dados podem ser exportados?</li>
   <li>quem pode solicitar a exportação?</li>
-  <li>o arquivo é imediato ou assíncrono?</li>
+  <li>o usuário recebe o arquivo na hora ou precisa esperar pela geração em segundo plano?</li>
   <li>qual formato é necessário?</li>
-  <li>existem dados pessoais que devem ser excluídos?</li>
+  <li>quais dados pessoais devem ficar fora do arquivo?</li>
   <li>como o usuário sabe que a operação terminou?</li>
   <li>o que caracteriza uma exportação correta?</li>
 </ul>
@@ -737,8 +737,6 @@ com os campos permitidos para seu perfil.
 </table></div>
 
 <p>O agente pode gerar parte dos testes, mas a equipe ainda precisa decidir se as evidências realmente representam o risco. Um teste que apenas confirma que a rota retornou HTTP 200 não prova que a exportação respeita isolamento entre organizações.</p>
-
-<p>Essa é uma diferença importante entre “o código executa” e “a funcionalidade atende ao que foi pedido”.</p>
 <h2 id="as-regras-do-repositório-evitam-que-toda-tarefa-recomece-do-zero">
   
   
@@ -935,7 +933,7 @@ com os campos permitidos para seu perfil.
 
 <p>Esse ciclo de requisitos, design, especificação, testes e validação também estrutura o <a href="https://www.bpstrat.com.br/servicos/treinamentos/sdd.html">treinamento em Spec-Driven Development da BP STRAT</a>.</p>
 
-<p>Depois disso, o agente pode transformar a spec em plano e tarefas. A equipe revisa os pontos que exigem decisão. A implementação deixa de depender da memória da conversa e passa a depender de um artefato que permanece no repositório.</p>
+<p>Na próxima sessão, se alguém perguntar por que uma coluna ficou fora do CSV, quero encontrar a resposta na especificação e o teste que impede que ela reapareça.</p>
 
   </div>
 
@@ -1307,6 +1305,8 @@ com os campos permitidos para seu perfil.
         
       
         
+      
+        
           
           
             <li><a href="/posts/tdd-no-loop-do-agente/">TDD no loop do agente: talvez estejamos ensinando a IA a trabalhar como humanos</a> </li>
@@ -1345,7 +1345,7 @@ com os campos permitidos para seu perfil.
         
           
           
-            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microserviços</a> </li>
+            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microsserviços</a> </li>
             
             
           
@@ -1860,6 +1860,8 @@ com os campos permitidos para seu perfil.
       
         
       
+        
+      
     
       
         
@@ -2224,6 +2226,8 @@ com os campos permitidos para seu perfil.
       
         
       
+        
+      
     
       
         
@@ -2588,7 +2592,11 @@ com os campos permitidos para seu perfil.
       
         
       
+        
+      
     
+      
+        
       
         
       

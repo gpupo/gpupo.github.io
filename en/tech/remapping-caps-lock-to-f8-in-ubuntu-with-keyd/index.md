@@ -138,7 +138,7 @@ To temporarily disable remapping and prevent the service from starting automatic
 sudo systemctl disable --now keyd
 ```
 
-To remove just the configuration and restart the service:
+The next command deletes the entire file. If `/etc/keyd/default.conf` contains other rules, edit out just the Caps Lock mapping and reload the configuration. If this is the only mapping, you can delete the file and restart the service.
 
 ```bash
 sudo rm -f /etc/keyd/default.conf
@@ -156,4 +156,4 @@ sudo apt remove keyd
 
 With `keyd` running, pressing **Caps Lock** consistently produced an **F8** event in Ubuntu, independently of the display server.
 
-For this type of tuning, a small configuration at the right level of the input stack ends up being more reliable than a solution tied to the desktop environment. And in this case, it also turned a nearly useless key into a shortcut I actually use.
+I ended up with a second F8 where I used to hit Caps Lock by accident.

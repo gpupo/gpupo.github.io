@@ -1,4 +1,4 @@
-# Cómo crear una red de agentes más allá de los microservicios
+# Cómo versionar una red de agentes más allá de los microservicios
 
 Published: 2026-08-04
 Author: Gilmar Pupo
@@ -15,7 +15,7 @@ Tags: AI, Agentes, Arquitectura, Microservicios, Versiones, Observabilidad
 
 ---
 
-Recientemente, un cliente me preguntó cómo crear una versión de los microservicios de una plataforma de chatbots, agentes y automatización.
+Recientemente, un cliente me preguntó cómo versionar los microservicios de una plataforma de chatbots, agentes y automatización.
 
 El sistema no era un conjunto tradicional de API independientes, cada microservicio representaba un paso de procesamiento: uno recibía la entrada, otro clasificaba la intención, otro buscaba el contexto, otro realizaba una acción y, al final, algún componente consolidaba la respuesta.
 
@@ -31,9 +31,9 @@ Esto solo resuelve parte del problema.
 
 Cuando estos servicios trabajan juntos para producir un solo resultado, no es suficiente saber qué versión de cada componente está desplegada, sino que también es necesario saber qué combinación de componentes formó el flujo, cómo se conectaron y qué ajustes determinaron el comportamiento de esa ejecución.
 
-Fue en este punto que empecé a representar el sistema como una red versionada. Esta representación ayuda a ver cada agente o automatización como un nodo dentro de un gráfico organizado en capas.
+Fue en este punto que empecé a representar el sistema como una red versionada. Esta representación ayuda a ver cada agente o automatización como un nodo dentro de un grafo organizado en capas.
 
-## Desde el transportador lineal hasta la red de procesamiento
+## Del flujo lineal a la red de procesamiento
 
 Es común representar una automatización como una línea:
 
@@ -109,7 +109,7 @@ Y producir:
 }
 ```
 
-Otro nodo puede recibir esta intención y decidir qué política se debe aplicar. Un tercero puede consultar el historial del cliente. Un cuarto puede verificar si hay algún pendiente financiero.
+Otro nodo puede recibir esta intención y decidir qué política se debe aplicar. Un tercero puede consultar el historial del cliente. Un cuarto puede verificar si hay pagos pendientes.
 
 El resultado final no es producido por un solo servicio, sino que surge de la combinación de nodos que participaron en la ejecución.
 
@@ -145,25 +145,25 @@ Estos podrían ser motores de búsqueda, RAG, API corporativas y herramientas de
 
 ### Capa de decisión
 
-Elija la ruta de procesamiento.
+Elige la ruta de procesamiento.
 
 Puede decidir qué agente debe ejecutarse, qué herramientas están permitidas, si la operación requiere la aprobación humana o si la solicitud debe bloquearse.
 
 ### Capa de ejecución
 
-Realizar acciones concretas.
+Realiza acciones concretas.
 
 Puede abrir un ticket, actualizar un registro, emitir un documento, generar un análisis o activar otra automatización.
 
 ### Capa de salida
 
-Consolide resultados, aplique políticas de respuesta, formatee contenido y entregue resultados al usuario o al próximo sistema.
+Consolida resultados, aplica políticas de respuesta, da formato al contenido y entrega resultados al usuario o al próximo sistema.
 
 Esta organización permite reemplazar un nodo sin rediseñar toda la red, siempre y cuando los contratos de entrada y salida sigan siendo compatibles.
 
 ## Reemplazar un nodo sin reemplazar la red
 
-Imagine que la capa de interpretación tiene un servicio llamado `intent-classifier`.
+Imaginemos que la capa de interpretación tiene un servicio llamado `intent-classifier`.
 
 La versión actual utiliza un modelo más grande y relativamente caro:
 
@@ -177,7 +177,7 @@ El equipo desarrolla una versión más rápida:
 intent-classifier: 2.4.0
 ```
 
-La nueva versión mantiene el mismo contrato de entrada y salida, pero utiliza una plantilla diferente y un aviso revisado.
+La nueva versión mantiene el mismo contrato de entrada y salida, pero utiliza otro modelo y un prompt revisado.
 
 En la arquitectura tradicional, simplemente podríamos reemplazar la imagen del contenedor.
 
@@ -188,22 +188,22 @@ La nueva versión puede recibir un porcentaje de tráfico, operar en modo sombra
 Esto le permite realizar:
 
 - Pruebas A/B;
-- *canario Liberaciones*;
-- tráfico de sombra (*tráfico de sombra*);
-- comparación de costos;
+- despliegues graduales (*canary releases*);
+- tráfico de sombra (*shadow traffic*);
+- comparación de costes;
 - comparación de latencia;
 - evaluación de la calidad;
-- *retroceder* aislado.
+- *rollback* aislado.
 
 La ventaja no es solo técnica. La organización comienza a evolucionar el sistema en partes, sin transformar cada cambio en una nueva versión completa de la plataforma.
 
-## El nodo tiene una versión. La red también necesita tener
+## El nodo tiene una versión. La red también necesita una
 
-Verificar solo los microservicios es insuficiente.
+Versionar solo los microservicios es insuficiente.
 
-[GitOps Service Versioning habilidad](https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/) aborda una parte operativa de este problema mediante la auditoría de etiquetas, deriva de aguas arriba, y los registros en vivo de las versiones de servicio.
+La [skill GitOps Service Versioning](https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/) aborda una parte operativa de este problema mediante la auditoría de etiquetas, diferencias con las versiones de origen y registros de versiones en uso.
 
-Supongamos que se utiliza una ejecución:
+Supongamos que una ejecución utilizó estas versiones.
 
 ```text
 input-normalizer: 1.2.0
@@ -218,13 +218,13 @@ Esta lista no informa aún:
 - qué conexiones se habilitaron;
 - qué nodos fueron ignorados;
 - qué reglas de enrutamiento estaban activas;
-- qué mensajes se usaron;
+- qué prompts se usaron;
 - el modelo utilizado por cada agente;
 - qué herramientas estaban disponibles;
 - qué política determinó la salida;
-- que parámetros de inferencia fueron configurados.
+- qué parámetros de inferencia fueron configurados.
 
-Por lo tanto, además de la versión de cada nodo, recomiendo mantener un **versión del gráfico**.
+Por lo tanto, además de la versión de cada nodo, recomiendo mantener una **versión del grafo**.
 
 Representa una configuración inmutable de la red de procesamiento.
 
@@ -301,18 +301,18 @@ Un nodo puede cambiar de comportamiento debido a un cambio en:
 - código;
 - prompt;
 - modelo;
-- cuantificación;
+- cuantización;
 - temperatura;
 - herramientas disponibles;
 - base de conocimientos;
 - política de seguridad;
 - parámetros de recuperación;
 - esquema de mensajes;
-- configuración orquestal.
+- configuración del orquestador.
 
 Por lo tanto, decir que un agente está en la versión `2.4.0` puede no ser suficiente.
 
-La misma imagen de contenedor, usando el mismo punto final, puede producir respuestas diferentes si cambia la solicitud o la plantilla.
+La misma imagen de contenedor, usando el mismo punto final, puede producir respuestas diferentes si cambia el prompt o el modelo.
 
 Una identificación más completa podría ser:
 
@@ -324,7 +324,7 @@ toolset_version: classifier-tools.3
 policy_version: support-policy.23
 ```
 
-Para garantizar la reproducibilidad, es ideal registrar también una revisión inmutable de la configuración:
+Para reconstruir la configuración de esa ejecución, registraría una revisión inmutable. Incluso con la misma configuración, el modelo podría generar otra respuesta.
 
 ```text
 runtime_revision: sha256:93f2c1...
@@ -350,7 +350,7 @@ El cuidado está en la expresión “comportamiento relevante”.
 
 En las aplicaciones tradicionales, un cambio que cumple con la API a menudo se considera seguro. En un agente, la respuesta puede cambiar incluso si el JSON sigue siendo idéntico.
 
-Por ejemplo, un clasificador sigue regresando:
+Por ejemplo, un clasificador sigue devolviendo:
 
 ```json
 {
@@ -359,7 +359,7 @@ Por ejemplo, un clasificador sigue regresando:
 }
 ```
 
-El contrato no ha cambiado. Sin embargo, una revisión del prompt podría cambiar la clasificación del 12% de las entradas.
+Supongamos que al revisar el prompt cambia la clasificación del 12% de las entradas de prueba. El formato JSON sigue siendo el mismo.
 
 Desde la perspectiva de la API, el cambio es compatible. Desde la perspectiva del producto, podría ser un cambio significativo.
 
@@ -396,7 +396,7 @@ El número puede representar una probabilidad calibrada, una puntuación relativ
 
 El formato es el mismo, pero la semántica puede cambiar.
 
-Verificación de contratos también significa la versión del significado de los datos.
+Versionar los contratos implica registrar también los cambios en el significado de los datos.
 
 ```text
 classified-intent.v3
@@ -421,7 +421,7 @@ Un nodo es una unidad de procesamiento lógico. Se puede implementar como:
 
 La topología lógica y la topología de implementación son decisiones diferentes.
 
-Puedo tener veinte nodos lógicos ejecutando tres servicios. También puedo separar un nodo crítico en un servicio independiente porque requiere una escala específica, aislamiento o gobierno.
+Puedo tener veinte nodos lógicos repartidos entre tres servicios. También puedo separar un nodo crítico en un servicio independiente porque requiere una escala específica, aislamiento o gobierno.
 
 La red describe el procesamiento. Los microservicios describen una posible forma de implementación.
 
@@ -461,15 +461,15 @@ Pero una nueva versión del nodo puede haber sido desplegada junto con:
 - una nueva política;
 - una nueva versión del siguiente agente.
 
-En este caso, el retroceso solo puede producir una combinación que nunca se ha probado.
+En este caso, revertir solo ese nodo podría dar lugar a una combinación que nunca se ha probado.
 
-La alternativa más segura es reactivar una versión anterior del gráfico:
+La alternativa más segura es reactivar una versión anterior del grafo:
 
 ```text
 customer-support-graph 7.3.0 → 7.2.1
 ```
 
-Por lo tanto, cada versión del gráfico debe ser inmutable. Un manifiesto publicado no debe cambiarse silenciosamente. Un cambio debe generar una nueva versión.
+Por lo tanto, cada versión del grafo debe ser inmutable. Un manifiesto publicado no debe cambiarse silenciosamente. Un cambio debe generar una nueva versión.
 
 ## La observabilidad debe seguir la topología
 
@@ -511,7 +511,7 @@ Sin esto, la investigación tiende a terminar con preguntas vagas:
 
 > ¿Qué modelo estaba funcionando en ese momento?
 
-> ¿Se había actualizado ya el aviso?
+> ¿Se había actualizado ya el prompt?
 
 > ¿El nuevo clasificador recibió todo el tráfico?
 
@@ -529,13 +529,13 @@ El primero valida el nodo de forma aislada. ¿El clasificador reconoce las inten
 
 El segundo valida las conexiones. ¿La salida de un nodo es interpretada correctamente por el siguiente? ¿Son compatibles los contratos? ¿Se manejan errores?
 
-El tercero valida el gráfico completo. Dada una entrada conocida, ¿llega el sistema al resultado esperado? ¿Era la ruta elegida apropiada? ¿Estaba el coste y la latencia dentro del límite?
+El tercero valida el grafo completo. Dada una entrada conocida, ¿llega el sistema al resultado esperado? ¿Era la ruta elegida apropiada? ¿Estaba el coste y la latencia dentro del límite?
 
 En los sistemas de agentes, este tercer nivel es el equivalente más cercano a una prueba de producto.
 
 ## La versión de red es una decisión de producto
 
-No es necesario crear una nueva versión del gráfico solo cuando hay un cambio técnico.
+No es necesario crear una nueva versión del grafo solo cuando hay un cambio técnico.
 
 Puede representar una decisión de producto:
 
@@ -543,7 +543,7 @@ Puede representar una decisión de producto:
 support-graph 7.4.0
 ```
 
-Versión `7.4.0` los síntomas pueden incluir:
+La versión `7.4.0` podría incluir:
 
 - un nuevo agente de retención;
 - una política más restrictiva para las cancelaciones;
@@ -580,19 +580,19 @@ intent-classifier: 2.4.0
 classified-intent.v3
 ```
 
-**Versión de comportamiento** identifica mensajes, plantillas, políticas y herramientas.
+**Versión de comportamiento** identifica prompts, modelos, políticas y herramientas.
 
 ```text
 intent-classifier-runtime.14
 ```
 
-**Versión gráfica** identifica la composición completa de la red.
+**Versión del grafo** identifica la composición completa de la red.
 
 ```text
 customer-support-graph: 7.3.0
 ```
 
-La ejecución debe registrar los cuatro.
+La ejecución debe registrar las cuatro versiones.
 
 Con esto, la organización es capaz de cambiar un componente de forma aislada sin perder la capacidad de identificar qué sistema estaba realmente en producción.
 
@@ -606,7 +606,7 @@ chatbot-platform: 12.7.0
 
 Esto simplifica la comunicación pero crea acoplamiento operativo.
 
-Una pequeña solución a un agente puede requerir una nueva versión global. Diferentes equipos ahora dependen de la misma ventana de lanzamiento. Girar hacia atrás un componente puede obligar a todos los demás a ser revertidos.
+Una pequeña solución a un agente puede requerir una nueva versión global. Diferentes equipos ahora dependen de la misma ventana de lanzamiento. Revertir un componente puede obligar a revertir los demás.
 
 En el extremo opuesto, solo los servicios de control de versiones individualmente también fallan. La compañía conoce las piezas, pero no puede reconstruir la composición.
 
@@ -614,9 +614,9 @@ La solución está en el medio:
 
 - nodos con ciclos independientes;
 - contratos explícitos;
-- comportamiento inalterable;
-- gráficos versionados;
-- liberaciones reproducibles.
+- configuraciones de comportamiento inmutables;
+- grafos versionados;
+- versiones reproducibles.
 
 ## Evolucionar por sustitución, no por reconstrucción
 
@@ -624,22 +624,10 @@ La principal ventaja de representar el sistema como una red es mostrar que puede
 
 Un agente antiguo puede permanecer activo mientras se evalúa el nuevo. Un nodo más caro solo se puede usar en casos difíciles. Un componente especializado se puede agregar a una capa sin cambiar los consumidores finales.
 
-La plataforma deja de ser una cinta rígida y se convierte en una red evolutiva.
+## Por dónde empezaría a versionar el grafo
 
-Pero esta flexibilidad solo funciona cuando sabemos exactamente:
-
-- cual nodo estaba activo;
-- qué versión se utilizó;
-- qué contrato conecta los componentes;
-- qué configuración determinó el comportamiento;
-- que la topología produjo la salida.
-
-Sin esto, la flexibilidad se convierte en indeterminación.
-
-## Comience con la versión gráfica
-
-Verificación de solo los microservicios no le permite reconstruir el sistema que produjo una respuesta. La investigación debe comenzar con otra pregunta:
+Versionar solo los microservicios no permite reconstruir el sistema que produjo una respuesta. La investigación debe comenzar con otra pregunta:
 
 > ¿Qué versión de la red produjo esta decisión?
 
-Si estuviera implementando este flujo, comenzaría registrando la versión del gráfico junto con el rastro de cada ejecución. Luego agregaría las versiones de contrato, las indicaciones, las plantillas y las herramientas. Este primer paso ya transforma una investigación basada en suposiciones en una investigación basada en evidencia.
+Empezaría por registrar la versión del grafo en cada traza. Después la vincularía a las versiones de los contratos, prompts, modelos y herramientas. Para comprobar si basta con eso, elegiría un mensaje cuya clasificación hubiera cambiado e intentaría averiguar qué versión del clasificador lo recibió y adónde lo envió.

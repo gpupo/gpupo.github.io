@@ -142,7 +142,7 @@ Para desactivar temporalmente el remapeo y evitar que el servicio se inicie auto
 sudo systemctl disable --now keyd
 ```
 
-Para eliminar solo la configuración y reiniciar el servicio:
+El siguiente comando elimina el archivo entero. Si hay otras reglas en `/etc/keyd/default.conf`, borra solo la línea de Bloq Mayús en el editor y vuelve a cargar la configuración. Si esta es la única regla, puedes eliminar el archivo y reiniciar el servicio.
 
 ```bash
 sudo rm -f /etc/keyd/default.conf
@@ -160,4 +160,4 @@ sudo apt remove keyd
 
 Desde que activé `keyd`, cada pulsación de **Bloq Mayús** genera el evento de **F8** en Ubuntu sin depender del servidor gráfico.
 
-Para este tipo de ajuste, una pequeña configuración en el nivel correcto de la pila de entrada termina siendo más confiable que una solución vinculada al entorno de escritorio. Y en este caso, también convirtió una tecla casi inútil en un atajo que realmente uso.
+Ahora tengo una segunda tecla F8 donde antes pulsaba Bloq Mayús por accidente.

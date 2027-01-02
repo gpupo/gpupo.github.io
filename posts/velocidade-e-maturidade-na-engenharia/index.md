@@ -21,11 +21,7 @@ Velocidade é fácil de perceber. Uma funcionalidade foi entregue, um deploy aco
 
 ## A pergunta muda
 
-Uma conversa focada apenas no prazo pergunta: “dá para entregar até sexta?”.
-Uma análise mais completa também pergunta: “o que esta entrega torna mais caro
-na próxima semana, no próximo mês ou no próximo ciclo?”.
-
-Essa pergunta não serve para justificar atrasos indefinidos. Serve para tornar o custo da pressa visível.
+Quando alguém pergunta se dá para entregar até sexta, eu acrescentaria outra pergunta. Se entregarmos na sexta, o que vai dar mais trabalho na semana que vem, no próximo mês ou no próximo ciclo?
 
 Algumas mudanças podem ser rápidas porque são reversíveis, bem isoladas e fáceis de validar. Outras merecem mais tempo porque alteram dados, contratos, segurança ou partes centrais da arquitetura.
 
@@ -48,6 +44,4 @@ Maturidade não é fazer tudo devagar. É conhecer os limites da arquitetura, ex
 
 Quando regressões, retrabalho ou filas de validação limitam o fluxo, uma análise de [quando a qualidade melhora a velocidade de entrega](https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/) ajuda a escolher a intervenção a partir do gargalo observado.
 
-Uma prática simples é classificar a mudança antes de começar: impacto, reversibilidade, dependências e forma de validação. A classificação não precisa ser burocrática. Ela só precisa impedir que uma alteração crítica seja tratada como uma tarefa trivial.
-
-Entregar rápido pode ser sinal de eficiência. Ser maduro é saber quando a pressa está apenas deslocando o trabalho para depois.
+Antes de começar, eu perguntaria quem depende da mudança, qual seria o impacto de um erro, como testar e como voltar atrás. Se a entrega de sexta altera dados, por exemplo, voltar à versão anterior do código basta para desfazer a mudança?

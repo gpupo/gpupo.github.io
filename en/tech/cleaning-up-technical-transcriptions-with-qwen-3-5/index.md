@@ -22,15 +22,13 @@ Transcribing a technical conversation is just the first step. [OpenWhispr](https
   <figcaption>An Akai GX-635D reel-to-reel recorder. Sameer Verma, edited by Pittigrilli / <a href="https://commons.wikimedia.org/wiki/File:Akai_GX_635D_-_edit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-In my flow, I send this transcription to Qwen 3.5 for initial cleaning. The model corrects grammar and punctuation, but the work becomes more delicate when the conversation mixes Portuguese and English, tool names, commands, file paths, hostnames, versions and architectural terms.
+I send the transcript to Qwen 3.5 for a first pass. The model corrects grammar and punctuation, but the work becomes more delicate when the conversation mixes Portuguese and English, tool names, commands, file paths, hostnames, versions and architectural terms.
 
-Cleaning that makes the text more beautiful can, at the same time, destroy technical information. Therefore, the objective is not to ask Qwen to rewrite the text. It's removing noise without changing the intent, voice or terms that need to remain exactly as they were dictated.
+If I dictate a question about a command, I want both in the transcript. Even a flawless answer from Qwen would be a mistake at this stage.
 
 ## What safe cleaning needs to preserve
 
 Without specific instructions, the model can translate terms that should remain in English, change product names, expand acronyms, or transform commands into natural language. It can also correct an unfamiliar word to the name of a better-known product.
-
-There is also a different risk: a question present in the speech can be interpreted as a question addressed to the model himself. In this case, Qwen would respond instead of clearing the text.
 
 In my case, the preservation rule needs to cover:
 
@@ -54,7 +52,7 @@ The other rules follow the same direction:
 5. Keep the original text when there is no confidence to make a correction.
 6. Use preferred spellings only for recurring and well-known terms.
 
-This last rule is important. In a technical transcription, an extraneous word is less dangerous than a plausible but wrong correction.
+This last rule is important. In a technical transcription, an unfamiliar word is less dangerous than a plausible but wrong correction.
 
 ## A short glossary is more useful than a full glossary
 
@@ -106,11 +104,11 @@ Allowing Qwen to rewrite freely is another inappropriate option. The result can 
 
 Finally, translating everything into a single language does not represent the technical communication I use. Portuguese and English appear naturally in the same text, especially in commands, product names and engineering concepts.
 
-## How do I validate the result
+## How I check the transcript
 
 I don't consider the prompt good just because the output looks more polished. Validation needs to check whether the model preserves information that it should not modify.
 
-I consider flow consistent when it achieves:
+Here’s what I ask the model to do in my tests.
 
 * preserve Docker Compose, MCP, RAG, SRE, DevOps and GitHub;
 * recognize Qwen 3.5 and LM Studio from phonetic transcription;
@@ -130,10 +128,4 @@ The short, specific prompt reduces unnecessary translations and corrections, imp
 
 The cost of this choice is accepting that some Whisper errors will remain when context is not sufficient. New recurring terms may also require an update to the list, and the formatting of spoken commands depends on the model's ability to infer symbols such as hyphens and flags.
 
-This limit is acceptable because the cleaning step does not need to resolve all transcription uncertainties. It needs to prevent a second uncertainty, created by the model itself, from replacing the first.
-
-## A simple rule to evolve the prompt
-
-I only add a term to the glossary after I observe a real, recurring error. I don't try to anticipate all possible technical vocabulary.
-
-The main rule remains to preserve the text when the correction is not sufficiently secure. For this kind of post-processing, a slightly imperfect but faithful answer is more useful than a fluent answer that invented the name of a tool, changed a command, or answered a question that should have just been transcribed.
+I only add a spelling to the glossary when the error recurs. Until then, I’d rather spot an unfamiliar word and check the recording than miss a plausible reference to a tool I never mentioned.

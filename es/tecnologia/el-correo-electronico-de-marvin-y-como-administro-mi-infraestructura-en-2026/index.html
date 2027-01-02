@@ -67,6 +67,8 @@
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
 <meta property="og:image" content="https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png" />
+<meta property="og:image:height" content="578" />
+<meta property="og:image:width" content="764" />
 <meta property="og:image:alt" content="Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-08-04T00:00:00-03:00" />
@@ -77,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab.","headline":"El correo electrónico de Marvin y cómo administro mi infraestructura en 2026","image":{"alt":"Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0","url":"https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"},"url":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"Una actualización de Langfuse muestra cómo combino Ansible, Nomad, copias de seguridad probadas, documentación y agentes para ejecutar mi homelab.","headline":"El correo electrónico de Marvin y cómo administro mi infraestructura en 2026","image":{"alt":"Captura de pantalla del correo electrónico de Marvin sobre la actualización de Langfuse a la versión 4.4.0","width":764,"height":578,"url":"https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"},"url":"https://www.gpupo.com/es/tecnologia/el-correo-electronico-de-marvin-y-como-administro-mi-infraestructura-en-2026/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -172,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -396,13 +398,15 @@
   
 </h2>
     
-    <ul><li><a href="#el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas">El repositorio no es solo un conjunto de libros de jugadas</a></li><li><a href="#el-estado-deseado-necesita-declarar-versiones-y-límites">El estado deseado necesita declarar versiones y límites</a></li><li><a href="#qué-compruebo-antes-de-descargar-las-imágenes">Qué compruebo antes de descargar las imágenes</a></li><li><a href="#cómo-comprobé-que-podía-restaurar-la-copia-de-seguridad">Cómo comprobé que podía restaurar la copia de seguridad</a></li><li><a href="#qué-comprueba-nomad-y-qué-más-necesito-verificar">Qué comprueba Nomad y qué más necesito verificar</a></li><li><a href="#contar-los-datos-es-parte-de-la-migración">Contar los datos es parte de la migración</a></li><li><a href="#la-documentación-es-un-paso-de-despliegue">La documentación es un paso de despliegue</a></li><li><a href="#ejecutan-la-gente-acepta-las-consecuencias">Ejecutan; la gente acepta las consecuencias</a></li><li><a href="#lo-que-la-alerta-de-disco-realmente-dice">Lo que la alerta de disco realmente dice</a></li><li><a href="#la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas">La gestión de infraestructuras en 2026 es un sistema de pruebas</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+    <ul><li><a href="#el-repositorio-no-es-solo-un-conjunto-de-playbooks">El repositorio no es solo un conjunto de playbooks</a></li><li><a href="#el-estado-deseado-necesita-declarar-versiones-y-límites">El estado deseado necesita declarar versiones y límites</a></li><li><a href="#qué-compruebo-antes-de-descargar-las-imágenes">Qué compruebo antes de descargar las imágenes</a></li><li><a href="#cómo-comprobé-que-podía-restaurar-la-copia-de-seguridad">Cómo comprobé que podía restaurar la copia de seguridad</a></li><li><a href="#qué-comprueba-nomad-y-qué-más-necesito-verificar">Qué comprueba Nomad y qué más necesito verificar</a></li><li><a href="#contar-los-datos-es-parte-de-la-migración">Contar los datos es parte de la migración</a></li><li><a href="#la-documentación-es-un-paso-de-despliegue">La documentación es un paso de despliegue</a></li><li><a href="#qué-ejecuta-el-agente-y-qué-decisiones-me-corresponden">Qué ejecuta el agente y qué decisiones me corresponden</a></li><li><a href="#lo-que-la-alerta-de-disco-realmente-dice">Lo que la alerta de disco realmente dice</a></li><li><a href="#la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas">La gestión de infraestructuras en 2026 es un sistema de pruebas</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <blockquote>
+    <p><em>Traducción del correo original en portugués que aparece en la captura.</em></p>
+
+<blockquote>
   <p><strong>De:</strong> Marvin<br />
 <strong>Para:</strong> Gilmar<br />
 <strong>Asunto:</strong> [Homelab] Langfuse actualizado a 4.4.0</p>
@@ -443,15 +447,13 @@
   <figcaption>Captura de pantalla del correo electrónico de Marvin sobre la actualización Langfuse 4.4.0 en Thunderbird.</figcaption>
 </figure>
 
-<p>Recibir este correo electrónico es un resultado más interesante que simplemente recibir “despliegue completado”, resume un cambio de infraestructura con estado final, evidencia, una limitación aceptada y una acumulación operativa.</p>
+<p>Dos líneas del correo de Marvin parecen contradecirse. Langfuse tenía 466 GiB libres y el disco estaba al 94 % de su capacidad. Eran dos volúmenes distintos. Uno guardaba los datos del servicio. El otro, que casi se llenó durante la actualización, era el del sistema.</p>
 
-<p>Así es como he intentado administrar mi homelab en 2026: no como una colección de máquinas en las que SSH para arreglar algo, sino como un sistema con el estado deseado en Git, aplicación repetible, validación técnica y comunicación explícita después de cambios relevantes.</p>
-
-<p>La actualización de Langfuse a la versión 4.4.0 es un buen ejemplo porque reúne casi todos los componentes de esta práctica: Ansible, Nomad, volúmenes persistentes, migración de datos, backup, almacenamiento de objetos, documentación, observabilidad y un agente que transforma la ejecución en un informe para revisión humana.</p>
-<h2 id="el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas">
+<p>Por eso pido algo más que una notificación de despliegue. Guardo en Git el estado deseado de mi homelab, aplico los cambios con Ansible y Nomad y uso el informe de Marvin para comprobar el resultado y decidir dónde debo intervenir.</p>
+<h2 id="el-repositorio-no-es-solo-un-conjunto-de-playbooks">
   
   
-    <a href="#el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas" class="anchor-heading" aria-labelledby="el-repositorio-no-es-solo-un-conjunto-de-libros-de-jugadas"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El repositorio no es solo un conjunto de libros de jugadas
+    <a href="#el-repositorio-no-es-solo-un-conjunto-de-playbooks" class="anchor-heading" aria-labelledby="el-repositorio-no-es-solo-un-conjunto-de-playbooks"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El repositorio no es solo un conjunto de playbooks
   
   
 </h2>
@@ -459,7 +461,7 @@
 
 <p>El centro operativo de este entorno es el repositorio <code class="language-plaintext highlighter-rouge">homelab-ansible</code>.</p>
 
-<p>Contiene libros de jugadas de aprovisionamiento e implementación, plantillas de trabajo Nomad, configuraciones de servicios, scripts de verificación, pruebas y documentación que alimenta el Wiki interno. El objetivo no es automatizar todas las acciones posibles. Es registrar el estado que quiero poder reconstruir y la ruta para aplicarlo.</p>
+<p>Contiene playbooks de aprovisionamiento e implementación, plantillas de jobs de Nomad, configuraciones de servicios, scripts de verificación, pruebas y documentación que alimenta la wiki interna. El objetivo no es automatizar todas las acciones posibles. Es registrar el estado que quiero poder reconstruir y la ruta para aplicarlo.</p>
 
 <p>Una vista simplificada de la estructura es la siguiente:</p>
 
@@ -518,7 +520,7 @@
 <span class="na">langfuse_redis_image</span><span class="pi">:</span> <span class="s">docker.io/library/redis:7.2.10</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>La corrección de las versiones no elimina el riesgo de una actualización. Hace que el cambio sea relacionable. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.</p>
+<p>Fijar las versiones me permite rastrear el cambio hasta el playbook. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.</p>
 
 <p>Lo mismo ocurre con el modo de datos. El estado final usa <code class="language-plaintext highlighter-rouge">events_only</code>, sin mantener una capa de compatibilidad para rutas heredadas. Esta es una decisión de simplificación, pero tiene una consecuencia: los clientes que aún dependen del SDK anterior pueden dejar de enviar nuevas trazas hasta que se actualicen.</p>
 
@@ -581,7 +583,7 @@ backup independente
   <li>¿Puede ser leído por <code class="language-plaintext highlighter-rouge">pg_restore</code>?</li>
   <li>¿Se puede restaurar el contenido sin errores?</li>
   <li>¿Están presentes las tablas esperadas después de la restauración?</li>
-  <li>¿El archivo no era accesible para ningún usuario en el host?</li>
+  <li>¿Solo podían leer el archivo los usuarios autorizados del servidor?</li>
 </ul>
 
 <p>Esta atención aumenta el tiempo de implementación, pero reduce en gran medida la incertidumbre. En una actualización de datos, la parte difícil no es ejecutar la migración cuando todo funciona. Es saber qué hacer cuando no funciona como se esperaba.</p>
@@ -664,10 +666,10 @@ backup independente
 <p>No quiero tener que buscar mensajes antiguos ni recordar en qué máquina hice un cambio manual. La documentación debe indicar qué estado aplica el playbook y qué procedimientos de recuperación se han probado.</p>
 
 <p>El correo electrónico de Marvin cierra este ciclo. No reemplaza a Wiki o Git. Comunica que una operación relevante ha terminado, qué evidencia se observó y qué aún necesita atención.</p>
-<h2 id="ejecutan-la-gente-acepta-las-consecuencias">
+<h2 id="qué-ejecuta-el-agente-y-qué-decisiones-me-corresponden">
   
   
-    <a href="#ejecutan-la-gente-acepta-las-consecuencias" class="anchor-heading" aria-labelledby="ejecutan-la-gente-acepta-las-consecuencias"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Ejecutan; la gente acepta las consecuencias
+    <a href="#qué-ejecuta-el-agente-y-qué-decisiones-me-corresponden" class="anchor-heading" aria-labelledby="qué-ejecuta-el-agente-y-qué-decisiones-me-corresponden"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Qué ejecuta el agente y qué decisiones me corresponden
   
   
 </h2>
@@ -682,7 +684,7 @@ backup independente
   <li>decidir cómo limpiar imágenes antiguas sin quitar algo que el host todavía necesita recuperar o iniciar servicios.</li>
 </ul>
 
-<p>Este borde es importante. Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.</p>
+<p>Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.</p>
 
 <p>En el caso de las imágenes, comenzaría con el inventario: espacio usado, capas sin referencia, trabajos que aún pueden necesitar retroceso y el impacto de eliminar la caché. La recolección de basura de Nomad ayuda, pero no asume la responsabilidad de la limpieza administrativa de las imágenes Docker. La acción debe ser deliberada porque liberar espacio hoy no puede crear un retraso o una falta de disponibilidad inesperada mañana.</p>
 <h2 id="lo-que-la-alerta-de-disco-realmente-dice">
@@ -716,9 +718,7 @@ capacidade do host reduzida
 inventário e limpeza planejada
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>No como una razón para declarar el despliegue inválido, sino como algo que se puede olvidar. La tarea debe tener una persona responsable, una ventana de acción y una validación posterior del espacio libre.</p>
-
-<p>Esta es una de las razones por las que el informe tiene una sección de atención operativa. Una infraestructura manejable no es una que nunca produzca problemas. Es una que no deje importantes problemas pendientes ocultos detrás de un mensaje verde.</p>
+<p>La alerta no invalida el despliegue. Aún tengo que decidir quién se encargará de la limpieza, cuándo hacerla y cómo comprobar el espacio libre después.</p>
 <h2 id="la-gestión-de-infraestructuras-en-2026-es-un-sistema-de-pruebas">
   
   
@@ -765,20 +765,8 @@ Aceite humano de riscos e pendências
 <p>No todas las operaciones necesitan este nivel de atención. Cambiar una variable que no tiene ningún efecto en los datos persistentes es diferente de mover una plataforma de observabilidad a un nuevo modelo de evento.</p>
 
 <p>Pero cuanto mayor sea el impacto en los datos, la disponibilidad o la seguridad, menos acepto “funcionó en mi sesión” como criterio de conclusión.</p>
-<h2 id="conclusión">
-  
-  
-    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
-  
-  
-</h2>
-    
 
-<p>La actualización de Langfuse terminó con cuatro tareas saludables, datos históricos conservados, copia de seguridad restaurada, almacenamiento dedicado y documentación actualizada. Este es el resultado técnico.</p>
-
-<p>El correo también dejó constancia de dos tareas pendientes. Faltaba actualizar la integración de LiteLLM para volver a enviar trazas en modo <code class="language-plaintext highlighter-rouge">events_only</code> y hacer la limpieza prevista del volumen del sistema tras descargar las imágenes de la migración.</p>
-
-<p>Es esta combinación la que trato de mantener en mi homelab: Git to declare, Ansible to repeat, Nomad to execution, tests y observabilidad para verificar, documentación para preservar el contexto, agentes para acelerar el ciclo y una persona para aceptar las consecuencias que no deben ser automatizadas.</p>
+<p>Después de la actualización aún me quedaban dos preguntas. ¿Volvería LiteLLM a enviar trazas al endpoint <code class="language-plaintext highlighter-rouge">events_only</code> una vez actualizada la integración? ¿Cuánto espacio podría liberar sin borrar una imagen necesaria para volver a la versión anterior?</p>
 
   </div>
 

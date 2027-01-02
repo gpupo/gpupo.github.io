@@ -1,4 +1,4 @@
-# Comenzar un proyecto puede ser una decisión técnica
+# Volver a empezar un proyecto puede ser una decisión técnica
 
 Published: 2025-07-07
 Author: Gilmar Pupo
@@ -15,45 +15,35 @@ Tags: Liderazgo, Proyectos, Decisión, Aprendizaje
 
 ---
 
-Reiniciar un proyecto después de un mal resultado suele ser más difícil que comenzar. Ya hay inversión, expectativas y una explicación que queremos defender. La presión puede llevar al equipo a continuar solo para no admitir que el plan ya no tiene sentido.
+Una integración ha fallado y el equipo ya le ha dedicado más tiempo del previsto. ¿Conviene insistir, cambiar de enfoque o dar por terminado el proyecto? Después de defender un plan e invertir en él, cuesta hasta plantearse esa pregunta.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/recomecar-projetos-como-manobra-estrategica/demolition.webp" alt="Un excavador derriba una casa entre árboles y montones de escombros." width="1211" height="1150" loading="lazy" decoding="async">
+  <img src="/assets/images/recomecar-projetos-como-manobra-estrategica/demolition.webp" alt="Una excavadora derriba una casa entre árboles y montones de escombros." width="1211" height="1150" loading="lazy" decoding="async">
   <figcaption>Demolición de una casa. Celco85, editado por Georgfotoart / <a href="https://commons.wikimedia.org/wiki/File:House_at_Gilmour_RD_being_demolished_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-Prefiero tratar el nuevo comienzo como una maniobra estratégica. No elimina trabajos anteriores. Utiliza lo que ha aprendido para elegir una ruta diferente.
+Para mí, volver a empezar tiene sentido cuando lo que hemos aprendido cambia la forma de abordar el siguiente intento.
 
-## Cuatro capacidades para cambiar de ruta
+## Equilibrio para analizar el error
 
-### Saldo
+Una pausa ayuda a separar la frustración de lo que ocurrió. En una retrospectiva volvería a los datos, los ejemplos y las decisiones que documentamos. ¿Cuándo descubrimos que la integración no funcionaba como esperábamos? ¿Qué supuesto dejó de sostenerse en ese momento?
 
-Antes de decidir, es necesario reducir su reacción emocional. Esto no significa pretender que el error no le molesta. Significa crear una pausa para separar lo que sucedió de lo que estamos imaginando sobre el evento.
+## Confianza para volver a intentarlo
 
-Una retrospectiva con datos registrados, ejemplos y decisiones ayuda a más que buscar inmediatamente a alguien a quien culpar.
+Me daría confianza saber cómo piensa el equipo poner a prueba la nueva hipótesis y en qué momento pararía. Si la integración era la mayor incógnita del proyecto, por ejemplo, intentaría probarla antes de construir el resto.
 
-### Confianza en la preparación
+## Iniciativa para cambiar el plan
 
-La confianza no significa que el próximo plan funcione, sino saber que el equipo tiene criterios para probar la hipótesis, observar los resultados e interrumpir de nuevo si es necesario.
+Alguien tiene que proponer qué hacer. Mientras el equipo espera indefinidamente una autorización, sigue pagando el coste del error. Puede que convenga reducir el alcance, revisar la hipótesis, cambiar el enfoque técnico o cerrar el proyecto.
 
-El proyecto anterior dejó evidencia: una integración que falló, una premisa que no fue confirmada, un paso que tomó más tiempo de lo esperado. Volver al principio no significa volver sin conocimiento.
+## ¿Qué cambia en el siguiente intento?
 
-### Iniciativa
+El plan B no puede ser el plan A con una presentación nueva. A veces basta con reescribir una parte. En otros casos hay que replantearse para quién estamos desarrollando el producto o admitir que el resultado ya no compensa la inversión.
 
-En algún momento, alguien necesita decir que el plan necesita cambiar. Esperar la autorización prolonga indefinidamente el coste del error.
+Antes de volver a empezar, dejaría tres respuestas por escrito.
 
-Esta iniciativa debe producir una decisión concreta: reducir el alcance, cambiar la hipótesis, cambiar el enfoque técnico o terminar el proyecto.
+- ¿Qué hemos aprendido y en qué nos basamos?
+- ¿Qué vamos a hacer de otra manera?
+- ¿Qué señal nos hará parar, seguir o cambiar de rumbo otra vez?
 
-### Adaptabilidad
-
-El plan B no puede ser el plan A con una nueva presentación. Si la evidencia ha cambiado, la solución debe cambiar con ella. Esto podría significar reescribir una parte, cambiar el usuario objetivo o aceptar que un determinado resultado no vale la inversión.
-
-## Cómo hacer que el reinicio sea verificable
-
-Documentaría tres cosas antes de comenzar otro intento:
-
-- lo que aprendimos y qué evidencia apoya el aprendizaje;
-- ¿Qué será diferente en el nuevo enfoque?
-- que hará que el equipo se detenga, continúe o cambie de nuevo.
-
-Sin estos criterios, empezar de nuevo se convierte en repetir el ciclo con más entusiasmo.
+Sin esos criterios, nos limitamos a repetir el ciclo con más entusiasmo.

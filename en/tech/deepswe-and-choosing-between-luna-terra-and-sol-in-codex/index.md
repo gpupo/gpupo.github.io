@@ -15,21 +15,15 @@ Tags: AI, Codex, DeepSWE, Agents, Development, Benchmarks
 
 ---
 
-Choosing an AI model for software development shouldn't just depend on marketing, the size of the model, or how it feels after a good response. In everyday work, three factors matter most:
-
-- ability to complete real tasks;
-- cost per execution;
-- complexity and risk of the project.
+In the comparison I used to choose a Codex profile, Sol scored six percentage points higher than Luna and cost more than 13 times as much per task. Which changes would justify paying that difference?
 
 [DeepSWE](https://deepswe.datacurve.ai/) provides an external capability signal for software engineering agents. The [benchmark article](https://arxiv.org/abs/2607.07946) and [results panel](https://deepswe.datacurve.ai/) help me combine this signal with the context of each project to choose between the Luna, Terra, and Sol profiles that I use in Codex.
 
-The practical question is not which profile wins in any given situation. It is when the additional capacity of a more expensive profile makes the investment worthwhile.
-
-## What does DeepSWE measure
+## What DeepSWE measures
 
 DeepSWE evaluates agents on tasks that are closer to everyday development: understanding existing repositories, modifying multiple files, correcting behaviors, and implementing features that need to undergo automated checks.
 
-[Benchmark paper](https://arxiv.org/abs/2607.07946) describes 113 original tasks, spread across 91 active repositories and five languages: TypeScript, Go, Python, JavaScript, and Rust. The reference solutions modify, on average, seven files and add approximately 668 lines of code.
+The [benchmark paper](https://arxiv.org/abs/2607.07946) describes 113 original tasks, spread across 91 active repositories and five languages: TypeScript, Go, Python, JavaScript, and Rust. The reference solutions modify, on average, seven files and add approximately 668 lines of code.
 
 Tasks and checkers are available in the [DeepSWE repository](https://github.com/datacurve-ai/deep-swe). This structure makes the benchmark more informative than isolated implementation exercises. The agent needs to navigate the codebase, understand dependencies, decide where to change the system, and complete the task without breaking existing behavior.
 
@@ -88,11 +82,11 @@ Terra is the most balanced profile in this comparison. It achieves 70% on DeepSW
 
 I would use it as a starting point to:
 
-- implement functionalities;
+- implement features;
 - fix bugs;
 - create integrations;
 - modify multiple files;
-- work on existing bases;
+- work on existing codebases;
 - carry out refactorings of moderate complexity.
 
 Terra occupies the space between economy and capacity. It tends to be a more appropriate choice for high frequency daily development, when paying the highest cost on every run does not produce a proportional return.
@@ -117,7 +111,7 @@ The risk is in turning this exception into a standard. Using Sol in every simple
 
 ## The benchmark doesn't tell the whole story
 
-The DeepSWE uses a common harness, the `mini-swe-agent`, with standardized tasks and conditions. Agents work primarily with access to Bash, which allows them to compare results on a common basis.
+DeepSWE uses a common harness, the `mini-swe-agent`, with standardized tasks and conditions. Agents work primarily with access to Bash, which allows them to compare results on a common basis.
 
 This standardization is an advantage for the benchmark, but it leaves out part of the context of a real project. In my use of Codex, an agent can receive:
 
@@ -134,11 +128,11 @@ These elements can greatly change the result. A smaller profile, with well-struc
 
 The benchmark measures relative capacity under a controlled configuration. The project configuration determines how much of this capacity will be used.
 
-## A simple policy of choice
+## How I’d choose a profile
 
 My starting rule, guided by the cost observed in this comparison, is:
 
-> Luna to explore. Terra to execute. Sol to unlock.
+> Luna to explore. Terra to execute. Sol to get unstuck.
 
 A task can start at Luna. If the implementation does not move forward, it may migrate to Terra. If the problem persists or involves a critical decision, Sol becomes a justifiable alternative.
 
@@ -150,7 +144,7 @@ This is my policy, not the universal standard of Codex. I would treat it as a hy
 
 Before starting a task, I would ask these questions:
 
-1. Is the work exploratory or goes directly to production?
+1. Is the work exploratory or will the change go straight to production?
 2. Does the task involve architecture, migration or multiple components?
 3. Does the repository have reliable tests and clear validation commands?
 4. What is the cost of incorrect implementation?
@@ -159,18 +153,10 @@ Before starting a task, I would ask these questions:
 
 The answers guide the starting point:
 
-| Situation | Home profile | Reason |
+| Situation | Starting profile | Reason |
 | --- | --- | --- |
 | Exploration, documentation and repetitive tasks | Luna | More low-cost attempts |
 | Features, bugs and day-to-day maintenance | Terra | Balance between capacity and cost |
-| Architecture, migration and high risk | Sol | Increased chance of completing a critical task |
+| Architecture, migration and high risk | Sol | Highest completion rate across the benchmark |
 
-This policy does not need to be fixed. I would record profile used, cost, validation result and need for review. After a few tasks, this data allows you to adjust the limits based on the project itself.
-
-## Conclusion
-
-DeepSWE alone does not answer which profile we should use. It provides an external reference to compare capacity and cost, while the project context defines how much of that capacity is needed.
-
-With the results observed, Terra is my initial hypothesis for everyday work when cost weighs in the decision. Luna may make more sense for exploration, volume, and low-risk tasks. Sol remains available for complexity, roadblocks, and consequences that justify the additional cost.
-
-If I were starting a project today with this cost policy, I would test Terra as a starting point, forward exploratory tasks to Luna, and scale up to Sol when testing, risk, or complexity shows this is necessary. Another team might start with Sol and reduce model or effort later. The next step would be to measure cost and results in the repository itself, because it is this evidence that transforms the benchmark into a useful decision.
+For everyday work, I’d try Terra first. Another team might start with Sol and reduce the reasoning effort later. To compare the two approaches, I’d track the profile, the cost of all attempts, the test results and the review time until the change is accepted.

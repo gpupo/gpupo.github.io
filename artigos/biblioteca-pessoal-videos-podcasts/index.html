@@ -161,7 +161,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -526,31 +526,15 @@
   
 </h2>
     
-    <ul><li><a href="#o-problema-estava-na-recuperação">O problema estava na recuperação</a></li><li><a href="#o-pipeline-de-ingestão">O pipeline de ingestão</a></li><li><a href="#a-transcrição-é-o-primeiro-artefato-não-o-último">A transcrição é o primeiro artefato, não o último</a></li><li><a href="#ia-local-como-parte-da-arquitetura">IA local como parte da arquitetura</a></li><li><a href="#a-interface-virou-uma-ferramenta-de-triagem">A interface virou uma ferramenta de triagem</a><ul><li><a href="#avaliação-por-estrelas">Avaliação por estrelas</a></li><li><a href="#coleções-temáticas">Coleções temáticas</a></li><li><a href="#busca-na-transcrição">Busca na transcrição</a></li></ul></li><li><a href="#a-ficha-bibliográfica-encurta-o-caminho-até-as-notas">A ficha bibliográfica encurta o caminho até as notas</a></li><li><a href="#o-que-fica-em-cada-camada">O que fica em cada camada</a></li><li><a href="#assíncrono-desde-o-começo">Assíncrono desde o começo</a></li><li><a href="#observabilidade-e-publicação">Observabilidade e publicação</a></li><li><a href="#limites-que-considero-parte-do-produto">Limites que considero parte do produto</a></li><li><a href="#o-que-mudou-no-meu-processo">O que mudou no meu processo</a></li><li><a href="#próximas-medições">Próximas medições</a></li><li><a href="#conclusão">Conclusão</a></li></ul>
+    <ul><li><a href="#o-pipeline-de-ingestão">O pipeline de ingestão</a></li><li><a href="#a-transcrição-é-o-primeiro-artefato-não-o-último">A transcrição é o primeiro artefato, não o último</a></li><li><a href="#ia-local-como-parte-da-arquitetura">IA local como parte da arquitetura</a></li><li><a href="#a-interface-virou-uma-ferramenta-de-triagem">A interface virou uma ferramenta de triagem</a><ul><li><a href="#avaliação-por-estrelas">Avaliação por estrelas</a></li><li><a href="#coleções-temáticas">Coleções temáticas</a></li><li><a href="#busca-na-transcrição">Busca na transcrição</a></li></ul></li><li><a href="#a-ficha-bibliográfica-encurta-o-caminho-até-as-notas">A ficha bibliográfica encurta o caminho até as notas</a></li><li><a href="#o-que-fica-em-cada-camada">O que fica em cada camada</a></li><li><a href="#quando-o-script-síncrono-deixou-de-bastar">Quando o script síncrono deixou de bastar</a></li><li><a href="#observabilidade-e-publicação">Observabilidade e publicação</a></li><li><a href="#limites-que-considero-parte-do-produto">Limites que considero parte do produto</a></li><li><a href="#o-que-ainda-quero-medir">O que ainda quero medir</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Durante muito tempo, eu salvava vídeos e podcasts interessantes para assistir depois. Quando finalmente assistia a algum deles, o problema apenas mudava de lugar: alguns dias mais tarde eu lembrava da ideia, mas não lembrava em qual conteúdo ela aparecia, em que trecho era discutida ou como se relacionava com o que eu já estava estudando.</p>
+    <p>Às vezes, de uma hora de vídeo, só dois minutos me interessam. Dias depois, eu ainda lembrava da ideia. Mas em que vídeo ou episódio de podcast eu tinha ouvido aquilo? O link salvo também não dizia o que aquele trecho tinha a ver com o que eu estava estudando.</p>
 
-<p>O link guardado não registrava esse contexto. Ele só apontava para uma coisa que eu pretendia consumir.</p>
-
-<p>Foi dessa frustração que nasceu o <code class="language-plaintext highlighter-rouge">video-data-product</code>, um projeto para transformar vídeos do YouTube e episódios de podcast em uma biblioteca pessoal de pesquisa. No início, ele baixava metadados e transcrições. Com o uso, passou a organizar referências, gerar artefatos de leitura e reduzir o esforço para recuperar uma ideia antiga.</p>
-<h2 id="o-problema-estava-na-recuperação">
-  
-  
-    <a href="#o-problema-estava-na-recuperação" class="anchor-heading" aria-labelledby="o-problema-estava-na-recuperação"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O problema estava na recuperação
-  
-  
-</h2>
-    
-
-<p>Vídeos e podcasts são bons formatos para acompanhar uma conversa, uma demonstração ou uma explicação longa. Eles são menos convenientes quando preciso consultar uma ideia específica.</p>
-
-<p>Um vídeo de uma hora pode conter dois minutos relevantes para uma decisão. Um episódio de podcast pode mencionar uma referência importante no meio de uma conversa que não quero rever inteira. Procurar essa passagem pela memória ou arrastar a timeline exige um custo alto para uma pergunta pequena.</p>
-
-<p>Eu queria responder a três perguntas sem reassistir tudo:</p>
+<p>Comecei o <code class="language-plaintext highlighter-rouge">video-data-product</code> com uma API para baixar metadados e transcrições. Aos poucos, fui montando uma biblioteca pessoal de pesquisa para responder a três perguntas.</p>
 
 <ul>
   <li>O conteúdo realmente trata do assunto que estou pesquisando?</li>
@@ -591,7 +575,7 @@
 <p>Essa diferença fica restrita à ingestão. Depois de processados, vídeo e podcast são itens do mesmo catálogo.</p>
 
 <figure class="editorial-photo">
-  <img src="/assets/images/video-data-product-pipeline.svg" alt="Diagrama do pipeline da biblioteca: YouTube passa por yt-dlp, podcasts passam por ffmpeg e Whisper local, as duas origens convergem em uma transcrição estruturada e seguem para análise com Qwen 3.5." loading="lazy" />
+  <img src="/assets/images/video-data-product-pipeline.svg" alt="Diagrama do pipeline da biblioteca: YouTube passa por yt-dlp, podcasts passam por ffmpeg e Whisper local, as duas origens convergem em uma transcrição estruturada e seguem para análise com Qwen 3.5." width="1200" height="760" loading="lazy" />
   <figcaption>Vídeos e podcasts têm ingestões diferentes, mas convergem na mesma transcrição, no mesmo pipeline de IA local e nos mesmos artefatos de pesquisa.</figcaption>
 </figure>
 <h2 id="a-transcrição-é-o-primeiro-artefato-não-o-último">
@@ -637,7 +621,7 @@
 <p>O mesmo princípio vale para podcasts sem transcrição publicada. O Whisper é oferecido como outro serviço atrás do gateway local. Para a aplicação, análise de texto e ASR usam contratos conhecidos; para mim, continuam sendo componentes que posso observar, atualizar e substituir de forma independente.</p>
 
 <figure class="editorial-photo">
-  <img src="/assets/images/video-data-product-ia-local.svg" alt="Diagrama da arquitetura local: FastAPI e o worker enviam texto e áudio ao LiteLLM no homelab, que roteia as requisições para Qwen 3.5 e Whisper antes de devolver os resultados para armazenamento e consulta." loading="lazy" />
+  <img src="/assets/images/video-data-product-ia-local.svg" alt="Diagrama da arquitetura local: FastAPI e o worker enviam texto e áudio ao LiteLLM no homelab, que roteia as requisições para Qwen 3.5 e Whisper antes de devolver os resultados para armazenamento e consulta." width="1200" height="720" loading="lazy" />
   <figcaption>O LiteLLM desacopla a aplicação dos modelos: Qwen 3.5 cuida dos artefatos semânticos e Whisper da transcrição, ambos dentro do homelab.</figcaption>
 </figure>
 <h2 id="a-interface-virou-uma-ferramenta-de-triagem">
@@ -745,20 +729,18 @@
 </table></div>
 
 <p>Transcrições permanecem disponíveis como texto e JSON. As análises são arquivos Markdown. O mapa conceitual é um HTML autônomo. Formatos simples tornam possível consultar o material fora da interface atual e reduzem o risco de prender o acervo a uma única aplicação.</p>
-<h2 id="assíncrono-desde-o-começo">
+<h2 id="quando-o-script-síncrono-deixou-de-bastar">
   
   
-    <a href="#assíncrono-desde-o-começo" class="anchor-heading" aria-labelledby="assíncrono-desde-o-começo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Assíncrono desde o começo
+    <a href="#quando-o-script-síncrono-deixou-de-bastar" class="anchor-heading" aria-labelledby="quando-o-script-síncrono-deixou-de-bastar"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Quando o script síncrono deixou de bastar
   
   
 </h2>
     
 
-<p>Baixar conteúdo, converter áudio, transcrever e chamar modelos são operações demoradas. O processamento assíncrono permite que a interface continue útil enquanto o item avança pela fila.</p>
+<p>Um script síncrono bastou para o primeiro teste. Quando passei a enviar itens com frequência, quis continuar consultando a biblioteca enquanto o sistema baixava o áudio, convertia o arquivo, transcrevia a conversa e chamava os modelos.</p>
 
-<p>O sistema mantém estados explícitos de pendência, processamento, sucesso e erro. Durante a inicialização, ele reconcilia trabalhos incompletos para que uma reinicialização não transforme a fila em um estado desconhecido.</p>
-
-<p>Essa decisão só se tornou evidente quando o projeto deixou de processar um item ocasionalmente. Um script síncrono era suficiente para o primeiro teste. Uma biblioteca que recebe itens continuamente precisa informar o que aconteceu com cada trabalho e oferecer uma forma de reprocessá-lo.</p>
+<p>Agora consigo ver o que está na fila, em processamento, concluído ou com erro e posso reprocessar um item. Na inicialização, o sistema confere os trabalhos que ficaram incompletos.</p>
 <h2 id="observabilidade-e-publicação">
   
   
@@ -791,30 +773,16 @@
 <p>Terceiro, local não significa sem fronteiras. O backend envia áudio e texto para serviços separados dentro do homelab, por isso mantenho esses componentes em rede controlada e evito registrar transcrições, prompts ou respostas na telemetria. Se o gateway fosse configurado para usar um provedor externo, eu precisaria reavaliar retenção, termos de uso e adequação do conteúdo antes de enviar material sensível.</p>
 
 <p>Quarto, baixar e armazenar mídia não resolve direitos autorais. A biblioteca é para pesquisa pessoal, deve preservar a origem e precisa respeitar os termos da plataforma e as regras aplicáveis ao uso do conteúdo.</p>
-<h2 id="o-que-mudou-no-meu-processo">
+<h2 id="o-que-ainda-quero-medir">
   
   
-    <a href="#o-que-mudou-no-meu-processo" class="anchor-heading" aria-labelledby="o-que-mudou-no-meu-processo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O que mudou no meu processo
-  
-  
-</h2>
-    
-
-<p>Antes, eu acumulava links. Agora acumulo artefatos que consigo consultar.</p>
-
-<p>Essa diferença alterou a forma como consumo conteúdo. Nem todo vídeo precisa ser visto do início ao fim. Às vezes o resumo resolve a triagem. Às vezes a busca encontra um trecho específico. Em outros casos, a análise indica que vale a pena assistir com atenção, registrar uma nota e relacionar a fonte com outras ideias.</p>
-
-<p>O projeto não foi criado para aumentar o volume de consumo. Ele reduz o custo de selecionar, recuperar e preservar o que continua relevante.</p>
-<h2 id="próximas-medições">
-  
-  
-    <a href="#próximas-medições" class="anchor-heading" aria-labelledby="próximas-medições"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Próximas medições
+    <a href="#o-que-ainda-quero-medir" class="anchor-heading" aria-labelledby="o-que-ainda-quero-medir"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> O que ainda quero medir
   
   
 </h2>
     
 
-<p>O próximo passo é substituir impressões por medidas simples:</p>
+<p>Hoje começo pelo resumo ou procuro uma expressão na transcrição. Ainda quero medir quanto tempo isso me poupa. Vou acompanhar estes indicadores.</p>
 
 <ul>
   <li>tempo entre o envio de uma URL e a transcrição pesquisável;</li>
@@ -824,21 +792,7 @@
   <li>quantidade de itens que viram referências permanentes depois da triagem.</li>
 </ul>
 
-<p>Essas medidas ajudam a decidir onde investir. Se a ingestão falha, preciso melhorar a fila e os adaptadores. Se a transcrição está correta, mas ninguém volta aos itens, o problema provavelmente está na interface ou nos artefatos de triagem.</p>
-<h2 id="conclusão">
-  
-  
-    <a href="#conclusão" class="anchor-heading" aria-labelledby="conclusão"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusão
-  
-  
-</h2>
-    
-
-<p>O <code class="language-plaintext highlighter-rouge">video-data-product</code> começou como uma API para extrair metadados e transcrições. Hoje ele me ajuda a preservar o contexto das fontes que encontro e a decidir quais merecem atenção continuada.</p>
-
-<p>O princípio que ficou é simples: uma biblioteca de pesquisa precisa registrar mais do que o endereço de uma mídia. Ela deve preservar o conteúdo consultável, a referência, os sinais de relevância e o caminho de volta à fonte original.</p>
-
-<p>Para quem quiser construir algo semelhante, eu começaria com uma única origem, uma transcrição pesquisável e um fluxo explícito de reprocessamento. Só depois adicionaria análises semânticas, coleções e mapas conceituais. A biblioteca fica mais útil quando cada camada resolve um problema observado no uso, e não quando a interface apenas acumula funções.</p>
+<p>Se eu começasse de novo, escolheria uma única fonte de conteúdo e uma forma de reprocessar as transcrições. Antes de acrescentar mapas e coleções, faria o teste que mais me interessa. Consigo achar aqueles dois minutos mais rápido pela busca e pelas marcas de tempo do que arrastando a barra do vídeo?</p>
 
   </div>
 
@@ -1012,6 +966,8 @@
     <ul>
       
     
+      
+        
       
         
       
@@ -1598,6 +1554,8 @@
         
       
         
+      
+        
           
           
         
@@ -1965,6 +1923,8 @@
         
       
         
+      
+        
           
           
         
@@ -2120,6 +2080,8 @@
         
       
     
+      
+        
       
         
       
@@ -2501,6 +2463,8 @@
         
       
     
+      
+        
       
         
       
@@ -3238,7 +3202,11 @@
       
         
       
+        
+      
     
+      
+        
       
         
       

@@ -54,4 +54,4 @@ También hay un riesgo a largo plazo: si el equipo acepta todas las sugerencias 
 4. ejecutar la tarea solo con las herramientas autorizadas;
 5. revisar los casos en que el estándar no era suficiente.
 
-Mientras el problema siga sin estar claro, dejaría margen para cuestionar el procedimiento habitual. Una vez elegido el enfoque, unos límites claros pueden evitar que el equipo tenga que repetir trabajo.
+Si el agente encuentra una biblioteca que simplifica la tarea, quiero conocer esa alternativa. Antes de añadirla como dependencia del proyecto, revisaría la propuesta y las pruebas.

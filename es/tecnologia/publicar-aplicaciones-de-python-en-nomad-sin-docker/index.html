@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -398,13 +398,13 @@
   
 </h2>
     
-    <ul><li><a href="#lo-difícil-viene-después-de-arrancar-python">Lo difícil viene después de arrancar Python</a></li><li><a href="#tres-fronteras-hacen-que-el-despliegue-sea-más-fácil-de-operar">Tres fronteras hacen que el despliegue sea más fácil de operar</a></li><li><a href="#lo-que-nomad-necesita-saber">Lo que Nomad necesita saber</a></li><li><a href="#por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución">Por qué nomad job run puede dejar el código anterior en ejecución</a></li><li><a href="#qué-necesita-saber-el-pipeline-de-despliegue">Qué necesita saber el pipeline de despliegue</a></li><li><a href="#cuando-esta-elección-funciona">Cuando esta elección funciona</a></li><li><a href="#qué-mejoraría-antes-de-tratar-esto-como-una-plataforma">¿Qué mejoraría antes de tratar esto como una plataforma?</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+    <ul><li><a href="#lo-difícil-viene-después-de-arrancar-python">Lo difícil viene después de arrancar Python</a></li><li><a href="#tres-fronteras-hacen-que-el-despliegue-sea-más-fácil-de-operar">Tres fronteras hacen que el despliegue sea más fácil de operar</a></li><li><a href="#lo-que-nomad-necesita-saber">Lo que Nomad necesita saber</a></li><li><a href="#por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución">Por qué nomad job run puede dejar el código anterior en ejecución</a></li><li><a href="#qué-necesita-saber-el-pipeline-de-despliegue">Qué necesita saber el pipeline de despliegue</a></li><li><a href="#cuando-esta-elección-funciona">Cuando esta elección funciona</a></li><li><a href="#qué-mejoraría-antes-de-tratar-esto-como-una-plataforma">¿Qué mejoraría antes de tratar esto como una plataforma?</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Docker resuelve muchos problemas, pero en un entorno pequeño, también puede introducir problemas que aún no existen: crear imágenes, operar un registro, mantener capas, distribuir artefactos y averiguar dónde se está ejecutando una versión.</p>
+    <p>Un <code class="language-plaintext highlighter-rouge">git push</code> podía actualizar todos los archivos Python del servidor y dejar la versión anterior atendiendo las peticiones. En mi homelab tuve que añadir un paso explícito para que el proceso cargara el código nuevo.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Las filas de servidores y cables son visibles a través de puertas abiertas del gabinete." width="1280" height="853" loading="lazy" decoding="async" />
@@ -413,7 +413,7 @@
 
 <p>Tenía que desplegar unas cuantas aplicaciones internas de Python en mi homelab con Nomad, Consul y Traefik. Necesitaban una API, una URL, TLS, comprobaciones de estado y una forma previsible de volver a estar disponibles después de un <code class="language-plaintext highlighter-rouge">git push</code>. Podía prescindir de la portabilidad entre proveedores y de decenas de réplicas.</p>
 
-<p>Para este contexto, mi decisión fue ejecutar Python directamente a través del controlador <code class="language-plaintext highlighter-rouge">raw_exec</code> de Nomad. El entorno de la aplicación está aislado en <code class="language-plaintext highlighter-rouge">.venv</code>, creado por <code class="language-plaintext highlighter-rouge">uv</code>, y el proceso de publicación sigue este flujo:</p>
+<p>Elegí el <a href="https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec">controlador <code class="language-plaintext highlighter-rouge">raw_exec</code> de Nomad</a>. El entorno <code class="language-plaintext highlighter-rouge">.venv</code> que crea <code class="language-plaintext highlighter-rouge">uv</code> separa las dependencias de Python. El controlador ejecuta el proceso directamente en el servidor, sin aislamiento, así que reservaría esta configuración para código de confianza.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -469,7 +469,7 @@
 </h2>
     
 
-<p>Mi organización separa el código, los datos y la identidad operativa.</p>
+<p>Separo el código, los datos y la identidad operativa.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -585,7 +585,7 @@
 
 <p>Nomad elige el puerto. Consul recibe el registro del servicio y el resultado de la comprobación de estado. Traefik usa esa información para dirigir la petición a una instancia que funciona. La aplicación puede ignorar el puerto externo y me ahorro reconfigurar el proxy a mano en cada despliegue.</p>
 
-<p>El punto final <code class="language-plaintext highlighter-rouge">/health</code> merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.</p>
+<p>La ruta <code class="language-plaintext highlighter-rouge">/health</code> merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.</p>
 <h2 id="por-qué-nomad-job-run-puede-dejar-el-código-anterior-en-ejecución">
   
   
@@ -619,7 +619,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 <span class="nb">sudo </span>nomad job restart <span class="nt">-on-error</span><span class="o">=</span>fail minha-aplicacao
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p><code class="language-plaintext highlighter-rouge">plan</code> hace visible un cambio de especificación antes de aplicarlo. <code class="language-plaintext highlighter-rouge">restart</code> reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro <code class="language-plaintext highlighter-rouge">-on-error=fail</code> también evita que una ejecución sin TTY deje de esperar una confirmación de que el corredor no puede responder.</p>
+<p><code class="language-plaintext highlighter-rouge">plan</code> hace visible un cambio de especificación antes de aplicarlo. <code class="language-plaintext highlighter-rouge">restart</code> reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro <code class="language-plaintext highlighter-rouge">-on-error=fail</code> también evita que una ejecución sin TTY se quede esperando una confirmación que el runner no puede dar.</p>
 
 <p>Con una sola réplica, el reinicio puede interrumpir el servicio unos instantes. Si la aplicación no admite esa pausa, usaría varias asignaciones, una estrategia de actualización adecuada a la carga y una forma de compartir el estado o guardarlo fuera del proceso.</p>
 <h2 id="qué-necesita-saber-el-pipeline-de-despliegue">
@@ -702,7 +702,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 
 <p>El flujo ya ofrece aplicaciones, pero aún no es una plataforma terminada.</p>
 
-<p>Yo pondría estas evoluciones antes de aumentar demasiado el número de servicios:</p>
+<p>Antes de añadir muchos más servicios, haría cinco cambios.</p>
 
 <ol>
   <li>automatizar la vuelta a una versión anterior tanto del job como de la copia de trabajo de Git;</li>
@@ -712,19 +712,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
   <li>definir una estrategia para compartir datos antes de agregar réplicas.</li>
 </ol>
 
-<p>Estos puntos no invalidan la elección inicial. Indican dónde la simplicidad comienza a pasar factura. La ventaja de comenzar pequeño es poder ver este momento claramente, en lugar de cargar una plataforma más compleja antes de que la necesite.</p>
-<h2 id="conclusión">
-  
-  
-    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
-  
-  
-</h2>
-    
-
-<p>Para este homelab, ejecutar Python directamente en Nomad fue una decisión de reducir la superficie operativa. El resultado no depende de abandonar los contenedores como principio; depende de reconocer que el ciclo de entrega debe ser proporcional al número de aplicaciones, el equipo y el riesgo.</p>
-
-<p>Si tuviera que aplicar esta idea en otro entorno, empezaría por separar el código de los datos, crear un usuario de despliegue limitado, agregar un punto final de salud y reiniciar la nueva versión para que funcione de forma explícita. Solo entonces decidiría si el coste de un registro y las imágenes aportan suficientes beneficios al problema real.</p>
+<p>Para probar el despliegue en otro entorno, haría un pequeño cambio en el código Python sin tocar el HCL. Tras el reinicio, comprobaría que la respuesta de la API refleja el cambio. La versión anterior también podría superar la comprobación de <code class="language-plaintext highlighter-rouge">/health</code>.</p>
 
   </div>
 

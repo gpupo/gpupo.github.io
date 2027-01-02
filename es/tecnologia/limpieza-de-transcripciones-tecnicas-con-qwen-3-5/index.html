@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -398,7 +398,7 @@
   
 </h2>
     
-    <ul><li><a href="#lo-que-la-limpieza-segura-debe-preservar">Lo que la limpieza segura debe preservar</a></li><li><a href="#qwen-debe-limpiar-no-escribir-para-mí">Qwen debe limpiar, no escribir para mí</a></li><li><a href="#un-glosario-corto-es-más-útil-que-un-glosario-completo">Un glosario corto es más útil que un glosario completo</a></li><li><a href="#cómo-tratar-palabras-desconocidas">Cómo tratar palabras desconocidas</a></li><li><a href="#lo-que-descarté">Lo que descarté</a></li><li><a href="#cómo-valido-el-resultado">¿Cómo valido el resultado?</a></li><li><a href="#la-ganancia-y-el-límite-de-este-enfoque">La ganancia y el límite de este enfoque</a></li><li><a href="#una-regla-sencilla-para-ir-ajustando-el-prompt">Una regla sencilla para ir ajustando el prompt</a></li></ul>
+    <ul><li><a href="#lo-que-la-limpieza-segura-debe-preservar">Lo que la limpieza segura debe preservar</a></li><li><a href="#qwen-debe-limpiar-no-escribir-para-mí">Qwen debe limpiar, no escribir para mí</a></li><li><a href="#un-glosario-corto-es-más-útil-que-un-glosario-completo">Un glosario corto es más útil que un glosario completo</a></li><li><a href="#cómo-tratar-palabras-desconocidas">Cómo tratar palabras desconocidas</a></li><li><a href="#lo-que-descarté">Lo que descarté</a></li><li><a href="#cómo-valido-el-resultado">¿Cómo valido el resultado?</a></li><li><a href="#la-ganancia-y-el-límite-de-este-enfoque">La ganancia y el límite de este enfoque</a></li></ul>
   </nav>
   
   
@@ -413,7 +413,7 @@
 
 <p>En mi flujo, envío esta transcripción a Qwen 3.5 para la limpieza inicial. El modelo corrige la gramática y la puntuación, pero el trabajo se vuelve más delicado cuando la conversación mezcla portugués e inglés, nombres de herramientas, comandos, rutas de archivos, nombres de host, versiones y términos arquitectónicos.</p>
 
-<p>La limpieza que hace que el texto sea más hermoso puede, al mismo tiempo, destruir la información técnica. Por lo tanto, el objetivo no es pedirle a Qwen que reescriba el texto. Es eliminar el ruido sin cambiar la intención, la voz o los términos que deben permanecer exactamente como se dictaron.</p>
+<p>Si dicto una pregunta sobre un comando, quiero encontrar ambos en la transcripción. Incluso una respuesta impecable de Qwen sería un error en esta etapa.</p>
 <h2 id="lo-que-la-limpieza-segura-debe-preservar">
   
   
@@ -425,15 +425,13 @@
 
 <p>Sin instrucciones específicas, el modelo puede traducir términos que deben permanecer en inglés, cambiar nombres de productos, expandir acrónimos o transformar comandos en lenguaje natural. También puede corregir una palabra desconocida al nombre de un producto más conocido.</p>
 
-<p>También hay un riesgo diferente: una pregunta presente en el discurso puede interpretarse como una pregunta dirigida al modelo mismo. En este caso, Qwen respondería en lugar de borrar el texto.</p>
-
 <p>En mi caso, la regla de preservación debe cubrir:</p>
 
 <ul>
   <li>voz directa, informal y pragmática;</li>
   <li>la mezcla natural entre portugués e inglés;</li>
   <li>comandos, URL, rutas, versiones, unidades y valores de configuración;</li>
-  <li>Nombres de herramientas, productos, modelos y servicios;</li>
+  <li>nombres de herramientas, productos, modelos y servicios;</li>
   <li>acrónimos y palabras desconocidas;</li>
   <li>preguntas e instrucciones que forman parte de la transcripción.</li>
 </ul>
@@ -452,11 +450,11 @@
 
 <ol>
   <li>Conservar la voz directa, informal y pragmática del autor.</li>
-  <li>Mantiene la mezcla natural entre el portugués y el inglés.</li>
+  <li>Mantener la mezcla natural entre el portugués y el inglés.</li>
   <li>Preservar comandos, URL, rutas, versiones, unidades y configuraciones.</li>
   <li>Corregir los términos técnicos solo cuando haya suficiente evidencia fonética y contextual.</li>
-  <li>Conserva el texto original cuando no haya confianza para hacer una corrección.</li>
-  <li>Use la ortografía preferida solo para términos recurrentes y conocidos.</li>
+  <li>Conservar el texto original cuando no haya confianza para hacer una corrección.</li>
+  <li>Usar la ortografía preferida solo para términos recurrentes y conocidos.</li>
 </ol>
 
 <p>En una transcripción técnica, una palabra extraña es menos peligrosa que una corrección plausible pero errónea.</p>
@@ -549,7 +547,7 @@
   <li>mantener los términos técnicos en inglés;</li>
   <li>convertir números, porcentajes y versiones correctamente;</li>
   <li>dar formato a los comandos sin cambiar su significado;</li>
-  <li>eliminar rellenos, repeticiones y autocorrecciones;</li>
+  <li>eliminar muletillas, repeticiones y autocorrecciones;</li>
   <li>no responder a las preguntas dictadas;</li>
   <li>no añadir explicaciones ni comentarios;</li>
   <li>no inventar correcciones para términos desconocidos.</li>
@@ -569,19 +567,7 @@
 
 <p>Acepto que algunos errores de Whisper se queden en el texto cuando falta contexto. Si se repiten, quizá tenga que actualizar el glosario. Y al dictar comandos sigo dependiendo de que el modelo interprete bien los guiones y las opciones.</p>
 
-<p>Este límite es aceptable porque el paso de limpieza no necesita resolver todas las incertidumbres de transcripción, sino que necesita evitar que una segunda incertidumbre, creada por el propio modelo, reemplace a la primera.</p>
-<h2 id="una-regla-sencilla-para-ir-ajustando-el-prompt">
-  
-  
-    <a href="#una-regla-sencilla-para-ir-ajustando-el-prompt" class="anchor-heading" aria-labelledby="una-regla-sencilla-para-ir-ajustando-el-prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Una regla sencilla para ir ajustando el prompt
-  
-  
-</h2>
-    
-
-<p>Solo añado un término al glosario después de observar un error real y recurrente. No intento anticipar todo el vocabulario técnico posible.</p>
-
-<p>La regla principal sigue siendo preservar el texto cuando la corrección no es lo suficientemente segura. Para este tipo de post-procesamiento, una respuesta ligeramente imperfecta pero fiel es más útil que una respuesta fluida que inventó el nombre de una herramienta, cambió un comando o respondió a una pregunta que debería haber sido transcrita.</p>
+<p>Solo añado una grafía al glosario cuando el error se repite. Hasta entonces, prefiero encontrarme con una palabra extraña y comprobar la grabación a pasar por alto el nombre de una herramienta que nunca mencioné.</p>
 
   </div>
 

@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -528,7 +528,7 @@
   
 </h2>
     
-    <ul><li><a href="#o-problema-não-era-instalar-o-whisper">O problema não era instalar o Whisper</a></li><li><a href="#a-compatibilidade-é-mais-valiosa-do-que-parece">A compatibilidade é mais valiosa do que parece</a></li><li><a href="#o-detalhe-que-costuma-quebrar-a-primeira-versão-formatos-de-áudio">O detalhe que costuma quebrar a primeira versão: formatos de áudio</a></li><li><a href="#escolher-o-modelo-é-escolher-um-orçamento-de-latência-e-memória">Escolher o modelo é escolher um orçamento de latência e memória</a></li><li><a href="#um-servidor-pequeno-com-responsabilidades-explícitas">Um servidor pequeno, com responsabilidades explícitas</a></li><li><a href="#transformar-o-comando-em-serviço">Transformar o comando em serviço</a></li><li><a href="#o-teste-que-valida-a-integração">O teste que valida a integração</a></li><li><a href="#privacidade-local-não-elimina-responsabilidade-operacional">Privacidade local não elimina responsabilidade operacional</a></li><li><a href="#quando-eu-escolheria-outra-arquitetura">Quando eu escolheria outra arquitetura</a></li><li><a href="#conclusão">Conclusão</a></li></ul>
+    <ul><li><a href="#o-problema-não-era-instalar-o-whisper">O problema não era instalar o Whisper</a></li><li><a href="#a-compatibilidade-é-mais-valiosa-do-que-parece">A compatibilidade é mais valiosa do que parece</a></li><li><a href="#o-detalhe-que-costuma-quebrar-a-primeira-versão-formatos-de-áudio">O detalhe que costuma quebrar a primeira versão: formatos de áudio</a></li><li><a href="#escolher-o-modelo-é-escolher-um-orçamento-de-latência-e-memória">Escolher o modelo é escolher um orçamento de latência e memória</a></li><li><a href="#um-servidor-pequeno-com-responsabilidades-explícitas">Um servidor pequeno, com responsabilidades explícitas</a></li><li><a href="#transformar-o-comando-em-serviço">Transformar o comando em serviço</a></li><li><a href="#o-teste-que-valida-a-integração">O teste que valida a integração</a></li><li><a href="#privacidade-local-não-elimina-responsabilidade-operacional">Privacidade local não elimina responsabilidade operacional</a></li><li><a href="#quando-eu-escolheria-outra-arquitetura">Quando eu escolheria outra arquitetura</a></li></ul>
   </nav>
   
   
@@ -648,13 +648,13 @@ cmake <span class="nt">-B</span> build <span class="nt">-DWHISPER_FFMPEG</span><
 cmake <span class="nt">--build</span> build <span class="nt">-j</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Antes de seguir, eu verificaria se a configuração realmente encontrou o FFmpeg:</p>
+<p>Para conferir a opção que passei ao CMake, eu consultaria o cache:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre>rg <span class="s1">'WHISPER_FFMPEG'</span> build/CMakeCache.txt
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>O resultado esperado é a opção habilitada. Compilar sem esse recurso e ativar <code class="language-plaintext highlighter-rouge">--convert</code> depois só desloca o problema para a primeira requisição real.</p>
+<p>O cache mostra a opção de compilação. No <a href="https://github.com/ggml-org/whisper.cpp/blob/master/CMakeLists.txt">CMake do projeto</a>, <code class="language-plaintext highlighter-rouge">WHISPER_FFMPEG</code> é o nome antigo de <code class="language-plaintext highlighter-rouge">WHISPER_COMMON_FFMPEG</code>. Para usar <a href="https://github.com/ggml-org/whisper.cpp/blob/master/examples/server/server.cpp"><code class="language-plaintext highlighter-rouge">--convert</code> no servidor</a>, eu verificaria também se o usuário do serviço consegue executar <code class="language-plaintext highlighter-rouge">ffmpeg</code> e enviaria uma gravação WEBM/Opus.</p>
 
 <p>Também vale observar que as opções do servidor evoluem entre versões. Eu trataria o <code class="language-plaintext highlighter-rouge">--help</code> do binário instalado como a referência final para os parâmetros disponíveis, especialmente antes de automatizar a unidade do systemd.</p>
 <h2 id="escolher-o-modelo-é-escolher-um-orçamento-de-latência-e-memória">
@@ -885,20 +885,8 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 </ul>
 
 <p>Nessas situações, o endpoint compatível continua útil. A implementação atrás dele pode migrar para uma fila, um pool de workers ou outro backend sem obrigar os clientes a reaprender o contrato.</p>
-<h2 id="conclusão">
-  
-  
-    <a href="#conclusão" class="anchor-heading" aria-labelledby="conclusão"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusão
-  
-  
-</h2>
-    
-
-<p>O ganho principal dessa configuração não foi apenas transcrever áudio sem uma API externa. Foi manter a transcrição como uma capacidade local com uma interface estável.</p>
 
 <p>Para um cenário de baixo a médio volume, eu começaria com uma única instância de <code class="language-plaintext highlighter-rouge">whisper.cpp</code>, conversão via FFmpeg e uma rota compatível com <code class="language-plaintext highlighter-rouge">/audio/transcriptions</code>. Mediria qualidade, tempo de resposta e uso de CPU com áudios reais. Só então decidiria se vale investir em GPU, fila ou múltiplos workers.</p>
-
-<p>O cliente continua falando com uma API de transcrição. A infraestrutura por trás dela pode evoluir no ritmo que o ambiente permitir.</p>
 
   </div>
 
@@ -1270,6 +1258,8 @@ curl <span class="nt">-L</span> <span class="se">\</span>
         
       
         
+      
+        
           
           
             <li><a href="/posts/tdd-no-loop-do-agente/">TDD no loop do agente: talvez estejamos ensinando a IA a trabalhar como humanos</a> </li>
@@ -1308,7 +1298,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
         
           
           
-            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microserviços</a> </li>
+            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microsserviços</a> </li>
             
             
           
@@ -1823,6 +1813,8 @@ curl <span class="nt">-L</span> <span class="se">\</span>
       
         
       
+        
+      
     
       
         
@@ -2187,6 +2179,8 @@ curl <span class="nt">-L</span> <span class="se">\</span>
       
         
       
+        
+      
     
       
         
@@ -2551,7 +2545,11 @@ curl <span class="nt">-L</span> <span class="se">\</span>
       
         
       
+        
+      
     
+      
+        
       
         
       

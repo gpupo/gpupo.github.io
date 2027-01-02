@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -446,7 +446,7 @@
 <p>Before changing the language of the prompts, I would create a set of real examples and compare the two versions on the same model. The test should measure:</p>
 
 <ol>
-  <li>input tokens;</li>
+  <li>input and output token counts, tracked separately;</li>
   <li>latency;</li>
   <li>estimated cost;</li>
   <li>rate of correct answers;</li>
@@ -457,7 +457,7 @@
 
 <p>It’s also worth testing mixed prompts. Technical terms, API names and commands can remain in the language used by the documentation, while the explanation and output remain in Portuguese. This option must meet the same quality and cost criteria.</p>
 
-<p>I’d switch languages only if the comparison showed savings without a meaningful drop in answer quality.</p>
+<p>I’d switch languages only if the comparison showed savings after accounting for review time, without a meaningful drop in answer quality.</p>
 
   </div>
 

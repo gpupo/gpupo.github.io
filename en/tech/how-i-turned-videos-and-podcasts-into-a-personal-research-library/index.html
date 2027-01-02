@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,39 +395,21 @@
   
 </h2>
     
-    <ul><li><a href="#the-problem-was-in-recovery">The problem was in recovery</a></li><li><a href="#the-ingestion-pipeline">The ingestion pipeline</a></li><li><a href="#transcription-is-the-first-artifact-not-the-last">Transcription is the first artifact, not the last</a></li><li><a href="#local-ai-as-part-of-the-architecture">Local AI as part of the architecture</a></li><li><a href="#the-interface-became-a-screening-tool">The interface became a screening tool</a><ul><li><a href="#star-rating">Star rating</a></li><li><a href="#themed-collections">Themed collections</a></li><li><a href="#transcript-search">Transcript search</a></li></ul></li><li><a href="#the-bibliographic-card-shortens-the-path-to-the-notes">The bibliographic card shortens the path to the notes</a></li><li><a href="#what-stays-in-each-layer">What stays in each layer</a></li><li><a href="#asynchronous-from-the-start">Asynchronous from the start</a></li><li><a href="#observability-and-publishing">Observability and publishing</a></li><li><a href="#limits-that-i-consider-part-of-the-product">Limits that I consider part of the product</a></li><li><a href="#what-changed-in-my-process">What changed in my process</a></li><li><a href="#next-measurements">Next measurements</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#the-ingestion-pipeline">The ingestion pipeline</a></li><li><a href="#transcription-is-the-first-artifact-not-the-last">Transcription is the first artifact, not the last</a></li><li><a href="#local-ai-as-part-of-the-architecture">Local AI as part of the architecture</a></li><li><a href="#the-interface-became-a-screening-tool">The interface became a screening tool</a><ul><li><a href="#star-rating">Star rating</a></li><li><a href="#themed-collections">Themed collections</a></li><li><a href="#transcript-search">Transcript search</a></li></ul></li><li><a href="#the-bibliographic-card-shortens-the-path-to-the-notes">The bibliographic card shortens the path to the notes</a></li><li><a href="#what-stays-in-each-layer">What stays in each layer</a></li><li><a href="#when-i-outgrew-the-synchronous-script">When I outgrew the synchronous script</a></li><li><a href="#observability-and-publishing">Observability and publishing</a></li><li><a href="#limits-that-i-consider-part-of-the-product">Limits that I consider part of the product</a></li><li><a href="#what-i-still-want-to-measure">What I still want to measure</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>For a long time, I saved interesting videos and podcasts to watch later. When I finally watched one of them, the problem just changed place: a few days later I remembered the idea, but I didn’t remember in which content it appeared, in which section it was discussed or how it related to what I was already studying.</p>
+    <p>Sometimes all I need from an hour-long video is a two-minute clip. Days later I could still remember the idea. But which video or podcast episode had I heard it in? My bookmarks gave me no clue how that passage related to what I was studying.</p>
 
-<p>The saved link did not record this context. He only pointed to something I intended to consume.</p>
-
-<p>It was out of this frustration that <code class="language-plaintext highlighter-rouge">video-data-product</code> was born, a project to turn YouTube videos and podcast episodes into a personal research library. In the beginning, it downloaded metadata and transcripts. With use, it began to organize references, generate reading artifacts and reduce the effort to recover an old idea.</p>
-<h2 id="the-problem-was-in-recovery">
-  
-  
-    <a href="#the-problem-was-in-recovery" class="anchor-heading" aria-labelledby="the-problem-was-in-recovery"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The problem was in recovery
-  
-  
-</h2>
-    
-
-<p>Videos and podcasts are good formats to follow a conversation, demonstration, or long explanation. They are less convenient when I need to reference a specific idea.</p>
-
-<p>A one-hour video can contain two minutes relevant to a decision. A podcast episode might mention an important reference in the middle of a conversation that I don’t want to revisit in its entirety. Searching for this passage in memory or dragging the timeline requires a high cost for a small question.</p>
-
-<p>I wanted to answer three questions without rewatching everything:</p>
+<p>I started <code class="language-plaintext highlighter-rouge">video-data-product</code> as an API for downloading metadata and transcripts. Over time I built a personal research library around three questions.</p>
 
 <ul>
-  <li>Does the content really address the subject I am researching?</li>
+  <li>Does the content really address the topic I’m researching?</li>
   <li>In which passage does the relevant idea appear?</li>
   <li>Is it worth turning this material into a permanent reference?</li>
 </ul>
-
-<p>The library should help with this sorting and preserve the context of what deserves to remain available.</p>
 <h2 id="the-ingestion-pipeline">
   
   
@@ -445,12 +427,12 @@
 4
 5
 6
-</pre></td><td class="rouge-code"><pre>URL ou ID
-  → metadados e descrição
-  → legendas ou áudio
-  → transcrição normalizada
-  → resumo e outros artefatos
-  → índice, coleções e referências
+</pre></td><td class="rouge-code"><pre>URL or ID
+  → metadata and description
+  → captions or audio
+  → normalized transcript
+  → summary and other artifacts
+  → index, collections and references
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>For YouTube, I use <code class="language-plaintext highlighter-rouge">yt-dlp</code> to collect the metadata and get the available subtitles. The transcription is normalized and stored in text, in addition to a version structured by segments and timestamps.</p>
@@ -497,13 +479,13 @@
 </h2>
     
 
-<p>The generation of these artifacts happens with local AI. The application does not directly call a public model API: it sends requests via HTTP to LiteLLM that I maintain in homelab, using an interface compatible with the OpenAI API. In the configuration registered in August 2026, the five analysis steps are performed with the model <code class="language-plaintext highlighter-rouge">qwen/qwen3.5-9b</code>.</p>
+<p>The generation of these artifacts happens with local AI. The application does not directly call a public model API: it sends requests via HTTP to LiteLLM that I run in my homelab, using an interface compatible with the OpenAI API. In the configuration registered in August 2026, the five analysis steps are performed with the model <code class="language-plaintext highlighter-rouge">qwen/qwen3.5-9b</code>.</p>
 
 <p>The model is not coupled to the FastAPI backend. LiteLLM works as a gateway between the application and the inference infrastructure, so I can change the model or adjust the routing without rewriting the pipeline. Each task also has its own prompt, versioned along with the code: summarize, extract the main idea, produce the bibliographic sheet, find insights and create the concept map.</p>
 
-<p>This design keeps transcriptions and analyzes within my infrastructure and makes it feasible to reprocess the collection without turning each experiment into the consumption of a commercial API. The cost doesn’t disappear; it changes to inference capacity, energy, queue time and homelab operation. In return, I gain control over the models, prompts, and where the data goes.</p>
+<p>This design keeps transcripts and analyses within my infrastructure and makes it feasible to reprocess the collection without turning each experiment into the consumption of a commercial API. The cost doesn’t disappear; it changes to inference capacity, energy, queue time and homelab operation. In return, I gain control over the models, prompts, and where the data goes.</p>
 
-<p>The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. For application, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.</p>
+<p>The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. From the application’s perspective, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/video-data-product-ia-local.svg" alt="FastAPI and the worker send text and audio to LiteLLM in my homelab. LiteLLM routes text to Qwen 3.5 and audio to Whisper, then returns the results to the app." width="1200" height="720" loading="lazy" />
@@ -518,9 +500,9 @@
 </h2>
     
 
-<p>Today I use the application as a combination of inbox, catalog and search tool. I send content without deciding right then and there whether it deserves an hour of my attention. After processing, I find thumbnail, status, description, summary and transcript in one place.</p>
+<p>Today I use the application as a combination of inbox, catalog and search tool. I send content without deciding right then and there whether it deserves an hour of my attention. After processing, I find the thumbnail, status, description, summary and transcript in one place.</p>
 
-<p>My first reading is the summary. It responds to the more practical decision: continue investigating or leave the item archived?</p>
+<p>My first reading is the summary. It helps me decide whether to dig deeper or leave the item in the archive.</p>
 <h3 id="star-rating">
   
   
@@ -592,7 +574,7 @@
     </tr>
     <tr>
       <td>PostgreSQL</td>
-      <td>Index, Status, Reviews, Collections, and Memberships</td>
+      <td>Index, status, ratings, collections and links between items and collections</td>
     </tr>
     <tr>
       <td>Local filesystem</td>
@@ -613,21 +595,19 @@
   </tbody>
 </table></div>
 
-<p>Transcripts remain available as text and JSON. Analyzes are Markdown files. The concept map is standalone HTML. Simple formats make it possible to consult the material outside the current interface and reduce the risk of tying the collection to a single application.</p>
-<h2 id="asynchronous-from-the-start">
+<p>Transcripts remain available as text and JSON. Analyses are Markdown files. The concept map is standalone HTML. Simple formats make it possible to consult the material outside the current interface and reduce the risk of tying the collection to a single application.</p>
+<h2 id="when-i-outgrew-the-synchronous-script">
   
   
-    <a href="#asynchronous-from-the-start" class="anchor-heading" aria-labelledby="asynchronous-from-the-start"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Asynchronous from the start
+    <a href="#when-i-outgrew-the-synchronous-script" class="anchor-heading" aria-labelledby="when-i-outgrew-the-synchronous-script"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> When I outgrew the synchronous script
   
   
 </h2>
     
 
-<p>Downloading content, converting audio, transcribing, and calling templates are time-consuming operations. Asynchronous processing allows the interface to remain useful while the item moves through the queue.</p>
+<p>A synchronous script was enough for my first test. Once I started adding items regularly, I wanted to keep searching the library while the system downloaded and converted audio, transcribed conversations and called the models.</p>
 
-<p>The system maintains explicit pending, processing, success, and error states. During initialization, it reconciles incomplete jobs so that a restart does not transform the queue into an unknown state.</p>
-
-<p>This decision only became evident when the project occasionally stopped processing an item. A synchronous script was sufficient for the first test. A library that continually receives items needs to tell you what happened to each job and offer a way to reprocess it.</p>
+<p>Now I can see which jobs are queued, running, complete or failed and rerun individual jobs. At startup the system checks for unfinished work.</p>
 <h2 id="observability-and-publishing">
   
   
@@ -653,37 +633,23 @@
 
 <p>There are four limits that I would not hide from anyone trying to build something similar.</p>
 
-<p>First, the transcription depends on the quality of the subtitles or audio. Proper names, technical terms and overlapping statements can generate errors. Timestamps help with proofreading, but do not eliminate the need to check the source.</p>
+<p>First, the transcription depends on the quality of the subtitles or audio. Proper names, technical terms and overlapping voices can generate errors. Timestamps help with proofreading, but do not eliminate the need to check the source.</p>
 
-<p>Second, semantic analyzes have cost and variability, even when the model runs locally. The summary can be useful for screening and still omit an important nuance. The output needs to be treated as a reading index, not an authorized edit of the content.</p>
+<p>Second, semantic analyses have cost and variability, even when the model runs locally. The summary can be useful for screening and still omit an important nuance. The output needs to be treated as a reading index, not an authorized edit of the content.</p>
 
-<p>Third, local does not mean borderless. The backend sends audio and text to separate services within homelab, so I keep these components in a controlled network and avoid recording transcripts, prompts or responses in telemetry. If the gateway were configured to use an external provider, I would need to reevaluate content retention, terms of use, and appropriateness before sending sensitive material.</p>
+<p>Third, even local services have network boundaries. The backend sends audio and text to separate services within my homelab, so I keep these components in a controlled network and avoid recording transcripts, prompts or responses in telemetry. If the gateway were configured to use an external provider, I would need to reevaluate content retention, terms of use, and appropriateness before sending sensitive material.</p>
 
-<p>Quarto, downloading and storing media does not resolve copyright. The library is for personal research, must preserve the origin and must respect the terms of the platform and the rules applicable to the use of content.</p>
-<h2 id="what-changed-in-my-process">
+<p>Fourth, downloading and storing media does not resolve copyright. The library is for personal research, must preserve the origin and must respect the terms of the platform and the rules applicable to the use of content.</p>
+<h2 id="what-i-still-want-to-measure">
   
   
-    <a href="#what-changed-in-my-process" class="anchor-heading" aria-labelledby="what-changed-in-my-process"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What changed in my process
+    <a href="#what-i-still-want-to-measure" class="anchor-heading" aria-labelledby="what-i-still-want-to-measure"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I still want to measure
   
   
 </h2>
     
 
-<p>Before, I accumulated links. Now I accumulate artifacts that I can consult.</p>
-
-<p>This difference has changed the way I consume content. Not every video needs to be watched from start to finish. Sometimes the summary solves the triage. Sometimes the search finds a specific passage. In other cases, the analysis indicates that it is worth watching carefully, recording a note and relating the source to other ideas.</p>
-
-<p>The project was not created to increase the volume of consumption. It reduces the cost of selecting, retrieving and preserving what remains relevant.</p>
-<h2 id="next-measurements">
-  
-  
-    <a href="#next-measurements" class="anchor-heading" aria-labelledby="next-measurements"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Next measurements
-  
-  
-</h2>
-    
-
-<p>The next step is to replace printouts with simple measurements:</p>
+<p>These days I start with the summary or search the transcript for a phrase. I still want to measure how much time that saves me. Here’s what I plan to track.</p>
 
 <ul>
   <li>time between sending a URL and the searchable transcript;</li>
@@ -693,21 +659,7 @@
   <li>number of items that became permanent references after sorting.</li>
 </ul>
 
-<p>These measures help you decide where to invest. If the ingestion fails, I need to improve the queue and adapters. If the transcription is correct but no one returns to the items, the problem is likely with the interface or screening artifacts.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
-
-<p><code class="language-plaintext highlighter-rouge">video-data-product</code> started as an API to extract metadata and transcripts. Today it helps me preserve the context of the sources I find and decide which ones deserve continued attention.</p>
-
-<p>The principle that remains is simple: a research library needs to record more than the address of a medium. It must preserve the queryable content, the reference, the relevance signals and the path back to the original source.</p>
-
-<p>For anyone wanting to build something similar, I would start with a single source, a searchable transcript, and an explicit reprocessing flow. Only then would I add semantic analyses, collections and concept maps. The library becomes more useful when each layer solves a problem observed in use, and not when the interface just accumulates functions.</p>
+<p>If I were starting over, I’d pick one source and make sure I could reprocess its transcripts. Before adding maps and collections, I’d run the test I care about most. Can I find those two minutes faster by searching the transcript and following a timestamp than by scrubbing through the video?</p>
 
   </div>
 

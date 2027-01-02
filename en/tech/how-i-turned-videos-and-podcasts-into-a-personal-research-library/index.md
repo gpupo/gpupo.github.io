@@ -15,37 +15,25 @@ Tags: Search, YouTube, Podcasts, Transcription, Local AI, Obsidian, FastAPI
 
 ---
 
-For a long time, I saved interesting videos and podcasts to watch later. When I finally watched one of them, the problem just changed place: a few days later I remembered the idea, but I didn't remember in which content it appeared, in which section it was discussed or how it related to what I was already studying.
+Sometimes all I need from an hour-long video is a two-minute clip. Days later I could still remember the idea. But which video or podcast episode had I heard it in? My bookmarks gave me no clue how that passage related to what I was studying.
 
-The saved link did not record this context. He only pointed to something I intended to consume.
+I started `video-data-product` as an API for downloading metadata and transcripts. Over time I built a personal research library around three questions.
 
-It was out of this frustration that `video-data-product` was born, a project to turn YouTube videos and podcast episodes into a personal research library. In the beginning, it downloaded metadata and transcripts. With use, it began to organize references, generate reading artifacts and reduce the effort to recover an old idea.
-
-## The problem was in recovery
-
-Videos and podcasts are good formats to follow a conversation, demonstration, or long explanation. They are less convenient when I need to reference a specific idea.
-
-A one-hour video can contain two minutes relevant to a decision. A podcast episode might mention an important reference in the middle of a conversation that I don't want to revisit in its entirety. Searching for this passage in memory or dragging the timeline requires a high cost for a small question.
-
-I wanted to answer three questions without rewatching everything:
-
-- Does the content really address the subject I am researching?
+- Does the content really address the topic I’m researching?
 - In which passage does the relevant idea appear?
 - Is it worth turning this material into a permanent reference?
-
-The library should help with this sorting and preserve the context of what deserves to remain available.
 
 ## The ingestion pipeline
 
 The project receives a URL or identifier and performs asynchronous processing:
 
 ```text
-URL ou ID
-  → metadados e descrição
-  → legendas ou áudio
-  → transcrição normalizada
-  → resumo e outros artefatos
-  → índice, coleções e referências
+URL or ID
+  → metadata and description
+  → captions or audio
+  → normalized transcript
+  → summary and other artifacts
+  → index, collections and references
 ```
 
 For YouTube, I use `yt-dlp` to collect the metadata and get the available subtitles. The transcription is normalized and stored in text, in addition to a version structured by segments and timestamps.
@@ -78,13 +66,13 @@ I do not treat model-generated analysis as the final source. When a statement se
 
 ## Local AI as part of the architecture
 
-The generation of these artifacts happens with local AI. The application does not directly call a public model API: it sends requests via HTTP to LiteLLM that I maintain in homelab, using an interface compatible with the OpenAI API. In the configuration registered in August 2026, the five analysis steps are performed with the model `qwen/qwen3.5-9b`.
+The generation of these artifacts happens with local AI. The application does not directly call a public model API: it sends requests via HTTP to LiteLLM that I run in my homelab, using an interface compatible with the OpenAI API. In the configuration registered in August 2026, the five analysis steps are performed with the model `qwen/qwen3.5-9b`.
 
 The model is not coupled to the FastAPI backend. LiteLLM works as a gateway between the application and the inference infrastructure, so I can change the model or adjust the routing without rewriting the pipeline. Each task also has its own prompt, versioned along with the code: summarize, extract the main idea, produce the bibliographic sheet, find insights and create the concept map.
 
-This design keeps transcriptions and analyzes within my infrastructure and makes it feasible to reprocess the collection without turning each experiment into the consumption of a commercial API. The cost doesn't disappear; it changes to inference capacity, energy, queue time and homelab operation. In return, I gain control over the models, prompts, and where the data goes.
+This design keeps transcripts and analyses within my infrastructure and makes it feasible to reprocess the collection without turning each experiment into the consumption of a commercial API. The cost doesn't disappear; it changes to inference capacity, energy, queue time and homelab operation. In return, I gain control over the models, prompts, and where the data goes.
 
-The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. For application, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.
+The same principle applies to podcasts without a published transcript. Whisper is offered as another service behind the local gateway. From the application’s perspective, text analysis and ASR use known contracts; for me, they remain components that I can observe, update and replace independently.
 
 <figure class="editorial-photo">
   <img src="/assets/images/video-data-product-ia-local.svg" alt="FastAPI and the worker send text and audio to LiteLLM in my homelab. LiteLLM routes text to Qwen 3.5 and audio to Whisper, then returns the results to the app." width="1200" height="720" loading="lazy">
@@ -93,9 +81,9 @@ The same principle applies to podcasts without a published transcript. Whisper i
 
 ## The interface became a screening tool
 
-Today I use the application as a combination of inbox, catalog and search tool. I send content without deciding right then and there whether it deserves an hour of my attention. After processing, I find thumbnail, status, description, summary and transcript in one place.
+Today I use the application as a combination of inbox, catalog and search tool. I send content without deciding right then and there whether it deserves an hour of my attention. After processing, I find the thumbnail, status, description, summary and transcript in one place.
 
-My first reading is the summary. It responds to the more practical decision: continue investigating or leave the item archived?
+My first reading is the summary. It helps me decide whether to dig deeper or leave the item in the archive.
 
 ### Star rating
 
@@ -126,21 +114,19 @@ I treated the project as a data product because each type of information has a d
 | Layer | Responsibility |
 | --- | --- |
 | S3 Compatible Storage | Original files and derived artifacts |
-| PostgreSQL | Index, Status, Reviews, Collections, and Memberships |
+| PostgreSQL | Index, status, ratings, collections and links between items and collections |
 | Local filesystem | Cache and temporary processing files |
 | FastAPI | API and operations coordination |
 | SvelteKit | Library interface |
 | CLI | Reprocessing, reconciliation and diagnosis |
 
-Transcripts remain available as text and JSON. Analyzes are Markdown files. The concept map is standalone HTML. Simple formats make it possible to consult the material outside the current interface and reduce the risk of tying the collection to a single application.
+Transcripts remain available as text and JSON. Analyses are Markdown files. The concept map is standalone HTML. Simple formats make it possible to consult the material outside the current interface and reduce the risk of tying the collection to a single application.
 
-## Asynchronous from the start
+## When I outgrew the synchronous script
 
-Downloading content, converting audio, transcribing, and calling templates are time-consuming operations. Asynchronous processing allows the interface to remain useful while the item moves through the queue.
+A synchronous script was enough for my first test. Once I started adding items regularly, I wanted to keep searching the library while the system downloaded and converted audio, transcribed conversations and called the models.
 
-The system maintains explicit pending, processing, success, and error states. During initialization, it reconciles incomplete jobs so that a restart does not transform the queue into an unknown state.
-
-This decision only became evident when the project occasionally stopped processing an item. A synchronous script was sufficient for the first test. A library that continually receives items needs to tell you what happened to each job and offer a way to reprocess it.
+Now I can see which jobs are queued, running, complete or failed and rerun individual jobs. At startup the system checks for unfinished work.
 
 ## Observability and publishing
 
@@ -154,25 +140,17 @@ These decisions would be overkill for the initial script. They became useful whe
 
 There are four limits that I would not hide from anyone trying to build something similar.
 
-First, the transcription depends on the quality of the subtitles or audio. Proper names, technical terms and overlapping statements can generate errors. Timestamps help with proofreading, but do not eliminate the need to check the source.
+First, the transcription depends on the quality of the subtitles or audio. Proper names, technical terms and overlapping voices can generate errors. Timestamps help with proofreading, but do not eliminate the need to check the source.
 
-Second, semantic analyzes have cost and variability, even when the model runs locally. The summary can be useful for screening and still omit an important nuance. The output needs to be treated as a reading index, not an authorized edit of the content.
+Second, semantic analyses have cost and variability, even when the model runs locally. The summary can be useful for screening and still omit an important nuance. The output needs to be treated as a reading index, not an authorized edit of the content.
 
-Third, local does not mean borderless. The backend sends audio and text to separate services within homelab, so I keep these components in a controlled network and avoid recording transcripts, prompts or responses in telemetry. If the gateway were configured to use an external provider, I would need to reevaluate content retention, terms of use, and appropriateness before sending sensitive material.
+Third, even local services have network boundaries. The backend sends audio and text to separate services within my homelab, so I keep these components in a controlled network and avoid recording transcripts, prompts or responses in telemetry. If the gateway were configured to use an external provider, I would need to reevaluate content retention, terms of use, and appropriateness before sending sensitive material.
 
-Quarto, downloading and storing media does not resolve copyright. The library is for personal research, must preserve the origin and must respect the terms of the platform and the rules applicable to the use of content.
+Fourth, downloading and storing media does not resolve copyright. The library is for personal research, must preserve the origin and must respect the terms of the platform and the rules applicable to the use of content.
 
-## What changed in my process
+## What I still want to measure
 
-Before, I accumulated links. Now I accumulate artifacts that I can consult.
-
-This difference has changed the way I consume content. Not every video needs to be watched from start to finish. Sometimes the summary solves the triage. Sometimes the search finds a specific passage. In other cases, the analysis indicates that it is worth watching carefully, recording a note and relating the source to other ideas.
-
-The project was not created to increase the volume of consumption. It reduces the cost of selecting, retrieving and preserving what remains relevant.
-
-## Next measurements
-
-The next step is to replace printouts with simple measurements:
+These days I start with the summary or search the transcript for a phrase. I still want to measure how much time that saves me. Here’s what I plan to track.
 
 - time between sending a URL and the searchable transcript;
 - success and reprocessing rate by origin;
@@ -180,12 +158,4 @@ The next step is to replace printouts with simple measurements:
 - time to find a section using the search, compared to manual navigation;
 - number of items that became permanent references after sorting.
 
-These measures help you decide where to invest. If the ingestion fails, I need to improve the queue and adapters. If the transcription is correct but no one returns to the items, the problem is likely with the interface or screening artifacts.
-
-## Conclusion
-
-`video-data-product` started as an API to extract metadata and transcripts. Today it helps me preserve the context of the sources I find and decide which ones deserve continued attention.
-
-The principle that remains is simple: a research library needs to record more than the address of a medium. It must preserve the queryable content, the reference, the relevance signals and the path back to the original source.
-
-For anyone wanting to build something similar, I would start with a single source, a searchable transcript, and an explicit reprocessing flow. Only then would I add semantic analyses, collections and concept maps. The library becomes more useful when each layer solves a problem observed in use, and not when the interface just accumulates functions.
+If I were starting over, I’d pick one source and make sure I could reprocess its transcripts. Before adding maps and collections, I’d run the test I care about most. Can I find those two minutes faster by searching the transcript and following a timestamp than by scrubbing through the video?

@@ -15,15 +15,15 @@ Tags: Windows, Ventoy, Automation, Hardware, Installation
 
 ---
 
-I needed to prepare two installations of Windows 11 25H2 for the same pendrive: one in Brazilian Portuguese, with an ABNT2 keyboard, and another in United States English, with a US keyboard.
+I needed to prepare two installations of Windows 11 25H2 for the same USB drive: one in Brazilian Portuguese, with an ABNT2 keyboard, and another in US English, with a US keyboard.
 
-I also wanted to reduce the decisions made during installation. The computer should only create a local user, apply the correct language and region, configure the keyboard and avoid the mandatory step of creating a Microsoft account. The goal was not to create a custom ISO for distribution. It was making an installation repeatable that I would probably have to redo.
+I also wanted to reduce the decisions made during installation. The computer should only create a local user, apply the correct language and region, configure the keyboard and avoid the mandatory step of creating a Microsoft account. The goal was not to create a custom ISO for distribution. I wanted a setup I could repeat on the same machine.
 
 The final solution used the intact official images, Ventoy and two `autounattend.xml` files automatically selected according to the chosen ISO.
 
 ## The problem wasn't just burning an ISO
 
-Writing an image to the pendrive is simple. The work starts when there are two variants and each one needs a different configuration.
+Writing an image to the USB drive is simple. The work starts when there are two variants and each one needs a different configuration.
 
 I wanted the ISO choice to also determine:
 
@@ -39,7 +39,7 @@ Doing this manually with each installation would increase the chance of choosing
 
 My first attempt was to create new ISOs with the built-in automated installation file using `xorriso`.
 
-The process failed because the official Windows 11 25H2 images use El Torito boot frameworks that were not correctly preserved in the rebuild. The resulting ISO was no longer a reliable artifact for booting.
+The process failed because the official Windows 11 25H2 images use El Torito boot structures that were not correctly preserved in the rebuild. The resulting ISO was no longer a reliable artifact for booting.
 
 This error changed the decision. Instead of insisting on modifying the ISO, I started separating the original media from the accompanying configuration.
 
@@ -51,7 +51,7 @@ Ventoy was already responsible for the USB stick's boot menu. The `auto_install`
   <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">
     <img src="/assets/images/referencias-wikipedia/ventoy-menu.png" alt="Ventoy 1.0.54 menu with a list of ISO images and one of them selected for boot." width="1024" height="768" loading="lazy" decoding="async">
   </a>
-  <figcaption>History menu for Ventoy 1.0.54, 2021. The capture illustrates the selection of ISOs; does not show the USB stick or the Windows 11 images used in this report. Author: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Optimized copy.</figcaption>
+  <figcaption>Ventoy 1.0.54 boot menu from 2021. This screenshot illustrates ISO selection. The drive and Windows 11 images I used are different. Author: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Optimized copy.</figcaption>
 </figure>
 
 The configuration was divided into three parts:
@@ -62,7 +62,7 @@ The configuration was divided into three parts:
 
 This separation made the experiment easier to understand and reverse. If a configuration was wrong, I could fix the XML without rebuilding the ISO.
 
-## The structure of the pendrive
+## The structure of the USB drive
 
 The final structure looked like this:
 
@@ -124,13 +124,13 @@ The goal was to automate the initial path, not to turn XML into a universal poli
 > [!warning] Lab Setup
 > The installation used a simple initial credential to allow first access. On a real-use machine, I would replace this credential immediately, remove automatic login, and avoid leaving a reusable password inside the XML or on the USB stick.
 
-## What I validated before removing the pendrive
+## What I validated before removing the USB drive
 
 Validation was done in two stages.
 
 First, I checked that Ventoy showed both images and that each selection pointed to the expected XML. Then I ran the installations and confirmed language, keyboard, local user and first login.
 
-Before removing the pendrive, I ran:
+Before removing the USB drive, I ran:
 
 ```bash
 sync
@@ -140,7 +140,7 @@ The command forces the writing of data still kept in cache. On media used to rei
 
 ## What this experience taught
 
-The first lesson was to avoid editing complex artifacts when there is an external configuration layer. The official ISO already carried a valid boot structure. Modifying it increased the risk without solving a problem that the Ventoy was able to address from the outside.
+The first lesson was to avoid editing complex artifacts when there is an external configuration layer. The official ISO already carried a valid boot structure. Modifying it increased the risk without solving a problem that Ventoy was able to address from the outside.
 
 The second was to separate content from behavior:
 
@@ -149,22 +149,18 @@ The second was to separate content from behavior:
 - `ventoy.json` defines the association;
 - `autounattend.xml` describes installation decisions.
 
-This division also facilitates diagnosis. If the boot fails, I look at the ISO or the Ventoy. If the installer chooses the wrong language or keyboard, I look at the XML. If the applied file is not what I expected, I look at the mapping.
+This division also facilitates diagnosis. If the boot fails, I look at the ISO or Ventoy. If the installer chooses the wrong language or keyboard, I look at the XML. If the applied file is not what I expected, I look at the mapping.
 
 Finally, installation automation does not eliminate security decisions. It just makes them easier to repeat. A local account, automatic login, and initial credential may be useful in a test environment, but they need to be removed or replaced before handing over the machine for everyday use.
 
-## What would I do in a next version
+## What I’d change next time
 
 I would add three checks to the process:
 
 1. calculate and record the hash of the ISOs before copying them;
-2. keep a versioned copy of the XMLs and `ventoy.json` off the pendrive;
-3. Test each language, keyboard, and hardware combination on a clean machine before using the media in production.
+2. keep a versioned copy of the XMLs and `ventoy.json` off the USB drive;
+3. test each language, keyboard, and hardware combination on a clean machine before using the media in production.
 
 I would also document which steps are specific to Windows 11 25H2. Response files depend on the media version and may require revision when the installer changes.
 
-## Conclusion
-
-The result was a pendrive with two automated installations of Windows 11 25H2, without rebuilding the official ISOs. The most important part was not commanding Ventoy, but the decision to keep each responsibility in the right place.
-
-When the original media already works, I would start looking for a way to couple automation to the boot process. I would only modify the ISO after confirming that the external layer does not fit the case.
+On the next test, I’d go through both menu entries again. The Brazilian Portuguese ISO should select the ABNT2 layout and the US English ISO should select the US layout. If either pairing is wrong, I can fix the mapping without rebuilding the installation media.

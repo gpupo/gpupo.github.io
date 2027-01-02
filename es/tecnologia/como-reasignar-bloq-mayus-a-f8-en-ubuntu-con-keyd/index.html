@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -600,7 +600,7 @@
 </pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>systemctl disable <span class="nt">--now</span> keyd
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Para eliminar solo la configuración y reiniciar el servicio:</p>
+<p>El siguiente comando elimina el archivo entero. Si hay otras reglas en <code class="language-plaintext highlighter-rouge">/etc/keyd/default.conf</code>, borra solo la línea de Bloq Mayús en el editor y vuelve a cargar la configuración. Si esta es la única regla, puedes eliminar el archivo y reiniciar el servicio.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -626,7 +626,7 @@
 
 <p>Desde que activé <code class="language-plaintext highlighter-rouge">keyd</code>, cada pulsación de <strong>Bloq Mayús</strong> genera el evento de <strong>F8</strong> en Ubuntu sin depender del servidor gráfico.</p>
 
-<p>Para este tipo de ajuste, una pequeña configuración en el nivel correcto de la pila de entrada termina siendo más confiable que una solución vinculada al entorno de escritorio. Y en este caso, también convirtió una tecla casi inútil en un atajo que realmente uso.</p>
+<p>Ahora tengo una segunda tecla F8 donde antes pulsaba Bloq Mayús por accidente.</p>
 
   </div>
 

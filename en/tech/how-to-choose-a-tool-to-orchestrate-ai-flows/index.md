@@ -1,4 +1,4 @@
-# How to choose a tool to orchestrate AI flows
+# How to choose a tool for orchestrating AI workflows
 
 Published: 2025-08-24
 Author: Gilmar Pupo
@@ -50,7 +50,7 @@ CrewAI, AutoGen and other libraries can help when different roles need to collab
 
 ### Data pipelines
 
-Airflow and similar orchestrators were not born for agents, but they remain useful when the main concern is scheduling, reprocessing, and monitoring data steps. A predictable pipeline doesn't need to be turned into an agent just because there's a model along the way.
+Airflow and similar orchestrators weren’t designed for agents, but they remain useful when the main concern is scheduling, reprocessing, and monitoring data steps. A predictable pipeline doesn't need to be turned into an agent just because there's a model along the way.
 
 ## 2026 Update
 
@@ -58,19 +58,19 @@ The categories above remain useful, but some tools have changed positions since 
 
 AutoGen has entered maintenance mode. For new projects, Microsoft now recommends [Microsoft Agent Framework](https://learn.microsoft.com/pt-br/agent-framework/), which also offers a [migration guide from AutoGen](https://learn.microsoft.com/pt-br/agent-framework/migration-guide/from-autogen/). I wouldn't choose AutoGen today without considering the cost of a later migration.
 
-The separation between LangChain and LangGraph has also become more explicit. LangChain offers higher-level abstractions and integrations for building agents. [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) serves as a low-level orchestration runtime for long, stateful streams. When I need control over persistence, resumption, and human intervention, it's LangGraph that I would evaluate directly.
+The separation between LangChain and LangGraph has also become more explicit. LangChain offers higher-level abstractions and integrations for building agents. [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) serves as a low-level orchestration runtime for long-running, stateful workflows. When I need control over persistence, resumption, and human intervention, it's LangGraph that I would evaluate directly.
 
 Airflow also added support for LLMs and agents. [Common AI Provider](https://airflow.apache.org/blog/common-ai-provider/), released in April 2026 for Airflow 3 and later, added operators for model calls, agents that use tools and human approval. The initial `0.x` release was still subject to breaking changes. I’d consider Airflow when the agent steps already belong to a pipeline that needs scheduling, retries, centralized credentials and operational monitoring.
 
 ## The criteria I would use
 
-I would start by describing the flow without mentioning a tool. Then I would ask:
+I’d describe the workflow first, then ask six questions before choosing a tool.
 
-- the state needs to survive between executions;
-- actions have side effects;
-- the flow needs human approval;
-- the code will be tested and reviewed;
-- who will do the maintenance in six months;
-- which part can fail without interrupting the business.
+- What state needs to persist between runs?
+- Which actions have side effects?
+- Where do we need human approval?
+- How will we test and review the code?
+- Who will maintain the workflow six months from now?
+- Which steps can fail without disrupting the business?
 
-Visual tool helps you learn. Code helps control. Automation connects systems. Data orchestrator sustains predictable execution. The choice becomes clearer when the actual flow comes before the product list.
+If the workflow stops right after updating the CRM, for instance, how do we resume without applying the update twice? That’s what I’d test in the prototype.

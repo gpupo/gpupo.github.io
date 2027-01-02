@@ -48,7 +48,4 @@ Também existe um risco de longo prazo: se o time aceitar todas as sugestões fi
 4. executar com ferramentas limitadas;
 5. revisar os casos em que o padrão não foi suficiente.
 
-O objetivo não é remover toda novidade. É decidir onde ela é desejada e onde
-representa risco. Para esse tipo de fluxo, restrições bem desenhadas podem
-reduzir retrabalho, enquanto um espaço exploratório permite questionar o padrão
-quando o problema ainda não está bem definido.
+Se o agente encontrar uma biblioteca que simplifica a tarefa, eu quero conhecer a alternativa. Para incluí-la como dependência do projeto, quero antes revisar a proposta e os testes.

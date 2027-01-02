@@ -181,6 +181,24 @@ a contribuição editorial e indica o caminho para o conteúdo original.
   <li>
     <article class="editorial-list-item editorial-list-item--archive">
       
+      <time datetime="2026-11-22T00:00:00-03:00">
+        22 NOV 2026
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/biblioteca/build-the-workshop-before-the-software-factory-armin-ronacher-earendil/">Build the Workshop Before the Software Factory — Armin Ronacher, Earendil</a> </h2>
+        
+        
+        <p>Armin Ronacher compara o tempo de trabalho dos agentes com a atenção que consegue dedicar aos projetos que inicia e mantém.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item editorial-list-item--archive">
+      
       <time datetime="2026-11-15T00:00:00-03:00">
         15 NOV 2026
       </time>
@@ -353,6 +371,24 @@ a contribuição editorial e indica o caminho para o conteúdo original.
         
         
         <p>Cormac Brick apresenta três aplicações de IA local. Um guia para distinguir demonstração, ajuste fino e avaliação por função com exemplos de agenda.</p>
+        
+      </div>
+    </article>
+  </li>
+  
+  <li>
+    <article class="editorial-list-item editorial-list-item--archive">
+      
+      <time datetime="2026-05-01T00:00:00-03:00">
+        01 MAI 2026
+      </time>
+      
+      <div>
+        
+        <h2 class="no_anchor"><a href="/biblioteca/the-new-trend-modern-worship-is-obsessed-with/">The new trend “modern” worship is obsessed with</a> </h2>
+        
+        
+        <p>Liam Chilton compara o uso de Jericó em canções de louvor e mostra como leu Josué 5 e 6 antes de escrever sua própria letra.</p>
         
       </div>
     </article>

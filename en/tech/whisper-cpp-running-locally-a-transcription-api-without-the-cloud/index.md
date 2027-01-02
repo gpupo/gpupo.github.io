@@ -33,7 +33,7 @@ Cliente de voz
             → modelo Whisper executado localmente
 ```
 
-The client sends the audio. The service normalizes the format when necessary and returns the transcription. For the customer, the contract remains the same; behind it, I can change the model, adjust the number of threads, or move the machine service without changing the integration.
+The client sends the audio. The service normalizes the format when necessary and returns the transcription. For the client, the contract remains the same; behind it, I can change the model, adjust the number of threads, or move the service to another machine without changing the integration.
 
 This choice made sense for personal, internal use, with predictable volume and a server that was already available.
 
@@ -48,7 +48,7 @@ I needed to meet four conditions:
 * keep audio within the local network;
 * accept the formats that the client already produces;
 * do not depend on GPU, Ollama or an API account;
-* preserve the endpoint the customer expected.
+* preserve the endpoint the client expected.
 
 [whisper.cpp](https://github.com/ggml-org/whisper.cpp) addresses the last point well because it includes an HTTP server. With `--inference-path /audio/transcriptions`, it can expose a route compatible with the transcription interface that many applications are already familiar with.
 
@@ -56,7 +56,7 @@ I needed to meet four conditions:
 
 A stable API creates a boundary between the product and the AI infrastructure.
 
-On the client, shipping looks like this:
+Here’s the request the client sends.
 
 ```bash
 curl -X POST http://stt.interno:8080/audio/transcriptions \
@@ -73,11 +73,11 @@ This separation is useful in three situations:
 * when the same client needs to work in environments with different data policies;
 * when the expensive or most experimental part of the infrastructure changes faster than the application.
 
-In my case, it also reduced the friction for using OpenWhispr. Instead of adapting the application to a specific inference tool, I adapted the local service to the contract that the application was already talking about.
+In my case, it also reduced the friction for using OpenWhispr. Instead of adapting the application to a specific inference tool, I adapted the local service to the API the application already used.
 
 ## The detail that usually breaks the first version: audio formats
 
-`whisper.cpp` can use FFmpeg to convert incoming audio before transcription. This is not an optional optimization when the client sends WEBM/Opus: it is the difference between accepting a write from the browser and returning a decoding error.
+`whisper.cpp` can use FFmpeg to convert incoming audio before transcription. This is not an optional optimization when the client sends WEBM/Opus: it is the difference between accepting a recording from the browser and returning a decoding error.
 
 When compiling, I enabled FFmpeg support:
 
@@ -93,13 +93,13 @@ cmake -B build -DWHISPER_FFMPEG=ON
 cmake --build build -j
 ```
 
-Before moving on, I would check that the configuration actually found FFmpeg:
+I’d check the CMake cache for the build option I passed in.
 
 ```bash
 rg 'WHISPER_FFMPEG' build/CMakeCache.txt
 ```
 
-The expected result is the option enabled. Compiling without this feature and activating `--convert` later only shifts the problem to the first real request.
+The cache shows the build option. In the [project’s CMake configuration](https://github.com/ggml-org/whisper.cpp/blob/master/CMakeLists.txt), `WHISPER_FFMPEG` is the old name for `WHISPER_COMMON_FFMPEG`. To test [the server’s `--convert` flag](https://github.com/ggml-org/whisper.cpp/blob/master/examples/server/server.cpp), I’d also check that the service account can run `ffmpeg` and send a WEBM/Opus recording.
 
 It's also worth noting that server options evolve between versions. I would treat the installed binary's `--help` as the final reference for available parameters, especially before automating the systemd unit.
 
@@ -121,13 +121,13 @@ I didn’t choose this file because it would be “the best model”. I chose it
 
 This balance needs to be measured in the real environment. I would start by answering these questions:
 
-* How long does audio arrive per request?
+* How much audio does each request contain?
 * Does the user expect an interactive response or can they wait in a queue?
 * How many transcriptions can happen at the same time?
 * Is there enough memory for the model and temporary file conversion?
 * Does the quality gain justify increasing latency?
 
-A larger model can improve difficult cases. But, if a CPU machine starts to accumulate audios, the experience gets worse even if the individual transcription is better. For concurrent use, I would evaluate queue, upload size limit, a second instance, or GPU acceleration before simply increasing the number of threads.
+A larger model can improve difficult cases. But, if requests start to queue up on a CPU-only host, the experience gets worse even if the individual transcription is better. For concurrent use, I would evaluate queue, upload size limit, a second instance, or GPU acceleration before simply increasing the number of threads.
 
 ## A small server, with explicit responsibilities
 
@@ -147,7 +147,7 @@ The test command was close to this:
 
 There are some decisions built in here.
 
-`--convert` delegates the processing of formats that arrive from the client to FFmpeg. `-ng` disables the GPU, consistent with the decision to run the service on the CPU. `-t 4` limits work to four threads; I would adjust this number by looking at CPU, memory and host competition, not by the maximum number of cores.
+`--convert` delegates the processing of formats that arrive from the client to FFmpeg. `-ng` disables the GPU, consistent with the decision to run the service on the CPU. `-t 4` limits work to four threads; I would adjust this number by looking at CPU, memory and other workloads on the host, not by the maximum number of cores.
 
 The address also deserves attention. For a service published by a reverse proxy on the same host, I prefer `127.0.0.1`. Thus, the API is not directly exposed on the network. When the client needs to access it from another machine, the alternative should not be to just switch to `0.0.0.0`: it is necessary to define firewall, authentication and the appropriate entry point.
 
@@ -155,7 +155,7 @@ The address also deserves attention. For a service published by a reverse proxy 
 
 After the manual test works, the next step is to let the process restart itself and come back after a reboot. For a single service on a small host, systemd is sufficient.
 
-I would create a non-login service user and keep binary, template and temp files in their own directories. The example below uses generic paths precisely to prevent the service from depending on someone's home directory.
+I would create a non-login service user and keep the binary, model and temporary files in their own directories. The example below uses generic paths precisely to prevent the service from depending on someone's home directory.
 
 ```ini
 # /etc/systemd/system/whisper-server.service
@@ -193,7 +193,7 @@ sudo systemctl enable --now whisper-server
 sudo systemctl status whisper-server
 ```
 
-The important point is not to copy the drive literally. It's making the user, working directory, loaded model, port, and restart behavior explicit. When any of them are implicit, the service usually works until the next maintenance.
+The important point is not to copy the systemd unit literally. It's making the user, working directory, loaded model, port, and restart behavior explicit. When any of them are implicit, the service usually works until the next maintenance.
 
 ## The test that validates the integration
 
@@ -210,7 +210,7 @@ I would validate at least four things:
 
 * the server accepts WEBM/Opus, in addition to a laboratory WAV;
 * the response contains the field that the client reads;
-* a recording in Portuguese is not stuck to the English setting;
+* a recording in Portuguese is transcribed in Portuguese even if English was the default;
 * conversion failures appear in the logs with enough information for diagnosis.
 
 If the log says it was unable to decode the audio, I would first review the compilation with FFmpeg and the availability of the `ffmpeg` binary to the service user. This was the most sensitive integration point in the configuration.
@@ -227,7 +227,7 @@ There are still temporary files, logs, backups, directory permissions, and an HT
 * what data may appear in the logs;
 * how models and binaries will be updated and verified.
 
-In a shared environment, I would avoid exposing the route without authentication just because it is within the private network. Private network reduces the surface; does not replace an access policy.
+In a shared environment, I would avoid exposing the route without authentication just because it is within the private network. I’d still define who can use the service on the private network.
 
 ## When would I choose another architecture
 
@@ -244,10 +244,4 @@ I would look for another solution when necessary:
 
 In these situations, the supported endpoint remains useful. The implementation behind it can migrate to a queue, a worker pool, or another backend without forcing clients to relearn the contract.
 
-## Conclusion
-
-The main gain of this setup was not just transcribing audio without an external API. It was maintaining transcription as a local capability with a stable interface.
-
-For a low to medium volume scenario, I would start with a single instance of `whisper.cpp`, conversion via FFmpeg, and a route that supports `/audio/transcriptions`. It would measure quality, response time and CPU usage with real audio. Only then would you decide whether it is worth investing in GPU, queue or multiple workers.
-
-The client continues speaking to a transcription API. The infrastructure behind it can evolve at the pace the environment allows.
+For a low to medium volume scenario, I would start with a single instance of `whisper.cpp`, conversion via FFmpeg, and a route that supports `/audio/transcriptions`. I’d measure quality, response time and CPU usage with real audio. Only then would I decide whether it is worth investing in GPU, queue or multiple workers.

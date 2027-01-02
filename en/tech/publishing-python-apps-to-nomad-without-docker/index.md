@@ -15,7 +15,7 @@ Tags: Python, Nomad, DevOps, Deploy, Homelab
 
 ---
 
-Docker solves many problems. In a small environment, it can also introduce problems that don't yet exist: building images, operating a registry, maintaining layers, distributing artifacts, and figuring out where a version is running.
+A `git push` could update every Python file on the server while the old version kept serving requests. In my homelab, I had to make the step that reloads the code explicit.
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Rows of servers and cables are visible through open cabinet doors." width="1280" height="853" loading="lazy" decoding="async">
@@ -24,7 +24,7 @@ Docker solves many problems. In a small environment, it can also introduce probl
 
 I had a few internal Python apps to deploy in my homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, health checks and a predictable way to come back online after a `git push`. I didn’t need dozens of replicas or the ability to move between providers.
 
-For this context, my decision was to run Python directly through Nomad's `raw_exec` driver. The application environment is isolated in `.venv`, created by `uv`, and the publication process follows this flow:
+I chose [Nomad’s `raw_exec` driver](https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec). The `.venv` that `uv` creates keeps Python dependencies separate. The driver runs the process directly on the host without isolation, so I’d reserve this setup for code I trust.
 
 ```text
 git push
@@ -57,7 +57,7 @@ A container image is a common answer to part of these questions. In this case, i
 
 ## Three boundaries that make deployments easier to manage
 
-My organization separates code, data, and operational identity.
+I keep separate sets of resources for code, data, and operational identity.
 
 ```text
 /home/appuser/minha-aplicacao/
@@ -65,13 +65,13 @@ My organization separates code, data, and operational identity.
 └── data/     ← uploads, SQLite, logs e outros dados persistentes
 ```
 
-`current/` is disposable. If the directory is lost, I can recreate it with a `git clone` and `uv sync`. `data/` does not participate in this disposal; needs backup, own permissions, and an explicit decision about recovery.
+`current/` is disposable. If the directory is lost, I can recreate it with a `git clone` and `uv sync`. I keep `data/` across deployments. It needs separate permissions, backups and a recovery plan.
 
 This distinction avoids a common mistake in simple deployments: treating the entire application directory as if it had the same life cycle. Code must be replaceable. Data needs to survive replacement.
 
 The second limit is identity. The pipeline uses a user dedicated to deployment, not a personal account or `root`. In my case, this user can query the cluster and perform only the operations necessary to plan, apply and restart jobs.
 
-This is not a complete security border. In a more sensitive infrastructure, I would replace `sudo` broad permissions with Nomad ACLs, namespace policies, and a secret manager. Still, limiting the pipeline account already greatly reduces the risk of turning a CI key into unrestricted administrative access to the host.
+This is not a complete security boundary. In a more sensitive infrastructure, I would replace `sudo` broad permissions with Nomad ACLs, namespace policies, and a secret manager. Still, limiting the pipeline account already greatly reduces the risk of turning a CI key into unrestricted administrative access to the host.
 
 ## What Nomad needs to know
 
@@ -147,7 +147,7 @@ sudo nomad job restart -on-error=fail minha-aplicacao
 
 `plan` makes a specification change visible before applying it. `restart` restarts the process within the existing allocation, causing it to load the content that was just downloaded by Git. The `-on-error=fail` parameter also prevents an execution without TTY from stopping waiting for a confirmation that the runner cannot respond to.
 
-There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that cannot accept this range, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.
+There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that can’t tolerate downtime, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.
 
 ## What the deployment pipeline needs to know
 
@@ -194,7 +194,7 @@ The model is no longer comfortable when the service needs to scale horizontally 
 
 The flow already delivers applications, but it is not yet a finished platform.
 
-I would put these evolutions before increasing the number of services too much:
+Before adding many more services, I’d make five changes.
 
 1. automate rollback of both the Nomad job and the Git checkout to their previous versions;
 2. replace secrets in environment variables with an integration with Vault or equivalent mechanism;
@@ -202,10 +202,4 @@ I would put these evolutions before increasing the number of services too much:
 4. record Git version, job version and *health check* result in each deployment;
 5. Define a strategy for shared data before adding replicas.
 
-These points do not invalidate the initial choice. They indicate where simplicity starts to take its toll. The advantage of starting small is being able to see this moment clearly, rather than loading a more complex platform before you need it.
-
-## Conclusion
-
-For this homelab, running Python directly on Nomad was a decision to reduce operational surface. The result does not depend on abandoning containers as a principle; it depends on recognizing that the delivery cycle needs to be proportionate to the number of applications, the team and the risk.
-
-If I were to apply this idea in another environment, I would start by separating code from data, creating a limited deploy user, adding a health endpoint and making the restart that puts the new version running explicit. Only then would I decide whether the cost of a registry and images brings enough benefit to the real problem.
+To test this deployment in another environment, I’d make a small change to the Python code and leave the HCL alone. After the restart, I’d check that the API response reflects the change. The old version could pass the `/health` check too.

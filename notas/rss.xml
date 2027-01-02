@@ -9,6 +9,46 @@
     
     
     <item>
+      <title>Três acordes e uma banda</title>
+      <link>https://www.gpupo.com/notas/tres-acordes-e-uma-banda/</link>
+      <guid>https://www.gpupo.com/notas/tres-acordes-e-uma-banda/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Rick Rubin compara vibe coding a punk rock numa publicação da a16z. De um lado, anos de conservatório. Do outro, aprender três acordes num dia e montar…</description>
+    </item>
+    
+    <item>
+      <title>Ficar bom em usar agentes</title>
+      <link>https://www.gpupo.com/notas/ficar-bom-em-usar-agentes/</link>
+      <guid>https://www.gpupo.com/notas/ficar-bom-em-usar-agentes/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Segundo dax, o time dele ficou bom em usar agentes nos fluxos do opencode, trabalhando com diferentes modelos e com geração de mídia. É relato dele, não…</description>
+    </item>
+    
+    <item>
+      <title>As ferramentas de áudio do Virtual Riot</title>
+      <link>https://www.gpupo.com/notas/ferramentas-de-audio-do-virtual-riot/</link>
+      <guid>https://www.gpupo.com/notas/ferramentas-de-audio-do-virtual-riot/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Virtual Riot compartilhou ferramentas de áudio que construiu vibe-codando. A primeira é um scrubber, gravador e sampler em loop, para quem quiser usar…</description>
+    </item>
+    
+    <item>
+      <title>Ex Machina, dez anos depois</title>
+      <link>https://www.gpupo.com/notas/ex-machina-dez-anos-depois/</link>
+      <guid>https://www.gpupo.com/notas/ex-machina-dez-anos-depois/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Jessica Pickett reviu Ex Machina* e ficou pensando em como a história de IA do filme se lê uma década depois.</description>
+    </item>
+    
+    <item>
+      <title>Antipadrões de engenharia agêntica</title>
+      <link>https://www.gpupo.com/notas/antipadroes-de-engenharia-agentica/</link>
+      <guid>https://www.gpupo.com/notas/antipadroes-de-engenharia-agentica/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0300</pubDate>
+      <description>Iska listou os antipadrões de engenharia agêntica que continua vendo e defendeu mais disciplina nos fluxos de trabalho.</description>
+    </item>
+    
+    <item>
       <title>Você arriscaria a vida por essa recomendação?</title>
       <link>https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/</link>
       <guid>https://www.gpupo.com/notas/voce-arriscaria-a-vida-por-essa-recomendacao/</guid>
@@ -46,46 +86,6 @@
       <guid>https://www.gpupo.com/notas/ia-contra-artistas/</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
       <description>Para a red rachel, os “tech bros” são hostis à arte, à música e à escrita e usam a IA contra os artistas.</description>
-    </item>
-    
-    <item>
-      <title>Engenharia reversa da música</title>
-      <link>https://www.gpupo.com/notas/engenharia-reversa-da-musica/</link>
-      <guid>https://www.gpupo.com/notas/engenharia-reversa-da-musica/</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
-      <description>Uma música do Daft Punk reduzida a 2,9 KB de código Strudel, contra 139 KB do MP3. Um agente escrevia os sintetizadores, ouvia o resultado, comparava com…</description>
-    </item>
-    
-    <item>
-      <title>Editar vídeo conversando com o agente</title>
-      <link>https://www.gpupo.com/notas/editar-video-conversando-com-o-agente/</link>
-      <guid>https://www.gpupo.com/notas/editar-video-conversando-com-o-agente/</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
-      <description>Segundo a apresentação do OpenFilm, dá para editar um vídeo conversando com o Claude Code ou o Codex e exportar o resultado em 4K.</description>
-    </item>
-    
-    <item>
-      <title>Atacar o agente pela fatura</title>
-      <link>https://www.gpupo.com/notas/atacar-o-agente-pela-fatura/</link>
-      <guid>https://www.gpupo.com/notas/atacar-o-agente-pela-fatura/</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0300</pubDate>
-      <description>Uma modalidade de ataque contra agentes de IA consiste em induzi-los a consumir mais recursos computacionais do que o necessário.</description>
-    </item>
-    
-    <item>
-      <title>IA e múltiplos agentes</title>
-      <link>https://www.gpupo.com/notas/2026-06-12-ia-e-multiplos-agentes/</link>
-      <guid>https://www.gpupo.com/notas/2026-06-12-ia-e-multiplos-agentes/</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 -0300</pubDate>
-      <description>Tenho observado um padrão nos experimentos com IA para dev: os melhores resultados não vêm de um único modelo, mas de múltiplos agentes especializados.…</description>
-    </item>
-    
-    <item>
-      <title>Virtualização no macOS</title>
-      <link>https://www.gpupo.com/notas/2026-06-11-virtualizacao-no-macos/</link>
-      <guid>https://www.gpupo.com/notas/2026-06-11-virtualizacao-no-macos/</guid>
-      <pubDate>Thu, 11 Jun 2026 00:00:00 -0300</pubDate>
-      <description>Novo milestone no homelab: suporte a Container Machines da Apple no macOS local. Uma alternativa super rápida ao Docker Desktop e Colima, escrita em…</description>
     </item>
     
   </channel>

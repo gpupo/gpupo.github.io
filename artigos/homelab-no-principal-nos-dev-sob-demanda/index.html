@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -534,14 +534,14 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Eu queria montar um homelab com três máquinas, mas não queria pagar energia e ruído para manter as três ligadas o tempo todo. Ao mesmo tempo, alguns serviços precisavam continuar disponíveis: DNS da rede, repositórios de código, gestão de senhas, automações e os componentes que sustentam o próprio ambiente.</p>
+    <p>Eu queria montar um homelab com três máquinas, mas não queria arcar com o consumo de energia e o barulho das três funcionando o tempo todo. Ao mesmo tempo, alguns serviços precisavam continuar disponíveis: DNS da rede, repositórios de código, gestão de senhas, automações e os componentes que sustentam o próprio ambiente.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/homelab-no-principal-nos-dev-sob-demanda/rack-de-servidores.webp" alt="Técnico de camisa xadrez ajoelhado diante de um rack aberto." width="1500" height="996" loading="lazy" decoding="async" />
   <figcaption>Um rack de servidores em um centro de computação; escala bem maior que a de um homelab, e é esse o ponto. Foto: Derrick Coetzee / <a href="https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br">CC0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
 </figure>
 
-<p>Os outros dois nós tinham uma finalidade diferente. Eles existem para levantar ambientes de desenvolvimento, containers mais pesados e tarefas de agentes de código quando há trabalho a executar. Quando não há, podem ficar desligados.</p>
+<p>Reservei uma máquina para esses serviços. As outras duas servem para levantar ambientes de desenvolvimento, containers mais pesados e tarefas de agentes de código quando há trabalho a executar. Quando não há, podem ficar desligados.</p>
 
 <p>Esse detalhe muda a arquitetura. Não se trata de um cluster de alta disponibilidade com três hosts equivalentes. É uma infraestrutura com dois níveis de disponibilidade:</p>
 
@@ -806,7 +806,7 @@ node-dev-2 → role = dev
   <li>tempo entre ligar um nó e ele ficar pronto para receber trabalho.</li>
 </ul>
 
-<p>Essas métricas mostram duas coisas diferentes. A primeira é se o nó principal está saudável. A segunda é se ele já não deveria estar assumindo trabalho de desenvolvimento que merece outro host.</p>
+<p>Essas medidas me ajudam a separar dois problemas. O nó principal está sobrecarregado ou há trabalho de desenvolvimento esperando que eu ligue outra máquina?</p>
 
 <p>Por exemplo, um job pendente não é necessariamente falha. Pode significar que a política está funcionando: o ambiente só usa recursos de desenvolvimento quando um nó apropriado estiver disponível. A falha estaria em deixar o job parado sem uma forma clara de pedir capacidade ou sem comunicar o motivo para quem o iniciou.</p>
 <h2 id="começar-pelo-nó-principal-reduziu-o-risco-do-projeto">
@@ -875,7 +875,7 @@ node-dev-2 → role = dev
   <li>manutenção do nó principal causando interrupções inaceitáveis.</li>
 </ul>
 
-<p>Não existe mérito em manter uma arquitetura pequena quando o problema cresceu. O mérito está em saber qual pressuposto deixou de ser verdadeiro.</p>
+<p>Se eu precisar ligar os outros dois nós quase todo dia, vale refazer a conta de energia que motivou essa divisão.</p>
 
   </div>
 
@@ -1123,6 +1123,8 @@ node-dev-2 → role = dev
         
       
         
+      
+        
           
           
             <li><a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/">Postgres-only, até deixar de ser</a> </li>
@@ -1275,7 +1277,7 @@ node-dev-2 → role = dev
         
           
           
-            <li><a href="/artigos/backup-offline-pbs-usb-rotativo/">Backup offline com PBS, LUKS e dois discos USB rotativos</a> </li>
+            <li><a href="/artigos/backup-offline-pbs-usb-rotativo/">Meu plano de backup offline com PBS, LUKS e dois discos USB</a> </li>
             
             
           
@@ -1800,6 +1802,8 @@ node-dev-2 → role = dev
       
         
       
+        
+      
     
       
         
@@ -2164,6 +2168,8 @@ node-dev-2 → role = dev
       
         
       
+        
+      
     
       
         
@@ -2528,7 +2534,11 @@ node-dev-2 → role = dev
       
         
       
+        
+      
     
+      
+        
       
         
       

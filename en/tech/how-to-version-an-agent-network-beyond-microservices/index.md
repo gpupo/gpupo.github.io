@@ -15,7 +15,7 @@ Tags: AI, Agents, Architecture, Microservices, Versioning, Observability
 
 ---
 
-Recently, a client asked me how to version the microservices of a chatbots, agents and automation platform.
+Recently, a client asked me how to version the microservices of a platform for chatbots, agents and automation.
 
 The system was not a traditional set of independent APIs. Each microservice represented a processing step: one received the input, another classified the intent, another sought context, another performed an action and, at the end, some component consolidated the response.
 
@@ -33,7 +33,7 @@ When these services work together to produce a single result, it is not enough t
 
 It was at this point that I started to represent the system as a versioned network. This representation helps to see each agent or automation as a node within a graph organized into layers.
 
-## From the linear conveyor to the processing network
+## From a linear pipeline to a network
 
 It is common to represent an automation as a line:
 
@@ -109,7 +109,7 @@ And produce:
 }
 ```
 
-Another node can receive this intent and decide which policy should be applied. A third party can consult the customer's history. A fourth can check if there is any financial pending.
+Another node can receive this intent and decide which policy should be applied. A third node can look up the customer’s history. A fourth can check for outstanding payments.
 
 The end result is not produced by a single service. It emerges from the combination of nodes that participated in the execution.
 
@@ -121,7 +121,7 @@ A seemingly small change to one node can direct thousands of executions to diffe
 
 ## A layer represents a responsibility
 
-The layer doesn't just have to be a visual division. It may represent an architectural liability.
+The layer doesn't just have to be a visual division. It may represent an architectural responsibility.
 
 On an agent platform, I could organize the flow this way.
 
@@ -139,25 +139,25 @@ This is where classifiers, extractors and small specialized models typically app
 
 ### Context layer
 
-Consult documents, databases, conversation memory, internal systems and external services.
+Consults documents, databases, conversation memory, internal systems and external services.
 
 This could be search engines, RAG, corporate APIs and enrichment tools.
 
 ### Decision layer
 
-Choose the processing path.
+Chooses the processing path.
 
-You can decide which agent should run, which tools are allowed, whether the operation requires human approval, or whether the request should be blocked.
+It can decide which agent should run, which tools are allowed, whether the operation requires human approval, or whether the request should be blocked.
 
 ### Execution layer
 
-Perform concrete actions.
+Performs actions.
 
-You can open a ticket, update a record, issue a document, generate an analysis or trigger other automation.
+It can open a ticket, update a record, issue a document, generate an analysis or trigger other automation.
 
 ### Output layer
 
-Consolidate results, apply response policies, format content, and deliver output to the user or next system.
+Consolidates results, applies response policies, formats content, and delivers output to the user or next system.
 
 This organization allows you to replace a node without redesigning the entire network, as long as the input and output contracts remain compatible.
 
@@ -177,7 +177,7 @@ The team develops a faster version:
 intent-classifier: 2.4.0
 ```
 
-The new version maintains the same entry and exit contract, but uses a different template and a revised prompt.
+The new version maintains the same input and output contract, but uses a different model and a revised prompt.
 
 In traditional architecture, we could simply replace the container image.
 
@@ -197,7 +197,7 @@ This allows you to perform:
 
 The advantage is not just technical. The organization begins to evolve the system in parts, without transforming each change into a new complete version of the platform.
 
-## The node has a version. The network also needs to have
+## The node has a version. The network needs one too
 
 Versioning just the microservices is insufficient.
 
@@ -284,7 +284,7 @@ routing:
     to: response-generator
 ```
 
-This manifesto answers an essential question:
+This manifest answers an essential question:
 
 > Which network produced this response?
 
@@ -312,7 +312,7 @@ A node can change behavior because of a change in:
 
 Therefore, saying that an agent is at version `2.4.0` may not be enough.
 
-The same container image, using the same endpoint, can produce different responses if the prompt or template changes.
+The same container image, using the same endpoint, can produce different responses if the prompt or model changes.
 
 A more complete identification could be:
 
@@ -324,7 +324,7 @@ toolset_version: classifier-tools.3
 policy_version: support-policy.23
 ```
 
-To ensure reproducibility, it is ideal to also record an immutable revision of the configuration:
+I’d record an immutable revision so I could reconstruct the configuration for that run. The model might still generate a different response with the same settings.
 
 ```text
 runtime_revision: sha256:93f2c1...
@@ -359,7 +359,7 @@ For example, a classifier keeps returning:
 }
 ```
 
-The contract has not changed. However, a review of the prompt could change the classification of 12% of the entries.
+Suppose a revised prompt changes how the classifier labels 12% of the test inputs. The JSON format stays the same.
 
 From an API perspective, the change is supported. From a product perspective, it could be a significant change.
 
@@ -421,7 +421,7 @@ A node is a logical processing unit. It can be implemented as:
 
 Logical topology and deployment topology are different decisions.
 
-I can have twenty logical nodes running three services. I may also separate a critical node into an independent service because it requires specific scale, isolation, or governance.
+I can have twenty logical nodes running across three services. I may also separate a critical node into an independent service because it requires specific scale, isolation, or governance.
 
 The network describes the processing. Microservices describe a possible way of deployment.
 
@@ -469,7 +469,7 @@ The safer alternative is to reactivate a previous version of the graph:
 customer-support-graph 7.3.0 → 7.2.1
 ```
 
-Therefore, each version of the graph must be immutable. A published manifesto should not be silently changed. A change must generate a new version.
+Therefore, each version of the graph must be immutable. A published manifest should not be silently changed. A change must generate a new version.
 
 ## Observability needs to follow the topology
 
@@ -562,7 +562,7 @@ taxa de erro
 satisfação do cliente
 ```
 
-The CTO no longer only observes availability and latency. It starts to relate each composition of the network to the result produced.
+The CTO can compare business outcomes across network versions alongside availability and latency.
 
 ## A practical versioning strategy
 
@@ -580,7 +580,7 @@ intent-classifier: 2.4.0
 classified-intent.v3
 ```
 
-**Behavior Version** identifies prompts, templates, policies, and tools.
+**Behavior Version** identifies prompts, models, policies, and tools.
 
 ```text
 intent-classifier-runtime.14
@@ -614,7 +614,7 @@ The solution is in the middle:
 
 - nodes with independent cycles;
 - explicit contracts;
-- unchanging behavior;
+- immutable behavior configurations;
 - versioned graphs;
 - reproducible releases.
 
@@ -624,22 +624,10 @@ The main advantage of representing the system as a network is to show that it ca
 
 An old agent can remain active while the new one is evaluated. A more expensive node can be used only in difficult cases. A specialized component can be added to a layer without changing the end consumers.
 
-The platform stops being a rigid treadmill and becomes an evolutionary network.
-
-But this flexibility only works when we know exactly:
-
-- which node was active;
-- which version was used;
-- which contract connected the components;
-- which configuration determined the behavior;
-- which topology produced the output.
-
-Without this, flexibility becomes indeterminacy.
-
 ## Start with the graph version
 
 Versioning only the microservices does not allow you to rebuild the system that produced a response. The investigation needs to start from another question:
 
 > Which version of the network produced this decision?
 
-If I were implementing this flow, I would start by recording the graph version along with the trace of each execution. Then I would add the contract versions, prompts, templates and tools. This first step already transforms an investigation based on assumptions into an investigation based on evidence.
+I’d record the graph version in each trace, then link it to the versions of the contracts, prompts, models and tools. To test whether that’s enough, I’d pick a message whose classification changed and try to identify which classifier version handled it and where it sent the message.

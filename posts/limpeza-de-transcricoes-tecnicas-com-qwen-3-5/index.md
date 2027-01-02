@@ -25,10 +25,7 @@ O modelo corrige gramática e pontuação, mas o trabalho fica mais delicado qua
 a conversa mistura português e inglês, nomes de ferramentas, comandos, caminhos
 de arquivos, hostnames, versões e termos de arquitetura.
 
-Uma limpeza que deixa o texto mais bonito pode, ao mesmo tempo, destruir a
-informação técnica. Por isso, o objetivo não é pedir ao Qwen que reescreva o
-texto. É remover ruído sem alterar a intenção, a voz ou os termos que precisam
-permanecer exatamente como foram ditados.
+Se eu ditar uma pergunta sobre um comando, quero encontrar os dois na transcrição. Uma resposta impecável do Qwen à minha pergunta seria um erro nessa etapa.
 
 ## O que uma limpeza segura precisa preservar
 
@@ -166,17 +163,4 @@ contexto não for suficiente. Novos termos recorrentes também podem exigir uma
 atualização da lista, e a formatação de comandos falados depende da capacidade do
 modelo de inferir símbolos como hífens e flags.
 
-Esse limite é aceitável porque a etapa de limpeza não precisa resolver todas as
-incertezas da transcrição. Ela precisa evitar que uma segunda incerteza, criada
-pelo próprio modelo, substitua a primeira.
-
-## Uma regra simples para evoluir o prompt
-
-Só adiciono um termo ao glossário depois que observo um erro real e recorrente.
-Não tento antecipar todo o vocabulário técnico possível.
-
-A regra principal continua sendo preservar o texto quando a correção não for
-suficientemente segura. Para esse tipo de pós-processamento, uma resposta
-ligeiramente imperfeita, mas fiel, é mais útil do que uma resposta fluente que
-inventou o nome de uma ferramenta, alterou um comando ou respondeu a uma pergunta
-que deveria apenas ter sido transcrita.
+Só acrescento uma grafia ao glossário quando o erro se repete. Até lá, prefiro reencontrar uma palavra estranha e conferir a gravação a deixar passar o nome de uma ferramenta que não mencionei.

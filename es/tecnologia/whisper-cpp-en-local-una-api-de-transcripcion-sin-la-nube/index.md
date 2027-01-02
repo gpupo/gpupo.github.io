@@ -33,7 +33,7 @@ Cliente de voz
             → modelo Whisper executado localmente
 ```
 
-El cliente envía el audio. El servicio normaliza el formato cuando es necesario y devuelve la transcripción. Para el cliente, el contrato sigue siendo el mismo; detrás de él, puedo cambiar el modelo, ajustar el número de hilos o mover el servicio de la máquina sin cambiar la integración.
+El cliente envía el audio. El servicio normaliza el formato cuando es necesario y devuelve la transcripción. Para el cliente, el contrato sigue siendo el mismo; detrás de él, puedo cambiar el modelo, ajustar el número de hilos o trasladar el servicio a otra máquina sin cambiar la integración.
 
 Esta elección tenía sentido para uso personal e interno, con un volumen predecible y un servidor que ya estaba disponible.
 
@@ -47,8 +47,8 @@ Necesitaba cumplir cuatro condiciones:
 
 * mantener el audio dentro de la red local;
 * aceptar los formatos que el cliente ya produce;
-* no dependa de GPU, Ollama o una cuenta de API;
-* preservar el punto final que el cliente esperaba.
+* no depender de GPU, Ollama o una cuenta de API;
+* conservar la ruta que el cliente esperaba.
 
 [whisper.cpp](https://github.com/ggml-org/whisper.cpp) aborda bien el último punto porque incluye un servidor HTTP. Con `--inference-path /audio/transcriptions`, puede exponer una ruta compatible con la interfaz de transcripción con la que muchas aplicaciones ya están familiarizadas.
 
@@ -71,13 +71,13 @@ Esta separación es útil en tres situaciones:
 
 * cuando el equipo quiere empezar localmente y mantener la opción abierta para usar otro backend más tarde;
 * cuando el mismo cliente necesita trabajar en entornos con diferentes políticas de datos;
-* Cuando la parte más costosa o experimental de la infraestructura cambia más rápido que la aplicación.
+* cuando la parte más costosa o experimental de la infraestructura cambia más rápido que la aplicación.
 
-En mi caso, también redujo la fricción por usar OpenWhispr. En lugar de adaptar la aplicación a una herramienta de inferencia específica, adapté el servicio local al contrato del que la aplicación ya estaba hablando.
+En mi caso, también redujo la fricción por usar OpenWhispr. En lugar de adaptar la aplicación a una herramienta de inferencia específica, adapté el servicio local a la API que ya utilizaba la aplicación.
 
 ## El detalle que suele romper la primera versión: los formatos de audio
 
-`whisper.cpp` puede usar FFmpeg para convertir audio entrante antes de la transcripción. Esto no es una optimización opcional cuando el cliente envía WEBM/Opus: es la diferencia entre aceptar una escritura desde el navegador y devolver un error de decodificación.
+`whisper.cpp` puede usar FFmpeg para convertir audio entrante antes de la transcripción. Esto no es una optimización opcional cuando el cliente envía WEBM/Opus: es la diferencia entre aceptar una grabación del navegador y devolver un error de decodificación.
 
 Al compilar, habilité el soporte de FFmpeg:
 
@@ -93,15 +93,15 @@ cmake -B build -DWHISPER_FFMPEG=ON
 cmake --build build -j
 ```
 
-Antes de seguir adelante, comprobaría que la configuración realmente encontrara FFmpeg:
+Para comprobar la opción que pasé a CMake, consultaría la caché.
 
 ```bash
 rg 'WHISPER_FFMPEG' build/CMakeCache.txt
 ```
 
-El resultado esperado es la opción habilitada. Compilar sin esta característica y activar `--convert` más tarde solo cambia el problema a la primera solicitud real.
+La caché muestra la opción de compilación. En la [configuración de CMake del proyecto](https://github.com/ggml-org/whisper.cpp/blob/master/CMakeLists.txt), `WHISPER_FFMPEG` es el nombre antiguo de `WHISPER_COMMON_FFMPEG`. Para probar [la opción `--convert` del servidor](https://github.com/ggml-org/whisper.cpp/blob/master/examples/server/server.cpp), comprobaría también si el usuario del servicio puede ejecutar `ffmpeg` y enviaría una grabación en WEBM/Opus.
 
-También vale la pena señalar que las opciones del servidor evolucionan entre versiones. Trataría la `--help` binaria instalada como la referencia final para los parámetros disponibles, especialmente antes de automatizar la unidad systemd.
+También vale la pena señalar que las opciones del servidor evolucionan entre versiones. Trataría la salida de `--help` del binario instalado como la referencia final para los parámetros disponibles, especialmente antes de automatizar la unidad systemd.
 
 ## Elegir el modelo significa elegir un presupuesto de latencia y memoria
 
@@ -127,7 +127,7 @@ Este equilibrio debe medirse en el entorno real. Comenzaría respondiendo estas 
 * ¿Hay suficiente memoria para el modelo y la conversión temporal de archivos?
 * ¿La ganancia de calidad justifica el aumento de la latencia?
 
-Un modelo más grande puede mejorar casos difíciles. Pero, si una máquina CPU comienza a acumular audios, la experiencia empeora incluso si la transcripción individual es mejor. Para uso concurrente, evaluaría la cola, el límite de tamaño de carga, una segunda instancia o la aceleración de la GPU antes de simplemente aumentar el número de hilos.
+Un modelo más grande puede mejorar casos difíciles. Pero, si se acumulan peticiones en un servidor que solo usa la CPU, la experiencia empeora incluso si la transcripción individual es mejor. Para uso concurrente, evaluaría la cola, el límite de tamaño de carga, una segunda instancia o la aceleración de la GPU antes de simplemente aumentar el número de hilos.
 
 ## Un pequeño servidor, con responsabilidades explícitas
 
@@ -145,9 +145,7 @@ El comando de prueba estaba cerca de esto:
   -t 4
 ```
 
-Hay algunas decisiones construidas aquí.
-
-`--convert` delega el procesamiento de formatos que llegan del cliente a FFmpeg. `-ng` desactiva la GPU, consistente con la decisión de ejecutar el servicio en la CPU. `-t 4` limita el trabajo a cuatro hilos; ajustaría este número mirando la competencia de CPU, memoria y host, no por el número máximo de núcleos.
+`--convert` delega el procesamiento de formatos que llegan del cliente a FFmpeg. `-ng` desactiva la GPU, consistente con la decisión de ejecutar el servicio en la CPU. `-t 4` limita el trabajo a cuatro hilos; ajustaría este número mirando el uso de CPU, la memoria y las demás cargas del servidor, no por el número máximo de núcleos.
 
 La dirección también merece atención. Para un servicio publicado por un proxy inverso en el mismo host, prefiero `127.0.0.1`. Por lo tanto, la API no está directamente expuesta en la red. Cuando el cliente necesita acceder desde otra máquina, la alternativa no debería ser simplemente cambiar a `0.0.0.0`: es necesario definir firewall, autenticación y el punto de entrada apropiado.
 
@@ -155,7 +153,7 @@ La dirección también merece atención. Para un servicio publicado por un proxy
 
 Después de que la prueba manual funcione, el siguiente paso es dejar que el proceso se reinicie y regrese después de un reinicio. Para un solo servicio en un host pequeño, systemd es suficiente.
 
-Crearía un usuario de servicio sin inicio de sesión y mantendría archivos binarios, templates y temporales en sus propios directorios. El siguiente ejemplo usa rutas genéricas precisamente para evitar que el servicio dependa del directorio principal de alguien.
+Crearía un usuario de servicio sin inicio de sesión y mantendría el binario, el modelo y los archivos temporales en sus propios directorios. El siguiente ejemplo usa rutas genéricas precisamente para evitar que el servicio dependa del directorio principal de alguien.
 
 ```ini
 # /etc/systemd/system/whisper-server.service
@@ -193,7 +191,7 @@ sudo systemctl enable --now whisper-server
 sudo systemctl status whisper-server
 ```
 
-Lo importante es no copiar la unidad literalmente. Está haciendo explícito el comportamiento de usuario, directorio de trabajo, modelo cargado, puerto y reinicio. Cuando alguno de ellos está implícito, el servicio generalmente funciona hasta el próximo mantenimiento.
+Lo importante es no copiar la unidad literalmente. Conviene especificar el usuario, el directorio de trabajo, el modelo, el puerto y la política de reinicio. Cuando alguno de ellos está implícito, el servicio generalmente funciona hasta el próximo mantenimiento.
 
 ## La prueba que valida la integración
 
@@ -210,8 +208,8 @@ Validaría al menos cuatro cosas:
 
 * el servidor acepta WEBM/Opus, además de un WAV de laboratorio;
 * la respuesta contiene el campo que el cliente lee;
-* una grabación en portugués no está pegada al entorno inglés;
-* Los fallos de conversión aparecen en los registros con suficiente información para el diagnóstico.
+* una grabación en portugués se transcribe en portugués aunque el idioma predeterminado sea el inglés;
+* los fallos de conversión aparecen en los registros con suficiente información para el diagnóstico.
 
 Si el registro dice que no fue capaz de decodificar el audio, primero revisaría la compilación con FFmpeg y la disponibilidad del binario `ffmpeg` para el usuario del servicio. Este fue el punto de integración más sensible en la configuración.
 
@@ -222,7 +220,7 @@ Mantener la inferencia local evita enviar el audio a un proveedor externo, pero 
 Todavía hay archivos temporales, registros, copias de seguridad, permisos de directorio y un puerto HTTP para administrar. Si el audio contiene información confidencial, decidiría conscientemente:
 
 * cuánto tiempo pueden existir los archivos temporales;
-* quien puede llamar al endpoint;
+* quién puede llamar al endpoint;
 * si el proxy necesita autenticar al cliente;
 * qué datos pueden aparecer en los registros;
 * cómo se actualizarán y verificarán los modelos y binarios.
@@ -242,12 +240,6 @@ Buscaría otra solución cuando fuera necesario:
 * ofrecer el servicio como un producto público con control de consumo;
 * aplicar la diarización, el postprocesamiento o la retención de artefactos más complejos.
 
-En estas situaciones, el punto final soportado sigue siendo útil. La implementación detrás de él puede migrar a una cola, un grupo de trabajadores u otro backend sin obligar a los clientes a volver a aprender el contrato.
+En estas situaciones, la ruta compatible sigue siendo útil. La implementación detrás de él puede migrar a una cola, un grupo de procesos u otro backend sin obligar a los clientes a volver a aprender el contrato.
 
-## Conclusión
-
-La principal ventaja de esta configuración no era solo transcribir audio sin una API externa, sino mantener la transcripción como una capacidad local con una interfaz estable.
-
-Para un escenario de volumen bajo a medio, comenzaría con una sola instancia de `whisper.cpp`, conversión a través de FFmpeg y una ruta que admita `/audio/transcriptions`. Mediría la calidad, el tiempo de respuesta y el uso de la CPU con audio real. Solo entonces decidiría si vale la pena invertir en GPU, cola o múltiples trabajadores.
-
-El cliente continúa hablando con una API de transcripción. La infraestructura detrás de ella puede evolucionar al ritmo que el entorno permite.
+Para un escenario de volumen bajo a medio, comenzaría con una sola instancia de `whisper.cpp`, conversión a través de FFmpeg y una ruta que admita `/audio/transcriptions`. Mediría la calidad, el tiempo de respuesta y el uso de la CPU con audio real. Solo entonces decidiría si vale la pena invertir en GPU, cola o varios procesos.

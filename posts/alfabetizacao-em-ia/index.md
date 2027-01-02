@@ -10,22 +10,18 @@ Tags: IA, Alfabetização Digital, Pensamento Crítico, Trabalho
 
 ---
 
-Muita gente já usa inteligência artificial no trabalho, mas ainda não sabe explicar quando uma resposta merece confiança. Esse é o problema que a alfabetização em IA precisa resolver.
+Você pede à IA que resuma uma reunião. O texto está claro, mas uma proposta aparece como decisão. Quem vai perceber a diferença antes de a equipe começar a trabalhar?
 
 <figure class="editorial-photo">
   <img src="/assets/images/alfabetizacao-em-ia/classroom.webp" alt="Mesas agrupadas em uma sala de aula com mapas e cartazes nas paredes." width="1280" height="960" loading="lazy" decoding="async">
   <figcaption>Sala de aula no Alasca. Liz / <a href="https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-Saber escrever um prompt ajuda. Não é suficiente.
-
-## Quatro capacidades necessárias
-
-Eu separaria a alfabetização em IA em quatro capacidades.
+Para mim, saber escrever o prompt é só uma parte da alfabetização em IA. Eu incluiria outras quatro habilidades.
 
 ### Entender o básico
 
-Não é necessário estudar todos os detalhes de um modelo de linguagem. É necessário saber que o modelo produz uma resposta provável a partir dos dados e do contexto que recebeu. Ele pode ser útil, mas não é uma fonte automática de verdade.
+Um modelo de linguagem gera texto a partir de padrões que aprendeu e do contexto que recebeu. No resumo, «podemos entregar na sexta» e «vamos entregar na sexta» soam igualmente naturais. Só uma das frases assume um compromisso.
 
 Também é importante conhecer limitações comuns: informação desatualizada, respostas inventadas, vieses, perda de contexto e dificuldade para interpretar instruções ambíguas.
 
@@ -33,16 +29,16 @@ Também é importante conhecer limitações comuns: informação desatualizada, 
 
 O valor aparece quando a ferramenta está ligada a uma tarefa concreta: resumir uma reunião, comparar alternativas, gerar uma primeira versão de um teste ou organizar dados para uma análise.
 
-Começar por um problema pequeno ajuda a medir o resultado. Antes de automatizar um processo inteiro, eu tentaria responder:
+Antes de automatizar o processo inteiro, eu começaria com uma tarefa pequena e faria quatro perguntas.
 
-- qual parte do trabalho será reduzida;
-- qual erro seria aceitável;
-- qual erro exigiria revisão humana;
-- como vou saber se a saída melhorou o processo.
+- Que parte do trabalho vou poupar?
+- Que erro seria aceitável?
+- Que erro exigiria revisão humana?
+- Como vou saber se o resultado melhorou o processo?
 
 ### Analisar criticamente
 
-Uma resposta bem escrita pode estar errada. Por isso, a revisão precisa considerar a origem dos dados, a coerência com o contexto, a possibilidade de omissões e a existência de evidências que possam ser verificadas.
+No resumo, eu voltaria ao trecho da reunião em que se discutiu o prazo. Alguém confirmou a data? O texto omitiu alguma condição?
 
 Em código, isso significa executar testes. Em uma análise, significa conferir os dados e as premissas. Em uma decisão, significa entender o que foi delegado ao modelo e o que continua sendo responsabilidade da pessoa.
 
@@ -52,10 +48,6 @@ Usar IA também envolve privacidade, segurança, viés e impacto sobre outras pe
 
 ## Não é uma competência exclusiva de especialistas
 
-A IA já influencia compras, busca de informação, atendimento e decisões de trabalho. Restringir esse conhecimento a programadores cria uma dependência desnecessária de quem sabe operar a ferramenta, mas não necessariamente entende o problema.
+Quem participou da reunião pode reconhecer um compromisso que nunca assumiu, mesmo sem saber programar. O mesmo vale para quem conhece o contexto de uma compra, de uma pesquisa ou de um atendimento.
 
-Em uma equipe, eu começaria por práticas simples: demonstrar casos reais, explicar falhas, criar regras para dados sensíveis e pedir que as pessoas mostrem como validaram uma resposta. O objetivo não é transformar todos em especialistas em machine learning. É fazer com que todos consigam usar a tecnologia com autonomia suficiente para questioná-la.
-
-Alfabetização em IA não significa aceitar mais respostas automáticas. Significa melhorar a qualidade das perguntas, das verificações e das decisões feitas com apoio de uma máquina.
-
-O próximo passo prático é escolher uma tarefa recorrente, usar a IA com um critério de sucesso explícito e registrar onde a revisão humana ainda foi necessária.
+Numa equipe, eu mostraria exemplos reais de falhas e combinaria regras para o uso de dados sensíveis. Depois escolheria uma tarefa recorrente e definiria o que conta como um bom resultado. No caso do resumo, pediria a quem fez a revisão que apontasse onde foi preciso voltar à gravação para distinguir uma proposta de uma decisão.

@@ -1,4 +1,4 @@
-# A tecnologia de 2026 Q2
+# Tecnologia no segundo trimestre de 2026. Quando deixar um agente agir?
 
 Published: 2026-08-02
 Author: Gilmar Pupo
@@ -10,10 +10,7 @@ Tags: Tecnologia, IA, Agentes, Segurança, Arquitetura, Observabilidade
 
 ---
 
-O problema do segundo trimestre de 2026 não é mais decidir se um modelo consegue
-responder. É decidir quando um sistema pode agir: consultar dados, chamar
-ferramentas e alterar o estado de uma operação sem se tornar impossível de
-explicar ou reverter.
+No segundo trimestre de 2026, passei a olhar para os agentes a partir de uma pergunta. Se eu autorizar um sistema a alterar um registro, como vou descobrir o que ele fez e desfazer a mudança se algo der errado?
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp" alt="Placa verde com circuitos integrados e conectores nas bordas." width="1280" height="960" loading="lazy" decoding="async">
@@ -27,23 +24,9 @@ trimestre de 2026, mas o centro da discussão mudou. Antes, o foco estava nas pe
 copilotos, chats e geradores de conteúdo. Agora, sistemas recebem objetivos,
 acessam contexto, executam etapas e coordenam processos.
 
-A mudança central é a passagem de **IA que responde** para **IA que age**.
+## Da resposta à ação
 
-Minha leitura para este trimestre é que os agentes avançaram, mas a vantagem
-não está em dar autonomia máxima a um modelo. Está em combinar modelos,
-ferramentas, permissões, avaliação e supervisão em um fluxo que a equipe consiga
-operar.
-
-## A mudança central: de respostas para ações
-
-Um agente não é uma entidade mágica. É um sistema que recebe um objetivo,
-consulta contexto, escolhe entre ferramentas e executa uma sequência de passos.
-Isso o aproxima mais da engenharia de sistemas distribuídos do que da simples
-criação de prompts.
-
-Quando o sistema pode ler um banco de dados, abrir um arquivo, chamar uma API ou
-alterar um registro, a pergunta relevante deixa de ser apenas “qual modelo usar?”
-Ela passa a ser:
+Escolher ferramentas, acompanhar o estado de uma operação e lidar com falhas me parece mais próximo da engenharia de sistemas distribuídos do que da escrita de prompts. Antes de escolher o modelo, eu perguntaria o seguinte.
 
 > Quais ações esse sistema pode executar, com quais dados, permissões e limites?
 
@@ -274,21 +257,10 @@ exigir.
 No segundo trimestre de 2026, a União Europeia avançou em duas frentes. Em maio,
 chegou a um [acordo político para ajustar o calendário das regras de alto risco](https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens)
 e abriu uma [consulta sobre as diretrizes de classificação desses sistemas](https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems).
-As regras para sistemas autônomos de alto risco ficaram previstas para dezembro
-de 2027; as integradas a produtos, para agosto de 2028.
+O acordo previa a aplicação das regras a sistemas usados em áreas de alto risco, como educação e emprego, em dezembro de 2027. Para sistemas integrados a produtos, como elevadores e brinquedos, a previsão era agosto de 2028.
 
 Isso não significa que toda aplicação de IA seja de alto risco. Significa que
 inventário, rastreabilidade e análise de riscos não devem ser deixados para o
 final do projeto.
 
-## Conclusão
-
-O ponto central de 2026 não é encontrar o modelo mais impressionante. É definir
-o que um sistema pode fazer, sob quais condições e com qual evidência de que seu
-comportamento continua seguro, útil e economicamente viável.
-
-Se eu começasse hoje um projeto com agentes, escolheria uma tarefa pequena e
-reversível, estabeleceria as permissões, criaria uma avaliação com casos reais e
-mediria qualidade, custo e latência antes de ampliar o escopo. Esse caminho
-permite aprender com a operação sem transformar cada experimento em uma mudança
-irreversível.
+Eu começaria com uma operação reversível. Antes de ampliar as permissões, pediria à equipe que reconstruísse uma execução real, do pedido inicial à mudança no registro, e mostrasse como desfazê-la.

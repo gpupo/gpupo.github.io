@@ -64,6 +64,41 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
       
         <article class="post-archive-post">
           <div class="post-archive-post-meta">
+            <time class="article-date" datetime="2027-01-02T00:00:00-03:00">
+              02/01/2027
+            </time>
+            
+            
+            <div class="article-tags" aria-label="Tags do post">
+              
+              <a class="article-tag" href="/posts/tags/#arquitetura-de-software">Arquitetura de software</a>
+              
+              <a class="article-tag" href="/posts/tags/#automação">Automação</a>
+              
+              <a class="article-tag" href="/posts/tags/#inteligência-artificial">Inteligência Artificial</a>
+              
+            </div>
+            
+          </div>
+          <h4><a class="post-archive-post-title" href="/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/">A capacidade de produzir software não é a capacidade de operar software</a></h4>
+        
+          
+          <p class="post-archive-summary">Posso registrar uma intenção de compra no Obsidian ou pedir a um agente que escreva a nota. Quanto trabalho sobra para mim depois do pedido?</p>
+          
+        </article>
+      
+    
+  
+    
+    
+    
+    
+    
+      
+
+      
+        <article class="post-archive-post">
+          <div class="post-archive-post-meta">
             <time class="article-date" datetime="2027-01-01T00:00:00-03:00">
               01/01/2027
             </time>
@@ -3820,7 +3855,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/artigos/backup-offline-pbs-usb-rotativo/">Backup offline com PBS, LUKS e dois discos USB rotativos</a></h4>
+          <h4><a class="post-archive-post-title" href="/artigos/backup-offline-pbs-usb-rotativo/">Meu plano de backup offline com PBS, LUKS e dois discos USB</a></h4>
         
           
           <p class="post-archive-summary">Uma arquitetura planejada para manter backups do Proxmox offline, criptografados e com restore verificável.</p>
@@ -3989,7 +4024,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microserviços</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microsserviços</a></h4>
         
           
           <p class="post-archive-summary">Como versionar agentes, contratos, comportamentos e o grafo completo de uma plataforma de chatbots e automações.</p>
@@ -4199,7 +4234,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
             </div>
             
           </div>
-          <h4><a class="post-archive-post-title" href="/posts/a-tecnologia-de-2026q2/">A tecnologia de 2026 Q2</a></h4>
+          <h4><a class="post-archive-post-title" href="/posts/a-tecnologia-de-2026q2/">Tecnologia no segundo trimestre de 2026. Quando deixar um agente agir?</a></h4>
         
           
           <p class="post-archive-summary">Um balanço do segundo trimestre de 2026 sobre agentes, modelos, observabilidade, segurança e custos para operar IA em produção.</p>
@@ -4950,7 +4985,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/simplicidade-robustez-e-custo/">Simplicidade, robustez e custo: três critérios para a arquitetura</a></h4>
         
           
-          <p class="post-archive-summary">Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa.</p>
+          <p class="post-archive-summary">Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo.</p>
           
         </article>
       
@@ -5020,7 +5055,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/alfabetizacao-em-ia/">Alfabetização em IA: limites, verificação e consequências</a></h4>
         
           
-          <p class="post-archive-summary">Alfabetização em IA envolve entender limites, aplicar ferramentas, verificar resultados e avaliar as consequências do uso da tecnologia.</p>
+          <p class="post-archive-summary">Um resumo de reunião pode transformar uma sugestão em compromisso. Como verificar o que a IA escreveu e decidir que parte do trabalho delegar?</p>
           
         </article>
       
@@ -5055,7 +5090,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/posts/recomecar-projetos-como-manobra-estrategica/">Recomeçar um projeto pode ser uma decisão técnica</a></h4>
         
           
-          <p class="post-archive-summary">Recomeçar depois de um erro exige separar frustração de evidência, preservar aprendizados e mudar o plano de forma deliberada.</p>
+          <p class="post-archive-summary">Se a integração falhou, o que justifica uma nova tentativa? Eu registraria o que mudou no plano e em que circunstâncias a equipe deveria parar.</p>
           
         </article>
       
@@ -5104,7 +5139,7 @@ para uma leitura mais compacta ou a grade para navegar visualmente pelos temas.<
           <h4><a class="post-archive-post-title" href="/artigos/ia-caverna-platao/">LLMs na Caverna de Platão: uma hipótese, não um mecanismo comprovado</a></h4>
         
           
-          <p class="post-archive-summary">A hipótese de que modelos de linguagem aprendem com rastros da cognição humana, o que ela ajuda a pensar e o que ainda não demonstra.</p>
+          <p class="post-archive-summary">O que um modelo pode aprender com o que escrevemos? A metáfora de Sergey Levine me ajuda a perguntar como conferir a resposta.</p>
           
         </article>
       

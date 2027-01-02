@@ -34,7 +34,7 @@ Fazer isso manualmente a cada instalação aumentaria a chance de escolher o XML
 
 Minha primeira tentativa foi criar novas ISOs com o arquivo de instalação automatizada embutido usando `xorriso`.
 
-O processo falhou porque as imagens oficiais do Windows 11 25H2 usam estruturas de boot El Torito que não foram preservadas corretamente na reconstrução. A ISO resultante deixava de ser um artefato confiável para inicialização.
+Na minha tentativa, a reconstrução não preservou corretamente as estruturas de boot El Torito das imagens oficiais do Windows 11 25H2. Eu já não podia contar com aquela ISO para inicializar a máquina.
 
 Esse erro mudou a decisão. Em vez de insistir em modificar a ISO, passei a separar a mídia original da configuração que a acompanha.
 
@@ -159,8 +159,4 @@ Eu adicionaria três verificações ao processo:
 
 Também documentaria quais etapas são específicas do Windows 11 25H2. Arquivos de resposta dependem da versão da mídia e podem exigir revisão quando o instalador mudar.
 
-## Conclusão
-
-O resultado foi um pendrive com duas instalações automatizadas do Windows 11 25H2, sem reconstruir as ISOs oficiais. A parte mais importante não foi o comando do Ventoy, mas a decisão de manter cada responsabilidade no lugar certo.
-
-Quando a mídia original já funciona, eu começaria procurando uma forma de acoplar a automação ao processo de boot. Só modificaria a ISO depois de confirmar que a camada externa não atende ao caso.
+No próximo teste, eu conferiria de novo os dois caminhos a partir do menu. A ISO em português precisa levar ao teclado ABNT2 e a americana, ao US. Se uma dessas associações falhar, posso corrigir o mapeamento sem refazer a mídia.

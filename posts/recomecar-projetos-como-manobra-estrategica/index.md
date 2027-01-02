@@ -10,45 +10,35 @@ Tags: Liderança, Projetos, Decisão, Aprendizado
 
 ---
 
-Recomeçar um projeto depois de um resultado ruim costuma ser mais difícil do que começar. Já existe investimento, expectativa e uma explicação que queremos defender. A pressão pode levar a equipe a continuar apenas para não admitir que o plano deixou de fazer sentido.
+Uma integração falhou e a equipe já gastou mais tempo do que previa. Vale insistir, mudar de abordagem ou encerrar o projeto? Depois de defender um plano e investir nele, pode ser difícil até fazer essa pergunta.
 
 <figure class="editorial-photo">
   <img src="/assets/images/recomecar-projetos-como-manobra-estrategica/demolition.webp" alt="Escavadeira derruba uma casa entre árvores e uma pilha de entulho." width="1211" height="1150" loading="lazy" decoding="async">
   <figcaption>Demolição de uma residência. Celco85, com edição de Georgfotoart / <a href="https://commons.wikimedia.org/wiki/File:House_at_Gilmour_RD_being_demolished_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-Eu prefiro tratar o recomeço como uma manobra estratégica. Ele não apaga o trabalho anterior. Ele usa o que foi aprendido para escolher uma rota diferente.
+Para mim, recomeçar faz sentido quando o que aprendemos muda a próxima tentativa.
 
-## Quatro capacidades para mudar de rota
+## Equilíbrio para rever o erro
 
-### Equilíbrio
+Uma pausa ajuda a separar a frustração do que de fato aconteceu. Numa retrospectiva, eu voltaria aos dados, aos exemplos e às decisões registradas. Em que momento descobrimos que a integração não funcionava como esperávamos? Qual premissa caiu ali?
 
-Antes de decidir, é preciso reduzir a reação emocional. Isso não significa fingir que o erro não incomoda. Significa criar uma pausa para separar o que aconteceu do que estamos imaginando sobre o acontecimento.
+## Confiança para tentar de novo
 
-Uma retrospectiva com dados, exemplos e decisões registradas ajuda mais do que procurar imediatamente um culpado.
+O que me daria confiança seria saber como a equipe pretende testar a nova hipótese e quando interromperia o trabalho. Se a integração era a parte mais incerta do projeto, por exemplo, eu tentaria testá-la antes de construir o restante.
 
-### Confiança no preparo
+## Iniciativa para mudar o plano
 
-Confiança não é afirmar que o próximo plano dará certo. É saber que a equipe tem critérios para testar a hipótese, observar os resultados e interromper novamente se necessário.
+Alguém precisa propor uma decisão. Enquanto a equipe espera indefinidamente por uma autorização, continua pagando pelo erro. Pode valer a pena reduzir o escopo, rever a hipótese, mudar a abordagem técnica ou encerrar o projeto.
 
-O projeto anterior deixou evidências: uma integração que falhou, uma premissa que não se confirmou, uma etapa que consumiu mais tempo do que o previsto. Voltar ao início não significa voltar sem conhecimento.
+## O que muda na próxima tentativa?
 
-### Iniciativa
+O plano B não pode ser o plano A com uma nova apresentação. Às vezes basta reescrever uma parte. Em outros casos, é preciso rever para quem estamos construindo o produto ou admitir que o resultado já não compensa o investimento.
 
-Em algum momento, alguém precisa dizer que o plano precisa mudar. Esperar uma autorização indefinida prolonga o custo do erro.
+Antes de recomeçar, eu deixaria três respostas por escrito.
 
-Essa iniciativa deve produzir uma decisão concreta: reduzir escopo, alterar a hipótese, trocar a abordagem técnica ou encerrar o projeto.
-
-### Adaptabilidade
-
-O plano B não pode ser o plano A com uma nova apresentação. Se a evidência mudou, a solução precisa mudar junto. Isso pode significar reescrever uma parte, mudar o usuário-alvo ou aceitar que determinado resultado não vale o investimento.
-
-## Como tornar o recomeço verificável
-
-Eu documentaria três coisas antes de iniciar outra tentativa:
-
-- o que aprendemos e qual evidência sustenta o aprendizado;
-- o que será diferente na nova abordagem;
-- qual sinal fará a equipe parar, continuar ou mudar de novo.
+- O que aprendemos e com base em quê?
+- O que vamos fazer de outro jeito?
+- Que sinal nos fará parar, continuar ou mudar de novo?
 
 Sem esses critérios, recomeçar vira apenas repetir o ciclo com mais entusiasmo.

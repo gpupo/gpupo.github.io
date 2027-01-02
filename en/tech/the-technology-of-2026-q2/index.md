@@ -1,4 +1,4 @@
-# The technology of 2026 Q2
+# Technology in Q2 2026. When should we let an agent act?
 
 Published: 2026-08-02
 Author: Gilmar Pupo
@@ -15,7 +15,7 @@ Tags: Technology, AI, Agents, Security, Architecture, Observability
 
 ---
 
-The problem in the second quarter of 2026 is no longer deciding whether a model can respond. It's deciding when a system can act: query data, call tools and change the state of an operation without becoming impossible to explain or reverse.
+In the second quarter of 2026, one question shaped how I looked at agents. If I let a system update a record, how will I find out what it did and undo the change if something goes wrong?
 
 <figure class="editorial-photo">
   <img src="/assets/images/a-tecnologia-de-2026q2/printed-circuit-board.webp" alt="A green board with integrated circuits and connectors around its edges." width="1280" height="960" loading="lazy" decoding="async">
@@ -24,15 +24,9 @@ The problem in the second quarter of 2026 is no longer deciding whether a model 
 
 In [my 2025 report](/en/tech/the-technology-of-2025/), I wrote that artificial intelligence was leaving the hype to enter company operations. My reading is that this movement continued in the second quarter of 2026, but the center of the discussion has changed. Previously, the focus was on people using models as co-pilots, chats, and content generators. Now, systems receive objectives, access context, execute steps and coordinate processes.
 
-The central change is the shift from **AI that responds** to **AI that acts**.
+## From answers to actions
 
-My reading for this quarter is that agents have made progress, but the advantage is not in giving a model maximum autonomy. It's about combining models, tools, permissions, evaluation and supervision into a flow that the team can operate.
-
-## The Core Shift: From Responses to Actions
-
-An agent is not a magical entity. It is a system that receives an objective, consults context, chooses between tools and executes a sequence of steps. This brings you closer to distributed systems engineering than simply creating prompts.
-
-When the system can read a database, open a file, call an API, or change a record, the relevant question is no longer just “which model to use?” It becomes:
+Choosing tools, tracking the state of an operation and handling failures feel closer to distributed systems engineering than to writing prompts. Before picking a model, I’d ask the following question.
 
 > What actions can this system perform, with what data, permissions and limits?
 
@@ -56,7 +50,7 @@ For a new project, I would start with a specific step in the process, not with t
 
 ### Smaller models and portfolios gained space
 
-Not every task needs the biggest model available. An [academic survey published in 2025](https://arxiv.org/abs/2501.05465), based on approximately 160 papers, analyzed models with between 1 and 8 billion parameters and found cases where specialization, data quality and efficiency compensate for size. This doesn't make small models better for any problem. It makes model choice an architectural decision.
+Not every task needs the biggest model available. An [academic survey published in 2025](https://arxiv.org/abs/2501.05465), based on approximately 160 papers, analyzed models with between 1 and 8 billion parameters and found cases where specialization, data quality and efficiency compensate for size. The results don’t show that small models are better for every task. It makes model choice an architectural decision.
 
 This is what I have also been observing in my local tests. The [Qwen 3.5 9B on RTX 5060 Ti](/en/tech/qwen-3-5-on-an-rtx-5060-ti-from-minutes-to-7-48-seconds/) completed my standard suite in 7.48 seconds and passed all three automatic criteria. This result holds for that configuration; it is not a controlled comparison of GPUs.
 
@@ -83,7 +77,7 @@ Logs and metrics are still necessary, but they do not alone explain why an agent
 
 In [CNCF's annual survey published in January 2026](https://www.cncf.io/wp-content/uploads/2026/01/CNCF_Annual_Survey_Report_final.pdf), OpenTelemetry appears in production in 49% of participating organizations and 26% were evaluating adoption. The same report shows the gap between AI ambition and the infrastructure needed to operate it: 47% of organizations deployed models only occasionally and only 7% deployed daily.
 
-These numbers help separate demonstration from operation. A system that does not allow you to reconstruct your decisions is not yet ready to receive more autonomy.
+These numbers help separate demonstration from operation. A system that does not allow you to reconstruct the agent’s decisions is not yet ready to receive more autonomy.
 
 ### Open protocols help, but do not eliminate architecture
 
@@ -97,7 +91,7 @@ These protocols reduce integration work, but do not resolve contracts, permissio
 
 Privacy, sustainability and cost have always been part of some technology decisions. Now, power consumption also starts to directly limit where and how inference can happen.
 
-According to [International Energy Agency](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), data center electricity consumption will grow by 17% in 2025, while AI-focused data centers will grow by 50%. In the agency's central projection, global data center consumption will increase from approximately 485 TWh in 2025 to 950 TWh in 2030.
+According to the [International Energy Agency](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), data center electricity consumption grew by 17% in 2025. Electricity use at AI-focused data centers grew by 50%. In the agency's central projection, global data center consumption will increase from approximately 485 TWh in 2025 to 950 TWh in 2030.
 
 In practice, I would consider these factors when evaluating a solution:
 
@@ -122,7 +116,7 @@ I would treat each agent as a non-human identity, with:
 
 - own credentials;
 - minimum permissions;
-- temporary accesses;
+- temporary access;
 - authorized tools;
 - execution limits;
 - audit of each action;
@@ -184,12 +178,8 @@ Record the call chain, context used, latency, cost, failures and perceived quali
 
 Model inventory, data sourcing, execution logs, risk assessment, and human oversight need to enter the architecture when the context requires it.
 
-In the second quarter of 2026, the European Union advanced on two fronts. In May, it reached a [political agreement to adjust the timing of high-risk rules](https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens) and opened a [consultation on the classification guidelines for these systems](https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems). The rules for high-risk autonomous systems were scheduled for December 2027; those integrated into products, for August 2028.
+In the second quarter of 2026, the European Union advanced on two fronts. In May, it reached a [political agreement to adjust the timing of high-risk rules](https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens) and opened a [consultation on the classification guidelines for these systems](https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems). Under that agreement, rules for systems used in high-risk areas such as education and employment would apply from December 2027. For systems built into products such as elevators and toys, the target was August 2028.
 
 This does not mean that every application of AI is high risk. It means that inventory, traceability and risk analysis should not be left until the end of the project.
 
-## Conclusion
-
-The point of 2026 is not to find the most impressive model. It is defining what a system can do, under what conditions and with what evidence that its behavior remains safe, useful and economically viable.
-
-If I started a project with agents today, I would choose a small, reversible task, establish the permissions, create an evaluation with real cases and measure quality, cost and latency before expanding the scope. This path allows you to learn from the operation without transforming each experiment into an irreversible change.
+I’d start with one reversible operation. Before granting more permissions, I’d ask the team to reconstruct an actual run, from the initial request to the database change, and show me how to undo it.

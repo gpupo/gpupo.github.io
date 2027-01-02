@@ -1,4 +1,4 @@
-# In projects with agents, the spec is the artifact that remains
+# Why I keep the feature spec after an AI agent finishes the work
 
 Published: 2026-01-19
 Author: Gilmar Pupo
@@ -22,7 +22,7 @@ An agent can open a repository, propose an architecture, change dozens of files 
   <figcaption>Preparing a technical drawing by hand. Bureau of Labor Statistics / <a href="https://commons.wikimedia.org/wiki/File:Drafter_at_work.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Drafter_at_work.jpg#Licensing">public domain</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-Conversation history rarely responds well. It is long, fragmented, and does not naturally participate in code review. A to-do list helps during implementation, but it gets old fast. The code shows what was delivered, not necessarily what should have been delivered.
+The answer is hard to find in a long, fragmented chat that nobody sees during code review. A to-do list helps during implementation, but it gets old fast. The code shows what was delivered, not necessarily what should have been delivered.
 
 Therefore, in projects with agents, I would treat the specification as the durable artifact of the functionality.
 
@@ -40,9 +40,9 @@ It leaves important questions unanswered:
 
 * what data can be exported?
 * who can request export?
-* is the file immediate or asynchronous?
+* does the user get the file immediately or wait for a background job?
 * what format is needed?
-* is there personal data that should be deleted?
+* which personal data must stay out of the file?
 * how does the user know that the operation has finished?
 * what characterizes a correct export?
 
@@ -52,10 +52,10 @@ An experienced developer might spot those gaps in a conversation with the team. 
 
 I would separate four things that often end up mixed together in a single document.
 
-| Artifact | Question that answers | How long should it last |
+| Artifact | Question it answers | How long should it last |
 | --- | --- | --- |
 | Repository rules | How to work safely on this project? | As long as the project exists |
-| Functionality Spec | What needs to change and how do you know if it worked? | As long as the functionality exists |
+| Feature spec | What needs to change and how do you know if it worked? | As long as the functionality exists |
 | Technical plan | Which approach meets the spec right now? | Until the approach changes |
 | Tasks | What is the current execution sequence? | Until implementation ends |
 
@@ -104,7 +104,7 @@ com os campos permitidos para seu perfil.
 
 This example does not choose a queue, framework, CSV library, or storage service. These are plan decisions. The spec fixes the behavior that the implementation needs to preserve, even if the technology changes later.
 
-## Acceptance criteria is a review interface
+## How I’d check each acceptance criterion
 
 The most useful point of the spec is the acceptance criteria. They bridge the gap between a product intent and objective verification.
 
@@ -119,8 +119,6 @@ For each criterion, I would try to identify one piece of evidence:
 | Failure does not leave result incomplete | error flow testing and cleanup |
 
 The agent can generate part of the tests, but the team still needs to decide whether the evidence truly represents the risk. A test that merely confirms that the route returned HTTP 200 does not prove that the export respects isolation between organizations.
-
-This is an important difference between “the code executes” and “the functionality meets what was requested”.
 
 ## Repository rules prevent every task from starting over from scratch
 
@@ -211,7 +209,7 @@ A simple review might use this table:
 | Does each acceptance criterion have evidence? | links to tests, logs or manual validation |
 | Was any behavior delivered not in the spec? | remove, justify or update the spec |
 | Have any spec requirements remained unimplemented? | fix before merge or record explicit decision |
-| Were limits respected? | no changes prohibited or secrets included |
+| Were limits respected? | no prohibited changes or exposed secrets |
 | Does the next person understand why the change exists? | spec and technical decision accessible in the repository |
 
 ## Where this process often fails
@@ -237,4 +235,4 @@ I would start with a single feature that involves some real ambiguity. Before as
 
 This cycle of requirements, design, specification, testing and validation also structures the [BP STRAT Spec-Driven Development training](https://www.bpstrat.com.br/servicos/treinamentos/sdd.html).
 
-After that, the agent can transform the spec into a plan and tasks. The team reviews the points that require decision. The implementation stops depending on the memory of the conversation and starts depending on an artifact that remains in the repository.
+If someone asks in the next session why we left a column out of the CSV, I want to find the answer in the spec and the test that keeps it out.

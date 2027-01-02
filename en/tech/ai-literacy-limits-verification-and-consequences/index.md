@@ -15,52 +15,42 @@ Tags: AI, Digital Literacy, Critical Thinking, Work
 
 ---
 
-Many people already use artificial intelligence at work, but still don't know how to explain when an answer deserves trust. This is the problem that AI literacy needs to solve.
+You ask AI to summarize a meeting. The summary reads well, but it lists a proposal as a decision. Who will catch the difference before the team gets to work?
 
 <figure class="editorial-photo">
   <img src="/assets/images/alfabetizacao-em-ia/classroom.webp" alt="Desks sit in groups in a classroom with maps and posters on the walls." width="1280" height="960" loading="lazy" decoding="async">
   <figcaption>A classroom in Alaska. Liz / <a href="https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-Knowing how to write a prompt helps. It's not enough.
-
-## Four required capabilities
-
-I would separate AI literacy into four capabilities.
+Writing a prompt is one part of AI literacy. I’d include four other skills.
 
 ### Understand the basics
 
-It is not necessary to study every detail of a language model. You need to know that the model produces a likely answer based on the data and context it received. It can be useful, but it is not a true automatic source.
+A language model generates text based on patterns it learned and the context it received. “We could deliver on Friday” and “We’ll deliver on Friday” both sound natural in meeting notes. Only one makes a commitment.
 
-It is also important to be aware of common limitations: outdated information, invented answers, biases, loss of context and difficulty interpreting ambiguous instructions.
+I’d also watch for outdated or fabricated information, bias, lost context, and misunderstandings when instructions are ambiguous.
 
-### Use to solve problems
+### Apply AI to a specific problem
 
-The value appears when the tool is linked to a concrete task: summarizing a meeting, comparing alternatives, generating a first version of a test or organizing data for an analysis.
+I’d start with a small task like summarizing a meeting, comparing options, drafting a test, or organizing data for analysis. Before automating the whole process, I’d ask four questions.
 
-Starting with a small problem helps to measure the result. Before automating an entire process, I would try to answer:
+- Which part of the job would take less work?
+- What kind of mistake could we live with?
+- Which errors would call for human review?
+- How would I know whether the output improved the process?
 
-- which part of the work will be reduced;
-- which error would be acceptable;
-- which error would require human review;
-- how will I know if leaving improved the process.
+### Check the answer
 
-### Critically analyze
+For the summary, I’d go back to the point in the meeting when we discussed the deadline. Did anyone confirm the date? Did the summary leave out any conditions?
 
-A well-written answer can be wrong. Therefore, the review needs to consider the origin of the data, coherence with the context, the possibility of omissions and the existence of evidence that can be verified.
-
-In code, this means running tests. In an analysis, it means checking the data and assumptions. In a decision, it means understanding what was delegated to the model and what remains the person's responsibility.
+For code, I’d run tests. For an analysis, I’d check the data and assumptions. For a decision, I’d want to know which parts we delegated to the model and which responsibilities stayed with us.
 
 ### Consider the consequences
 
 Using AI also involves privacy, security, bias and impact on others. An internal document should not be sent to any service without evaluating the retention policy. An automatic recommendation should not be treated as neutral just because it was produced by a system.
 
-## It is not an exclusive competence of specialists
+## Who can spot the mistake?
 
-AI already influences purchases, information search, service and work decisions. Restricting this knowledge to programmers creates an unnecessary dependence on those who know how to operate the tool, but do not necessarily understand the problem.
+You don’t need to be a programmer to recognize a commitment you never made in a meeting. The same goes for people who know the context behind a purchase, a search for information, or a customer support request.
 
-In a team, I would start with simple practices: demonstrate real cases, explain failures, create rules for sensitive data, and ask people to show how they validated an answer. The goal is not to turn everyone into machine learning experts. It's about making everyone able to use technology with enough autonomy to question it.
-
-AI literacy does not mean accepting more automatic responses. It means improving the quality of questions, checks and decisions made with the support of a machine.
-
-The next practical step is to choose a recurring task, use AI with an explicit success criteria, and record where human review was still needed.
+On a team, I’d show real examples of failures and agree on rules for sensitive data. Then I’d pick a recurring task and define what a good result looks like. For meeting notes, I’d ask the reviewer to point out where they had to go back to the recording to tell a proposal from a decision.

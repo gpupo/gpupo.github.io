@@ -35,9 +35,9 @@ Ele deixa perguntas importantes sem resposta:
 
 * quais dados podem ser exportados?
 * quem pode solicitar a exportação?
-* o arquivo é imediato ou assíncrono?
+* o usuário recebe o arquivo na hora ou precisa esperar pela geração em segundo plano?
 * qual formato é necessário?
-* existem dados pessoais que devem ser excluídos?
+* quais dados pessoais devem ficar fora do arquivo?
 * como o usuário sabe que a operação terminou?
 * o que caracteriza uma exportação correta?
 
@@ -114,8 +114,6 @@ Para cada critério, eu tentaria identificar uma evidência:
 | Falha não deixa resultado incompleto | teste do fluxo de erro e limpeza |
 
 O agente pode gerar parte dos testes, mas a equipe ainda precisa decidir se as evidências realmente representam o risco. Um teste que apenas confirma que a rota retornou HTTP 200 não prova que a exportação respeita isolamento entre organizações.
-
-Essa é uma diferença importante entre “o código executa” e “a funcionalidade atende ao que foi pedido”.
 
 ## As regras do repositório evitam que toda tarefa recomece do zero
 
@@ -232,4 +230,4 @@ Eu começaria com uma única funcionalidade que envolva alguma ambiguidade real.
 
 Esse ciclo de requisitos, design, especificação, testes e validação também estrutura o [treinamento em Spec-Driven Development da BP STRAT](https://www.bpstrat.com.br/servicos/treinamentos/sdd.html).
 
-Depois disso, o agente pode transformar a spec em plano e tarefas. A equipe revisa os pontos que exigem decisão. A implementação deixa de depender da memória da conversa e passa a depender de um artefato que permanece no repositório.
+Na próxima sessão, se alguém perguntar por que uma coluna ficou fora do CSV, quero encontrar a resposta na especificação e o teste que impede que ela reapareça.

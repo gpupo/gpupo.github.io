@@ -1,4 +1,4 @@
-# Como versionar uma rede de agentes além dos microserviços
+# Como versionar uma rede de agentes além dos microsserviços
 
 Published: 2026-08-04
 Author: Gilmar Pupo
@@ -10,11 +10,11 @@ Tags: IA, Agentes, Arquitetura, Microsserviços, Versionamento, Observabilidade
 
 ---
 
-Recentemente, um cliente me perguntou como deveria versionar os microserviços de
+Recentemente, um cliente me perguntou como deveria versionar os microsserviços de
 uma plataforma de chatbots, agentes e automações.
 
 O sistema não era um conjunto tradicional de APIs independentes. Cada
-microserviço representava uma etapa de processamento: um recebia a entrada,
+microsserviço representava uma etapa de processamento: um recebia a entrada,
 outro classificava a intenção, outro buscava contexto, outro executava uma ação
 e, no final, algum componente consolidava a resposta.
 
@@ -229,7 +229,7 @@ partes, sem transformar cada mudança em uma nova versão completa da plataforma
 
 ## O nó tem uma versão. A rede também precisa ter
 
-Versionar apenas os microserviços é insuficiente.
+Versionar apenas os microsserviços é insuficiente.
 
 A [skill GitOps Service Versioning](https://www.bpstrat.com.br/post/bp-strat-publica-skill-gitops-service-versioning/) trata uma parte operacional desse problema ao auditar tags, drift upstream e registros vivos de versões de serviços.
 
@@ -325,7 +325,7 @@ de containers sem nenhuma representação confiável do comportamento completo.
 
 ## O comportamento de um agente não está apenas no código
 
-Em um microserviço tradicional, o comportamento normalmente está concentrado no
+Em um microsserviço tradicional, o comportamento normalmente está concentrado no
 código e na configuração.
 
 Em sistemas de agentes, isso se fragmenta.
@@ -359,8 +359,7 @@ toolset_version: classifier-tools.3
 policy_version: support-policy.23
 ```
 
-Para garantir reprodutibilidade, o ideal é registrar também uma revisão
-imutável da configuração:
+Para reconstruir a configuração usada naquela execução, eu registraria uma revisão imutável. Mesmo com a mesma configuração, o modelo pode gerar outra resposta.
 
 ```text
 runtime_revision: sha256:93f2c1...
@@ -398,8 +397,7 @@ Por exemplo, um classificador continua retornando:
 }
 ```
 
-O contrato não mudou. Entretanto, uma revisão do prompt pode modificar a
-classificação de 12% das entradas.
+Suponha que, depois de uma revisão do prompt, o classificador mude a decisão em 12% das entradas de teste. O formato do JSON continua o mesmo.
 
 Do ponto de vista da API, a alteração é compatível. Do ponto de vista do produto,
 pode ser uma mudança significativa.
@@ -447,7 +445,7 @@ classified-intent.v3
 Uma nova versão deve ser criada quando um consumidor não puder interpretar a
 saída da mesma maneira.
 
-## Nem todo nó precisa ser um microserviço
+## Nem todo nó precisa ser um microsserviço
 
 A representação em rede não deve virar justificativa para criar dezenas de
 serviços independentes.
@@ -460,7 +458,7 @@ Um nó é uma unidade lógica de processamento. Ele pode ser implementado como:
 - uma etapa de workflow;
 - um job;
 - uma API externa;
-- um microserviço;
+- um microsserviço;
 - uma intervenção humana.
 
 A topologia lógica e a topologia de implantação são decisões diferentes.
@@ -469,7 +467,7 @@ Posso ter vinte nós lógicos sendo executados por três serviços. Também poss
 separar um nó crítico em um serviço independente porque ele exige escala,
 isolamento ou governança específica.
 
-A rede descreve o processamento. Os microserviços descrevem uma possível forma
+A rede descreve o processamento. Os microsserviços descrevem uma possível forma
 de implantação.
 
 Confundir as duas coisas costuma produzir uma arquitetura distribuída mais cara
@@ -526,7 +524,7 @@ ser alterado silenciosamente. Uma mudança deve gerar uma nova versão.
 
 ## Observabilidade precisa acompanhar a topologia
 
-Em uma rede de agentes, logs isolados de microserviços não são suficientes.
+Em uma rede de agentes, logs isolados de microsserviços não são suficientes.
 
 Cada execução precisa carregar um identificador de correlação do início ao fim.
 Idealmente, o trace deve mostrar:
@@ -683,7 +681,7 @@ A solução está no meio:
 
 - nós com ciclos independentes;
 - contratos explícitos;
-- comportamento imutável;
+- configurações de comportamento imutáveis;
 - grafos versionados;
 - releases reproduzíveis.
 
@@ -696,26 +694,11 @@ Um agente antigo pode continuar ativo enquanto o novo é avaliado. Um nó mais c
 pode ser usado apenas nos casos difíceis. Um componente especializado pode ser
 adicionado a uma camada sem alterar os consumidores finais.
 
-A plataforma deixa de ser uma esteira rígida e passa a ser uma rede evolutiva.
-
-Mas essa flexibilidade só funciona quando sabemos exatamente:
-
-- qual nó estava ativo;
-- qual versão foi usada;
-- qual contrato conectava os componentes;
-- qual configuração determinava o comportamento;
-- qual topologia produziu a saída.
-
-Sem isso, a flexibilidade vira indeterminação.
-
 ## Comece pela versão do grafo
 
-Versionar apenas os microserviços não permite reconstruir o sistema que produziu
+Versionar apenas os microsserviços não permite reconstruir o sistema que produziu
 uma resposta. A investigação precisa partir de outra pergunta:
 
 > Qual versão da rede produziu esta decisão?
 
-Se eu estivesse implementando esse fluxo, começaria registrando a versão do
-grafo junto ao trace de cada execução. Depois acrescentaria as versões dos
-contratos, prompts, modelos e ferramentas. Esse primeiro passo já transforma uma
-investigação baseada em suposições em uma investigação baseada em evidências.
+Eu começaria registrando a versão do grafo em cada trace. Depois ligaria a ela as versões dos contratos, prompts, modelos e ferramentas. Para testar se o registro basta, escolheria uma mensagem que mudou de classificação e tentaria descobrir qual versão do classificador a recebeu e para onde a encaminhou.

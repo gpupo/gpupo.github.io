@@ -56,9 +56,9 @@
 
 
   <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Backup offline com PBS, LUKS e dois discos USB rotativos | Gilmar Pupo</title>
+<title>Meu plano de backup offline com PBS, LUKS e dois discos USB | Gilmar Pupo</title>
 <meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="Backup offline com PBS, LUKS e dois discos USB rotativos" />
+<meta property="og:title" content="Meu plano de backup offline com PBS, LUKS e dois discos USB" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
 <meta name="description" content="Uma arquitetura planejada para manter backups do Proxmox offline, criptografados e com restore verificável." />
@@ -75,11 +75,11 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://www.gpupo.com/assets/images/backup-offline-pbs-usb-rotativo/pendrive-kingston.webp" />
 <meta name="twitter:image:alt" content="Pendrive branco e prata com argola vermelha, deitado sobre fundo claro." />
-<meta property="twitter:title" content="Backup offline com PBS, LUKS e dois discos USB rotativos" />
+<meta property="twitter:title" content="Meu plano de backup offline com PBS, LUKS e dois discos USB" />
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-06T00:00:00-03:00","datePublished":"2026-08-06T00:00:00-03:00","description":"Uma arquitetura planejada para manter backups do Proxmox offline, criptografados e com restore verificável.","headline":"Backup offline com PBS, LUKS e dois discos USB rotativos","image":{"alt":"Pendrive branco e prata com argola vermelha, deitado sobre fundo claro.","width":1500,"height":756,"url":"https://www.gpupo.com/assets/images/backup-offline-pbs-usb-rotativo/pendrive-kingston.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/"},"url":"https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-06T00:00:00-03:00","datePublished":"2026-08-06T00:00:00-03:00","description":"Uma arquitetura planejada para manter backups do Proxmox offline, criptografados e com restore verificável.","headline":"Meu plano de backup offline com PBS, LUKS e dois discos USB","image":{"alt":"Pendrive branco e prata com argola vermelha, deitado sobre fundo claro.","width":1500,"height":756,"url":"https://www.gpupo.com/assets/images/backup-offline-pbs-usb-rotativo/pendrive-kingston.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/"},"url":"https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -126,8 +126,8 @@
   "@type": "BlogPosting",
   "@id": "https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/#editorial-work",
   "url": "https://www.gpupo.com/artigos/backup-offline-pbs-usb-rotativo/",
-  "name": "Backup offline com PBS, LUKS e dois discos USB rotativos",
-  "headline": "Backup offline com PBS, LUKS e dois discos USB rotativos",
+  "name": "Meu plano de backup offline com PBS, LUKS e dois discos USB",
+  "headline": "Meu plano de backup offline com PBS, LUKS e dois discos USB",
   "description": "Uma arquitetura planejada para manter backups do Proxmox offline, criptografados e com restore verificável.",
   "inLanguage": "pt-BR",
   "datePublished": "2026-08-06T00:00:00-03:00",
@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -473,7 +473,7 @@
 <h1 itemprop="headline">
   
   
-    Backup offline com PBS, LUKS e dois discos USB rotativos
+    Meu plano de backup offline com PBS, LUKS e dois discos USB
   
   
 </h1>
@@ -528,7 +528,7 @@
   
 </h2>
     
-    <ul><li><a href="#o-desenho-da-solução">O desenho da solução</a></li><li><a href="#por-que-dois-discos-rotativos">Por que dois discos rotativos</a></li><li><a href="#a-preparação-do-disco-precisa-ser-destrutiva-e-explícita">A preparação do disco precisa ser destrutiva e explícita</a></li><li><a href="#o-ciclo-semanal">O ciclo semanal</a></li><li><a href="#verificar-não-é-restaurar">Verificar não é restaurar</a></li><li><a href="#a-chave-de-recuperação-é-parte-do-backup">A chave de recuperação é parte do backup</a></li><li><a href="#o-que-essa-arquitetura-protege">O que essa arquitetura protege</a></li><li><a href="#próximo-passo-medir-a-recuperação">Próximo passo: medir a recuperação</a></li><li><a href="#conclusão">Conclusão</a></li></ul>
+    <ul><li><a href="#o-desenho-da-solução">O desenho da solução</a></li><li><a href="#por-que-dois-discos-rotativos">Por que dois discos rotativos</a></li><li><a href="#antes-de-preparar-o-disco-confira-o-destino">Antes de preparar o disco, confira o destino</a></li><li><a href="#o-ciclo-semanal">O ciclo semanal</a></li><li><a href="#verificar-não-é-restaurar">Verificar não é restaurar</a></li><li><a href="#a-chave-de-recuperação-é-parte-do-backup">A chave de recuperação é parte do backup</a></li><li><a href="#o-que-essa-arquitetura-protege">O que essa arquitetura protege</a></li><li><a href="#próximo-passo-medir-a-recuperação">Próximo passo: medir a recuperação</a></li></ul>
   </nav>
   
   
@@ -538,12 +538,12 @@
 
 <figure class="editorial-photo">
   <img src="/assets/images/backup-offline-pbs-usb-rotativo/pendrive-kingston.webp" alt="Pendrive branco e prata com argola vermelha, deitado sobre fundo claro." width="1500" height="756" loading="lazy" decoding="async" />
-  <figcaption>Um pendrive USB. A rotação de backup descrita aqui usa discos externos. Foto: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Kingston_Technology_DataTraveler_G4_USB_flash_drive_USB_3.0_32_Gb.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
+  <figcaption>Um pendrive USB. Para a rotação, planejo usar discos externos. Foto: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Kingston_Technology_DataTraveler_G4_USB_flash_drive_USB_3.0_32_Gb.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
 </figure>
 
-<p>Para reduzir esse risco no meu homelab, estou desenhando uma estratégia com Proxmox Backup Server (PBS), dois discos USB externos criptografados e uma rotação semanal. O objetivo é simples: o disco que recebe o backup não fica conectado depois que o trabalho termina.</p>
+<p>Para reduzir esse risco no meu homelab, estou desenhando uma estratégia com Proxmox Backup Server (PBS), dois discos USB externos criptografados e uma rotação semanal. Enquanto um disco recebe o backup, o outro fica desconectado.</p>
 
-<p>Esta é uma arquitetura planejada, não um relato de um restore já medido em produção. O valor do desenho está em deixar claras as operações, os pontos de falha e o teste que ainda precisa ser feito.</p>
+<p>Ainda preciso testar se consigo restaurar uma VM crítica em menos de 15 minutos. Essa é a meta que orienta o desenho.</p>
 <h2 id="o-desenho-da-solução">
   
   
@@ -594,7 +594,7 @@ Depois do verify:
 </h2>
     
 
-<p>Um único disco offline cria uma janela sem cópia quando está conectado para receber o backup. Com dois discos, um pode estar no servidor e o outro guardado em outro lugar enquanto a operação acontece.</p>
+<p>Se eu tiver apenas um disco, enquanto ele estiver conectado para receber o backup vou ficar sem uma cópia offline. Com dois discos, um pode estar no servidor e o outro guardado em outro lugar enquanto a operação acontece.</p>
 
 <div class="table-wrapper"><table>
   <thead>
@@ -624,16 +624,22 @@ Depois do verify:
 </table></div>
 
 <p>A rotação não transforma o backup em uma cópia externa automaticamente. Se os dois discos ficam na mesma gaveta, incêndio, roubo ou um erro físico ainda pode destruir os dois. Para um nível de proteção maior, eu levaria um dos discos para outro local após cada ciclo ou adicionaria uma cópia remota.</p>
-<h2 id="a-preparação-do-disco-precisa-ser-destrutiva-e-explícita">
+<h2 id="antes-de-preparar-o-disco-confira-o-destino">
   
   
-    <a href="#a-preparação-do-disco-precisa-ser-destrutiva-e-explícita" class="anchor-heading" aria-labelledby="a-preparação-do-disco-precisa-ser-destrutiva-e-explícita"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A preparação do disco precisa ser destrutiva e explícita
+    <a href="#antes-de-preparar-o-disco-confira-o-destino" class="anchor-heading" aria-labelledby="antes-de-preparar-o-disco-confira-o-destino"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Antes de preparar o disco, confira o destino
   
   
 </h2>
     
 
-<p>O fluxo de preparação é curto:</p>
+<blockquote>
+  <p><strong>A preparação apaga o disco</strong></p>
+
+  <p><code class="language-plaintext highlighter-rouge">cryptsetup luksFormat</code>, <code class="language-plaintext highlighter-rouge">wipefs</code> e a criação da partição destroem a estrutura anterior. Eu executaria esses comandos somente depois de conferir o modelo, o número de série e o caminho completo do dispositivo. Um erro nessa etapa pode apagar o disco errado.</p>
+</blockquote>
+
+<p>Antes de particionar, eu conferiria o modelo, o número de série e o caminho em <code class="language-plaintext highlighter-rouge">/dev/disk/by-id</code> com <code class="language-plaintext highlighter-rouge">lsblk</code>. O nome <code class="language-plaintext highlighter-rouge">/dev/sdb</code> pode mudar quando outro disco é conectado.</p>
 
 <ol>
   <li>identificar o disco pelo caminho estável em <code class="language-plaintext highlighter-rouge">/dev/disk/by-id</code>;</li>
@@ -645,13 +651,6 @@ Depois do verify:
   <li>montar o filesystem em <code class="language-plaintext highlighter-rouge">/mnt/pbs-usb</code>;</li>
   <li>criar o datastore PBS dentro desse mountpoint.</li>
 </ol>
-
-<p>O ponto mais importante é não usar <code class="language-plaintext highlighter-rouge">/dev/sdb</code> ou outro nome que possa mudar quando um segundo disco for conectado. O identificador precisa ser conferido com <code class="language-plaintext highlighter-rouge">lsblk</code> e com o conteúdo de <code class="language-plaintext highlighter-rouge">/dev/disk/by-id</code> antes de qualquer operação.</p>
-
-<blockquote>
-  <p>[!warning] A preparação apaga o disco
-<code class="language-plaintext highlighter-rouge">cryptsetup luksFormat</code>, <code class="language-plaintext highlighter-rouge">wipefs</code> e a criação da partição destroem a estrutura anterior. Eu executaria esses comandos somente depois de conferir o modelo, o número de série e o caminho completo do dispositivo. Um erro nessa etapa pode apagar o disco errado.</p>
-</blockquote>
 
 <p>Depois da criação, o label do filesystem ajuda na leitura, mas não deve substituir a identificação por hardware. O caminho do dispositivo e o nome do container LUKS precisam estar registrados no inventário da infraestrutura.</p>
 <h2 id="o-ciclo-semanal">
@@ -687,6 +686,8 @@ Depois do verify:
 10. remover o disco e registrar a rotação
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
+<p>Antes de desmontar um volume gerenciado manualmente, eu colocaria o datastore em <a href="https://pbs.proxmox.com/docs/maintenance.html">modo de manutenção offline</a> e esperaria as tarefas em andamento terminarem. Para um <a href="https://pbs.proxmox.com/docs/storage.html">datastore removível gerenciado pelo PBS</a>, usaria a opção de desmontagem do próprio PBS. Se a desmontagem falhar, o disco fica conectado até eu resolver o problema.</p>
+
 <p>O backup só termina quando o disco volta a ficar offline. Deixar o USB montado porque o <code class="language-plaintext highlighter-rouge">verify</code> terminou transforma uma cópia offline em um volume permanentemente disponível para o host.</p>
 
 <p>Uma automação futura pode chamar o job do PBS e o <code class="language-plaintext highlighter-rouge">verify</code>, mas eu manteria a conexão física, o desbloqueio e a remoção como passos conscientes até que o procedimento esteja bem testado. A simplicidade aqui é uma característica de segurança, não uma falta de automação.</p>
@@ -708,7 +709,7 @@ Depois do verify:
   <li>restore de um LXC ou de uma VM para validar a recuperação operacional.</li>
 </ul>
 
-<p>A meta inicial é conseguir restaurar uma VM crítica em menos de 15 minutos. Esse número é um objetivo de projeto, não um resultado já medido. Para transformá-lo em evidência, eu registraria o tamanho do backup, o tempo de transferência, o tempo de boot e quais etapas ainda exigem intervenção manual.</p>
+<p>Para saber se o procedimento cabe nos 15 minutos, eu registraria o tamanho do backup, o tempo de transferência, o tempo de boot e quais etapas ainda exigem intervenção manual.</p>
 
 <p>O checklist mensal ficaria assim:</p>
 
@@ -747,7 +748,7 @@ Depois do verify:
   <li>uma cópia física guardada em local seguro.</li>
 </ul>
 
-<p>A chave não deve existir somente no host PBS. Se o host e os discos forem perdidos no mesmo incidente, a cópia que ficou no servidor não ajuda no restore.</p>
+<p>A chave não deve existir somente no host PBS. Se eu perder o servidor, vou precisar desbloquear o disco em outra máquina.</p>
 
 <p>Também separaria a senha de desbloqueio das credenciais usadas pelo PBS. São camadas diferentes: uma protege o volume físico e a outra controla o serviço de backup.</p>
 <h2 id="o-que-essa-arquitetura-protege">
@@ -784,25 +785,15 @@ Depois do verify:
   <li>preparar um dos discos usando um identificador estável;</li>
   <li>criar o datastore e realizar um backup;</li>
   <li>executar <code class="language-plaintext highlighter-rouge">verify</code>;</li>
-  <li>desmontar e fechar o LUKS;</li>
+  <li>confirmar a desmontagem do sistema de arquivos e fechar o container LUKS;</li>
   <li>desconectar o disco;</li>
   <li>reconectar depois, desbloquear e restaurar uma VM de teste;</li>
   <li>documentar o tempo e as decisões manuais.</li>
 </ol>
 
 <p>Depois desse ensaio, fica mais fácil decidir se a rotação semanal é suficiente, se um dos discos deve permanecer fora da residência ou se uma cópia remota precisa entrar na arquitetura.</p>
-<h2 id="conclusão">
-  
-  
-    <a href="#conclusão" class="anchor-heading" aria-labelledby="conclusão"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusão
-  
-  
-</h2>
-    
 
-<p>O princípio da estratégia é manter o destino de backup desconectado por padrão e tornar o restore uma operação praticada, não uma promessa. PBS organiza a cópia e a verificação; LUKS reduz a exposição física; os dois discos criam rotação; o teste de restore mostra se o conjunto realmente funciona.</p>
-
-<p>Para o meu contexto, eu começaria com esse ciclo pequeno, documentado e auditável. Só aumentaria a automação depois de provar que consigo recuperar um serviço sem depender de memória ou de comandos improvisados.</p>
+<p>Só automatizaria mais etapas depois de conseguir recuperar o serviço seguindo o procedimento escrito, sem improvisar comandos.</p>
 
   </div>
 
@@ -1186,6 +1177,8 @@ Depois do verify:
         
       
         
+      
+        
           
           
         
@@ -1339,6 +1332,8 @@ Depois do verify:
         
       
     
+      
+        
       
         
       
@@ -1713,6 +1708,8 @@ Depois do verify:
         
       
     
+      
+        
       
         
       
@@ -2464,7 +2461,11 @@ Depois do verify:
       
         
       
+        
+      
     
+      
+        
       
         
       

@@ -33,16 +33,7 @@ Hoje, considero essa leitura limitada.
 
 ## O problema de usar cultura como rótulo
 
-Dizer que brasileiros são multiativos, alemães são lineares ou japoneses são reativos pode ajudar como referência inicial.
-
-Mas também pode criar estereótipos pouco úteis para a gestão.
-
-Dentro de uma mesma equipe brasileira, por exemplo, é possível encontrar:
-
-* um arquiteto extremamente linear;
-* uma pessoa de produto claramente multiativa;
-* um profissional de segurança mais reativo;
-* um gestor que muda de comportamento conforme a situação.
+Se eu substituir o rótulo de nacionalidade por um de profissão, corro o mesmo risco. Dentro de uma equipe brasileira, um arquiteto pode preferir seguir uma pauta, alguém de produto pode pensar em voz alta e uma pessoa de segurança pode querer tempo para analisar a proposta. E a mesma pessoa pode mudar de postura conforme a situação.
 
 A profissão, a personalidade, a senioridade, a empresa e o contexto também influenciam a forma como alguém se comunica.
 
@@ -58,9 +49,7 @@ Uma pessoa pode discordar imediatamente de uma proposta de arquitetura. Outra po
 
 Uma pessoa pode entender silêncio como concordância. Outra pode estar apenas evitando um confronto público.
 
-O problema não é a existência dessas diferenças.
-
-O problema é quando transformamos uma diferença de estilo em julgamento sobre competência, interesse ou comprometimento.
+O risco é transformar uma diferença de estilo em julgamento sobre competência, interesse ou comprometimento.
 
 É comum ouvir interpretações como:
 
@@ -113,16 +102,4 @@ Esses acordos criam uma cultura operacional comum acima das diferenças individu
 
 ## Minha leitura atual do Lewis Model
 
-Eu ainda considero o Lewis Model útil.
-
-Mas não para definir como uma pessoa é com base em seu passaporte.
-
-Ele é útil para perceber que pessoas diferentes podem interpretar a mesma conversa de maneiras completamente diferentes.
-
-Para um CTO, essa talvez seja a principal aplicação:
-
-> O objetivo não é eliminar diferenças culturais, mas impedir que elas se transformem em ruído, conflito ou perda de talento.
-
-Uma equipe madura não exige que todas as pessoas se comuniquem da mesma forma.
-
-Ela cria um sistema em que estilos diferentes conseguem contribuir, discordar, decidir e executar com clareza.
+Ainda acho o modelo útil quando ele me faz desconfiar da minha interpretação de uma conversa. Se ninguém contestou a proposta de arquitetura na reunião, houve acordo ou faltou tempo para ler o documento? Antes de registrar a decisão, eu abriria espaço para uma resposta por escrito.

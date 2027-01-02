@@ -67,6 +67,8 @@
 <meta property="og:url" content="https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
 <meta property="og:image" content="https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png" />
+<meta property="og:image:height" content="1024" />
+<meta property="og:image:width" content="1536" />
 <meta property="og:image:alt" content="Diagram of an agent pipeline organized as a network with input, interpretation, context, decision, execution, and output layers" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-08-04T00:00:00-03:00" />
@@ -77,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"How to version agents, contracts, behaviors and the complete graph of a chatbot and automation platform.","headline":"How to version an agent network beyond microservices","image":{"alt":"Diagram of an agent pipeline organized as a network with input, interpretation, context, decision, execution, and output layers","url":"https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/"},"url":"https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"How to version agents, contracts, behaviors and the complete graph of a chatbot and automation platform.","headline":"How to version an agent network beyond microservices","image":{"alt":"Diagram of an agent pipeline organized as a network with input, interpretation, context, decision, execution, and output layers","width":1536,"height":1024,"url":"https://www.gpupo.com/assets/images/pipeline-agentes-rede-versionada.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/"},"url":"https://www.gpupo.com/en/tech/how-to-version-an-agent-network-beyond-microservices/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -172,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,13 +397,13 @@
   
 </h2>
     
-    <ul><li><a href="#from-the-linear-conveyor-to-the-processing-network">From the linear conveyor to the processing network</a></li><li><a href="#each-agent-works-as-a-node-in-the-network">Each agent works as a node in the network</a></li><li><a href="#a-layer-represents-a-responsibility">A layer represents a responsibility</a><ul><li><a href="#input-layer">Input layer</a></li><li><a href="#interpretation-layer">Interpretation layer</a></li><li><a href="#context-layer">Context layer</a></li><li><a href="#decision-layer">Decision layer</a></li><li><a href="#execution-layer">Execution layer</a></li><li><a href="#output-layer">Output layer</a></li></ul></li><li><a href="#replace-a-node-without-replacing-the-network">Replace a node without replacing the network</a></li><li><a href="#the-node-has-a-version-the-network-also-needs-to-have">The node has a version. The network also needs to have</a></li><li><a href="#the-network-manifest">The network manifest</a></li><li><a href="#an-agents-behavior-is-not-just-in-the-code">An agent’s behavior is not just in the code</a></li><li><a href="#semantic-versioning-is-still-useful">Semantic versioning is still useful</a></li><li><a href="#contracts-connect-network-nodes">Contracts connect network nodes</a></li><li><a href="#not-every-node-needs-to-be-a-microservice">Not every node needs to be a microservice</a></li><li><a href="#removing-a-node-also-needs-to-be-planned">Removing a node also needs to be planned</a></li><li><a href="#node-rollback-or-network-rollback">Node rollback or network rollback?</a></li><li><a href="#observability-needs-to-follow-the-topology">Observability needs to follow the topology</a></li><li><a href="#test-the-network-not-just-the-nodes">Test the network, not just the nodes</a></li><li><a href="#network-version-is-a-product-decision">Network version is a product decision</a></li><li><a href="#a-practical-versioning-strategy">A practical versioning strategy</a></li><li><a href="#the-error-of-versioning-everything-as-a-monolith">The error of versioning everything as a monolith</a></li><li><a href="#evolve-by-replacement-not-by-reconstruction">Evolve by replacement, not by reconstruction</a></li><li><a href="#start-with-the-graph-version">Start with the graph version</a></li></ul>
+    <ul><li><a href="#from-a-linear-pipeline-to-a-network">From a linear pipeline to a network</a></li><li><a href="#each-agent-works-as-a-node-in-the-network">Each agent works as a node in the network</a></li><li><a href="#a-layer-represents-a-responsibility">A layer represents a responsibility</a><ul><li><a href="#input-layer">Input layer</a></li><li><a href="#interpretation-layer">Interpretation layer</a></li><li><a href="#context-layer">Context layer</a></li><li><a href="#decision-layer">Decision layer</a></li><li><a href="#execution-layer">Execution layer</a></li><li><a href="#output-layer">Output layer</a></li></ul></li><li><a href="#replace-a-node-without-replacing-the-network">Replace a node without replacing the network</a></li><li><a href="#the-node-has-a-version-the-network-needs-one-too">The node has a version. The network needs one too</a></li><li><a href="#the-network-manifest">The network manifest</a></li><li><a href="#an-agents-behavior-is-not-just-in-the-code">An agent’s behavior is not just in the code</a></li><li><a href="#semantic-versioning-is-still-useful">Semantic versioning is still useful</a></li><li><a href="#contracts-connect-network-nodes">Contracts connect network nodes</a></li><li><a href="#not-every-node-needs-to-be-a-microservice">Not every node needs to be a microservice</a></li><li><a href="#removing-a-node-also-needs-to-be-planned">Removing a node also needs to be planned</a></li><li><a href="#node-rollback-or-network-rollback">Node rollback or network rollback?</a></li><li><a href="#observability-needs-to-follow-the-topology">Observability needs to follow the topology</a></li><li><a href="#test-the-network-not-just-the-nodes">Test the network, not just the nodes</a></li><li><a href="#network-version-is-a-product-decision">Network version is a product decision</a></li><li><a href="#a-practical-versioning-strategy">A practical versioning strategy</a></li><li><a href="#the-error-of-versioning-everything-as-a-monolith">The error of versioning everything as a monolith</a></li><li><a href="#evolve-by-replacement-not-by-reconstruction">Evolve by replacement, not by reconstruction</a></li><li><a href="#start-with-the-graph-version">Start with the graph version</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Recently, a client asked me how to version the microservices of a chatbots, agents and automation platform.</p>
+    <p>Recently, a client asked me how to version the microservices of a platform for chatbots, agents and automation.</p>
 
 <p>The system was not a traditional set of independent APIs. Each microservice represented a processing step: one received the input, another classified the intent, another sought context, another performed an action and, at the end, some component consolidated the response.</p>
 
@@ -420,10 +422,10 @@ response-generator: 3.0.1
 <p>When these services work together to produce a single result, it is not enough to know which version of each component is deployed. It is also necessary to know which combination of components formed the flow, how they were connected and which settings determined the behavior of that execution.</p>
 
 <p>It was at this point that I started to represent the system as a versioned network. This representation helps to see each agent or automation as a node within a graph organized into layers.</p>
-<h2 id="from-the-linear-conveyor-to-the-processing-network">
+<h2 id="from-a-linear-pipeline-to-a-network">
   
   
-    <a href="#from-the-linear-conveyor-to-the-processing-network" class="anchor-heading" aria-labelledby="from-the-linear-conveyor-to-the-processing-network"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> From the linear conveyor to the processing network
+    <a href="#from-a-linear-pipeline-to-a-network" class="anchor-heading" aria-labelledby="from-a-linear-pipeline-to-a-network"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> From a linear pipeline to a network
   
   
 </h2>
@@ -529,7 +531,7 @@ Saída
 </span><span class="p">}</span><span class="w">
 </span></pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Another node can receive this intent and decide which policy should be applied. A third party can consult the customer’s history. A fourth can check if there is any financial pending.</p>
+<p>Another node can receive this intent and decide which policy should be applied. A third node can look up the customer’s history. A fourth can check for outstanding payments.</p>
 
 <p>The end result is not produced by a single service. It emerges from the combination of nodes that participated in the execution.</p>
 
@@ -547,7 +549,7 @@ Saída
 </h2>
     
 
-<p>The layer doesn’t just have to be a visual division. It may represent an architectural liability.</p>
+<p>The layer doesn’t just have to be a visual division. It may represent an architectural responsibility.</p>
 
 <p>On an agent platform, I could organize the flow this way.</p>
 <h3 id="input-layer">
@@ -583,7 +585,7 @@ Saída
 </h3>
     
 
-<p>Consult documents, databases, conversation memory, internal systems and external services.</p>
+<p>Consults documents, databases, conversation memory, internal systems and external services.</p>
 
 <p>This could be search engines, RAG, corporate APIs and enrichment tools.</p>
 <h3 id="decision-layer">
@@ -595,9 +597,9 @@ Saída
 </h3>
     
 
-<p>Choose the processing path.</p>
+<p>Chooses the processing path.</p>
 
-<p>You can decide which agent should run, which tools are allowed, whether the operation requires human approval, or whether the request should be blocked.</p>
+<p>It can decide which agent should run, which tools are allowed, whether the operation requires human approval, or whether the request should be blocked.</p>
 <h3 id="execution-layer">
   
   
@@ -607,9 +609,9 @@ Saída
 </h3>
     
 
-<p>Perform concrete actions.</p>
+<p>Performs actions.</p>
 
-<p>You can open a ticket, update a record, issue a document, generate an analysis or trigger other automation.</p>
+<p>It can open a ticket, update a record, issue a document, generate an analysis or trigger other automation.</p>
 <h3 id="output-layer">
   
   
@@ -619,7 +621,7 @@ Saída
 </h3>
     
 
-<p>Consolidate results, apply response policies, format content, and deliver output to the user or next system.</p>
+<p>Consolidates results, applies response policies, formats content, and delivers output to the user or next system.</p>
 
 <p>This organization allows you to replace a node without redesigning the entire network, as long as the input and output contracts remain compatible.</p>
 <h2 id="replace-a-node-without-replacing-the-network">
@@ -645,7 +647,7 @@ Saída
 </pre></td><td class="rouge-code"><pre>intent-classifier: 2.4.0
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The new version maintains the same entry and exit contract, but uses a different template and a revised prompt.</p>
+<p>The new version maintains the same input and output contract, but uses a different model and a revised prompt.</p>
 
 <p>In traditional architecture, we could simply replace the container image.</p>
 
@@ -666,10 +668,10 @@ Saída
 </ul>
 
 <p>The advantage is not just technical. The organization begins to evolve the system in parts, without transforming each change into a new complete version of the platform.</p>
-<h2 id="the-node-has-a-version-the-network-also-needs-to-have">
+<h2 id="the-node-has-a-version-the-network-needs-one-too">
   
   
-    <a href="#the-node-has-a-version-the-network-also-needs-to-have" class="anchor-heading" aria-labelledby="the-node-has-a-version-the-network-also-needs-to-have"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The node has a version. The network also needs to have
+    <a href="#the-node-has-a-version-the-network-needs-one-too" class="anchor-heading" aria-labelledby="the-node-has-a-version-the-network-needs-one-too"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The node has a version. The network needs one too
   
   
 </h2>
@@ -814,7 +816,7 @@ response-generator: 4.0.3
     <span class="na">to</span><span class="pi">:</span> <span class="s">response-generator</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>This manifesto answers an essential question:</p>
+<p>This manifest answers an essential question:</p>
 
 <blockquote>
   <p>Which network produced this response?</p>
@@ -852,7 +854,7 @@ response-generator: 4.0.3
 
 <p>Therefore, saying that an agent is at version <code class="language-plaintext highlighter-rouge">2.4.0</code> may not be enough.</p>
 
-<p>The same container image, using the same endpoint, can produce different responses if the prompt or template changes.</p>
+<p>The same container image, using the same endpoint, can produce different responses if the prompt or model changes.</p>
 
 <p>A more complete identification could be:</p>
 
@@ -868,7 +870,7 @@ toolset_version: classifier-tools.3
 policy_version: support-policy.23
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>To ensure reproducibility, it is ideal to also record an immutable revision of the configuration:</p>
+<p>I’d record an immutable revision so I could reconstruct the configuration for that run. The model might still generate a different response with the same settings.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre>runtime_revision: sha256:93f2c1...
@@ -914,7 +916,7 @@ policy_version: support-policy.23
 </span><span class="p">}</span><span class="w">
 </span></pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The contract has not changed. However, a review of the prompt could change the classification of 12% of the entries.</p>
+<p>Suppose a revised prompt changes how the classifier labels 12% of the test inputs. The JSON format stays the same.</p>
 
 <p>From an API perspective, the change is supported. From a product perspective, it could be a significant change.</p>
 
@@ -994,7 +996,7 @@ policy_version: support-policy.23
 
 <p>Logical topology and deployment topology are different decisions.</p>
 
-<p>I can have twenty logical nodes running three services. I may also separate a critical node into an independent service because it requires specific scale, isolation, or governance.</p>
+<p>I can have twenty logical nodes running across three services. I may also separate a critical node into an independent service because it requires specific scale, isolation, or governance.</p>
 
 <p>The network describes the processing. Microservices describe a possible way of deployment.</p>
 
@@ -1058,7 +1060,7 @@ policy_version: support-policy.23
 </pre></td><td class="rouge-code"><pre>customer-support-graph 7.3.0 → 7.2.1
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Therefore, each version of the graph must be immutable. A published manifesto should not be silently changed. A change must generate a new version.</p>
+<p>Therefore, each version of the graph must be immutable. A published manifest should not be silently changed. A change must generate a new version.</p>
 <h2 id="observability-needs-to-follow-the-topology">
   
   
@@ -1202,7 +1204,7 @@ taxa de erro
 satisfação do cliente
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The CTO no longer only observes availability and latency. It starts to relate each composition of the network to the result produced.</p>
+<p>The CTO can compare business outcomes across network versions alongside availability and latency.</p>
 <h2 id="a-practical-versioning-strategy">
   
   
@@ -1226,7 +1228,7 @@ satisfação do cliente
 </pre></td><td class="rouge-code"><pre>classified-intent.v3
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p><strong>Behavior Version</strong> identifies prompts, templates, policies, and tools.</p>
+<p><strong>Behavior Version</strong> identifies prompts, models, policies, and tools.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre>intent-classifier-runtime.14
@@ -1267,7 +1269,7 @@ satisfação do cliente
 <ul>
   <li>nodes with independent cycles;</li>
   <li>explicit contracts;</li>
-  <li>unchanging behavior;</li>
+  <li>immutable behavior configurations;</li>
   <li>versioned graphs;</li>
   <li>reproducible releases.</li>
 </ul>
@@ -1283,20 +1285,6 @@ satisfação do cliente
 <p>The main advantage of representing the system as a network is to show that it can evolve by gradually replacing nodes.</p>
 
 <p>An old agent can remain active while the new one is evaluated. A more expensive node can be used only in difficult cases. A specialized component can be added to a layer without changing the end consumers.</p>
-
-<p>The platform stops being a rigid treadmill and becomes an evolutionary network.</p>
-
-<p>But this flexibility only works when we know exactly:</p>
-
-<ul>
-  <li>which node was active;</li>
-  <li>which version was used;</li>
-  <li>which contract connected the components;</li>
-  <li>which configuration determined the behavior;</li>
-  <li>which topology produced the output.</li>
-</ul>
-
-<p>Without this, flexibility becomes indeterminacy.</p>
 <h2 id="start-with-the-graph-version">
   
   
@@ -1312,7 +1300,7 @@ satisfação do cliente
   <p>Which version of the network produced this decision?</p>
 </blockquote>
 
-<p>If I were implementing this flow, I would start by recording the graph version along with the trace of each execution. Then I would add the contract versions, prompts, templates and tools. This first step already transforms an investigation based on assumptions into an investigation based on evidence.</p>
+<p>I’d record the graph version in each trace, then link it to the versions of the contracts, prompts, models and tools. To test whether that’s enough, I’d pick a message whose classification changed and try to identify which classifier version handled it and where it sent the message.</p>
 
   </div>
 

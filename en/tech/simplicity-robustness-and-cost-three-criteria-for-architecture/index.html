@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -403,7 +403,7 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Microservices, serverless, Big Data and web-scale can be excellent choices. The problem begins when technology becomes a prerequisite for a system to appear important.</p>
+    <p>If I split an operation across two services and the second one stops responding, can I retry the call without performing the operation twice? When choosing between a monolith and microservices, that question matters more to me than how big I imagine the system might be in a few years.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Metal beams form a series of triangles along a bridge over a river." width="800" height="400" loading="lazy" decoding="async" />
@@ -424,7 +424,7 @@
 
 <p>With a simpler design, new team members can contribute sooner, failures are easier to diagnose and a small change touches fewer parts of the system.</p>
 
-<p>Before adding a technology, the question I would ask is: “does this make the system fundamentally simpler in the long run?” If the answer depends on a promise that is difficult to measure, the cost already deserves to be treated as a risk.</p>
+<p>Before adding a technology, I’d pick a change we make often and compare the steps it takes today with those the proposed design would require. If the savings are hard to demonstrate, I already have a cost to investigate.</p>
 <h2 id="robustness-is-not-the-absence-of-flaws">
   
   
@@ -436,7 +436,7 @@
 
 <p>I’d judge robustness by how well the team understands, detects and contains failures.</p>
 
-<p>The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.</p>
+<p>The more components and connections there are, the more ways the system can fail. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.</p>
 
 <p>I’d check the following.</p>
 
@@ -462,7 +462,7 @@
 
 <p>When trade-offs also involve domain, team structure and business objectives, the work of <a href="https://www.bpstrat.com.br/servicos/software-strategy.html">BP STRAT Software Strategy</a> connects these decisions to the technical evolution of the system.</p>
 
-<p>Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. I’d choose the design that makes those trade-offs clear for this project, even if it uses older technology.</p>
+<p>Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. In the two-service example, I’d factor in the work of finding out whether the second service completed its part when the response never arrived.</p>
 
   </div>
 

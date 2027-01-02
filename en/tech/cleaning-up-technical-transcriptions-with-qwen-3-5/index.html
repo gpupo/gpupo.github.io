@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#what-safe-cleaning-needs-to-preserve">What safe cleaning needs to preserve</a></li><li><a href="#qwen-should-clean-not-write-for-me">Qwen should clean, not write for me</a></li><li><a href="#a-short-glossary-is-more-useful-than-a-full-glossary">A short glossary is more useful than a full glossary</a></li><li><a href="#how-to-treat-unknown-words">How to treat unknown words</a></li><li><a href="#what-i-discarded">What I discarded</a></li><li><a href="#how-do-i-validate-the-result">How do I validate the result</a></li><li><a href="#the-gain-and-limit-of-this-approach">The gain and limit of this approach</a></li><li><a href="#a-simple-rule-to-evolve-the-prompt">A simple rule to evolve the prompt</a></li></ul>
+    <ul><li><a href="#what-safe-cleaning-needs-to-preserve">What safe cleaning needs to preserve</a></li><li><a href="#qwen-should-clean-not-write-for-me">Qwen should clean, not write for me</a></li><li><a href="#a-short-glossary-is-more-useful-than-a-full-glossary">A short glossary is more useful than a full glossary</a></li><li><a href="#how-to-treat-unknown-words">How to treat unknown words</a></li><li><a href="#what-i-discarded">What I discarded</a></li><li><a href="#how-i-check-the-transcript">How I check the transcript</a></li><li><a href="#the-gain-and-limit-of-this-approach">The gain and limit of this approach</a></li></ul>
   </nav>
   
   
@@ -410,9 +410,9 @@
   <figcaption>An Akai GX-635D reel-to-reel recorder. Sameer Verma, edited by Pittigrilli / <a href="https://commons.wikimedia.org/wiki/File:Akai_GX_635D_-_edit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>In my flow, I send this transcription to Qwen 3.5 for initial cleaning. The model corrects grammar and punctuation, but the work becomes more delicate when the conversation mixes Portuguese and English, tool names, commands, file paths, hostnames, versions and architectural terms.</p>
+<p>I send the transcript to Qwen 3.5 for a first pass. The model corrects grammar and punctuation, but the work becomes more delicate when the conversation mixes Portuguese and English, tool names, commands, file paths, hostnames, versions and architectural terms.</p>
 
-<p>Cleaning that makes the text more beautiful can, at the same time, destroy technical information. Therefore, the objective is not to ask Qwen to rewrite the text. It’s removing noise without changing the intent, voice or terms that need to remain exactly as they were dictated.</p>
+<p>If I dictate a question about a command, I want both in the transcript. Even a flawless answer from Qwen would be a mistake at this stage.</p>
 <h2 id="what-safe-cleaning-needs-to-preserve">
   
   
@@ -423,8 +423,6 @@
     
 
 <p>Without specific instructions, the model can translate terms that should remain in English, change product names, expand acronyms, or transform commands into natural language. It can also correct an unfamiliar word to the name of a better-known product.</p>
-
-<p>There is also a different risk: a question present in the speech can be interpreted as a question addressed to the model himself. In this case, Qwen would respond instead of clearing the text.</p>
 
 <p>In my case, the preservation rule needs to cover:</p>
 
@@ -458,7 +456,7 @@
   <li>Use preferred spellings only for recurring and well-known terms.</li>
 </ol>
 
-<p>This last rule is important. In a technical transcription, an extraneous word is less dangerous than a plausible but wrong correction.</p>
+<p>This last rule is important. In a technical transcription, an unfamiliar word is less dangerous than a plausible but wrong correction.</p>
 <h2 id="a-short-glossary-is-more-useful-than-a-full-glossary">
   
   
@@ -529,10 +527,10 @@
 <p>Allowing Qwen to rewrite freely is another inappropriate option. The result can become more formal, change the intention and erase characteristics of the original speech.</p>
 
 <p>Finally, translating everything into a single language does not represent the technical communication I use. Portuguese and English appear naturally in the same text, especially in commands, product names and engineering concepts.</p>
-<h2 id="how-do-i-validate-the-result">
+<h2 id="how-i-check-the-transcript">
   
   
-    <a href="#how-do-i-validate-the-result" class="anchor-heading" aria-labelledby="how-do-i-validate-the-result"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How do I validate the result
+    <a href="#how-i-check-the-transcript" class="anchor-heading" aria-labelledby="how-i-check-the-transcript"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I check the transcript
   
   
 </h2>
@@ -540,7 +538,7 @@
 
 <p>I don’t consider the prompt good just because the output looks more polished. Validation needs to check whether the model preserves information that it should not modify.</p>
 
-<p>I consider flow consistent when it achieves:</p>
+<p>Here’s what I ask the model to do in my tests.</p>
 
 <ul>
   <li>preserve Docker Compose, MCP, RAG, SRE, DevOps and GitHub;</li>
@@ -568,19 +566,7 @@
 
 <p>The cost of this choice is accepting that some Whisper errors will remain when context is not sufficient. New recurring terms may also require an update to the list, and the formatting of spoken commands depends on the model’s ability to infer symbols such as hyphens and flags.</p>
 
-<p>This limit is acceptable because the cleaning step does not need to resolve all transcription uncertainties. It needs to prevent a second uncertainty, created by the model itself, from replacing the first.</p>
-<h2 id="a-simple-rule-to-evolve-the-prompt">
-  
-  
-    <a href="#a-simple-rule-to-evolve-the-prompt" class="anchor-heading" aria-labelledby="a-simple-rule-to-evolve-the-prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A simple rule to evolve the prompt
-  
-  
-</h2>
-    
-
-<p>I only add a term to the glossary after I observe a real, recurring error. I don’t try to anticipate all possible technical vocabulary.</p>
-
-<p>The main rule remains to preserve the text when the correction is not sufficiently secure. For this kind of post-processing, a slightly imperfect but faithful answer is more useful than a fluent answer that invented the name of a tool, changed a command, or answered a question that should have just been transcribed.</p>
+<p>I only add a spelling to the glossary when the error recurs. Until then, I’d rather spot an unfamiliar word and check the recording than miss a plausible reference to a tool I never mentioned.</p>
 
   </div>
 

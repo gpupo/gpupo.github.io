@@ -61,8 +61,8 @@
 <meta property="og:title" content="Mi homelab no necesita tres nodos siempre encendidos" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="es_ES" />
-<meta name="description" content="Cómo separé los servicios persistentes de la capacidad de desarrollo temporal en un laboratorio de desarrollo en casa con Proxmox y Nomad." />
-<meta property="og:description" content="Cómo separé los servicios persistentes de la capacidad de desarrollo temporal en un laboratorio de desarrollo en casa con Proxmox y Nomad." />
+<meta name="description" content="Con Proxmox y Nomad separé los servicios que necesito a diario de los entornos de desarrollo que puedo apagar cuando termino." />
+<meta property="og:description" content="Con Proxmox y Nomad separé los servicios que necesito a diario de los entornos de desarrollo que puedo apagar cuando termino." />
 <link rel="canonical" href="https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/" />
 <meta property="og:url" content="https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-19T00:00:00-03:00","datePublished":"2026-04-19T00:00:00-03:00","description":"Cómo separé los servicios persistentes de la capacidad de desarrollo temporal en un laboratorio de desarrollo en casa con Proxmox y Nomad.","headline":"Mi homelab no necesita tres nodos siempre encendidos","image":{"alt":"Un técnico con una camisa a cuadros se arrodilla frente a un rack de servidor abierto.","width":1500,"height":996,"url":"https://www.gpupo.com/assets/images/homelab-no-principal-nos-dev-sob-demanda/rack-de-servidores.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/"},"url":"https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-04-19T00:00:00-03:00","datePublished":"2026-04-19T00:00:00-03:00","description":"Con Proxmox y Nomad separé los servicios que necesito a diario de los entornos de desarrollo que puedo apagar cuando termino.","headline":"Mi homelab no necesita tres nodos siempre encendidos","image":{"alt":"Un técnico con una camisa a cuadros se arrodilla frente a un rack de servidor abierto.","width":1500,"height":996,"url":"https://www.gpupo.com/assets/images/homelab-no-principal-nos-dev-sob-demanda/rack-de-servidores.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/"},"url":"https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -139,7 +139,7 @@
   "url": "https://www.gpupo.com/es/tecnologia/mi-homelab-no-necesita-tres-nodos-siempre-encendidos/",
   "name": "Mi homelab no necesita tres nodos siempre encendidos",
   "headline": "Mi homelab no necesita tres nodos siempre encendidos",
-  "description": "Cómo separé los servicios persistentes de la capacidad de desarrollo temporal en un laboratorio de desarrollo en casa con Proxmox y Nomad.",
+  "description": "Con Proxmox y Nomad separé los servicios que necesito a diario de los entornos de desarrollo que puedo apagar cuando termino.",
   "inLanguage": "es-ES",
   "datePublished": "2026-04-19T00:00:00-03:00",
   
@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -382,7 +382,7 @@
    · Traducción del 28/12/2026
 </p>
   
-    <p class="post-deck" itemprop="description">Cómo separé los servicios persistentes de la capacidad de desarrollo temporal en un laboratorio de desarrollo en casa con Proxmox y Nomad.</p>
+    <p class="post-deck" itemprop="description">Con Proxmox y Nomad separé los servicios que necesito a diario de los entornos de desarrollo que puedo apagar cuando termino.</p>
     <p class="post-meta"><a href="/es/sobre-mi/#traducciones">Traducción automática con revisión parcial</a>. Consulta el <a href="/artigos/homelab-no-principal-nos-dev-sob-demanda/" hreflang="pt-BR">original en portugués</a> en caso de duda. El código y los textos de las imágenes conservan su idioma original.</p>
   </header>
 
@@ -398,20 +398,20 @@
   
 </h2>
     
-    <ul><li><a href="#la-disponibilidad-no-tiene-que-ser-uniforme">La disponibilidad no tiene que ser uniforme</a></li><li><a href="#el-nodo-maestro-es-una-base-no-un-clúster-ha">El nodo maestro es una base, no un clúster HA</a></li><li><a href="#el-almacenamiento-sigue-el-ciclo-de-vida-de-los-datos">El almacenamiento sigue el ciclo de vida de los datos</a></li><li><a href="#por-qué-elegí-un-orquestador-para-cargas-de-trabajo-entrantes-y-salientes">Por qué elegí un orquestador para cargas de trabajo entrantes y salientes</a></li><li><a href="#cerrar-un-nodo-es-una-operación-no-una-desaparición">Cerrar un nodo es una operación, no una desaparición</a></li><li><a href="#el-quórum-aún-debe-ser-planificado">El quórum aún debe ser planificado</a></li><li><a href="#la-observabilidad-también-sirve-para-saber-cuándo-no-encender-una-máquina">La observabilidad también sirve para saber cuándo no encender una máquina</a></li><li><a href="#comenzando-con-el-nodo-principal-se-reduce-el-riesgo-del-proyecto">Comenzando con el nodo principal, se reduce el riesgo del proyecto</a></li><li><a href="#cuando-este-modelo-deja-de-tener-sentido">Cuando este modelo deja de tener sentido</a></li></ul>
+    <ul><li><a href="#la-disponibilidad-no-tiene-que-ser-uniforme">La disponibilidad no tiene que ser uniforme</a></li><li><a href="#el-nodo-principal-es-una-base-no-un-clúster-ha">El nodo principal es una base, no un clúster HA</a></li><li><a href="#el-almacenamiento-sigue-el-ciclo-de-vida-de-los-datos">El almacenamiento sigue el ciclo de vida de los datos</a></li><li><a href="#por-qué-elegí-un-orquestador-para-cargas-de-trabajo-intermitentes">Por qué elegí un orquestador para cargas de trabajo intermitentes</a></li><li><a href="#cómo-preparo-el-apagado-de-un-nodo">Cómo preparo el apagado de un nodo</a></li><li><a href="#el-quórum-aún-debe-ser-planificado">El quórum aún debe ser planificado</a></li><li><a href="#la-observabilidad-también-sirve-para-saber-cuándo-no-encender-una-máquina">La observabilidad también sirve para saber cuándo no encender una máquina</a></li><li><a href="#comenzando-con-el-nodo-principal-se-reduce-el-riesgo-del-proyecto">Comenzando con el nodo principal, se reduce el riesgo del proyecto</a></li><li><a href="#cuando-este-modelo-deja-de-tener-sentido">Cuando este modelo deja de tener sentido</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Quería configurar un homelab con tres máquinas, pero no quería pagar por la energía y el ruido para mantener las tres encendidas todo el tiempo. Al mismo tiempo, algunos servicios necesitaban permanecer disponibles: DNS de red, repositorios de código, administración de contraseñas, automatizaciones y los componentes que soportan el entorno mismo.</p>
+    <p>Quería configurar un homelab con tres máquinas, pero no quería pagar la electricidad ni soportar el ruido de las tres máquinas en marcha a todas horas. Al mismo tiempo, algunos servicios necesitaban permanecer disponibles: DNS de red, repositorios de código, administración de contraseñas, automatizaciones y los componentes que soportan el entorno mismo.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/homelab-no-principal-nos-dev-sob-demanda/rack-de-servidores.webp" alt="Un técnico con una camisa a cuadros se arrodilla frente a un rack de servidor abierto." width="1500" height="996" loading="lazy" decoding="async" />
   <figcaption>Un centro de computación opera a una escala mucho mayor que mi laboratorio en casa. Derrick Coetzee / <a href="https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-<p>Los otros dos nodos tenían un propósito diferente. Existen para levantar entornos de desarrollo, contenedores más pesados y tareas de agente de código cuando hay trabajo que hacer. Cuando no hay ninguno, se pueden desactivar.</p>
+<p>Reservé una máquina para esos servicios. Las otras dos pueden arrancar cuando necesito entornos de desarrollo, contenedores más pesados o agentes de programación. Cuando termino, puedo apagarlas.</p>
 
 <p>Este detalle cambia la arquitectura. Este no es un clúster de alta disponibilidad con tres hosts equivalentes. Es una infraestructura con dos niveles de disponibilidad:</p>
 
@@ -449,7 +449,7 @@ Nós de desenvolvimento, sob demanda
 
 <p>Tratar ambos casos como si necesitaran la misma disponibilidad aumenta la infraestructura sin mejorar el resultado.</p>
 
-<p>Separamos las cargas de trabajo en dos clases.</p>
+<p>Separé las cargas de trabajo en dos clases.</p>
 
 <div class="table-wrapper"><table>
   <thead>
@@ -462,22 +462,22 @@ Nós de desenvolvimento, sob demanda
   <tbody>
     <tr>
       <td>Permanente</td>
-      <td>DNS, repositorios, gestión secreta, proxy, observabilidad, datos internos de la aplicación</td>
+      <td>DNS, repositorios, gestión de secretos, proxy, observabilidad, datos internos de la aplicación</td>
       <td>Disponible después del reinicio; datos conservados; recuperación documentada</td>
     </tr>
     <tr>
       <td>Bajo demanda</td>
-      <td>Entornos de desarrollo, agentes de código, creación de trabajos, pruebas de integración</td>
-      <td>Puede esperar a que el host llame; puede ser destruido; los datos son efímeros o reproducibles</td>
+      <td>Entornos de desarrollo, agentes de código, tareas de compilación, pruebas de integración</td>
+      <td>Puede esperar a que arranque el nodo y descartarse al terminar; los datos son efímeros o reproducibles</td>
     </tr>
   </tbody>
 </table></div>
 
 <p>La clasificación debe venir antes de elegir Kubernetes, Nomad, Ceph o cualquier otra herramienta. Si todas las cargas de trabajo se tratan como críticas, todo el entorno comienza a exigir disponibilidad que no necesita entregar.</p>
-<h2 id="el-nodo-maestro-es-una-base-no-un-clúster-ha">
+<h2 id="el-nodo-principal-es-una-base-no-un-clúster-ha">
   
   
-    <a href="#el-nodo-maestro-es-una-base-no-un-clúster-ha" class="anchor-heading" aria-labelledby="el-nodo-maestro-es-una-base-no-un-clúster-ha"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El nodo maestro es una base, no un clúster HA
+    <a href="#el-nodo-principal-es-una-base-no-un-clúster-ha" class="anchor-heading" aria-labelledby="el-nodo-principal-es-una-base-no-un-clúster-ha"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El nodo principal es una base, no un clúster HA
   
   
 </h2>
@@ -489,7 +489,7 @@ Nós de desenvolvimento, sob demanda
 
 <p>Pero es importante no llamar a esto alta disponibilidad.</p>
 
-<p>Si el nodo maestro falla, los servicios permanentes se detienen. El resto del clúster no debe crear una falsa expectativa de conmutación automática por error cuando los datos residen en ese host. La estrategia de continuidad, en este caso, es diferente:</p>
+<p>Si el nodo principal falla, los servicios permanentes se detienen. El resto del clúster no debe crear una falsa expectativa de conmutación automática por error cuando los datos residen en ese host. La estrategia de continuidad, en este caso, es diferente:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -519,9 +519,9 @@ recuperação em hardware disponível
 
 <p>El error más probable sería utilizar el mismo almacenamiento para todo.</p>
 
-<p>Los datos de un servicio perpetuo deben sobrevivir a reinicios, actualizaciones y errores humanos. Los datos de una máquina creada para una sesión de desarrollo no necesariamente deben pasar al día siguiente.</p>
+<p>Los datos de un servicio permanente deben sobrevivir a reinicios, actualizaciones y errores humanos. Los datos de una máquina creada para una sesión de desarrollo no necesariamente deben pasar al día siguiente.</p>
 
-<p>Por lo tanto, la organización se acercó a esto:</p>
+<p>Así organicé el almacenamiento, a grandes rasgos.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -543,13 +543,13 @@ Nós de desenvolvimento
   └─ montagem compartilhada apenas quando ela é necessária
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>El uso compartido de la red es adecuado para trabajar con repositorios, construir artefactos, imágenes y cachés que necesitan moverse entre nodos. No lo usaría automáticamente para bases de datos de servicios críticos solo para que todo parezca distribuido.</p>
+<p>El almacenamiento compartido en red es adecuado para trabajar con repositorios, construir artefactos, imágenes y cachés que necesitan moverse entre nodos. No lo usaría automáticamente para bases de datos de servicios críticos solo para que todo parezca distribuido.</p>
 
-<p>El mismo criterio explica por qué no empezaría con Ceph. Es una importante solución distribuida, pero sus beneficios dependen de los nodos y discos que participan continuamente en el clúster. Cuando dos hosts están diseñados para ser apagados con frecuencia, el modelo de coste operativo y falla ya no coincide con el problema. Proxmox admite almacenamiento local y compartido o distribuido; la elección no tiene que ser la misma para todos los entornos. <a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/requirements">Documentación de requisitos de Proxmox</a> ayuda a enmarcar estas opciones.</p>
-<h2 id="por-qué-elegí-un-orquestador-para-cargas-de-trabajo-entrantes-y-salientes">
+<p>El mismo criterio explica por qué no empezaría con Ceph. Es una importante solución distribuida, pero sus beneficios dependen de los nodos y discos que participan continuamente en el clúster. Cuando dos hosts están diseñados para ser apagados con frecuencia, el coste operativo y el modelo de fallos ya no encajan con el problema. Proxmox admite almacenamiento local y compartido o distribuido; la elección no tiene que ser la misma para todos los entornos. <a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/requirements">La documentación de requisitos de Proxmox</a> ayuda a enmarcar estas opciones.</p>
+<h2 id="por-qué-elegí-un-orquestador-para-cargas-de-trabajo-intermitentes">
   
   
-    <a href="#por-qué-elegí-un-orquestador-para-cargas-de-trabajo-entrantes-y-salientes" class="anchor-heading" aria-labelledby="por-qué-elegí-un-orquestador-para-cargas-de-trabajo-entrantes-y-salientes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Por qué elegí un orquestador para cargas de trabajo entrantes y salientes
+    <a href="#por-qué-elegí-un-orquestador-para-cargas-de-trabajo-intermitentes" class="anchor-heading" aria-labelledby="por-qué-elegí-un-orquestador-para-cargas-de-trabajo-intermitentes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Por qué elegí un orquestador para cargas de trabajo intermitentes
   
   
 </h2>
@@ -557,7 +557,7 @@ Nós de desenvolvimento
 
 <p>Los nodos de desarrollo deben aparecer y desaparecer sin convertir cada cambio de energía en un incidente de infraestructura.</p>
 
-<p>El programador diferencia los trabajos de servicio, de lote y de sistema, filtra los nodos no saludables y le permite restringir la ejecución con restricciones. <a href="https://developer.hashicorp.com/nomad/docs/concepts/scheduling/how-scheduling-works">La documentación de programación de Nomad</a> describe cómo el programador selecciona nodos viables; <a href="https://developer.hashicorp.com/nomad/docs/concepts/scheduling/placement">las restricciones de ubicación</a> funcionan como requisitos estrictos de ubicación.</p>
+<p>Para las tareas elegí Nomad. Su planificador distingue entre tareas de tipo <code class="language-plaintext highlighter-rouge">service</code>, <code class="language-plaintext highlighter-rouge">batch</code> y <code class="language-plaintext highlighter-rouge">system</code>, descarta los nodos que no están en condiciones de trabajar y permite limitar dónde se ejecuta cada tarea. <a href="https://developer.hashicorp.com/nomad/docs/concepts/scheduling/how-scheduling-works">La documentación de programación de Nomad</a> describe cómo el planificador selecciona nodos viables; <a href="https://developer.hashicorp.com/nomad/docs/concepts/scheduling/placement">las restricciones de ubicación</a> funcionan como requisitos estrictos de ubicación.</p>
 
 <p>En el diseño adoptado, cada nodo recibe una función por metadatos:</p>
 
@@ -593,13 +593,13 @@ node-dev-2 → role = dev
 <span class="p">}</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Por lo tanto, el planificador no improvisa la ubicación de un servicio persistente cuando aparece un nodo de desarrollo con más recursos libres. Y un trabajo de desarrollo puede permanecer pendiente siempre que no haya ningún nodo <code class="language-plaintext highlighter-rouge">dev</code> disponible, en lugar de consumir el nodo maestro por accidente.</p>
+<p>Por lo tanto, el planificador no improvisa la ubicación de un servicio persistente cuando aparece un nodo de desarrollo con más recursos libres. Y un trabajo de desarrollo puede permanecer pendiente siempre que no haya ningún nodo <code class="language-plaintext highlighter-rouge">dev</code> disponible, en lugar de consumir el nodo principal por accidente.</p>
 
 <p>Este comportamiento no elimina la planificación, sino que hace que la intención de cada carga de trabajo sea verificable en el archivo de trabajo.</p>
-<h2 id="cerrar-un-nodo-es-una-operación-no-una-desaparición">
+<h2 id="cómo-preparo-el-apagado-de-un-nodo">
   
   
-    <a href="#cerrar-un-nodo-es-una-operación-no-una-desaparición" class="anchor-heading" aria-labelledby="cerrar-un-nodo-es-una-operación-no-una-desaparición"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cerrar un nodo es una operación, no una desaparición
+    <a href="#cómo-preparo-el-apagado-de-un-nodo" class="anchor-heading" aria-labelledby="cómo-preparo-el-apagado-de-un-nodo"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cómo preparo el apagado de un nodo
   
   
 </h2>
@@ -627,9 +627,9 @@ node-dev-2 → role = dev
 8. Desligar o nó
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Hay una diferencia importante entre apagar un host inesperadamente y ponerlo en mantenimiento. <em>drenaje</em> y características de elegibilidad para eliminar a un cliente de la programación antes de una intervención. <a href="https://developer.hashicorp.com/nomad/commands/node/eligibility">La referencia de elegibilidad del nodo</a> explica este flujo.</p>
+<p>Hay una diferencia importante entre apagar un host inesperadamente y ponerlo en mantenimiento. En Nomad puedo impedir que un cliente reciba tareas nuevas y usar <em>drain</em> para retirar las que ya tiene asignadas antes de intervenir. <a href="https://developer.hashicorp.com/nomad/commands/node/eligibility">La referencia de elegibilidad del nodo</a> explica este flujo.</p>
 
-<p>Para los nodos de desarrollo, no apagaría la máquina solo porque la CPU parece inactiva. Anteriormente, verificaría si todavía hay una asignación, una prueba en curso, un volumen montado o una sesión de agente esperando una respuesta. La automatización sin este estado puede convertir el ahorro de energía en trabajo perdido.</p>
+<p>Para los nodos de desarrollo, no apagaría la máquina solo porque la CPU parece inactiva. Antes de apagarla, comprobaría si todavía hay una asignación, una prueba en curso, un volumen montado o una sesión de agente esperando una respuesta. La automatización sin este estado puede convertir el ahorro de energía en trabajo perdido.</p>
 <h2 id="el-quórum-aún-debe-ser-planificado">
   
   
@@ -641,19 +641,19 @@ node-dev-2 → role = dev
 
 <p>El diseño con hosts intermitentes tiene una consecuencia para el clúster de virtualización: el comportamiento en la pérdida de quórum debe conocerse antes de un fallo.</p>
 
-<p>Durante la operación, noté que no es suficiente tener tres máquinas registradas con Proxmox. Si solo una copia de seguridad después de un reinicio o una interrupción parcial, algunas operaciones pueden requerir intervención dependiendo de la configuración de quórum y el estado del clúster. Esta es un área donde “funcionó en el primer arranque” no es suficiente validación.</p>
+<p>Durante la operación, noté que no es suficiente tener tres máquinas registradas con Proxmox. Si solo una máquina vuelve a arrancar después de un reinicio o una interrupción parcial, algunas operaciones pueden requerir intervención dependiendo de la configuración de quórum y el estado del clúster. Esta es un área donde “funcionó en el primer arranque” no es suficiente validación.</p>
 
-<p>Incluiría pruebas controladas en el libro de ejercicios para responder preguntas objetivas:</p>
+<p>Incluiría pruebas controladas en el manual de operaciones para responder preguntas objetivas:</p>
 
 <ul>
   <li>¿Qué sucede cuando solo el nodo principal regresa después de un corte de energía?</li>
   <li>¿Qué máquinas virtuales o contenedores se inician automáticamente?</li>
   <li>¿Qué servicios dependen del almacenamiento o de la red ya disponibles?</li>
   <li>¿Cómo se restaura el quórum sin introducir una configuración permanente inapropiada?</li>
-  <li>¿Dónde está el procedimiento para recuperar el nodo maestro?</li>
+  <li>¿Dónde está el procedimiento para recuperar el nodo principal?</li>
 </ul>
 
-<p>El objetivo no es transformar el homelab en una instalación corporativa. Es saber, antes de un fracaso, qué acciones humanas serán necesarias. Una pequeña arquitectura puede soportar la recuperación manual; lo que no puede aceptar es una recuperación desconocida.</p>
+<p>En mi homelab puedo aceptar una recuperación manual si conozco los pasos antes de que se produzca el fallo.</p>
 <h2 id="la-observabilidad-también-sirve-para-saber-cuándo-no-encender-una-máquina">
   
   
@@ -665,7 +665,7 @@ node-dev-2 → role = dev
 
 <p>Con los nodos bajo demanda, la capacidad de observación no es solo un tablero de instrumentos bonito, sino que le ayuda a decidir si vale la pena activar la capacidad adicional.</p>
 
-<p>Seguiría el nodo principal:</p>
+<p>En el nodo principal vigilaría estos indicadores.</p>
 
 <ul>
   <li>CPU y memoria sostenidas, no solo picos;</li>
@@ -676,7 +676,7 @@ node-dev-2 → role = dev
   <li>tiempo entre encender un nodo y estar listo para recibir trabajo.</li>
 </ul>
 
-<p>Estas métricas muestran dos cosas diferentes. La primera es si el nodo maestro está sano. La segunda es si no debería estar ya asumiendo el trabajo de desarrollo que merece otro host.</p>
+<p>¿Está sobrecargado el nodo principal o hay tareas de desarrollo esperando a que encienda otra máquina? Las métricas me ayudan a distinguir ambos casos.</p>
 
 <p>Por ejemplo, un trabajo pendiente no es necesariamente un fallo. Puede significar que la política está funcionando: el entorno solo utiliza recursos de desarrollo cuando un nodo apropiado está disponible. El fallo sería dejar el trabajo detenido sin una forma clara de solicitar capacidad o sin comunicar la razón a quien lo inició.</p>
 <h2 id="comenzando-con-el-nodo-principal-se-reduce-el-riesgo-del-proyecto">
@@ -690,7 +690,7 @@ node-dev-2 → role = dev
 
 <p>Otro beneficio del diseño asimétrico es que permite una entrega incremental.</p>
 
-<p>No tuve que esperar a que comenzaran tres hosts, almacenamiento distribuido y automatización completa. El primer paso fue hacer que el nodo maestro trabajara con servicios permanentes, volúmenes locales, observabilidad básica y respaldo. Solo entonces los nodos de desarrollo entrarían en el flujo de entornos efímeros, infraestructura como código y wake-on-LAN.</p>
+<p>No tuve que esperar a que comenzaran tres hosts, almacenamiento distribuido y automatización completa. El primer paso fue hacer que el nodo principal trabajara con servicios permanentes, volúmenes locales, observabilidad básica y respaldo. Solo entonces los nodos de desarrollo entrarían en el flujo de entornos efímeros, infraestructura como código y wake-on-LAN.</p>
 
 <p>Esta secuencia hace que el proyecto sea comprobable en etapas:</p>
 
@@ -698,7 +698,7 @@ node-dev-2 → role = dev
   <thead>
     <tr>
       <th>Paso</th>
-      <th>Pregunta que ella responde</th>
+      <th>Pregunta que responde</th>
     </tr>
   </thead>
   <tbody>
@@ -745,7 +745,7 @@ node-dev-2 → role = dev
   <li>mantenimiento del nodo principal causando interrupciones inaceptables.</li>
 </ul>
 
-<p>No hay mérito en mantener una arquitectura pequeña cuando el problema ha crecido. El mérito está en saber qué suposición ya no es verdadera.</p>
+<p>Si tengo que encender los dos nodos de desarrollo casi todos los días, volvería a calcular el gasto eléctrico que motivó esta división.</p>
 
   </div>
 

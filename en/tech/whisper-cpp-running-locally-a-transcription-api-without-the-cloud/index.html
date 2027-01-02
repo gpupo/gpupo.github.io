@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,7 +397,7 @@
   
 </h2>
     
-    <ul><li><a href="#the-problem-was-not-installing-whisper">The problem was not installing Whisper</a></li><li><a href="#compatibility-is-more-valuable-than-it-seems">Compatibility is more valuable than it seems</a></li><li><a href="#the-detail-that-usually-breaks-the-first-version-audio-formats">The detail that usually breaks the first version: audio formats</a></li><li><a href="#choosing-the-model-means-choosing-a-latency-and-memory-budget">Choosing the model means choosing a latency and memory budget</a></li><li><a href="#a-small-server-with-explicit-responsibilities">A small server, with explicit responsibilities</a></li><li><a href="#transform-command-into-service">Transform command into service</a></li><li><a href="#the-test-that-validates-the-integration">The test that validates the integration</a></li><li><a href="#local-privacy-does-not-eliminate-operational-responsibility">Local privacy does not eliminate operational responsibility</a></li><li><a href="#when-would-i-choose-another-architecture">When would I choose another architecture</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#the-problem-was-not-installing-whisper">The problem was not installing Whisper</a></li><li><a href="#compatibility-is-more-valuable-than-it-seems">Compatibility is more valuable than it seems</a></li><li><a href="#the-detail-that-usually-breaks-the-first-version-audio-formats">The detail that usually breaks the first version: audio formats</a></li><li><a href="#choosing-the-model-means-choosing-a-latency-and-memory-budget">Choosing the model means choosing a latency and memory budget</a></li><li><a href="#a-small-server-with-explicit-responsibilities">A small server, with explicit responsibilities</a></li><li><a href="#transform-command-into-service">Transform command into service</a></li><li><a href="#the-test-that-validates-the-integration">The test that validates the integration</a></li><li><a href="#local-privacy-does-not-eliminate-operational-responsibility">Local privacy does not eliminate operational responsibility</a></li><li><a href="#when-would-i-choose-another-architecture">When would I choose another architecture</a></li></ul>
   </nav>
   
   
@@ -424,7 +424,7 @@
             → modelo Whisper executado localmente
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The client sends the audio. The service normalizes the format when necessary and returns the transcription. For the customer, the contract remains the same; behind it, I can change the model, adjust the number of threads, or move the machine service without changing the integration.</p>
+<p>The client sends the audio. The service normalizes the format when necessary and returns the transcription. For the client, the contract remains the same; behind it, I can change the model, adjust the number of threads, or move the service to another machine without changing the integration.</p>
 
 <p>This choice made sense for personal, internal use, with predictable volume and a server that was already available.</p>
 <h2 id="the-problem-was-not-installing-whisper">
@@ -446,7 +446,7 @@
   <li>keep audio within the local network;</li>
   <li>accept the formats that the client already produces;</li>
   <li>do not depend on GPU, Ollama or an API account;</li>
-  <li>preserve the endpoint the customer expected.</li>
+  <li>preserve the endpoint the client expected.</li>
 </ul>
 
 <p><a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> addresses the last point well because it includes an HTTP server. With <code class="language-plaintext highlighter-rouge">--inference-path /audio/transcriptions</code>, it can expose a route compatible with the transcription interface that many applications are already familiar with.</p>
@@ -461,7 +461,7 @@
 
 <p>A stable API creates a boundary between the product and the AI infrastructure.</p>
 
-<p>On the client, shipping looks like this:</p>
+<p>Here’s the request the client sends.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -483,7 +483,7 @@
   <li>when the expensive or most experimental part of the infrastructure changes faster than the application.</li>
 </ul>
 
-<p>In my case, it also reduced the friction for using OpenWhispr. Instead of adapting the application to a specific inference tool, I adapted the local service to the contract that the application was already talking about.</p>
+<p>In my case, it also reduced the friction for using OpenWhispr. Instead of adapting the application to a specific inference tool, I adapted the local service to the API the application already used.</p>
 <h2 id="the-detail-that-usually-breaks-the-first-version-audio-formats">
   
   
@@ -493,7 +493,7 @@
 </h2>
     
 
-<p><code class="language-plaintext highlighter-rouge">whisper.cpp</code> can use FFmpeg to convert incoming audio before transcription. This is not an optional optimization when the client sends WEBM/Opus: it is the difference between accepting a write from the browser and returning a decoding error.</p>
+<p><code class="language-plaintext highlighter-rouge">whisper.cpp</code> can use FFmpeg to convert incoming audio before transcription. This is not an optional optimization when the client sends WEBM/Opus: it is the difference between accepting a recording from the browser and returning a decoding error.</p>
 
 <p>When compiling, I enabled FFmpeg support:</p>
 
@@ -517,13 +517,13 @@ cmake <span class="nt">-B</span> build <span class="nt">-DWHISPER_FFMPEG</span><
 cmake <span class="nt">--build</span> build <span class="nt">-j</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Before moving on, I would check that the configuration actually found FFmpeg:</p>
+<p>I’d check the CMake cache for the build option I passed in.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre>rg <span class="s1">'WHISPER_FFMPEG'</span> build/CMakeCache.txt
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The expected result is the option enabled. Compiling without this feature and activating <code class="language-plaintext highlighter-rouge">--convert</code> later only shifts the problem to the first real request.</p>
+<p>The cache shows the build option. In the <a href="https://github.com/ggml-org/whisper.cpp/blob/master/CMakeLists.txt">project’s CMake configuration</a>, <code class="language-plaintext highlighter-rouge">WHISPER_FFMPEG</code> is the old name for <code class="language-plaintext highlighter-rouge">WHISPER_COMMON_FFMPEG</code>. To test <a href="https://github.com/ggml-org/whisper.cpp/blob/master/examples/server/server.cpp">the server’s <code class="language-plaintext highlighter-rouge">--convert</code> flag</a>, I’d also check that the service account can run <code class="language-plaintext highlighter-rouge">ffmpeg</code> and send a WEBM/Opus recording.</p>
 
 <p>It’s also worth noting that server options evolve between versions. I would treat the installed binary’s <code class="language-plaintext highlighter-rouge">--help</code> as the final reference for available parameters, especially before automating the systemd unit.</p>
 <h2 id="choosing-the-model-means-choosing-a-latency-and-memory-budget">
@@ -558,14 +558,14 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 <p>This balance needs to be measured in the real environment. I would start by answering these questions:</p>
 
 <ul>
-  <li>How long does audio arrive per request?</li>
+  <li>How much audio does each request contain?</li>
   <li>Does the user expect an interactive response or can they wait in a queue?</li>
   <li>How many transcriptions can happen at the same time?</li>
   <li>Is there enough memory for the model and temporary file conversion?</li>
   <li>Does the quality gain justify increasing latency?</li>
 </ul>
 
-<p>A larger model can improve difficult cases. But, if a CPU machine starts to accumulate audios, the experience gets worse even if the individual transcription is better. For concurrent use, I would evaluate queue, upload size limit, a second instance, or GPU acceleration before simply increasing the number of threads.</p>
+<p>A larger model can improve difficult cases. But, if requests start to queue up on a CPU-only host, the experience gets worse even if the individual transcription is better. For concurrent use, I would evaluate queue, upload size limit, a second instance, or GPU acceleration before simply increasing the number of threads.</p>
 <h2 id="a-small-server-with-explicit-responsibilities">
   
   
@@ -599,7 +599,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 
 <p>There are some decisions built in here.</p>
 
-<p><code class="language-plaintext highlighter-rouge">--convert</code> delegates the processing of formats that arrive from the client to FFmpeg. <code class="language-plaintext highlighter-rouge">-ng</code> disables the GPU, consistent with the decision to run the service on the CPU. <code class="language-plaintext highlighter-rouge">-t 4</code> limits work to four threads; I would adjust this number by looking at CPU, memory and host competition, not by the maximum number of cores.</p>
+<p><code class="language-plaintext highlighter-rouge">--convert</code> delegates the processing of formats that arrive from the client to FFmpeg. <code class="language-plaintext highlighter-rouge">-ng</code> disables the GPU, consistent with the decision to run the service on the CPU. <code class="language-plaintext highlighter-rouge">-t 4</code> limits work to four threads; I would adjust this number by looking at CPU, memory and other workloads on the host, not by the maximum number of cores.</p>
 
 <p>The address also deserves attention. For a service published by a reverse proxy on the same host, I prefer <code class="language-plaintext highlighter-rouge">127.0.0.1</code>. Thus, the API is not directly exposed on the network. When the client needs to access it from another machine, the alternative should not be to just switch to <code class="language-plaintext highlighter-rouge">0.0.0.0</code>: it is necessary to define firewall, authentication and the appropriate entry point.</p>
 <h2 id="transform-command-into-service">
@@ -613,7 +613,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 
 <p>After the manual test works, the next step is to let the process restart itself and come back after a reboot. For a single service on a small host, systemd is sufficient.</p>
 
-<p>I would create a non-login service user and keep binary, template and temp files in their own directories. The example below uses generic paths precisely to prevent the service from depending on someone’s home directory.</p>
+<p>I would create a non-login service user and keep the binary, model and temporary files in their own directories. The example below uses generic paths precisely to prevent the service from depending on someone’s home directory.</p>
 
 <div class="language-ini highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -677,7 +677,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 <span class="nb">sudo </span>systemctl status whisper-server
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>The important point is not to copy the drive literally. It’s making the user, working directory, loaded model, port, and restart behavior explicit. When any of them are implicit, the service usually works until the next maintenance.</p>
+<p>The important point is not to copy the systemd unit literally. It’s making the user, working directory, loaded model, port, and restart behavior explicit. When any of them are implicit, the service usually works until the next maintenance.</p>
 <h2 id="the-test-that-validates-the-integration">
   
   
@@ -704,7 +704,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 <ul>
   <li>the server accepts WEBM/Opus, in addition to a laboratory WAV;</li>
   <li>the response contains the field that the client reads;</li>
-  <li>a recording in Portuguese is not stuck to the English setting;</li>
+  <li>a recording in Portuguese is transcribed in Portuguese even if English was the default;</li>
   <li>conversion failures appear in the logs with enough information for diagnosis.</li>
 </ul>
 
@@ -730,7 +730,7 @@ curl <span class="nt">-L</span> <span class="se">\</span>
   <li>how models and binaries will be updated and verified.</li>
 </ul>
 
-<p>In a shared environment, I would avoid exposing the route without authentication just because it is within the private network. Private network reduces the surface; does not replace an access policy.</p>
+<p>In a shared environment, I would avoid exposing the route without authentication just because it is within the private network. I’d still define who can use the service on the private network.</p>
 <h2 id="when-would-i-choose-another-architecture">
   
   
@@ -754,20 +754,8 @@ curl <span class="nt">-L</span> <span class="se">\</span>
 </ul>
 
 <p>In these situations, the supported endpoint remains useful. The implementation behind it can migrate to a queue, a worker pool, or another backend without forcing clients to relearn the contract.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
 
-<p>The main gain of this setup was not just transcribing audio without an external API. It was maintaining transcription as a local capability with a stable interface.</p>
-
-<p>For a low to medium volume scenario, I would start with a single instance of <code class="language-plaintext highlighter-rouge">whisper.cpp</code>, conversion via FFmpeg, and a route that supports <code class="language-plaintext highlighter-rouge">/audio/transcriptions</code>. It would measure quality, response time and CPU usage with real audio. Only then would you decide whether it is worth investing in GPU, queue or multiple workers.</p>
-
-<p>The client continues speaking to a transcription API. The infrastructure behind it can evolve at the pace the environment allows.</p>
+<p>For a low to medium volume scenario, I would start with a single instance of <code class="language-plaintext highlighter-rouge">whisper.cpp</code>, conversion via FFmpeg, and a route that supports <code class="language-plaintext highlighter-rouge">/audio/transcriptions</code>. I’d measure quality, response time and CPU usage with real audio. Only then would I decide whether it is worth investing in GPU, queue or multiple workers.</p>
 
   </div>
 

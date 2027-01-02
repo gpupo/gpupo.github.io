@@ -10,22 +10,13 @@ Tags: IA, Codex, DeepSWE, Agentes, Desenvolvimento, Benchmarks
 
 ---
 
-Escolher um modelo de IA para desenvolvimento de software não deveria depender
-apenas do marketing, do tamanho do modelo ou da sensação depois de uma boa
-resposta. No trabalho cotidiano, três fatores pesam mais:
-
-- capacidade de concluir tarefas reais;
-- custo por execução;
-- complexidade e risco do projeto.
+Na comparação que usei para escolher um perfil no Codex, Sol terminou seis pontos percentuais à frente de Luna e custou mais de 13 vezes por tarefa. Em que tipo de mudança eu pagaria essa diferença?
 
 O [DeepSWE](https://deepswe.datacurve.ai/) fornece um sinal externo de capacidade
 para agentes de engenharia de software. O [artigo do benchmark](https://arxiv.org/abs/2607.07946)
 e o [painel de resultados](https://deepswe.datacurve.ai/) ajudam a combinar esse
 sinal com o contexto de cada projeto para escolher entre os perfis Luna, Terra e
 Sol que utilizo no Codex.
-
-A pergunta prática não é qual perfil vence em qualquer situação. É quando a
-capacidade adicional de um perfil mais caro compensa o investimento.
 
 ## O que o DeepSWE mede
 
@@ -217,26 +208,6 @@ As respostas orientam o ponto de partida:
 | --- | --- | --- |
 | Exploração, documentação e tarefas repetitivas | Luna | Mais tentativas com baixo custo |
 | Funcionalidades, bugs e manutenção cotidiana | Terra | Equilíbrio entre capacidade e custo |
-| Arquitetura, migração e alto risco | Sol | Maior chance de concluir uma tarefa crítica |
+| Arquitetura, migração e alto risco | Sol | Maior taxa de conclusão no conjunto do benchmark |
 
-Essa política não precisa ser fixa. Eu registraria perfil utilizado, custo,
-resultado da validação e necessidade de revisão. Depois de algumas tarefas, esses
-dados permitem ajustar os limites com base no próprio projeto.
-
-## Conclusão
-
-O DeepSWE não responde sozinho qual perfil devemos usar. Ele oferece uma
-referência externa para comparar capacidade e custo, enquanto o contexto do
-projeto define quanto dessa capacidade é necessária.
-
-Com os resultados observados, Terra é minha hipótese inicial para o trabalho
-cotidiano quando o custo pesa na decisão. Luna pode fazer mais sentido para
-exploração, volume e tarefas de baixo risco. Sol continua disponível para
-complexidade, bloqueios e consequências que justifiquem o custo adicional.
-
-Se eu estivesse iniciando um projeto hoje com essa política de custo, testaria
-Terra como ponto de partida, encaminharia tarefas exploratórias para Luna e
-escalaria para Sol quando os testes, o risco ou a complexidade mostrassem essa
-necessidade. Outra equipe pode começar por Sol e reduzir modelo ou esforço
-depois. O próximo passo seria medir custo e resultado no próprio repositório,
-porque é essa evidência que transforma o benchmark em uma decisão útil.
+Para o trabalho cotidiano, eu testaria Terra primeiro. Outra equipe pode preferir começar por Sol e reduzir o esforço depois. Para comparar as duas estratégias, eu registraria o perfil, o custo de todas as tentativas, o resultado dos testes e o tempo de revisão até aceitar a mudança.

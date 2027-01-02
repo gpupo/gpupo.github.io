@@ -54,4 +54,4 @@ Over time, a team that accepts every suggestion that fits a template can lose th
 4. carry out the task using only the allowed tools;
 5. review cases where the standard was not sufficient.
 
-I’d leave room to question the standard while the problem is still unclear. Once the team has chosen an approach, well-defined constraints can save rework.
+If the agent finds a library that simplifies the task, I want to hear about it. Before adding it as a dependency, I’d want to review the proposal and the tests.

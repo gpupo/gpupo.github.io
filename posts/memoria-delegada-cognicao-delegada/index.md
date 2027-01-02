@@ -50,6 +50,4 @@ O risco não é usar IA para resumir uma reunião ou propor alternativas. O risc
 
 Eu tentaria manter algumas tarefas deliberadamente humanas: definir o problema, declarar as premissas, questionar a recomendação e escolher os critérios de sucesso. A IA pode ajudar a explorar e organizar, mas a decisão precisa continuar sendo compreendida por alguém.
 
-Uma prática simples é pedir ao modelo duas coisas separadas: primeiro, uma proposta; depois, os dados que ele precisaria para estar errado e as hipóteses que sustentam a proposta. Isso torna visível a parte que normalmente fica escondida atrás de um texto fluido.
-
-A primeira onda mudou nossa relação com a memória. A segunda muda nossa relação com a formulação. A questão não é evitar a ferramenta, mas perceber se ela está ampliando nossa capacidade ou substituindo o esforço de pensar.
+Eu faria dois pedidos separados ao modelo. Primeiro, uma proposta. Depois, as premissas em que ela se apoia e os dados que poderiam mostrar que está errada. Se o cliente já chega com uma lista de exigências, por qual delas eu começaria essa conferência?

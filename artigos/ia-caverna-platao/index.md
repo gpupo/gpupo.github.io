@@ -26,10 +26,7 @@ aprender sobre o mundo pelo mesmo caminho usado pelas pessoas, modelos de
 linguagem poderiam reproduzir parte das estruturas cognitivas humanas presentes
 nos textos produzidos por elas.
 
-O texto original deste post apresentou essa ideia como uma descrição do
-funcionamento dos LLMs. Isso ia além da evidência disponível. O ensaio de Levine
-oferece uma hipótese e uma metáfora; não demonstra que modelos reconstroem
-literalmente a mente humana.
+Na primeira versão deste artigo, tratei a hipótese de Levine como uma explicação de como os LLMs funcionam. Fui além do que o ensaio permite concluir.
 
 ## A hipótese apresentada no ensaio
 
@@ -61,7 +58,7 @@ Dizer que um modelo faz “engenharia reversa da cognição humana” produz uma
 forte, mas não identifica o que foi aprendido em seus parâmetros nem demonstra
 equivalência com processos mentais humanos.
 
-O comportamento observado também não basta para responder essa questão. Se um
+O comportamento observado também não basta para responder a essa questão. Se um
 modelo resolve um problema escrito, podemos avaliar a resposta, o custo e os
 erros. Não podemos concluir apenas desse resultado que ele utilizou a mesma
 representação ou o mesmo processo de uma pessoa.
@@ -78,25 +75,11 @@ deve virar uma lei sobre o que qualquer sistema conseguirá aprender.
 
 ## O que a hipótese ajuda a decidir
 
-Minha interpretação prática é mais restrita do que a tese sobre cognição.
+Quando penso em delegar uma tarefa a um modelo, procuro dois tipos de evidência. O que já está documentado para orientar a resposta? E o que me permitiria descobrir que ela está errada?
 
-Quando uma tarefa deixa rastros textuais abundantes, um modelo de linguagem pode
-encontrar exemplos relevantes para produzir um candidato. Código, documentação,
-registros de decisões e procedimentos operacionais são artefatos que tornam
-parte do trabalho observável no treinamento ou no contexto.
+O código, a documentação e os registros de decisões podem ajudar o modelo a propor uma alteração. Para saber se a proposta respeita as restrições do projeto, ainda posso recorrer aos testes, aos tipos, às políticas e à revisão do código.
 
-Isso não elimina a validação. Um modelo pode reproduzir a forma de uma solução
-sem respeitar as restrições do projeto. Testes, tipos, políticas, revisão e
-dados de origem continuam necessários para ligar a resposta ao problema real.
-
-Em tarefas que dependem de interação física ou de informação ausente, texto
-sozinho oferece menos apoio. Um robô manipulando um objeto novo precisa de
-sensores, ações e retorno do ambiente. Uma descrição de produto sem dados de
-compatibilidade não se torna correta porque o modelo conhece descrições
-parecidas. Nesses casos, a aplicação precisa obter evidência fora da geração.
-
-A distinção útil não é “LLM serve” contra “LLM não serve”. É perguntar onde está
-a evidência que permite corrigir o sistema.
+Já um robô que tenta pegar um objeto novo precisa observar o que acontece a cada movimento. E por mais descrições de produtos que um modelo tenha lido, para afirmar que uma peça serve em determinado equipamento eu ainda precisaria dos dados de compatibilidade.
 
 ## Um critério para avaliar projetos
 
@@ -111,12 +94,6 @@ Antes de delegar uma tarefa a um modelo, eu usaria quatro perguntas:
 4. **Novidade:** o sistema está recombinando soluções conhecidas ou precisa
    descobrir uma habilidade que não aparece nas fontes disponíveis?
 
-Quanto menor a representação e mais importante a interação, menos eu dependeria
-apenas da geração de texto. Adicionaria ferramentas, sensores, simuladores ou
-aprovação humana conforme o efeito da ação.
+Quanto menos a tarefa estiver documentada e mais depender do que acontece depois de cada ação, menos eu confiaria só na geração de texto. Conforme o risco, acrescentaria ferramentas, sensores, simuladores ou aprovação humana.
 
-O ensaio de Levine ajuda a formular esse limite. Seu valor está menos em provar
-como um LLM pensa e mais em lembrar que texto é um registro parcial da realidade.
-Um sistema pode aprender muito com esse registro. O risco começa quando
-confundimos uma resposta plausível sobre a sombra com evidência do que existe
-fora da caverna.
+Na metáfora de Levine, o perigo é confundir uma descrição convincente da sombra com evidência do que existe fora da caverna.

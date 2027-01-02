@@ -10,7 +10,7 @@ Tags: Arquitetura, Infraestrutura, Custos, Operações
 
 ---
 
-Microsserviços, serverless, Big Data e web-scale podem ser escolhas excelentes. O problema começa quando a tecnologia vira pré-requisito para parecer que um sistema é importante.
+Se eu separar uma operação em dois serviços e o segundo parar de responder, posso repetir a chamada sem executar a operação duas vezes? Essa pergunta pesa mais na minha escolha entre um monólito e microsserviços do que o tamanho que imagino para o sistema daqui a alguns anos.
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Vigas metálicas formam triângulos ao longo de uma ponte sobre um rio." width="800" height="400" loading="lazy" decoding="async">
@@ -25,11 +25,11 @@ Complexidade acidental é aquela que não pertence ao problema original, mas foi
 
 Uma arquitetura simples reduz o tempo para uma pessoa nova contribuir, facilita diagnosticar uma falha e diminui a quantidade de lugares que precisam ser alterados para uma mudança pequena.
 
-Antes de adicionar uma tecnologia, a pergunta que eu faria é: “isso torna o sistema fundamentalmente mais simples no longo prazo?”. Se a resposta depende de uma promessa difícil de medir, o custo já merece ser tratado como risco.
+Antes de adicionar uma tecnologia, eu escolheria uma mudança frequente e compararia os passos para fazê-la hoje e com a arquitetura proposta. Se a economia for difícil de demonstrar, já tenho um custo a investigar.
 
 ## Robustez não é ausência de falhas
 
-Um sistema robusto não é aquele que nunca falha. É aquele em que as falhas são compreendidas, detectadas e contidas.
+Para avaliar a robustez, eu observaria como a equipe identifica, entende e contém uma falha.
 
 Quanto mais componentes e conexões existem, mais combinações de falha aparecem. Um monólito bem testado e operado em uma máquina pode ter comportamento mais previsível do que dezenas de serviços distribuídos que a equipe não domina.
 
@@ -49,8 +49,4 @@ Não é uma decisão entre “nuvem” e “servidor próprio” para sempre. É
 
 Quando os trade-offs também envolvem domínio, estrutura de times e objetivos de negócio, o trabalho de [Software Strategy da BP STRAT](https://www.bpstrat.com.br/servicos/software-strategy.html) conecta essas decisões à evolução técnica do sistema.
 
-Simplicidade, robustez e custo nem sempre avançam na mesma direção. Redundância
-pode aumentar robustez e custo; um serviço gerenciado pode reduzir trabalho
-operacional e aumentar preço ou dependência. A arquitetura que eu escolheria é
-a que torna esses conflitos explícitos para o contexto real, mesmo quando não é
-a opção mais nova.
+A redundância pode aumentar a robustez e a conta. Um serviço gerenciado pode poupar trabalho e tornar a migração mais cara. No exemplo dos dois serviços, eu incluiria na comparação o trabalho de descobrir se a segunda operação terminou quando a resposta não chegou.

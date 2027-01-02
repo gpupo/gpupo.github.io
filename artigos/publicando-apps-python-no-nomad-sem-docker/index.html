@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -528,15 +528,13 @@
   
 </h2>
     
-    <ul><li><a href="#o-problema-não-era-executar-python">O problema não era executar Python</a></li><li><a href="#três-fronteiras-deixam-o-deploy-mais-fácil-de-operar">Três fronteiras deixam o deploy mais fácil de operar</a></li><li><a href="#o-que-o-nomad-precisa-saber">O que o Nomad precisa saber</a></li><li><a href="#nomad-job-run-não-percebe-uma-mudança-de-código">nomad job run não percebe uma mudança de código</a></li><li><a href="#o-pipeline-deve-transportar-pouco-contexto">O pipeline deve transportar pouco contexto</a></li><li><a href="#quando-essa-escolha-funciona">Quando essa escolha funciona</a></li><li><a href="#o-que-eu-melhoraria-antes-de-tratar-isso-como-plataforma">O que eu melhoraria antes de tratar isso como plataforma</a></li><li><a href="#conclusão">Conclusão</a></li></ul>
+    <ul><li><a href="#o-problema-não-era-executar-python">O problema não era executar Python</a></li><li><a href="#três-fronteiras-deixam-o-deploy-mais-fácil-de-operar">Três fronteiras deixam o deploy mais fácil de operar</a></li><li><a href="#o-que-o-nomad-precisa-saber">O que o Nomad precisa saber</a></li><li><a href="#nomad-job-run-não-percebe-uma-mudança-de-código">nomad job run não percebe uma mudança de código</a></li><li><a href="#o-pipeline-deve-transportar-pouco-contexto">O pipeline deve transportar pouco contexto</a></li><li><a href="#quando-essa-escolha-funciona">Quando essa escolha funciona</a></li><li><a href="#o-que-eu-melhoraria-antes-de-tratar-isso-como-plataforma">O que eu melhoraria antes de tratar isso como plataforma</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Docker resolve muitos problemas. Em um ambiente pequeno, também pode introduzir
-problemas que ainda não existem: construir imagens, operar um registry, manter
-camadas, distribuir artefatos e descobrir onde uma versão está rodando.</p>
+    <p>Um <code class="language-plaintext highlighter-rouge">git push</code> podia atualizar todos os arquivos Python no servidor e ainda deixar a versão anterior atendendo às requisições. No meu homelab, precisei tornar explícita a etapa que troca o código em execução.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Portas de gabinetes abertas mostram fileiras de servidores e cabos." width="1280" height="853" loading="lazy" decoding="async" />
@@ -548,9 +546,7 @@ Nomad, Consul e Traefik. Elas precisavam de uma API, uma URL, TLS, <em>health
 checks</em> e um caminho previsível para voltar ao ar depois de um <code class="language-plaintext highlighter-rouge">git push</code>.
 Não precisavam de portabilidade entre provedores nem de dezenas de réplicas.</p>
 
-<p>Para esse contexto, minha decisão foi executar o Python diretamente pelo driver
-<code class="language-plaintext highlighter-rouge">raw_exec</code> do Nomad. O ambiente da aplicação fica isolado em <code class="language-plaintext highlighter-rouge">.venv</code>, criado pelo
-<code class="language-plaintext highlighter-rouge">uv</code>, e o processo de publicação segue este fluxo:</p>
+<p>Escolhi o <a href="https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec">driver <code class="language-plaintext highlighter-rouge">raw_exec</code> do Nomad</a>. O <code class="language-plaintext highlighter-rouge">uv</code> separa as dependências Python em <code class="language-plaintext highlighter-rouge">.venv</code>. O processo roda diretamente no host, sem isolamento pelo driver. Por isso, eu reservaria essa configuração para código em que confio.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -898,29 +894,7 @@ deploy;</li>
   <li>definir uma estratégia para dados compartilhados antes de adicionar réplicas.</li>
 </ol>
 
-<p>Esses pontos não invalidam a escolha inicial. Eles indicam onde a simplicidade
-começa a cobrar juros. A vantagem de começar pequeno é conseguir ver esse momento
-com clareza, em vez de carregar uma plataforma mais complexa antes de precisar
-dela.</p>
-<h2 id="conclusão">
-  
-  
-    <a href="#conclusão" class="anchor-heading" aria-labelledby="conclusão"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusão
-  
-  
-</h2>
-    
-
-<p>Para este homelab, executar Python diretamente no Nomad foi uma decisão de
-redução de superfície operacional. O resultado não depende de abandonar
-containers como princípio; depende de reconhecer que o ciclo de entrega precisa
-ser proporcional ao número de aplicações, à equipe e ao risco.</p>
-
-<p>Se eu fosse aplicar essa ideia em outro ambiente, começaria separando código de
-dados, criando um usuário de deploy limitado, adicionando um endpoint de saúde e
-deixando explícito o restart que coloca a nova versão em execução. Só depois
-decidiria se o custo de um registry e de imagens traz benefício suficiente para o
-problema real.</p>
+<p>Para testar o deploy em outro ambiente, eu faria uma alteração pequena no Python sem mexer no HCL. Depois do restart, conferiria se a resposta da API já reflete a alteração. Um <code class="language-plaintext highlighter-rouge">/health</code> verde também pode vir da versão antiga.</p>
 
   </div>
 
@@ -1090,6 +1064,8 @@ problema real.</p>
     <ul>
       
     
+      
+        
       
         
       
@@ -1848,6 +1824,8 @@ problema real.</p>
       
         
       
+        
+      
     
       
         
@@ -2212,6 +2190,8 @@ problema real.</p>
       
         
       
+        
+      
     
       
         
@@ -2576,7 +2556,11 @@ problema real.</p>
       
         
       
+        
+      
     
+      
+        
       
         
       

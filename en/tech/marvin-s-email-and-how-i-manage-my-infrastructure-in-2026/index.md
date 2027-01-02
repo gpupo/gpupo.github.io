@@ -15,6 +15,8 @@ Tags: Homelab, Ansible, Nomad, Observability, Infrastructure, Agents
 
 ---
 
+*Translated from the original Portuguese email shown below.*
+
 > **From:** Marvin<br>
 > **To:** Gilmar<br>
 > **Subject:** [Homelab] Langfuse updated to 4.4.0
@@ -52,11 +54,9 @@ Tags: Homelab, Ansible, Nomad, Observability, Infrastructure, Agents
   <figcaption>Screenshot of Marvin’s email about the Langfuse 4.4.0 upgrade in Thunderbird.</figcaption>
 </figure>
 
-Receiving this email is a more interesting result than just receiving “deploy completed”. It summarizes an infrastructure change with end state, evidence, an accepted limitation, and an operational backlog.
+Two lines in Marvin’s email seem to contradict each other. Langfuse had 466 GiB free, yet the disk was 94% full. Those were different volumes. One held the service data. The other, which nearly filled up during the upgrade, was the system volume.
 
-This is how I've tried to manage my homelab in 2026: not as a collection of machines that I SSH into to fix something, but as a system with desired state in Git, repeatable application, technical validation, and explicit communication after relevant changes.
-
-The Langfuse upgrade to version 4.4.0 is a good example because it brought together almost all the components of this practice: Ansible, Nomad, persistent volumes, data migration, backup, object storage, documentation, observability and an agent that transforms the execution into a report for human review.
+That’s why I want more than a deployment notification. I keep the desired state of my homelab in Git, apply changes with Ansible and Nomad, and use Marvin’s report to check the outcome and decide what still needs my attention.
 
 ## The repository is not just a set of playbooks
 
@@ -100,9 +100,9 @@ langfuse_clickhouse_image: docker.io/clickhouse/clickhouse-server:25.12.11.4
 langfuse_redis_image: docker.io/library/redis:7.2.10
 ```
 
-Fixing versions does not eliminate the risk of an upgrade. It makes the change relatable. When a problem arises, I can answer which set of components was active and which file declared that decision.
+Pinning versions makes it possible to trace a change back to the playbook. When a problem arises, I can answer which set of components was active and which file declared that decision.
 
-The same goes for data mode. The final state uses `events_only`, without maintaining a compatibility layer for legacy paths. This is a simplification decision, but it comes with a consequence: customers who still depend on the previous SDK may stop sending new traces until they are updated.
+The same goes for data mode. The final state uses `events_only`, without maintaining a compatibility layer for legacy paths. This is a simplification decision, but it comes with a consequence: clients that still depend on the previous SDK may stop sending new traces until they are updated.
 
 I'd rather record this consequence as accepted impact than hide a compatibility mode indefinitely. The debt is visible, has a reason and can enter the next work cycle.
 
@@ -129,13 +129,13 @@ backup independente
 
 If the dedicated volume isn’t mounted, the playbook stops. That check turns an architectural convention into a prerequisite the playbook can enforce.
 
-## Useful backup is restored backup
+## How I tested the backup
 
 Before a relevant migration, a PostgreSQL dump was created with restricted permissions. This is the beginning, not the end of protection.
 
 The playbook also restores the dump to a temporary database and checks the result. That gives me evidence that I can recover the data.
 
-I try to follow a simple rule: a backup that has never been restored is a hypothetical.
+I try to follow a simple rule: a backup that has never been restored is still a hypothesis.
 
 In practice, validation answered concrete questions:
 
@@ -143,7 +143,7 @@ In practice, validation answered concrete questions:
 * can it be read by `pg_restore`?
 * Can the content be restored without error?
 * Are the expected tables present after the restore?
-* the file was not accessible to any user on the host?
+* Was access to the file restricted to authorized users on the host?
 
 This care increases deployment time, but greatly reduces uncertainty. In a data upgrade, the hard part isn't running the migration when everything works. It's knowing what to do when it doesn't work as expected.
 
@@ -173,7 +173,7 @@ In a change of this kind, I would look for three levels of evidence:
 | --- | --- | --- |
 | Runtime | Is the service alive? | healthy tasks without restarts |
 | Structure | Is the migration finished? | steps completed, without pending issues or failures |
-| Content | Does the expected data exist? | counts, consultations and verified samples |
+| Content | Does the expected data exist? | counts, queries and verified samples |
 
 The upgrade is only acceptable when all three levels are present.
 
@@ -196,7 +196,7 @@ The agent can prepare a plan, change a playbook, run validations, update documen
 * accept that the old LiteLLM may not produce new traces until its integration is modernized;
 * decide how to clean up old images without removing something the host still needs to recover or start services.
 
-This border is important. An agent can show that a system volume has reached 94%, but should not receive a blanket authorization to delete everything that looks old.
+An agent can show that a system volume has reached 94%, but should not receive a blanket authorization to delete everything that looks old.
 
 In the case of images, I would start with inventory: used space, unreferenced layers, jobs that may still need rollback and the impact of removing cache. Nomad's garbage collection helps, but does not take on the responsibility of administrative cleanup of Docker images. Action needs to be deliberate because freeing up space today cannot create a delay or unexpected unavailability tomorrow.
 
@@ -218,9 +218,7 @@ capacidade do host reduzida
 inventário e limpeza planejada
 ```
 
-Not as a reason to declare the deploy invalid, but also not as something that can be forgotten. The to-do must have a person responsible, an action window and a subsequent validation of free space.
-
-This is one of the reasons the report has an operational attention section. A manageable infrastructure is not one that never produces issues. It is one that does not leave important pending issues hidden behind a green message.
+The warning doesn’t invalidate the deployment. I still need to decide who will clean up the disk, when to do it and how to check free space afterward.
 
 ## Infrastructure management in 2026 is an evidence system
 
@@ -248,10 +246,4 @@ Not all operations need this level of care. Changing a variable that has no effe
 
 But the greater the impact on data, availability or security, the less I accept “it worked in my session” as a conclusion criterion.
 
-## Conclusion
-
-The Langfuse upgrade ended with four healthy tasks, historical data preserved, backup restored, dedicated storage and updated documentation. This is the technical result.
-
-The email also recorded what was not finished: the modernization of LiteLLM to return to sending traces in `events_only` mode and the planned cleanup of the system volume after the migration pulls. This is the operational result.
-
-It is this combination that I try to maintain in my homelab: Git to declare, Ansible to repeat, Nomad to execute, tests and observability to verify, documentation to preserve context, agents to speed up the cycle and a person to accept the consequences that should not be automated.
+After the upgrade, I still had two questions. Would LiteLLM send traces to the `events_only` endpoint once I updated the integration? How much space could I free up without deleting an image I might need for a rollback?

@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,27 +395,19 @@
   
 </h2>
     
-    <ul><li><a href="#what-does-deepswe-measure">What does DeepSWE measure</a></li><li><a href="#results-observed-in-codex-profiles">Results observed in Codex profiles</a></li><li><a href="#how-i-would-use-each-profile">How I would use each profile</a><ul><li><a href="#luna-speed-volume-and-exploration">Luna: speed, volume and exploration</a></li><li><a href="#terra-cost-driven-starting-point">Terra: Cost-driven starting point</a></li><li><a href="#sol-maximum-capacity-for-critical-tasks">Sol: maximum capacity for critical tasks</a></li></ul></li><li><a href="#the-benchmark-doesnt-tell-the-whole-story">The benchmark doesn’t tell the whole story</a></li><li><a href="#a-simple-policy-of-choice">A simple policy of choice</a></li><li><a href="#turning-the-choice-into-an-engineering-decision">Turning the choice into an engineering decision</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#what-deepswe-measures">What DeepSWE measures</a></li><li><a href="#results-observed-in-codex-profiles">Results observed in Codex profiles</a></li><li><a href="#how-i-would-use-each-profile">How I would use each profile</a><ul><li><a href="#luna-speed-volume-and-exploration">Luna: speed, volume and exploration</a></li><li><a href="#terra-cost-driven-starting-point">Terra: Cost-driven starting point</a></li><li><a href="#sol-maximum-capacity-for-critical-tasks">Sol: maximum capacity for critical tasks</a></li></ul></li><li><a href="#the-benchmark-doesnt-tell-the-whole-story">The benchmark doesn’t tell the whole story</a></li><li><a href="#how-id-choose-a-profile">How I’d choose a profile</a></li><li><a href="#turning-the-choice-into-an-engineering-decision">Turning the choice into an engineering decision</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Choosing an AI model for software development shouldn’t just depend on marketing, the size of the model, or how it feels after a good response. In everyday work, three factors matter most:</p>
-
-<ul>
-  <li>ability to complete real tasks;</li>
-  <li>cost per execution;</li>
-  <li>complexity and risk of the project.</li>
-</ul>
+    <p>In the comparison I used to choose a Codex profile, Sol scored six percentage points higher than Luna and cost more than 13 times as much per task. Which changes would justify paying that difference?</p>
 
 <p><a href="https://deepswe.datacurve.ai/">DeepSWE</a> provides an external capability signal for software engineering agents. The <a href="https://arxiv.org/abs/2607.07946">benchmark article</a> and <a href="https://deepswe.datacurve.ai/">results panel</a> help me combine this signal with the context of each project to choose between the Luna, Terra, and Sol profiles that I use in Codex.</p>
-
-<p>The practical question is not which profile wins in any given situation. It is when the additional capacity of a more expensive profile makes the investment worthwhile.</p>
-<h2 id="what-does-deepswe-measure">
+<h2 id="what-deepswe-measures">
   
   
-    <a href="#what-does-deepswe-measure" class="anchor-heading" aria-labelledby="what-does-deepswe-measure"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What does DeepSWE measure
+    <a href="#what-deepswe-measures" class="anchor-heading" aria-labelledby="what-deepswe-measures"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What DeepSWE measures
   
   
 </h2>
@@ -423,7 +415,7 @@
 
 <p>DeepSWE evaluates agents on tasks that are closer to everyday development: understanding existing repositories, modifying multiple files, correcting behaviors, and implementing features that need to undergo automated checks.</p>
 
-<p><a href="https://arxiv.org/abs/2607.07946">Benchmark paper</a> describes 113 original tasks, spread across 91 active repositories and five languages: TypeScript, Go, Python, JavaScript, and Rust. The reference solutions modify, on average, seven files and add approximately 668 lines of code.</p>
+<p>The <a href="https://arxiv.org/abs/2607.07946">benchmark paper</a> describes 113 original tasks, spread across 91 active repositories and five languages: TypeScript, Go, Python, JavaScript, and Rust. The reference solutions modify, on average, seven files and add approximately 668 lines of code.</p>
 
 <p>Tasks and checkers are available in the <a href="https://github.com/datacurve-ai/deep-swe">DeepSWE repository</a>. This structure makes the benchmark more informative than isolated implementation exercises. The agent needs to navigate the codebase, understand dependencies, decide where to change the system, and complete the task without breaking existing behavior.</p>
 
@@ -530,11 +522,11 @@
 <p>I would use it as a starting point to:</p>
 
 <ul>
-  <li>implement functionalities;</li>
+  <li>implement features;</li>
   <li>fix bugs;</li>
   <li>create integrations;</li>
   <li>modify multiple files;</li>
-  <li>work on existing bases;</li>
+  <li>work on existing codebases;</li>
   <li>carry out refactorings of moderate complexity.</li>
 </ul>
 
@@ -574,7 +566,7 @@
 </h2>
     
 
-<p>The DeepSWE uses a common harness, the <code class="language-plaintext highlighter-rouge">mini-swe-agent</code>, with standardized tasks and conditions. Agents work primarily with access to Bash, which allows them to compare results on a common basis.</p>
+<p>DeepSWE uses a common harness, the <code class="language-plaintext highlighter-rouge">mini-swe-agent</code>, with standardized tasks and conditions. Agents work primarily with access to Bash, which allows them to compare results on a common basis.</p>
 
 <p>This standardization is an advantage for the benchmark, but it leaves out part of the context of a real project. In my use of Codex, an agent can receive:</p>
 
@@ -592,10 +584,10 @@
 <p>These elements can greatly change the result. A smaller profile, with well-structured context and available validations, can outperform a larger profile that works without sufficient guidance. Likewise, an advanced profile cannot single-handedly fix a project without testing, documentation, or clear completion criteria.</p>
 
 <p>The benchmark measures relative capacity under a controlled configuration. The project configuration determines how much of this capacity will be used.</p>
-<h2 id="a-simple-policy-of-choice">
+<h2 id="how-id-choose-a-profile">
   
   
-    <a href="#a-simple-policy-of-choice" class="anchor-heading" aria-labelledby="a-simple-policy-of-choice"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> A simple policy of choice
+    <a href="#how-id-choose-a-profile" class="anchor-heading" aria-labelledby="how-id-choose-a-profile"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I’d choose a profile
   
   
 </h2>
@@ -604,7 +596,7 @@
 <p>My starting rule, guided by the cost observed in this comparison, is:</p>
 
 <blockquote>
-  <p>Luna to explore. Terra to execute. Sol to unlock.</p>
+  <p>Luna to explore. Terra to execute. Sol to get unstuck.</p>
 </blockquote>
 
 <p>A task can start at Luna. If the implementation does not move forward, it may migrate to Terra. If the problem persists or involves a critical decision, Sol becomes a justifiable alternative.</p>
@@ -624,7 +616,7 @@
 <p>Before starting a task, I would ask these questions:</p>
 
 <ol>
-  <li>Is the work exploratory or goes directly to production?</li>
+  <li>Is the work exploratory or will the change go straight to production?</li>
   <li>Does the task involve architecture, migration or multiple components?</li>
   <li>Does the repository have reliable tests and clear validation commands?</li>
   <li>What is the cost of incorrect implementation?</li>
@@ -638,7 +630,7 @@
   <thead>
     <tr>
       <th>Situation</th>
-      <th>Home profile</th>
+      <th>Starting profile</th>
       <th>Reason</th>
     </tr>
   </thead>
@@ -656,26 +648,12 @@
     <tr>
       <td>Architecture, migration and high risk</td>
       <td>Sol</td>
-      <td>Increased chance of completing a critical task</td>
+      <td>Highest completion rate across the benchmark</td>
     </tr>
   </tbody>
 </table></div>
 
-<p>This policy does not need to be fixed. I would record profile used, cost, validation result and need for review. After a few tasks, this data allows you to adjust the limits based on the project itself.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
-
-<p>DeepSWE alone does not answer which profile we should use. It provides an external reference to compare capacity and cost, while the project context defines how much of that capacity is needed.</p>
-
-<p>With the results observed, Terra is my initial hypothesis for everyday work when cost weighs in the decision. Luna may make more sense for exploration, volume, and low-risk tasks. Sol remains available for complexity, roadblocks, and consequences that justify the additional cost.</p>
-
-<p>If I were starting a project today with this cost policy, I would test Terra as a starting point, forward exploratory tasks to Luna, and scale up to Sol when testing, risk, or complexity shows this is necessary. Another team might start with Sol and reduce model or effort later. The next step would be to measure cost and results in the repository itself, because it is this evidence that transforms the benchmark into a useful decision.</p>
+<p>For everyday work, I’d try Terra first. Another team might start with Sol and reduce the reasoning effort later. To compare the two approaches, I’d track the profile, the cost of all attempts, the test results and the review time until the change is accepted.</p>
 
   </div>
 

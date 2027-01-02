@@ -15,7 +15,7 @@ Tags: Arquitectura, Infraestructura, Costes, Operaciones
 
 ---
 
-Los microservicios, las arquitecturas serverless, el big data y los sistemas a escala web pueden ser excelentes opciones. El problema comienza cuando la tecnología se convierte en un requisito previo para que un sistema parezca importante.
+Si reparto una operación entre dos servicios y el segundo deja de responder, ¿puedo repetir la llamada sin ejecutar la operación dos veces? Al elegir entre un monolito y los microservicios, esa pregunta me importa más que el tamaño que imagino que tendrá el sistema dentro de unos años.
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Las vigas metálicas forman una serie de triángulos a lo largo de un puente sobre un río." width="800" height="400" loading="lazy" decoding="async">
@@ -30,14 +30,14 @@ La propia solución puede introducir complejidad que el problema original no ten
 
 Con una arquitectura sencilla, quien se incorpora al equipo puede contribuir antes. También resulta más fácil diagnosticar un fallo y hay que tocar menos partes del sistema para hacer un cambio pequeño.
 
-Antes de añadir una tecnología, la pregunta que me hago es: “¿hace esto que el sistema sea fundamentalmente más simple a largo plazo?” Si la respuesta depende de una promesa que es difícil de medir, el coste ya merece ser tratado como un riesgo.
+Antes de añadir una tecnología, elegiría un cambio frecuente y compararía los pasos que exige hoy con los que exigiría la arquitectura propuesta. Si cuesta demostrar el ahorro, ya tengo un coste que investigar.
 
 ## La robustez no es la ausencia de fallos
 {: id="la-robustez-no-es-la-ausencia-de-defectos"}
 
 Para evaluar la robustez, me fijaría en la capacidad del equipo para entender, detectar y contener los fallos.
 
-Cuantos más componentes y conexiones haya, más combinaciones de fallos aparecerán. Un monolito bien probado y bien operado en una máquina puede tener un comportamiento más predecible que docenas de servicios distribuidos que el equipo no domina.
+Cuantos más componentes y conexiones haya, más combinaciones de fallos aparecerán. Un monolito bien probado que el equipo sabe mantener en una sola máquina puede ser más predecible que decenas de servicios distribuidos que apenas conoce.
 
 Revisaría estos puntos.
 
@@ -53,6 +53,6 @@ La nube puede compensar por la elasticidad, los servicios gestionados o las vari
 
 La elección entre la nube y un servidor propio puede cambiar con el tiempo. Al comparar el coste total, tendría en cuenta la operación, la transferencia de datos, la disponibilidad, los conocimientos del equipo y el esfuerzo de migrar a otra plataforma.
 
-Cuando las compensaciones también involucran el dominio, la estructura de los equipos y los objetivos de negocio, el trabajo de [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) conecta estas decisiones con la evolución técnica del sistema.
+Cuando entran en juego el dominio, la estructura de los equipos y los objetivos de negocio, [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) conecta estas decisiones con la evolución técnica del sistema.
 
-La redundancia puede aumentar tanto la robustez como el coste. Un servicio gestionado puede ahorrar trabajo y a la vez encarecer la factura o aumentar la dependencia del proveedor. Elegiría la arquitectura que deje claras esas contrapartidas para el proyecto concreto, aunque use tecnología más antigua.
+La redundancia puede aumentar tanto la robustez como el coste. Un servicio gestionado puede ahorrar trabajo y a la vez encarecer la factura o aumentar la dependencia del proveedor. En el ejemplo de los dos servicios, incluiría en la comparación el trabajo de averiguar si el segundo terminó su parte cuando la respuesta no llegó.

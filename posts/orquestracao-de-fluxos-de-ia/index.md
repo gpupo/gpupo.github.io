@@ -59,13 +59,13 @@ O Airflow, por sua vez, ganhou suporte próprio para LLMs e agentes. O [Common A
 
 ## O critério que eu usaria
 
-Começaria descrevendo o fluxo sem mencionar uma ferramenta. Depois perguntaria:
+Antes de escolher uma ferramenta, eu descreveria o fluxo e faria seis perguntas.
 
-- o estado precisa sobreviver entre execuções;
-- as ações têm efeitos colaterais;
-- o fluxo precisa de aprovação humana;
-- o código será testado e revisado;
-- quem fará a manutenção daqui a seis meses;
-- qual parte pode falhar sem interromper o negócio.
+- Que estado precisa sobreviver de uma execução para outra?
+- Que ações têm efeitos colaterais?
+- Onde é preciso pedir aprovação a uma pessoa?
+- Como vamos testar e revisar o código?
+- Quem vai manter o fluxo daqui a seis meses?
+- Que etapa pode falhar sem interromper a operação?
 
-Ferramenta visual ajuda a aprender. Código ajuda a controlar. Automação conecta sistemas. Orquestrador de dados sustenta execução previsível. A escolha fica mais clara quando o fluxo real vem antes da lista de produtos.
+Se o fluxo parar logo depois de atualizar o CRM, por exemplo, eu quero saber como retomar o trabalho sem repetir a atualização. É esse o teste que eu faria no protótipo.

@@ -44,7 +44,7 @@ Translating everything into English can also change domain terms. A product name
 
 Before changing the language of the prompts, I would create a set of real examples and compare the two versions on the same model. The test should measure:
 
-1. input tokens;
+1. input and output token counts, tracked separately;
 2. latency;
 3. estimated cost;
 4. rate of correct answers;
@@ -54,4 +54,4 @@ A tokenizer can be used to estimate the size, but the final price must be calcul
 
 It's also worth testing mixed prompts. Technical terms, API names and commands can remain in the language used by the documentation, while the explanation and output remain in Portuguese. This option must meet the same quality and cost criteria.
 
-I’d switch languages only if the comparison showed savings without a meaningful drop in answer quality.
+I’d switch languages only if the comparison showed savings after accounting for review time, without a meaningful drop in answer quality.

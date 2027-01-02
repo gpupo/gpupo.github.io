@@ -22,22 +22,13 @@ He estado siguiendo experiencias con subagentes y probando formas de separar el 
   <figcaption>La Orquesta Sinfónica de Cincinnati. Quincena Musical / <a href="https://commons.wikimedia.org/wiki/File:Cincinnati_Symphony_Orchestra_Wikivoyage_FTT.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-La distinción más útil, para mí, es entre hacer todo en un solo paso y separar el trabajo en papeles que pueden ser inspeccionados. Estos roles pueden ser asumidos por un solo agente en diferentes momentos o distribuidos entre varios agentes.
-
-Un posible flujo separa:
-
-- planificación;
-- definición de los ensayos;
-- aplicación;
-- revisión.
-
-Primero viene el plan. Luego los criterios de aceptación, implementación y revisión de la diferencia. La separación no determina cuántos agentes deben participar; solo hace explícito lo que debe producirse y verificarse en cada momento.
+Antes de decidir cuántos agentes usar, distinguiría qué quiero revisar en cada etapa. Puedo pedir al mismo agente que planifique el cambio, defina las pruebas, implemente el código y después revise el diff. ¿En qué momento compensaría incorporar a otro?
 
 ## Lo que la división resuelve
 
 Cuando todo sucede en un solo paso, el agente debe interpretar el objetivo, decidir la estrategia, editar los archivos y evaluar el resultado en sí, lo que centra muchas decisiones en una salida difícil de auditar.
 
-Cuando se separan los papeles, cada paso produce un artefacto que puede ser inspeccionado. El plan puede ser fijado antes del código. La prueba puede ser discutida antes de que la implementación cree una falsa sensación de progreso. La revisión recibe un cambio concreto, no solo una promesa de que la tarea se completó.
+Al separar las responsabilidades, cada paso produce un artefacto que puede ser inspeccionado. Puedo corregir el plan antes de escribir código y discutir las pruebas antes de que la implementación cree una falsa sensación de progreso. La revisión recibe un cambio concreto, no solo una promesa de que la tarea se completó.
 
 La división no crea automáticamente capacidad, sino que crea puntos de control incluso cuando el mismo agente realiza todos los pasos.
 
@@ -45,11 +36,11 @@ La división no crea automáticamente capacidad, sino que crea puntos de control
 
 Para que el flujo funcione, definiría una entrada y una salida para cada rol. Por ejemplo:
 
-| Paso | Entrada | Producto previsto |
+| Paso | Entrada | Resultado esperado |
 | --- | --- | --- |
 | Planificación | problema, contexto y restricciones | plan con archivos y riesgos |
-| Ensayos | plan y comportamiento esperado | casos de aceptación |
-| Aplicación | plan y pruebas aprobados | diff ejecutable |
+| Pruebas | plan y comportamiento esperado | casos de aceptación |
+| Implementación | plan aprobado y pruebas | cambio que se pueda probar |
 | Revisión | diff, pruebas y contexto | conclusiones y decisión de aprobación |
 
 Con un solo agente, hay menos coordinación y mayor continuidad de contexto, pero la revisión puede repetir los mismos supuestos utilizados en la implementación. Con múltiples agentes, puede obtener una segunda lectura o ejecutar partes independientes en paralelo, a costa de más contexto, coordinación y consumo.
@@ -62,4 +53,4 @@ Mantendría la aprobación humana cuando el plan cambia la arquitectura, toca da
 
 También es importante evitar un flujo donde todos los pasos comparten la misma suposición errónea. Sigue siendo necesario realizar pruebas independientes, revisar con criterios claros y ejecutarlas en un entorno controlado, con uno o varios agentes.
 
-Primero separaría los artefactos y los puntos de control, luego decidiría si el mismo agente debe pasar por todos los pasos o si alguno de ellos justifica a un agente independiente. La elección depende de la complejidad, el coste de la coordinación, la necesidad de paralelismo y el riesgo de que una revisión repita los mismos supuestos que la implementación.
+Primero separaría los artefactos y los puntos de control. Luego decidiría si el mismo agente debe pasar por todos los pasos o si alguno de ellos justifica a un agente independiente. La elección depende de la complejidad, el coste de la coordinación, la necesidad de paralelismo y el riesgo de que una revisión repita los mismos supuestos que la implementación.

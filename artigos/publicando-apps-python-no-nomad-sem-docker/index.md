@@ -10,9 +10,7 @@ Tags: Python, Nomad, DevOps, Deploy, Homelab
 
 ---
 
-Docker resolve muitos problemas. Em um ambiente pequeno, também pode introduzir
-problemas que ainda não existem: construir imagens, operar um registry, manter
-camadas, distribuir artefatos e descobrir onde uma versão está rodando.
+Um `git push` podia atualizar todos os arquivos Python no servidor e ainda deixar a versão anterior atendendo às requisições. No meu homelab, precisei tornar explícita a etapa que troca o código em execução.
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Portas de gabinetes abertas mostram fileiras de servidores e cabos." width="1280" height="853" loading="lazy" decoding="async">
@@ -24,9 +22,7 @@ Nomad, Consul e Traefik. Elas precisavam de uma API, uma URL, TLS, *health
 checks* e um caminho previsível para voltar ao ar depois de um `git push`.
 Não precisavam de portabilidade entre provedores nem de dezenas de réplicas.
 
-Para esse contexto, minha decisão foi executar o Python diretamente pelo driver
-`raw_exec` do Nomad. O ambiente da aplicação fica isolado em `.venv`, criado pelo
-`uv`, e o processo de publicação segue este fluxo:
+Escolhi o [driver `raw_exec` do Nomad](https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec). O `uv` separa as dependências Python em `.venv`. O processo roda diretamente no host, sem isolamento pelo driver. Por isso, eu reservaria essa configuração para código em que confio.
 
 ```text
 git push
@@ -253,20 +249,4 @@ Eu colocaria estas evoluções antes de aumentar muito o número de serviços:
    deploy;
 5. definir uma estratégia para dados compartilhados antes de adicionar réplicas.
 
-Esses pontos não invalidam a escolha inicial. Eles indicam onde a simplicidade
-começa a cobrar juros. A vantagem de começar pequeno é conseguir ver esse momento
-com clareza, em vez de carregar uma plataforma mais complexa antes de precisar
-dela.
-
-## Conclusão
-
-Para este homelab, executar Python diretamente no Nomad foi uma decisão de
-redução de superfície operacional. O resultado não depende de abandonar
-containers como princípio; depende de reconhecer que o ciclo de entrega precisa
-ser proporcional ao número de aplicações, à equipe e ao risco.
-
-Se eu fosse aplicar essa ideia em outro ambiente, começaria separando código de
-dados, criando um usuário de deploy limitado, adicionando um endpoint de saúde e
-deixando explícito o restart que coloca a nova versão em execução. Só depois
-decidiria se o custo de um registry e de imagens traz benefício suficiente para o
-problema real.
+Para testar o deploy em outro ambiente, eu faria uma alteração pequena no Python sem mexer no HCL. Depois do restart, conferiria se a resposta da API já reflete a alteração. Um `/health` verde também pode vir da versão antiga.

@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -397,13 +397,13 @@
   
 </h2>
     
-    <ul><li><a href="#what-happens-after-python-starts">What happens after Python starts?</a></li><li><a href="#three-boundaries-that-make-deployments-easier-to-manage">Three boundaries that make deployments easier to manage</a></li><li><a href="#what-nomad-needs-to-know">What Nomad needs to know</a></li><li><a href="#why-nomad-job-run-can-leave-the-old-code-running">Why nomad job run can leave the old code running</a></li><li><a href="#what-the-deployment-pipeline-needs-to-know">What the deployment pipeline needs to know</a></li><li><a href="#when-this-choice-works">When this choice works</a></li><li><a href="#what-id-improve-before-turning-this-into-a-platform">What I’d improve before turning this into a platform</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#what-happens-after-python-starts">What happens after Python starts?</a></li><li><a href="#three-boundaries-that-make-deployments-easier-to-manage">Three boundaries that make deployments easier to manage</a></li><li><a href="#what-nomad-needs-to-know">What Nomad needs to know</a></li><li><a href="#why-nomad-job-run-can-leave-the-old-code-running">Why nomad job run can leave the old code running</a></li><li><a href="#what-the-deployment-pipeline-needs-to-know">What the deployment pipeline needs to know</a></li><li><a href="#when-this-choice-works">When this choice works</a></li><li><a href="#what-id-improve-before-turning-this-into-a-platform">What I’d improve before turning this into a platform</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Docker solves many problems. In a small environment, it can also introduce problems that don’t yet exist: building images, operating a registry, maintaining layers, distributing artifacts, and figuring out where a version is running.</p>
+    <p>A <code class="language-plaintext highlighter-rouge">git push</code> could update every Python file on the server while the old version kept serving requests. In my homelab, I had to make the step that reloads the code explicit.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Rows of servers and cables are visible through open cabinet doors." width="1280" height="853" loading="lazy" decoding="async" />
@@ -412,7 +412,7 @@
 
 <p>I had a few internal Python apps to deploy in my homelab with Nomad, Consul and Traefik. They needed an API, a URL, TLS, health checks and a predictable way to come back online after a <code class="language-plaintext highlighter-rouge">git push</code>. I didn’t need dozens of replicas or the ability to move between providers.</p>
 
-<p>For this context, my decision was to run Python directly through Nomad’s <code class="language-plaintext highlighter-rouge">raw_exec</code> driver. The application environment is isolated in <code class="language-plaintext highlighter-rouge">.venv</code>, created by <code class="language-plaintext highlighter-rouge">uv</code>, and the publication process follows this flow:</p>
+<p>I chose <a href="https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec">Nomad’s <code class="language-plaintext highlighter-rouge">raw_exec</code> driver</a>. The <code class="language-plaintext highlighter-rouge">.venv</code> that <code class="language-plaintext highlighter-rouge">uv</code> creates keeps Python dependencies separate. The driver runs the process directly on the host without isolation, so I’d reserve this setup for code I trust.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -468,7 +468,7 @@
 </h2>
     
 
-<p>My organization separates code, data, and operational identity.</p>
+<p>I keep separate sets of resources for code, data, and operational identity.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -478,13 +478,13 @@
 └── data/     ← uploads, SQLite, logs e outros dados persistentes
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p><code class="language-plaintext highlighter-rouge">current/</code> is disposable. If the directory is lost, I can recreate it with a <code class="language-plaintext highlighter-rouge">git clone</code> and <code class="language-plaintext highlighter-rouge">uv sync</code>. <code class="language-plaintext highlighter-rouge">data/</code> does not participate in this disposal; needs backup, own permissions, and an explicit decision about recovery.</p>
+<p><code class="language-plaintext highlighter-rouge">current/</code> is disposable. If the directory is lost, I can recreate it with a <code class="language-plaintext highlighter-rouge">git clone</code> and <code class="language-plaintext highlighter-rouge">uv sync</code>. I keep <code class="language-plaintext highlighter-rouge">data/</code> across deployments. It needs separate permissions, backups and a recovery plan.</p>
 
 <p>This distinction avoids a common mistake in simple deployments: treating the entire application directory as if it had the same life cycle. Code must be replaceable. Data needs to survive replacement.</p>
 
 <p>The second limit is identity. The pipeline uses a user dedicated to deployment, not a personal account or <code class="language-plaintext highlighter-rouge">root</code>. In my case, this user can query the cluster and perform only the operations necessary to plan, apply and restart jobs.</p>
 
-<p>This is not a complete security border. In a more sensitive infrastructure, I would replace <code class="language-plaintext highlighter-rouge">sudo</code> broad permissions with Nomad ACLs, namespace policies, and a secret manager. Still, limiting the pipeline account already greatly reduces the risk of turning a CI key into unrestricted administrative access to the host.</p>
+<p>This is not a complete security boundary. In a more sensitive infrastructure, I would replace <code class="language-plaintext highlighter-rouge">sudo</code> broad permissions with Nomad ACLs, namespace policies, and a secret manager. Still, limiting the pipeline account already greatly reduces the risk of turning a CI key into unrestricted administrative access to the host.</p>
 <h2 id="what-nomad-needs-to-know">
   
   
@@ -620,7 +620,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 
 <p><code class="language-plaintext highlighter-rouge">plan</code> makes a specification change visible before applying it. <code class="language-plaintext highlighter-rouge">restart</code> restarts the process within the existing allocation, causing it to load the content that was just downloaded by Git. The <code class="language-plaintext highlighter-rouge">-on-error=fail</code> parameter also prevents an execution without TTY from stopping waiting for a confirmation that the runner cannot respond to.</p>
 
-<p>There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that cannot accept this range, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.</p>
+<p>There is a cost: a restart may cause brief unavailability when there is a single replica. For applications that can’t tolerate downtime, I would use more than one allocation, a workload-compatible update strategy, and a way to share or externalize state.</p>
 <h2 id="what-the-deployment-pipeline-needs-to-know">
   
   
@@ -701,7 +701,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
 
 <p>The flow already delivers applications, but it is not yet a finished platform.</p>
 
-<p>I would put these evolutions before increasing the number of services too much:</p>
+<p>Before adding many more services, I’d make five changes.</p>
 
 <ol>
   <li>automate rollback of both the Nomad job and the Git checkout to their previous versions;</li>
@@ -711,19 +711,7 @@ sudo </span>nomad job plan deploy/minha-aplicacao.nomad.hcl
   <li>Define a strategy for shared data before adding replicas.</li>
 </ol>
 
-<p>These points do not invalidate the initial choice. They indicate where simplicity starts to take its toll. The advantage of starting small is being able to see this moment clearly, rather than loading a more complex platform before you need it.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
-
-<p>For this homelab, running Python directly on Nomad was a decision to reduce operational surface. The result does not depend on abandoning containers as a principle; it depends on recognizing that the delivery cycle needs to be proportionate to the number of applications, the team and the risk.</p>
-
-<p>If I were to apply this idea in another environment, I would start by separating code from data, creating a limited deploy user, adding a health endpoint and making the restart that puts the new version running explicit. Only then would I decide whether the cost of a registry and images brings enough benefit to the real problem.</p>
+<p>To test this deployment in another environment, I’d make a small change to the Python code and leave the HCL alone. After the restart, I’d check that the API response reflects the change. The old version could pass the <code class="language-plaintext highlighter-rouge">/health</code> check too.</p>
 
   </div>
 

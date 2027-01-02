@@ -36,7 +36,7 @@ Cada paso tiene una responsabilidad diferente:
 
 - el OCR convierte la imagen en texto;
 - los conversores extraen el contenido de los PDF;
-- las reglas tratan con formatos conocidos y archivos protegidos por contraseña;
+- las reglas se aplican a formatos conocidos y archivos protegidos por contraseña;
 - un modelo local interpreta el contenido y propone metadatos;
 - el sistema mueve el original al destino;
 - Markdown conserva una copia que se puede buscar para la auditoría.
@@ -55,4 +55,4 @@ Los documentos pueden contener información financiera, personal y contractual, 
 
 Si hay poca confianza en el nombre propuesto, evitaría cambiarlo sin avisar. Dejaría los casos dudosos en una cola de revisión con el documento original, el texto extraído y la sugerencia juntos.
 
-Para saber si la automatización funciona, me haría dos preguntas. ¿Tomo menos decisiones repetitivas? ¿Puedo reconstruir lo que pasó con cada documento?
+Si encuentro una factura en la carpeta equivocada, quiero poder reconstruir el recorrido desde el texto extraído hasta la decisión de guardarla allí.

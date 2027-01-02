@@ -67,6 +67,8 @@
 <meta property="og:url" content="https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
 <meta property="og:image" content="https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png" />
+<meta property="og:image:height" content="578" />
+<meta property="og:image:width" content="764" />
 <meta property="og:image:alt" content="Screenshot of Marvin's email about upgrading Langfuse to version 4.4.0" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-08-04T00:00:00-03:00" />
@@ -77,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"A Langfuse upgrade shows how I combine Ansible, Nomad, tested backups, documentation, and agents to run my homelab.","headline":"Marvin’s email and how I manage my infrastructure in 2026","image":{"alt":"Screenshot of Marvin's email about upgrading Langfuse to version 4.4.0","url":"https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/"},"url":"https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2026-08-04T00:00:00-03:00","datePublished":"2026-08-04T00:00:00-03:00","description":"A Langfuse upgrade shows how I combine Ansible, Nomad, tested backups, documentation, and agents to run my homelab.","headline":"Marvin’s email and how I manage my infrastructure in 2026","image":{"alt":"Screenshot of Marvin's email about upgrading Langfuse to version 4.4.0","width":764,"height":578,"url":"https://www.gpupo.com/assets/images/langfuse-upgrade-4-4-0-email.png","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/"},"url":"https://www.gpupo.com/en/tech/marvin-s-email-and-how-i-manage-my-infrastructure-in-2026/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -172,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,13 +397,15 @@
   
 </h2>
     
-    <ul><li><a href="#the-repository-is-not-just-a-set-of-playbooks">The repository is not just a set of playbooks</a></li><li><a href="#the-desired-state-needs-to-declare-versions-and-limits">The desired state needs to declare versions and limits</a></li><li><a href="#what-i-check-before-pulling-an-image">What I check before pulling an image</a></li><li><a href="#useful-backup-is-restored-backup">Useful backup is restored backup</a></li><li><a href="#nomad-is-the-execution-layer-not-the-only-evidence">Nomad is the execution layer, not the only evidence</a></li><li><a href="#counting-the-data-is-part-of-the-migration">Counting the data is part of the migration</a></li><li><a href="#documentation-is-a-deployment-step">Documentation is a deployment step</a></li><li><a href="#agents-execute-people-accept-consequences">Agents execute; people accept consequences</a></li><li><a href="#what-the-disk-alert-actually-says">What the disk alert actually says</a></li><li><a href="#infrastructure-management-in-2026-is-an-evidence-system">Infrastructure management in 2026 is an evidence system</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#the-repository-is-not-just-a-set-of-playbooks">The repository is not just a set of playbooks</a></li><li><a href="#the-desired-state-needs-to-declare-versions-and-limits">The desired state needs to declare versions and limits</a></li><li><a href="#what-i-check-before-pulling-an-image">What I check before pulling an image</a></li><li><a href="#how-i-tested-the-backup">How I tested the backup</a></li><li><a href="#nomad-is-the-execution-layer-not-the-only-evidence">Nomad is the execution layer, not the only evidence</a></li><li><a href="#counting-the-data-is-part-of-the-migration">Counting the data is part of the migration</a></li><li><a href="#documentation-is-a-deployment-step">Documentation is a deployment step</a></li><li><a href="#agents-execute-people-accept-consequences">Agents execute; people accept consequences</a></li><li><a href="#what-the-disk-alert-actually-says">What the disk alert actually says</a></li><li><a href="#infrastructure-management-in-2026-is-an-evidence-system">Infrastructure management in 2026 is an evidence system</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <blockquote>
+    <p><em>Translated from the original Portuguese email shown below.</em></p>
+
+<blockquote>
   <p><strong>From:</strong> Marvin<br />
 <strong>To:</strong> Gilmar<br />
 <strong>Subject:</strong> [Homelab] Langfuse updated to 4.4.0</p>
@@ -442,11 +446,9 @@
   <figcaption>Screenshot of Marvin’s email about the Langfuse 4.4.0 upgrade in Thunderbird.</figcaption>
 </figure>
 
-<p>Receiving this email is a more interesting result than just receiving “deploy completed”. It summarizes an infrastructure change with end state, evidence, an accepted limitation, and an operational backlog.</p>
+<p>Two lines in Marvin’s email seem to contradict each other. Langfuse had 466 GiB free, yet the disk was 94% full. Those were different volumes. One held the service data. The other, which nearly filled up during the upgrade, was the system volume.</p>
 
-<p>This is how I’ve tried to manage my homelab in 2026: not as a collection of machines that I SSH into to fix something, but as a system with desired state in Git, repeatable application, technical validation, and explicit communication after relevant changes.</p>
-
-<p>The Langfuse upgrade to version 4.4.0 is a good example because it brought together almost all the components of this practice: Ansible, Nomad, persistent volumes, data migration, backup, object storage, documentation, observability and an agent that transforms the execution into a report for human review.</p>
+<p>That’s why I want more than a deployment notification. I keep the desired state of my homelab in Git, apply changes with Ansible and Nomad, and use Marvin’s report to check the outcome and decide what still needs my attention.</p>
 <h2 id="the-repository-is-not-just-a-set-of-playbooks">
   
   
@@ -517,9 +519,9 @@
 <span class="na">langfuse_redis_image</span><span class="pi">:</span> <span class="s">docker.io/library/redis:7.2.10</span>
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Fixing versions does not eliminate the risk of an upgrade. It makes the change relatable. When a problem arises, I can answer which set of components was active and which file declared that decision.</p>
+<p>Pinning versions makes it possible to trace a change back to the playbook. When a problem arises, I can answer which set of components was active and which file declared that decision.</p>
 
-<p>The same goes for data mode. The final state uses <code class="language-plaintext highlighter-rouge">events_only</code>, without maintaining a compatibility layer for legacy paths. This is a simplification decision, but it comes with a consequence: customers who still depend on the previous SDK may stop sending new traces until they are updated.</p>
+<p>The same goes for data mode. The final state uses <code class="language-plaintext highlighter-rouge">events_only</code>, without maintaining a compatibility layer for legacy paths. This is a simplification decision, but it comes with a consequence: clients that still depend on the previous SDK may stop sending new traces until they are updated.</p>
 
 <p>I’d rather record this consequence as accepted impact than hide a compatibility mode indefinitely. The debt is visible, has a reason and can enter the next work cycle.</p>
 <h2 id="what-i-check-before-pulling-an-image">
@@ -558,10 +560,10 @@ backup independente
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>If the dedicated volume isn’t mounted, the playbook stops. That check turns an architectural convention into a prerequisite the playbook can enforce.</p>
-<h2 id="useful-backup-is-restored-backup">
+<h2 id="how-i-tested-the-backup">
   
   
-    <a href="#useful-backup-is-restored-backup" class="anchor-heading" aria-labelledby="useful-backup-is-restored-backup"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Useful backup is restored backup
+    <a href="#how-i-tested-the-backup" class="anchor-heading" aria-labelledby="how-i-tested-the-backup"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> How I tested the backup
   
   
 </h2>
@@ -571,7 +573,7 @@ backup independente
 
 <p>The playbook also restores the dump to a temporary database and checks the result. That gives me evidence that I can recover the data.</p>
 
-<p>I try to follow a simple rule: a backup that has never been restored is a hypothetical.</p>
+<p>I try to follow a simple rule: a backup that has never been restored is still a hypothesis.</p>
 
 <p>In practice, validation answered concrete questions:</p>
 
@@ -580,7 +582,7 @@ backup independente
   <li>can it be read by <code class="language-plaintext highlighter-rouge">pg_restore</code>?</li>
   <li>Can the content be restored without error?</li>
   <li>Are the expected tables present after the restore?</li>
-  <li>the file was not accessible to any user on the host?</li>
+  <li>Was access to the file restricted to authorized users on the host?</li>
 </ul>
 
 <p>This care increases deployment time, but greatly reduces uncertainty. In a data upgrade, the hard part isn’t running the migration when everything works. It’s knowing what to do when it doesn’t work as expected.</p>
@@ -641,7 +643,7 @@ backup independente
     <tr>
       <td>Content</td>
       <td>Does the expected data exist?</td>
-      <td>counts, consultations and verified samples</td>
+      <td>counts, queries and verified samples</td>
     </tr>
   </tbody>
 </table></div>
@@ -681,7 +683,7 @@ backup independente
   <li>decide how to clean up old images without removing something the host still needs to recover or start services.</li>
 </ul>
 
-<p>This border is important. An agent can show that a system volume has reached 94%, but should not receive a blanket authorization to delete everything that looks old.</p>
+<p>An agent can show that a system volume has reached 94%, but should not receive a blanket authorization to delete everything that looks old.</p>
 
 <p>In the case of images, I would start with inventory: used space, unreferenced layers, jobs that may still need rollback and the impact of removing cache. Nomad’s garbage collection helps, but does not take on the responsibility of administrative cleanup of Docker images. Action needs to be deliberate because freeing up space today cannot create a delay or unexpected unavailability tomorrow.</p>
 <h2 id="what-the-disk-alert-actually-says">
@@ -715,9 +717,7 @@ capacidade do host reduzida
 inventário e limpeza planejada
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Not as a reason to declare the deploy invalid, but also not as something that can be forgotten. The to-do must have a person responsible, an action window and a subsequent validation of free space.</p>
-
-<p>This is one of the reasons the report has an operational attention section. A manageable infrastructure is not one that never produces issues. It is one that does not leave important pending issues hidden behind a green message.</p>
+<p>The warning doesn’t invalidate the deployment. I still need to decide who will clean up the disk, when to do it and how to check free space afterward.</p>
 <h2 id="infrastructure-management-in-2026-is-an-evidence-system">
   
   
@@ -764,20 +764,8 @@ Aceite humano de riscos e pendências
 <p>Not all operations need this level of care. Changing a variable that has no effect on persistent data is different from moving an observability platform to a new event model.</p>
 
 <p>But the greater the impact on data, availability or security, the less I accept “it worked in my session” as a conclusion criterion.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
 
-<p>The Langfuse upgrade ended with four healthy tasks, historical data preserved, backup restored, dedicated storage and updated documentation. This is the technical result.</p>
-
-<p>The email also recorded what was not finished: the modernization of LiteLLM to return to sending traces in <code class="language-plaintext highlighter-rouge">events_only</code> mode and the planned cleanup of the system volume after the migration pulls. This is the operational result.</p>
-
-<p>It is this combination that I try to maintain in my homelab: Git to declare, Ansible to repeat, Nomad to execute, tests and observability to verify, documentation to preserve context, agents to speed up the cycle and a person to accept the consequences that should not be automated.</p>
+<p>After the upgrade, I still had two questions. Would LiteLLM send traces to the <code class="language-plaintext highlighter-rouge">events_only</code> endpoint once I updated the integration? How much space could I free up without deleting an image I might need for a rollback?</p>
 
   </div>
 

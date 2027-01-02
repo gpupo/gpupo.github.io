@@ -61,8 +61,8 @@
 <meta property="og:title" content="Simplicidade, robustez e custo: três critérios para a arquitetura" />
 <meta name="author" content="Gilmar Pupo" />
 <meta property="og:locale" content="pt_BR" />
-<meta name="description" content="Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa." />
-<meta property="og:description" content="Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa." />
+<meta name="description" content="Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo." />
+<meta property="og:description" content="Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo." />
 <link rel="canonical" href="https://www.gpupo.com/posts/simplicidade-robustez-e-custo/" />
 <meta property="og:url" content="https://www.gpupo.com/posts/simplicidade-robustez-e-custo/" />
 <meta property="og:site_name" content="Gilmar Pupo" />
@@ -79,7 +79,7 @@
 <meta name="twitter:site" content="@" />
 <meta name="twitter:creator" content="@Gilmar Pupo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2025-08-04T21:27:00-03:00","datePublished":"2025-08-04T21:27:00-03:00","description":"Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa.","headline":"Simplicidade, robustez e custo: três critérios para a arquitetura","image":{"alt":"Vigas metálicas formam triângulos ao longo de uma ponte sobre um rio.","width":800,"height":400,"url":"https://www.gpupo.com/assets/images/simplicidade-robustez-e-custo/truss.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/simplicidade-robustez-e-custo/"},"url":"https://www.gpupo.com/posts/simplicidade-robustez-e-custo/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gilmar Pupo","url":"https://www.gpupo.com/autores/gilmar-pupo/"},"dateModified":"2025-08-04T21:27:00-03:00","datePublished":"2025-08-04T21:27:00-03:00","description":"Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo.","headline":"Simplicidade, robustez e custo: três critérios para a arquitetura","image":{"alt":"Vigas metálicas formam triângulos ao longo de uma ponte sobre um rio.","width":800,"height":400,"url":"https://www.gpupo.com/assets/images/simplicidade-robustez-e-custo/truss.webp","@type":"imageObject"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gpupo.com/posts/simplicidade-robustez-e-custo/"},"url":"https://www.gpupo.com/posts/simplicidade-robustez-e-custo/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -128,7 +128,7 @@
   "url": "https://www.gpupo.com/posts/simplicidade-robustez-e-custo/",
   "name": "Simplicidade, robustez e custo: três critérios para a arquitetura",
   "headline": "Simplicidade, robustez e custo: três critérios para a arquitetura",
-  "description": "Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa.",
+  "description": "Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo.",
   "inLanguage": "pt-BR",
   "datePublished": "2025-08-04T21:27:00-03:00",
   
@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -512,7 +512,7 @@
 </div>
 
     
-    <p class="post-deck">Uma arquitetura adequada equilibra complexidade operacional, tolerância a falhas e custo total em vez de seguir a tecnologia mais chamativa.</p>
+    <p class="post-deck">Antes de acrescentar um serviço, eu perguntaria o que muda na manutenção, quem consegue resolver uma falha e quanto a equipe vai gastar para operá-lo.</p>
     
   </header>
 
@@ -534,7 +534,7 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Microsserviços, serverless, Big Data e web-scale podem ser escolhas excelentes. O problema começa quando a tecnologia vira pré-requisito para parecer que um sistema é importante.</p>
+    <p>Se eu separar uma operação em dois serviços e o segundo parar de responder, posso repetir a chamada sem executar a operação duas vezes? Essa pergunta pesa mais na minha escolha entre um monólito e microsserviços do que o tamanho que imagino para o sistema daqui a alguns anos.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Vigas metálicas formam triângulos ao longo de uma ponte sobre um rio." width="800" height="400" loading="lazy" decoding="async" />
@@ -555,7 +555,7 @@
 
 <p>Uma arquitetura simples reduz o tempo para uma pessoa nova contribuir, facilita diagnosticar uma falha e diminui a quantidade de lugares que precisam ser alterados para uma mudança pequena.</p>
 
-<p>Antes de adicionar uma tecnologia, a pergunta que eu faria é: “isso torna o sistema fundamentalmente mais simples no longo prazo?”. Se a resposta depende de uma promessa difícil de medir, o custo já merece ser tratado como risco.</p>
+<p>Antes de adicionar uma tecnologia, eu escolheria uma mudança frequente e compararia os passos para fazê-la hoje e com a arquitetura proposta. Se a economia for difícil de demonstrar, já tenho um custo a investigar.</p>
 <h2 id="robustez-não-é-ausência-de-falhas">
   
   
@@ -565,7 +565,7 @@
 </h2>
     
 
-<p>Um sistema robusto não é aquele que nunca falha. É aquele em que as falhas são compreendidas, detectadas e contidas.</p>
+<p>Para avaliar a robustez, eu observaria como a equipe identifica, entende e contém uma falha.</p>
 
 <p>Quanto mais componentes e conexões existem, mais combinações de falha aparecem. Um monólito bem testado e operado em uma máquina pode ter comportamento mais previsível do que dezenas de serviços distribuídos que a equipe não domina.</p>
 
@@ -593,11 +593,7 @@
 
 <p>Quando os trade-offs também envolvem domínio, estrutura de times e objetivos de negócio, o trabalho de <a href="https://www.bpstrat.com.br/servicos/software-strategy.html">Software Strategy da BP STRAT</a> conecta essas decisões à evolução técnica do sistema.</p>
 
-<p>Simplicidade, robustez e custo nem sempre avançam na mesma direção. Redundância
-pode aumentar robustez e custo; um serviço gerenciado pode reduzir trabalho
-operacional e aumentar preço ou dependência. A arquitetura que eu escolheria é
-a que torna esses conflitos explícitos para o contexto real, mesmo quando não é
-a opção mais nova.</p>
+<p>A redundância pode aumentar a robustez e a conta. Um serviço gerenciado pode poupar trabalho e tornar a migração mais cara. No exemplo dos dois serviços, eu incluiria na comparação o trabalho de descobrir se a segunda operação terminou quando a resposta não chegou.</p>
 
   </div>
 
@@ -843,6 +839,8 @@ a opção mais nova.</p>
         
       
         
+      
+        
           
           
             <li><a href="/posts/postgresql-primeiro-outro-servico-quando-houver-um-motivo/">Postgres-only, até deixar de ser</a> </li>
@@ -1005,7 +1003,7 @@ a opção mais nova.</p>
         
           
           
-            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microserviços</a> </li>
+            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microsserviços</a> </li>
             
             
           
@@ -1024,7 +1022,7 @@ a opção mais nova.</p>
         
           
           
-            <li><a href="/posts/a-tecnologia-de-2026q2/">A tecnologia de 2026 Q2</a> </li>
+            <li><a href="/posts/a-tecnologia-de-2026q2/">Tecnologia no segundo trimestre de 2026. Quando deixar um agente agir?</a> </li>
             
             
           
@@ -1520,6 +1518,8 @@ a opção mais nova.</p>
       
         
       
+        
+      
     
       
         
@@ -1884,7 +1884,11 @@ a opção mais nova.</p>
       
         
       
+        
+      
     
+      
+        
       
         
       

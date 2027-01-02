@@ -18,9 +18,9 @@ Na edição em espanhol do meu blog, a frase ficou assim.
 
 > No lo borres del archivo.
 
-Em português, eu dizia que apagar o segredo do arquivo era insuficiente. Em espanhol, eu pedia ao leitor que o deixasse lá. A correção foi pequena. *No basta con borrarla del archivo*, agora em referência à credencial.
+Em português, eu dizia que apagar o segredo do arquivo era insuficiente. Em espanhol, eu pedia ao leitor que o deixasse lá. Na revisão, a frase ficou *No basta con borrarla del archivo*. O *la* agora se refere à credencial.
 
-No mesmo artigo, “Restaure o banco” virou *Restore the bank*. Essa é fácil de perceber. Já *No lo borres del archivo* é uma frase perfeitamente natural em espanhol. Eu poderia pedir a um agente de IA que melhorasse a redação daquele parágrafo e receber de volta, em ótimo espanhol, a mesma orientação errada.
+Na edição em inglês do mesmo artigo, “Restaure o banco” virou *Restore the bank*. Essa é fácil de perceber. Já *No lo borres del archivo* é uma frase perfeitamente natural em espanhol. Eu poderia pedir a um agente de IA que melhorasse a redação daquele parágrafo e receber de volta, em ótimo espanhol, a mesma orientação errada.
 
 ## Comecei tentando melhorar a escrita
 
@@ -48,7 +48,7 @@ Na versão em espanhol, até a contagem de funcionários desapareceu. A piada so
 
 Decidi reunir o que aproveitei das três experiências numa skill minha, a `gpupo-editorial`. Criei um repositório para ela, com um guia para cada idioma. As regras sobre o que pode mudar numa revisão ficam num único arquivo, o `SKILL.md`.
 
-Por exemplo, quero que o agente volte ao original em português sempre que revisar uma tradução do blog. Mesmo que eu já tenha revisado a edição em inglês e seja tentador usá-la como ponto de partida para a espanhola.
+Mesmo quando já revisei a edição em inglês, quero que o agente confira a espanhola diretamente com o original em português. Essa regra vale para todas as traduções do blog.
 
 Isso me permite fazer dois pedidos diferentes. Posso pedir uma avaliação e receber os trechos que merecem atenção, com os motivos. Quando decido editar, o agente já sabe onde estão as fontes do site em Jekyll, como localizar o original pelo campo `translation_of` e o que precisa preservar em cada edição, dos links locais aos exemplos de código.
 

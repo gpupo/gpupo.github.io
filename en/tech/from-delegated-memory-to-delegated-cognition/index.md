@@ -15,7 +15,7 @@ Tags: AI, Critical Thinking, Work, Knowledge
 
 ---
 
-A [study published in 2011](https://doi.org/10.1126/science.1207745) suggested that, when we expect to have future access to information, we tend to remember less about the content and more about where to find it. I use this observation as a starting point, not as proof that online searching shortens everyone's memory.
+A [study published in 2011](https://doi.org/10.1126/science.1207745) suggested that, when we expect to have future access to information, we tend to remember less about the content and more about where to find it. I use this observation as a starting point, not as proof that online searching impairs everyone’s memory.
 
 <figure class="editorial-photo">
   <img src="/assets/images/memoria-delegada-cognicao-delegada/random-access-memory.webp" alt="Two green modules with rows of memory chips against a white background." width="1280" height="668" loading="lazy" decoding="async">
@@ -54,4 +54,4 @@ I would try to keep some tasks deliberately human: defining the problem, stating
 
 I’d ask the model for a proposal first. Then I’d ask what assumptions it rests on and what evidence would show it was wrong. A fluent answer can easily hide both.
 
-Search changed what we had to remember. Generative AI changes how we frame problems. Is it helping us think them through or doing that work for us?
+If the client walks in with a list of requirements, which one would I check first?

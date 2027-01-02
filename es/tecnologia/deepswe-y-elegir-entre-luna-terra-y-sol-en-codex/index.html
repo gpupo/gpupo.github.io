@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -396,23 +396,15 @@
   
 </h2>
     
-    <ul><li><a href="#qué-mide-deepswe">¿Qué mide DeepSWE?</a></li><li><a href="#resultados-observados-en-los-perfiles-de-codex">Resultados observados en los perfiles de Codex</a></li><li><a href="#cómo-usaría-cada-perfil">Cómo usaría cada perfil</a><ul><li><a href="#luna-velocidad-volumen-y-exploración">Luna: velocidad, volumen y exploración</a></li><li><a href="#terra-punto-de-partida-orientado-a-los-costos">Terra: Punto de partida orientado a los costos</a></li><li><a href="#sol-capacidad-máxima-para-tareas-críticas">Sol: capacidad máxima para tareas críticas</a></li></ul></li><li><a href="#el-benchmark-no-cuenta-toda-la-historia">El benchmark no cuenta toda la historia</a></li><li><a href="#una-política-simple-de-elección">Una política simple de elección</a></li><li><a href="#convertir-la-elección-en-una-decisión-de-ingeniería">Convertir la elección en una decisión de ingeniería</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+    <ul><li><a href="#qué-mide-deepswe">¿Qué mide DeepSWE?</a></li><li><a href="#resultados-observados-en-los-perfiles-de-codex">Resultados observados en los perfiles de Codex</a></li><li><a href="#cómo-usaría-cada-perfil">Cómo usaría cada perfil</a><ul><li><a href="#luna-velocidad-volumen-y-exploración">Luna: velocidad, volumen y exploración</a></li><li><a href="#terra-punto-de-partida-orientado-a-los-costes">Terra: Punto de partida orientado a los costes</a></li><li><a href="#sol-capacidad-máxima-para-tareas-críticas">Sol: capacidad máxima para tareas críticas</a></li></ul></li><li><a href="#el-benchmark-no-cuenta-toda-la-historia">El benchmark no cuenta toda la historia</a></li><li><a href="#una-política-simple-de-elección">Una política simple de elección</a></li><li><a href="#convertir-la-elección-en-una-decisión-de-ingeniería">Convertir la elección en una decisión de ingeniería</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>Elegir un modelo de IA para el desarrollo de software no solo debe depender del marketing, el tamaño del modelo o cómo se siente después de una buena respuesta. En el trabajo diario, tres factores son los más importantes:</p>
-
-<ul>
-  <li>capacidad para completar tareas reales</li>
-  <li>coste por ejecución;</li>
-  <li>complejidad y riesgo del proyecto.</li>
-</ul>
+    <p>En la comparación que utilicé para elegir un perfil en Codex, Sol superó a Luna en seis puntos porcentuales y costó más de 13 veces lo que costaba Luna por tarea. ¿En qué cambios compensaría pagar esa diferencia?</p>
 
 <p><a href="https://deepswe.datacurve.ai/">DeepSWE</a> proporciona una señal de capacidad externa para los agentes de ingeniería de software. El <a href="https://arxiv.org/abs/2607.07946">artículo de referencia</a> y <a href="https://deepswe.datacurve.ai/">panel de resultados</a> me ayudan a combinar esta señal con el contexto de cada proyecto para elegir entre los perfiles Luna, Terra y Sol que uso en Codex.</p>
-
-<p>La cuestión práctica no es qué perfil gana en una situación dada, sino cuándo la capacidad adicional de un perfil más caro hace que valga la pena invertir.</p>
 <h2 id="qué-mide-deepswe">
   
   
@@ -424,9 +416,9 @@
 
 <p>DeepSWE evalúa a los agentes en tareas que están más cerca del desarrollo diario: comprender los repositorios existentes, modificar múltiples archivos, corregir comportamientos e implementar características que necesitan someterse a comprobaciones automatizadas.</p>
 
-<p><a href="https://arxiv.org/abs/2607.07946">El documento de Benchmark</a> describe 113 tareas originales, repartidas en 91 repositorios activos y cinco idiomas: TypeScript, Go, Python, JavaScript y Rust. Las soluciones de referencia modifican, en promedio, siete archivos y agregan aproximadamente 668 líneas de código.</p>
+<p><a href="https://arxiv.org/abs/2607.07946">El artículo sobre DeepSWE</a> describe 113 tareas originales, repartidas en 91 repositorios activos y cinco lenguajes de programación: TypeScript, Go, Python, JavaScript y Rust. Las soluciones de referencia modifican, en promedio, siete archivos y agregan aproximadamente 668 líneas de código.</p>
 
-<p>Las tareas y comprobaciones están disponibles en el <a href="https://github.com/datacurve-ai/deep-swe">DeepSWE repository</a>. Esta estructura hace que el punto de referencia sea más informativo que los ejercicios de implementación aislados. El agente necesita navegar por la base de código, comprender las dependencias, decidir dónde cambiar el sistema y completar la tarea sin romper el comportamiento existente.</p>
+<p>Las tareas y comprobaciones están disponibles en el <a href="https://github.com/datacurve-ai/deep-swe">repositorio de DeepSWE</a>. Esta estructura hace que el punto de referencia sea más informativo que los ejercicios de implementación aislados. El agente necesita navegar por la base de código, comprender las dependencias, decidir dónde cambiar el sistema y completar la tarea sin romper el comportamiento existente.</p>
 
 <p>El resultado sigue siendo una medida de referencia, no sustituye a las pruebas en nuestro propio repositorio, pero ayuda a evitar tomar una decisión basada únicamente en la impresión subjetiva.</p>
 <h2 id="resultados-observados-en-los-perfiles-de-codex">
@@ -445,44 +437,44 @@
     <tr>
       <th>Perfil</th>
       <th style="text-align: right">Resultados en DeepSWE</th>
-      <th style="text-align: right">Costo promedio por tarea</th>
+      <th style="text-align: right">Coste medio por tarea</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Sol, <code class="language-plaintext highlighter-rouge">gpt-5.6-sol[max]</code></td>
       <td style="text-align: right">73%</td>
-      <td style="text-align: right">US$8.39</td>
+      <td style="text-align: right">8,39 USD</td>
     </tr>
     <tr>
       <td>Terra, <code class="language-plaintext highlighter-rouge">gpt-5.6-terra[max]</code></td>
       <td style="text-align: right">70%</td>
-      <td style="text-align: right">US$3.96</td>
+      <td style="text-align: right">3,96 USD</td>
     </tr>
     <tr>
       <td>Luna, <code class="language-plaintext highlighter-rouge">gpt-5.6-luna[max]</code></td>
       <td style="text-align: right">67%</td>
-      <td style="text-align: right">US$0,61</td>
+      <td style="text-align: right">0,61 USD</td>
     </tr>
   </tbody>
 </table></div>
 
 <p>Los costes son promedios de la ejecución utilizada en esta comparación. No deben interpretarse como un precio universal para el modelo, porque el esfuerzo de razonamiento, el harness, el proveedor y la configuración pueden cambiar el valor final.</p>
 
-<p>Todos los resultados de la tabla utilizan el esfuerzo <code class="language-plaintext highlighter-rouge">max</code>. Comparan modelos bajo esta configuración, no la experiencia estándar del Codex. <a href="https://learn.chatgpt.com/docs/models.md">La guía oficial</a> recomienda comenzar con Sol cuando se tenga dudas y usar el menor esfuerzo que produzca el resultado requerido. Por lo tanto, el punto de referencia por sí solo no determina cuál debe ser el modelo inicial en el trabajo diario.</p>
+<p>Todos los resultados de la tabla utilizan el esfuerzo <code class="language-plaintext highlighter-rouge">max</code>. Comparan modelos bajo esta configuración, no la experiencia estándar del Codex. <a href="https://learn.chatgpt.com/docs/models.md">La guía oficial</a> recomienda comenzar con Sol cuando haya dudas y usar el menor esfuerzo que produzca el resultado requerido. Por lo tanto, el punto de referencia por sí solo no determina cuál debe ser el modelo inicial en el trabajo diario.</p>
 
-<p>La diferencia de rendimiento es relativamente pequeña: seis puntos porcentuales separan Luna y Sol. El coste cambia mucho más. Sol cuesta más de 13 veces el valor promedio de Luna, mientras que Terra cuesta menos de la mitad del Sol y está a solo tres puntos porcentuales por detrás en el resultado.</p>
+<p>La diferencia de rendimiento es relativamente pequeña: seis puntos porcentuales separan Luna y Sol. El coste cambia mucho más. Sol cuesta más de 13 veces el valor promedio de Luna, mientras que Terra cuesta menos de la mitad de lo que cuesta Sol y está a solo tres puntos porcentuales por detrás en el resultado.</p>
 
 <p>Este rango sugiere una política de enrutamiento. El perfil más caro debería aparecer cuando la tarea requiere su capacidad, no por defecto.</p>
 
 <figure class="editorial-photo">
-  <img src="/assets/images/deepswe-score-vs-cost.png" alt="DeepSWE puntúa contra el coste promedio por tarea." width="1031" height="658" loading="lazy" decoding="async" />
-  <figcaption>Puntuación versus coste medio por tarea de <a href="https://deepswe.datacurve.ai/">El panel de control DeepSWE de Datacurve</a>.</figcaption>
+  <img src="/assets/images/deepswe-score-vs-cost.png" alt="Gráfico de la puntuación en DeepSWE según el coste medio por tarea." width="1031" height="658" loading="lazy" decoding="async" />
+  <figcaption>Puntuación en función del coste medio por tarea según <a href="https://deepswe.datacurve.ai/">el panel de DeepSWE de Datacurve</a>.</figcaption>
 </figure>
 
 <figure class="editorial-photo">
-  <img src="/assets/images/deepswe-score-vs-agent-steps.png" alt="DeepSWE puntúa frente a los pasos promedio de los agentes por tarea." width="1031" height="658" loading="lazy" decoding="async" />
-  <figcaption>Puntuación versus promedio de pasos de agente por tarea de <a href="https://deepswe.datacurve.ai/">El panel de control DeepSWE de Datacurve</a>.</figcaption>
+  <img src="/assets/images/deepswe-score-vs-agent-steps.png" alt="Gráfico de la puntuación en DeepSWE según el número medio de pasos del agente por tarea." width="1031" height="658" loading="lazy" decoding="async" />
+  <figcaption>Puntuación en función del número medio de pasos del agente por tarea según <a href="https://deepswe.datacurve.ai/">el panel de DeepSWE de Datacurve</a>.</figcaption>
 </figure>
 <h2 id="cómo-usaría-cada-perfil">
   
@@ -501,9 +493,9 @@
 </h3>
     
 
-<p>Luna es el perfil de menor costo. Un resultado del 67% muestra que puede resolver una parte relevante de las tareas de referencia, a pesar de que cuesta US $ 0.61 por ejecución en esta comparación.</p>
+<p>Luna es el perfil de menor coste. Un resultado del 67% muestra que puede resolver una parte relevante de las tareas de referencia, a pesar de que cuesta 0,61 USD por ejecución en esta comparación.</p>
 
-<p>Empiezo con Luna en actividades como:</p>
+<p>Empezaría con Luna en actividades como:</p>
 
 <ul>
   <li>explorar una base de código;</li>
@@ -516,17 +508,17 @@
 
 <p>Este perfil también tiene sentido en proyectos experimentales o tareas de bajo riesgo donde múltiples intentos ayudan a encontrar la solución.</p>
 
-<p>Luna no tiene que ser el mejor perfil absoluto. Debe ser suficiente para hacer el trabajo cuando el costo, la velocidad y el volumen de ejecuciones importan más que la tasa de éxito más alta posible en un solo intento.</p>
-<h3 id="terra-punto-de-partida-orientado-a-los-costos">
+<p>Luna no tiene que ser el mejor perfil absoluto. Debe ser suficiente para hacer el trabajo cuando el coste, la velocidad y el volumen de ejecuciones importan más que la tasa de éxito más alta posible en un solo intento.</p>
+<h3 id="terra-punto-de-partida-orientado-a-los-costes">
   
   
-    <a href="#terra-punto-de-partida-orientado-a-los-costos" class="anchor-heading" aria-labelledby="terra-punto-de-partida-orientado-a-los-costos"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Terra: Punto de partida orientado a los costos
+    <a href="#terra-punto-de-partida-orientado-a-los-costes" class="anchor-heading" aria-labelledby="terra-punto-de-partida-orientado-a-los-costes"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Terra: Punto de partida orientado a los costes
   
   
 </h3>
     
 
-<p>Terra es el perfil más equilibrado en esta comparación. Logra un 70% en DeepSWE, tres puntos por debajo de Sol, con un coste promedio de $ 3.96 por tarea.</p>
+<p>Terra es el perfil más equilibrado en esta comparación. Logra un 70% en DeepSWE, tres puntos por debajo de Sol, con un coste promedio de 3,96 USD por tarea.</p>
 
 <p>Lo usaría como punto de partida para:</p>
 
@@ -581,7 +573,7 @@
 
 <ul>
   <li>archivos <code class="language-plaintext highlighter-rouge">AGENTS.md</code>;</li>
-  <li>habilidades específicas;</li>
+  <li>skills específicas;</li>
   <li>instrucciones por repositorio;</li>
   <li>herramientas auxiliares;</li>
   <li>convenciones arquitectónicas;</li>
@@ -639,7 +631,7 @@
   <thead>
     <tr>
       <th>Situación</th>
-      <th>Inicio perfil</th>
+      <th>Perfil inicial</th>
       <th>Motivo</th>
     </tr>
   </thead>
@@ -647,7 +639,7 @@
     <tr>
       <td>Exploración, documentación y tareas repetitivas</td>
       <td>Luna</td>
-      <td>Más intentos de bajo costo</td>
+      <td>Más intentos de bajo coste</td>
     </tr>
     <tr>
       <td>Características, errores y mantenimiento diario</td>
@@ -657,26 +649,12 @@
     <tr>
       <td>Arquitectura, migración y alto riesgo</td>
       <td>Sol</td>
-      <td>Mayor probabilidad de completar una tarea crítica</td>
+      <td>Mayor tasa de resolución en el conjunto de la prueba</td>
     </tr>
   </tbody>
 </table></div>
 
-<p>Esta política no necesita ser corregida. Registraría el perfil utilizado, el costo, el resultado de la validación y la necesidad de revisión. Después de algunas tareas, estos datos le permiten ajustar los límites en función del proyecto en sí.</p>
-<h2 id="conclusión">
-  
-  
-    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
-  
-  
-</h2>
-    
-
-<p>DeepSWE por sí sola no responde qué perfil debemos usar, sino que proporciona una referencia externa para comparar la capacidad y el costo, mientras que el contexto del proyecto define cuánta de esa capacidad se necesita.</p>
-
-<p>Con los resultados observados, Terra es mi hipótesis inicial para el trabajo diario cuando el coste pesa en la decisión. Luna puede tener más sentido para la exploración, el volumen y las tareas de bajo riesgo. Sol sigue disponible para la complejidad, los obstáculos y las consecuencias que justifican el coste adicional.</p>
-
-<p>Si hoy estuviera comenzando un proyecto con esta política de costos, probaría Terra como punto de partida, enviaría tareas exploratorias a Luna y escalaría a Sol cuando las pruebas, el riesgo o la complejidad muestren que esto es necesario. Otro equipo podría comenzar con Sol y reducir el modelo o el esfuerzo más adelante. El siguiente paso sería medir el coste y los resultados en el repositorio mismo, porque es esta evidencia la que transforma el punto de referencia en una decisión útil.</p>
+<p>Para el trabajo diario probaría primero Terra. Otro equipo podría empezar con Sol y reducir después el esfuerzo de razonamiento. Para comparar las dos estrategias, registraría el perfil, el coste de todos los intentos, el resultado de las pruebas y el tiempo de revisión hasta aceptar el cambio.</p>
 
   </div>
 

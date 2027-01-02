@@ -43,7 +43,7 @@ Una skill para revisar pruebas no debe guiar cambios en toda la arquitectura. Un
 
 El operador define la estrategia y el agente aplica las skills adecuadas en cada etapa, lo que le permite combinar diferentes flujos de trabajo: explorar un repositorio, escribir una propuesta, ejecutar pruebas, revisar un cambio o resumir un incidente.
 
-El momento importa. Si el agente carga una skill de revisión antes de que exista la implementación, no tendrá el material necesario. Una skill de compresión aplicada demasiado tarde puede hacer que el contexto sea costoso. El flujo debe indicar cuándo se aplica cada skill y qué evidencia entrega al siguiente paso.
+El momento importa. Si el agente carga una skill de revisión antes de que exista la implementación, no tendrá el material necesario. Una skill de compactación del contexto puede resultar cara si se aplica demasiado tarde. El flujo debe indicar cuándo se aplica cada skill y qué evidencia entrega al siguiente paso.
 
 ## Cómo evitar un catálogo de skills confuso
 {: id="cómo-evitar-un-catálogo-de-habilidades-confuso"}
@@ -58,4 +58,4 @@ Empezaría con pocas skills y observaría:
 
 También registraría ejecuciones. Sin ese historial, es difícil saber si la skill mejoró el proceso o simplemente produjo respuestas más largas.
 
-Con instrucciones, recursos y criterios de finalización explícitos, puedo reutilizar el flujo de trabajo, limitar lo que hace el agente y comprobar los resultados sin depender de una única conversación perfecta.
+Al revisar un incidente, por ejemplo, buscaría en el historial qué registros consultó el agente, qué encontró y en qué momento se detuvo para pedir una decisión.

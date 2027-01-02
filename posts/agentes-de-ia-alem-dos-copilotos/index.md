@@ -10,9 +10,9 @@ Tags: IA, Agentes, Automação, Arquitetura
 
 ---
 
-Um copiloto costuma esperar a próxima instrução. Um agente recebe um objetivo, interpreta o contexto, escolhe passos e usa ferramentas para avançar. A diferença parece pequena na interface, mas muda bastante o desenho do sistema.
+Se peço a um copiloto que sugira uma resposta a um chamado, cabe a mim decidir o que fazer com ela. E se eu pedir ao sistema que acompanhe o chamado, consulte o histórico e decida se precisa encaminhá-lo a alguém?
 
-O erro é chamar qualquer integração com um LLM de agente. Uma aplicação que envia um prompt e exibe a resposta pode ser útil sem possuir autonomia. Eu usaria o termo agente quando existe um ciclo explícito de percepção, decisão e ação.
+Eu usaria o termo *agente* quando o sistema observa o resultado de uma ação e decide o próximo passo em função do objetivo que recebeu. Essa diferença muda o que preciso registrar e quais permissões faz sentido conceder.
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:An_agent_in_its_environment._The_agent_takes_sensory_input_from_the_environment,_and_produces_as_output_actions_that_affect_it._The_interaction_is_usually_an_ongoing,_non-terminating_one..PNG">
@@ -35,7 +35,7 @@ Como referência conceitual, [CoALA organiza arquiteturas de agentes](https://ww
 
 O agente precisa saber quando agir e o que já aconteceu. Um evento, uma mensagem, uma mudança em um sistema ou uma tarefa criada pode iniciar o fluxo. O estado registra entradas, decisões, resultados e pendências.
 
-Sem estado, cada execução começa do zero. Com estado mal definido, o agente pode repetir ações ou interpretar como atual uma informação antiga.
+Se o agente não registra que já encaminhou o chamado, pode encaminhá-lo de novo na próxima execução. Se o estado estiver desatualizado, pode tratar como aberto um chamado que alguém já resolveu.
 
 ### Ferramentas
 
@@ -57,6 +57,4 @@ Sistemas multiagentes podem dividir planejamento, execução e revisão. A divis
 
 ## Começar pequeno
 
-Antes de criar um agente autônomo, eu escolheria uma tarefa reversível, com baixo impacto e resultado verificável. O primeiro objetivo não seria parecer inteligente. Seria provar que o fluxo termina, deixa rastros e pode ser corrigido quando falha.
-
-Copilotos ajudam a pessoa a trabalhar. Agentes assumem parte do fluxo de trabalho. A escolha entre os dois depende do risco da ação, da qualidade dos dados e do custo de supervisionar o processo.
+Eu começaria por uma tarefa reversível e de baixo impacto. No caso dos chamados, deixaria o agente sugerir a equipe de destino e pediria a uma pessoa que confirmasse o encaminhamento. Antes de dispensar essa confirmação, verificaria se o fluxo termina, se consigo reconstruir cada decisão e se há como corrigir um erro.

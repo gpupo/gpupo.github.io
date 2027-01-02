@@ -88,13 +88,13 @@ cmake -B build -DWHISPER_FFMPEG=ON
 cmake --build build -j
 ```
 
-Antes de seguir, eu verificaria se a configuração realmente encontrou o FFmpeg:
+Para conferir a opção que passei ao CMake, eu consultaria o cache:
 
 ```bash
 rg 'WHISPER_FFMPEG' build/CMakeCache.txt
 ```
 
-O resultado esperado é a opção habilitada. Compilar sem esse recurso e ativar `--convert` depois só desloca o problema para a primeira requisição real.
+O cache mostra a opção de compilação. No [CMake do projeto](https://github.com/ggml-org/whisper.cpp/blob/master/CMakeLists.txt), `WHISPER_FFMPEG` é o nome antigo de `WHISPER_COMMON_FFMPEG`. Para usar [`--convert` no servidor](https://github.com/ggml-org/whisper.cpp/blob/master/examples/server/server.cpp), eu verificaria também se o usuário do serviço consegue executar `ffmpeg` e enviaria uma gravação WEBM/Opus.
 
 Também vale observar que as opções do servidor evoluem entre versões. Eu trataria o `--help` do binário instalado como a referência final para os parâmetros disponíveis, especialmente antes de automatizar a unidade do systemd.
 
@@ -239,10 +239,4 @@ Eu procuraria outra solução quando fosse necessário:
 
 Nessas situações, o endpoint compatível continua útil. A implementação atrás dele pode migrar para uma fila, um pool de workers ou outro backend sem obrigar os clientes a reaprender o contrato.
 
-## Conclusão
-
-O ganho principal dessa configuração não foi apenas transcrever áudio sem uma API externa. Foi manter a transcrição como uma capacidade local com uma interface estável.
-
 Para um cenário de baixo a médio volume, eu começaria com uma única instância de `whisper.cpp`, conversão via FFmpeg e uma rota compatível com `/audio/transcriptions`. Mediria qualidade, tempo de resposta e uso de CPU com áudios reais. Só então decidiria se vale investir em GPU, fila ou múltiplos workers.
-
-O cliente continua falando com uma API de transcrição. A infraestrutura por trás dela pode evoluir no ritmo que o ambiente permitir.

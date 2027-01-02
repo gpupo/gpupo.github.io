@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -395,15 +395,15 @@
   
 </h2>
     
-    <ul><li><a href="#the-problem-wasnt-just-burning-an-iso">The problem wasn’t just burning an ISO</a></li><li><a href="#the-attempt-with-xorriso-did-not-preserve-the-image">The attempt with xorriso did not preserve the image</a></li><li><a href="#the-decision-keep-the-official-iso-and-move-automation-to-ventoy">The decision: keep the official ISO and move automation to Ventoy</a></li><li><a href="#the-structure-of-the-pendrive">The structure of the pendrive</a></li><li><a href="#what-has-become-automated">What has become automated</a></li><li><a href="#what-i-validated-before-removing-the-pendrive">What I validated before removing the pendrive</a></li><li><a href="#what-this-experience-taught">What this experience taught</a></li><li><a href="#what-would-i-do-in-a-next-version">What would I do in a next version</a></li><li><a href="#conclusion">Conclusion</a></li></ul>
+    <ul><li><a href="#the-problem-wasnt-just-burning-an-iso">The problem wasn’t just burning an ISO</a></li><li><a href="#the-attempt-with-xorriso-did-not-preserve-the-image">The attempt with xorriso did not preserve the image</a></li><li><a href="#the-decision-keep-the-official-iso-and-move-automation-to-ventoy">The decision: keep the official ISO and move automation to Ventoy</a></li><li><a href="#the-structure-of-the-usb-drive">The structure of the USB drive</a></li><li><a href="#what-has-become-automated">What has become automated</a></li><li><a href="#what-i-validated-before-removing-the-usb-drive">What I validated before removing the USB drive</a></li><li><a href="#what-this-experience-taught">What this experience taught</a></li><li><a href="#what-id-change-next-time">What I’d change next time</a></li></ul>
   </nav>
   
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>I needed to prepare two installations of Windows 11 25H2 for the same pendrive: one in Brazilian Portuguese, with an ABNT2 keyboard, and another in United States English, with a US keyboard.</p>
+    <p>I needed to prepare two installations of Windows 11 25H2 for the same USB drive: one in Brazilian Portuguese, with an ABNT2 keyboard, and another in US English, with a US keyboard.</p>
 
-<p>I also wanted to reduce the decisions made during installation. The computer should only create a local user, apply the correct language and region, configure the keyboard and avoid the mandatory step of creating a Microsoft account. The goal was not to create a custom ISO for distribution. It was making an installation repeatable that I would probably have to redo.</p>
+<p>I also wanted to reduce the decisions made during installation. The computer should only create a local user, apply the correct language and region, configure the keyboard and avoid the mandatory step of creating a Microsoft account. The goal was not to create a custom ISO for distribution. I wanted a setup I could repeat on the same machine.</p>
 
 <p>The final solution used the intact official images, Ventoy and two <code class="language-plaintext highlighter-rouge">autounattend.xml</code> files automatically selected according to the chosen ISO.</p>
 <h2 id="the-problem-wasnt-just-burning-an-iso">
@@ -415,7 +415,7 @@
 </h2>
     
 
-<p>Writing an image to the pendrive is simple. The work starts when there are two variants and each one needs a different configuration.</p>
+<p>Writing an image to the USB drive is simple. The work starts when there are two variants and each one needs a different configuration.</p>
 
 <p>I wanted the ISO choice to also determine:</p>
 
@@ -439,7 +439,7 @@
 
 <p>My first attempt was to create new ISOs with the built-in automated installation file using <code class="language-plaintext highlighter-rouge">xorriso</code>.</p>
 
-<p>The process failed because the official Windows 11 25H2 images use El Torito boot frameworks that were not correctly preserved in the rebuild. The resulting ISO was no longer a reliable artifact for booting.</p>
+<p>The process failed because the official Windows 11 25H2 images use El Torito boot structures that were not correctly preserved in the rebuild. The resulting ISO was no longer a reliable artifact for booting.</p>
 
 <p>This error changed the decision. Instead of insisting on modifying the ISO, I started separating the original media from the accompanying configuration.</p>
 <h2 id="the-decision-keep-the-official-iso-and-move-automation-to-ventoy">
@@ -457,7 +457,7 @@
   <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">
     <img src="/assets/images/referencias-wikipedia/ventoy-menu.png" alt="Ventoy 1.0.54 menu with a list of ISO images and one of them selected for boot." width="1024" height="768" loading="lazy" decoding="async" />
   </a>
-  <figcaption>History menu for Ventoy 1.0.54, 2021. The capture illustrates the selection of ISOs; does not show the USB stick or the Windows 11 images used in this report. Author: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Optimized copy.</figcaption>
+  <figcaption>Ventoy 1.0.54 boot menu from 2021. This screenshot illustrates ISO selection. The drive and Windows 11 images I used are different. Author: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Optimized copy.</figcaption>
 </figure>
 
 <p>The configuration was divided into three parts:</p>
@@ -469,10 +469,10 @@
 </ol>
 
 <p>This separation made the experiment easier to understand and reverse. If a configuration was wrong, I could fix the XML without rebuilding the ISO.</p>
-<h2 id="the-structure-of-the-pendrive">
+<h2 id="the-structure-of-the-usb-drive">
   
   
-    <a href="#the-structure-of-the-pendrive" class="anchor-heading" aria-labelledby="the-structure-of-the-pendrive"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The structure of the pendrive
+    <a href="#the-structure-of-the-usb-drive" class="anchor-heading" aria-labelledby="the-structure-of-the-usb-drive"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> The structure of the USB drive
   
   
 </h2>
@@ -583,10 +583,10 @@
   <p>[!warning] Lab Setup
 The installation used a simple initial credential to allow first access. On a real-use machine, I would replace this credential immediately, remove automatic login, and avoid leaving a reusable password inside the XML or on the USB stick.</p>
 </blockquote>
-<h2 id="what-i-validated-before-removing-the-pendrive">
+<h2 id="what-i-validated-before-removing-the-usb-drive">
   
   
-    <a href="#what-i-validated-before-removing-the-pendrive" class="anchor-heading" aria-labelledby="what-i-validated-before-removing-the-pendrive"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I validated before removing the pendrive
+    <a href="#what-i-validated-before-removing-the-usb-drive" class="anchor-heading" aria-labelledby="what-i-validated-before-removing-the-usb-drive"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I validated before removing the USB drive
   
   
 </h2>
@@ -596,7 +596,7 @@ The installation used a simple initial credential to allow first access. On a re
 
 <p>First, I checked that Ventoy showed both images and that each selection pointed to the expected XML. Then I ran the installations and confirmed language, keyboard, local user and first login.</p>
 
-<p>Before removing the pendrive, I ran:</p>
+<p>Before removing the USB drive, I ran:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre><span class="nb">sync</span>
@@ -612,7 +612,7 @@ The installation used a simple initial credential to allow first access. On a re
 </h2>
     
 
-<p>The first lesson was to avoid editing complex artifacts when there is an external configuration layer. The official ISO already carried a valid boot structure. Modifying it increased the risk without solving a problem that the Ventoy was able to address from the outside.</p>
+<p>The first lesson was to avoid editing complex artifacts when there is an external configuration layer. The official ISO already carried a valid boot structure. Modifying it increased the risk without solving a problem that Ventoy was able to address from the outside.</p>
 
 <p>The second was to separate content from behavior:</p>
 
@@ -623,13 +623,13 @@ The installation used a simple initial credential to allow first access. On a re
   <li><code class="language-plaintext highlighter-rouge">autounattend.xml</code> describes installation decisions.</li>
 </ul>
 
-<p>This division also facilitates diagnosis. If the boot fails, I look at the ISO or the Ventoy. If the installer chooses the wrong language or keyboard, I look at the XML. If the applied file is not what I expected, I look at the mapping.</p>
+<p>This division also facilitates diagnosis. If the boot fails, I look at the ISO or Ventoy. If the installer chooses the wrong language or keyboard, I look at the XML. If the applied file is not what I expected, I look at the mapping.</p>
 
 <p>Finally, installation automation does not eliminate security decisions. It just makes them easier to repeat. A local account, automatic login, and initial credential may be useful in a test environment, but they need to be removed or replaced before handing over the machine for everyday use.</p>
-<h2 id="what-would-i-do-in-a-next-version">
+<h2 id="what-id-change-next-time">
   
   
-    <a href="#what-would-i-do-in-a-next-version" class="anchor-heading" aria-labelledby="what-would-i-do-in-a-next-version"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What would I do in a next version
+    <a href="#what-id-change-next-time" class="anchor-heading" aria-labelledby="what-id-change-next-time"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> What I’d change next time
   
   
 </h2>
@@ -639,23 +639,13 @@ The installation used a simple initial credential to allow first access. On a re
 
 <ol>
   <li>calculate and record the hash of the ISOs before copying them;</li>
-  <li>keep a versioned copy of the XMLs and <code class="language-plaintext highlighter-rouge">ventoy.json</code> off the pendrive;</li>
-  <li>Test each language, keyboard, and hardware combination on a clean machine before using the media in production.</li>
+  <li>keep a versioned copy of the XMLs and <code class="language-plaintext highlighter-rouge">ventoy.json</code> off the USB drive;</li>
+  <li>test each language, keyboard, and hardware combination on a clean machine before using the media in production.</li>
 </ol>
 
 <p>I would also document which steps are specific to Windows 11 25H2. Response files depend on the media version and may require revision when the installer changes.</p>
-<h2 id="conclusion">
-  
-  
-    <a href="#conclusion" class="anchor-heading" aria-labelledby="conclusion"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusion
-  
-  
-</h2>
-    
 
-<p>The result was a pendrive with two automated installations of Windows 11 25H2, without rebuilding the official ISOs. The most important part was not commanding Ventoy, but the decision to keep each responsibility in the right place.</p>
-
-<p>When the original media already works, I would start looking for a way to couple automation to the boot process. I would only modify the ISO after confirming that the external layer does not fit the case.</p>
+<p>On the next test, I’d go through both menu entries again. The Brazilian Portuguese ISO should select the ABNT2 layout and the US English ISO should select the US layout. If either pairing is wrong, I can fix the mapping without rebuilding the installation media.</p>
 
   </div>
 

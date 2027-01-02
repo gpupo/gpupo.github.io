@@ -1,4 +1,4 @@
-# En los proyectos con agentes, la especificación es el artefacto que permanece
+# Por qué conservo la especificación cuando el agente termina el trabajo
 
 Published: 2026-01-19
 Author: Gilmar Pupo
@@ -22,7 +22,7 @@ Un agente puede abrir un repositorio, proponer una arquitectura, cambiar docenas
   <figcaption>Elaboración de un dibujo técnico a mano. Oficina de Estadísticas Laborales / <a href="https://commons.wikimedia.org/wiki/File:Drafter_at_work.jpg">Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Drafter_at_work.jpg#Licensing">dominio público</a>. Copia WebP sin recortar.</figcaption>
 </figure>
 
-El historial de conversaciones rara vez responde bien. Es largo, fragmentado y no participa naturalmente en la revisión del código. Una lista de tareas ayuda durante la implementación, pero se hace vieja rápidamente. El código muestra lo que se entregó, no necesariamente lo que debería haberse entregado.
+Cuesta encontrar la respuesta en una conversación larga y fragmentada que rara vez se consulta al revisar el código. Una lista de tareas ayuda durante la implementación, pero se hace vieja rápidamente. El código muestra lo que se entregó, no necesariamente lo que debería haberse entregado.
 
 Por lo tanto, en proyectos con agentes, trataría la especificación como el artefacto duradero de la funcionalidad.
 
@@ -30,9 +30,9 @@ No es un gran mensaje almacenado en Markdown. Es un registro versionado del prob
 
 ## El agente acelera la ejecución y expone el contexto que falta
 
-Antes de los agentes, una vaga petición también creaba reelaboración. Pero la velocidad estaba limitada por el tiempo de implementación. Ahora una instrucción ambigua puede convertirse rápidamente en un cambio grande, plausible y difícil de revisar.
+Antes de los agentes, una petición imprecisa también obligaba a repetir trabajo. Pero la velocidad estaba limitada por el tiempo de implementación. Ahora una instrucción ambigua puede convertirse rápidamente en un cambio grande, plausible y difícil de revisar.
 
-Considere una solicitud como esta:
+Pensemos en una petición como esta:
 
 > Agregar exportación de datos para el cliente.
 
@@ -40,9 +40,9 @@ Deja preguntas importantes sin respuesta:
 
 * ¿Qué datos se pueden exportar?
 * ¿Quién puede solicitar la exportación?
-* ¿El archivo es inmediato o asíncrono?
+* ¿El usuario recibe el archivo al instante o tiene que esperar a que se genere en segundo plano?
 * ¿Qué formato es necesario?
-* ¿Hay datos personales que deban eliminarse?
+* ¿Qué datos personales deben quedar fuera del archivo?
 * ¿Cómo sabe el usuario que la operación ha terminado?
 * ¿Qué caracteriza a una exportación correcta?
 
@@ -54,14 +54,14 @@ Separaría cuatro cosas que a menudo terminan mezcladas en un solo documento.
 
 | Artefacto | Pregunta que responde | ¿Cuánto tiempo debe durar? |
 | --- | --- | --- |
-| Normas de depósito | ¿Cómo trabajar de forma segura en este proyecto? | Mientras el proyecto exista |
+| Reglas del repositorio | ¿Cómo trabajar de forma segura en este proyecto? | Mientras el proyecto exista |
 | Espec. de funcionalidad | ¿Qué debe cambiar y cómo saber si funcionó? | Mientras exista la funcionalidad |
 | Plan técnico | ¿Qué enfoque cumple con las especificaciones en este momento? | Hasta que el enfoque cambie |
 | Tareas | ¿Cuál es la secuencia de ejecución actual? | Hasta que la implementación termine |
 
 Las reglas de repositorio pueden estar en `AGENTS.md`, `CONTRIBUTING.md` o documento equivalente, incluyendo comandos de compilación y prueba, organización de directorios, convenciones, límites operativos y reglas de seguridad.
 
-La especificación es específica de una característica, describe el problema, quién se ve afectado, los flujos, los criterios de aceptación, lo que estaba fuera de alcance y las decisiones que aún deben tomarse.
+La especificación de cada funcionalidad describe el problema, quién se ve afectado, los flujos, los criterios de aceptación, lo que estaba fuera de alcance y las decisiones que aún deben tomarse.
 
 El plan es técnico y revisable deliberadamente. Puede comparar dos enfoques, listar archivos que probablemente cambien y explicar una migración. La lista de tareas divide el plan en unidades pequeñas y verificables.
 
@@ -102,7 +102,7 @@ com os campos permitidos para seu perfil.
 - Nunca: incluir segredos, dados de outra organização ou arquivos gerados no Git.
 ```
 
-En este ejemplo no se elige una cola, un marco, una biblioteca CSV o un servicio de almacenamiento. Estas son decisiones de plan. La especificación corrige el comportamiento que la implementación debe conservar, incluso si la tecnología cambia más adelante.
+En este ejemplo no se elige una cola, un marco, una biblioteca CSV o un servicio de almacenamiento. Estas son decisiones de plan. La especificación define el comportamiento que la implementación debe conservar, incluso si la tecnología cambia más adelante.
 
 ## Los criterios de aceptación son una interfaz de revisión
 
@@ -116,17 +116,15 @@ Para cada criterio, trataría de identificar una pieza de evidencia:
 | Los datos de otra organización no aparecen | prueba de aislamiento de datos |
 | Los campos prohibidos no se exportan | aserción sobre columnas y contenido |
 | Se maneja el error de autorización | prueba de permiso y respuesta esperada |
-| El fracaso no deja el resultado incompleto | pruebas de flujo de error y limpieza |
+| Si algo falla, no queda un archivo a medio generar | pruebas de flujo de error y limpieza |
 
-El agente puede generar parte de las pruebas, pero el equipo aún necesita decidir si la evidencia realmente representa el riesgo. Una prueba que simplemente confirma que la ruta devuelta HTTP 200 no prueba que la exportación respete el aislamiento entre organizaciones.
-
-Esta es una diferencia importante entre “el código se ejecuta” y “la funcionalidad cumple con lo solicitado”.
+El agente puede generar parte de las pruebas, pero el equipo aún necesita decidir si la evidencia realmente representa el riesgo. Que la ruta devuelva HTTP 200 no demuestra que la exportación excluya los datos de otras organizaciones.
 
 ## Las reglas del repositorio evitan que cada tarea comience de cero
 
 Una especificación no debe contener todos los comandos, convenciones y riesgos del proyecto. Si lo hace, cada característica duplica el contexto y aumenta la posibilidad de quedar obsoleto.
 
-Mantendría reglas estables cerca del código. Un `AGENTS.md` delgado puede decirle al agente:
+Mantendría reglas estables cerca del código. Un `AGENTS.md` breve puede decirle al agente:
 
 ```markdown
 ## Comandos
@@ -160,13 +158,13 @@ Un plan útil debe indicar:
 * cuáles son las dependencias y los riesgos;
 * cómo se probarán los criterios de aceptación;
 * qué decisiones requieren aún la aprobación humana;
-* Cómo revertir el cambio si es necesario.
+* cómo revertir el cambio si es necesario.
 
 Este paso es especialmente importante en las bases de código existentes. El agente puede descubrir que la exportación ya tiene un mecanismo de autorización reutilizable, que hay una cola predeterminada para operaciones largas o que el modelo de datos no permite distinguir organizaciones como se supone en la especificación.
 
-Es mejor fijar la especificación o el plan en este punto que aceptar una gran diferencia y descubrir en la revisión que la implementación resolvió un problema diferente.
+Es mejor corregir la especificación o el plan en este punto que aceptar un cambio enorme y descubrir en la revisión que la implementación resolvió un problema diferente.
 
-Las herramientas de desarrollo basadas en especificaciones normalmente organizan el flujo en `spec → plan → tasks → implement`, con aclaraciones adicionales y pasos de análisis cuando la funcionalidad tiene ambigüedad relevante. [El kit de especificaciones de GitHub](https://github.github.com/spec-kit/) describe este modelo y los artefactos que alimentan cada fase.
+Las herramientas de desarrollo basadas en especificaciones normalmente organizan el flujo en `spec → plan → tasks → implement`, con aclaraciones adicionales y pasos de análisis cuando la funcionalidad tiene ambigüedad relevante. [La documentación de GitHub Spec Kit](https://github.github.com/spec-kit/) describe este modelo y los artefactos que alimentan cada fase.
 
 ## Las tareas deben ser desechables pero rastreables
 
@@ -209,18 +207,18 @@ Una simple revisión podría usar esta tabla:
 | Pregunta | Resultado previsto |
 | --- | --- |
 | ¿Cada criterio de aceptación tiene evidencia? | enlaces a pruebas, registros o validación manual |
-| ¿No se entregó ningún comportamiento en la especificación? | eliminar, justificar o actualizar las especificaciones |
-| ¿Se han mantenido sin implementar los requisitos de especificaciones? | corregir antes de combinar o grabar una decisión explícita |
+| ¿Se ha implementado algún comportamiento que no figuraba en la especificación? | eliminar, justificar o actualizar las especificaciones |
+| ¿Ha quedado algún requisito sin implementar? | corregir antes de integrar el cambio o dejar constancia de la decisión |
 | ¿Se respetaron los límites? | no hay cambios prohibidos o secretos incluidos |
 | ¿La siguiente persona entiende por qué existe el cambio? | especificaciones y decisión técnica accesibles en el repositorio |
 
 ## Donde este proceso falla a menudo
 
-El primer error es reemplazar la especificación con un indicador gigantesco. Demasiado contexto no equivale a contexto útil. El agente necesita recibir las partes relevantes para la tarea actual, con una jerarquía clara entre reglas permanentes, requisitos y plan.
+El primer error es reemplazar la especificación con un prompt gigantesco. Demasiado contexto no equivale a contexto útil. El agente necesita recibir las partes relevantes para la tarea actual, con una jerarquía clara entre reglas permanentes, requisitos y plan.
 
 El segundo error es limitar la especificación a una lista de tecnologías. «Usa la cola X, la base de datos Y y el framework Z» puede orientar la implementación, pero deja dos preguntas abiertas. ¿Qué problema resuelve el usuario? ¿Cómo evaluaremos el resultado? Dejaría la elección de tecnologías para el plan y describiría en la especificación el comportamiento esperado y sus límites.
 
-Si el documento no sigue las decisiones reales, se convierte en una fuente de errores más peligrosa que la ausencia de documentación.
+El tercer error es olvidarse de la especificación tras integrar el primer cambio. Si el documento no sigue las decisiones reales, se convierte en una fuente de errores más peligrosa que la ausencia de documentación.
 
 El cuarto es aplicar el proceso completo a los cambios triviales. Renombrar un campo interno o corregir un texto no requiere la misma ceremonia que un permiso, pago o cambio de datos. El proceso debe ser proporcional al riesgo y reversibilidad del cambio.
 
@@ -233,8 +231,8 @@ Empezaría con una única característica que implica cierta ambigüedad real. A
 3. ¿Qué casos no forman parte de esta entrega?
 4. ¿Cómo se demostrará que el comportamiento es correcto?
 5. ¿Qué cambios requieren aprobación antes de realizarse?
-6. ¿Qué archivos, datos o entornos puede el agente nunca tocar?
+6. ¿Qué archivos, datos o entornos tiene prohibido modificar el agente?
 
 Este ciclo de requisitos, diseño, especificación, pruebas y validación también estructura el entrenamiento [BP STRAT Spec-Driven Development training](https://www.bpstrat.com.br/servicos/treinamentos/sdd.html).
 
-Después de eso, el agente puede transformar la especificación en un plan y tareas. El equipo revisa los puntos que requieren decisión. La implementación se detiene dependiendo de la memoria de la conversación y comienza dependiendo de un artefacto que permanece en el repositorio.
+Si en la siguiente sesión alguien pregunta por qué dejamos una columna fuera del CSV, quiero encontrar la respuesta en la especificación y la prueba que impide que se vuelva a incluir.

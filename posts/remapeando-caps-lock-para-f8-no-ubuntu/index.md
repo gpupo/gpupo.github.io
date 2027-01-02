@@ -10,10 +10,7 @@ Tags: Ubuntu, Linux, Wayland, keyd, Produtividade
 
 ---
 
-O Caps Lock já não tinha uma função relevante no meu fluxo de trabalho e ainda
-era acionado acidentalmente de vez em quando. A tecla **F8**, por outro lado,
-é útil com bastante frequência. A solução foi simples: fazer com que qualquer
-pressionamento físico do Caps Lock seja interpretado pelo sistema como F8.
+Eu quase não usava o Caps Lock, mas ainda esbarrava nele sem querer. Como uso **F8** com frequência, configurei o Ubuntu para interpretar cada toque no Caps Lock como F8.
 
 <figure class="editorial-photo">
   <img src="/assets/images/remapeando-caps-lock-para-f8-no-ubuntu/caps-lock.webp" alt="Dedo pressiona uma tecla à esquerda do teclado." width="862" height="1150" loading="lazy" decoding="async">
@@ -163,7 +160,7 @@ automaticamente:
 sudo systemctl disable --now keyd
 ```
 
-Para remover apenas a configuração e reiniciar o serviço:
+O comando abaixo apaga o arquivo inteiro. Se houver outras regras em `/etc/keyd/default.conf`, remova só a linha do Caps Lock no editor e recarregue a configuração. Se o arquivo contiver apenas este remapeamento, você pode apagá-lo e reiniciar o serviço.
 
 ```bash
 sudo rm -f /etc/keyd/default.conf
@@ -183,7 +180,4 @@ O `keyd` resolveu o problema sem depender do servidor gráfico. Depois da
 ativação, a tecla física **Caps Lock** passou a produzir permanentemente o
 evento correspondente à tecla **F8** no Ubuntu.
 
-Para esse tipo de ajuste, uma configuração pequena no nível correto da pilha de
-entrada acaba sendo mais confiável do que uma solução acoplada ao ambiente de
-desktop. E, neste caso, também transformou uma tecla quase inútil em um atalho
-que realmente uso.
+Assim, ganhei um segundo F8 no lugar de uma tecla em que eu só esbarrava por acidente.

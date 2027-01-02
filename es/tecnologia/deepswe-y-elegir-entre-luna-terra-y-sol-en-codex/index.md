@@ -15,23 +15,17 @@ Tags: AI, Codex, DeepSWE, Agentes, Desarrollo, Puntos de referencia
 
 ---
 
-Elegir un modelo de IA para el desarrollo de software no solo debe depender del marketing, el tamaño del modelo o cómo se siente después de una buena respuesta. En el trabajo diario, tres factores son los más importantes:
-
-- capacidad para completar tareas reales
-- coste por ejecución;
-- complejidad y riesgo del proyecto.
+En la comparación que utilicé para elegir un perfil en Codex, Sol superó a Luna en seis puntos porcentuales y costó más de 13 veces lo que costaba Luna por tarea. ¿En qué cambios compensaría pagar esa diferencia?
 
 [DeepSWE](https://deepswe.datacurve.ai/) proporciona una señal de capacidad externa para los agentes de ingeniería de software. El [artículo de referencia](https://arxiv.org/abs/2607.07946) y [panel de resultados](https://deepswe.datacurve.ai/) me ayudan a combinar esta señal con el contexto de cada proyecto para elegir entre los perfiles Luna, Terra y Sol que uso en Codex.
-
-La cuestión práctica no es qué perfil gana en una situación dada, sino cuándo la capacidad adicional de un perfil más caro hace que valga la pena invertir.
 
 ## ¿Qué mide DeepSWE?
 
 DeepSWE evalúa a los agentes en tareas que están más cerca del desarrollo diario: comprender los repositorios existentes, modificar múltiples archivos, corregir comportamientos e implementar características que necesitan someterse a comprobaciones automatizadas.
 
-[El documento de Benchmark](https://arxiv.org/abs/2607.07946) describe 113 tareas originales, repartidas en 91 repositorios activos y cinco idiomas: TypeScript, Go, Python, JavaScript y Rust. Las soluciones de referencia modifican, en promedio, siete archivos y agregan aproximadamente 668 líneas de código.
+[El artículo sobre DeepSWE](https://arxiv.org/abs/2607.07946) describe 113 tareas originales, repartidas en 91 repositorios activos y cinco lenguajes de programación: TypeScript, Go, Python, JavaScript y Rust. Las soluciones de referencia modifican, en promedio, siete archivos y agregan aproximadamente 668 líneas de código.
 
-Las tareas y comprobaciones están disponibles en el [DeepSWE repository](https://github.com/datacurve-ai/deep-swe). Esta estructura hace que el punto de referencia sea más informativo que los ejercicios de implementación aislados. El agente necesita navegar por la base de código, comprender las dependencias, decidir dónde cambiar el sistema y completar la tarea sin romper el comportamiento existente.
+Las tareas y comprobaciones están disponibles en el [repositorio de DeepSWE](https://github.com/datacurve-ai/deep-swe). Esta estructura hace que el punto de referencia sea más informativo que los ejercicios de implementación aislados. El agente necesita navegar por la base de código, comprender las dependencias, decidir dónde cambiar el sistema y completar la tarea sin romper el comportamiento existente.
 
 El resultado sigue siendo una medida de referencia, no sustituye a las pruebas en nuestro propio repositorio, pero ayuda a evitar tomar una decisión basada únicamente en la impresión subjetiva.
 
@@ -39,37 +33,37 @@ El resultado sigue siendo una medida de referencia, no sustituye a las pruebas e
 
 Estos son los resultados que estoy usando para comparar los perfiles en Codex:
 
-| Perfil | Resultados en DeepSWE | Costo promedio por tarea |
+| Perfil | Resultados en DeepSWE | Coste medio por tarea |
 | --- | ---: | ---: |
-| Sol, `gpt-5.6-sol[max]` | 73% | US$8.39 |
-| Terra, `gpt-5.6-terra[max]` | 70% | US$3.96 |
-| Luna, `gpt-5.6-luna[max]` | 67% | US$0,61 |
+| Sol, `gpt-5.6-sol[max]` | 73% | 8,39 USD |
+| Terra, `gpt-5.6-terra[max]` | 70% | 3,96 USD |
+| Luna, `gpt-5.6-luna[max]` | 67% | 0,61 USD |
 
 Los costes son promedios de la ejecución utilizada en esta comparación. No deben interpretarse como un precio universal para el modelo, porque el esfuerzo de razonamiento, el harness, el proveedor y la configuración pueden cambiar el valor final.
 
-Todos los resultados de la tabla utilizan el esfuerzo `max`. Comparan modelos bajo esta configuración, no la experiencia estándar del Codex. [La guía oficial](https://learn.chatgpt.com/docs/models.md) recomienda comenzar con Sol cuando se tenga dudas y usar el menor esfuerzo que produzca el resultado requerido. Por lo tanto, el punto de referencia por sí solo no determina cuál debe ser el modelo inicial en el trabajo diario.
+Todos los resultados de la tabla utilizan el esfuerzo `max`. Comparan modelos bajo esta configuración, no la experiencia estándar del Codex. [La guía oficial](https://learn.chatgpt.com/docs/models.md) recomienda comenzar con Sol cuando haya dudas y usar el menor esfuerzo que produzca el resultado requerido. Por lo tanto, el punto de referencia por sí solo no determina cuál debe ser el modelo inicial en el trabajo diario.
 
-La diferencia de rendimiento es relativamente pequeña: seis puntos porcentuales separan Luna y Sol. El coste cambia mucho más. Sol cuesta más de 13 veces el valor promedio de Luna, mientras que Terra cuesta menos de la mitad del Sol y está a solo tres puntos porcentuales por detrás en el resultado.
+La diferencia de rendimiento es relativamente pequeña: seis puntos porcentuales separan Luna y Sol. El coste cambia mucho más. Sol cuesta más de 13 veces el valor promedio de Luna, mientras que Terra cuesta menos de la mitad de lo que cuesta Sol y está a solo tres puntos porcentuales por detrás en el resultado.
 
 Este rango sugiere una política de enrutamiento. El perfil más caro debería aparecer cuando la tarea requiere su capacidad, no por defecto.
 
 <figure class="editorial-photo">
-  <img src="/assets/images/deepswe-score-vs-cost.png" alt="DeepSWE puntúa contra el coste promedio por tarea." width="1031" height="658" loading="lazy" decoding="async">
-  <figcaption>Puntuación versus coste medio por tarea de <a href="https://deepswe.datacurve.ai/">El panel de control DeepSWE de Datacurve</a>.</figcaption>
+  <img src="/assets/images/deepswe-score-vs-cost.png" alt="Gráfico de la puntuación en DeepSWE según el coste medio por tarea." width="1031" height="658" loading="lazy" decoding="async">
+  <figcaption>Puntuación en función del coste medio por tarea según <a href="https://deepswe.datacurve.ai/">el panel de DeepSWE de Datacurve</a>.</figcaption>
 </figure>
 
 <figure class="editorial-photo">
-  <img src="/assets/images/deepswe-score-vs-agent-steps.png" alt="DeepSWE puntúa frente a los pasos promedio de los agentes por tarea." width="1031" height="658" loading="lazy" decoding="async">
-  <figcaption>Puntuación versus promedio de pasos de agente por tarea de <a href="https://deepswe.datacurve.ai/">El panel de control DeepSWE de Datacurve</a>.</figcaption>
+  <img src="/assets/images/deepswe-score-vs-agent-steps.png" alt="Gráfico de la puntuación en DeepSWE según el número medio de pasos del agente por tarea." width="1031" height="658" loading="lazy" decoding="async">
+  <figcaption>Puntuación en función del número medio de pasos del agente por tarea según <a href="https://deepswe.datacurve.ai/">el panel de DeepSWE de Datacurve</a>.</figcaption>
 </figure>
 
 ## Cómo usaría cada perfil
 
 ### Luna: velocidad, volumen y exploración
 
-Luna es el perfil de menor costo. Un resultado del 67% muestra que puede resolver una parte relevante de las tareas de referencia, a pesar de que cuesta US $ 0.61 por ejecución en esta comparación.
+Luna es el perfil de menor coste. Un resultado del 67% muestra que puede resolver una parte relevante de las tareas de referencia, a pesar de que cuesta 0,61 USD por ejecución en esta comparación.
 
-Empiezo con Luna en actividades como:
+Empezaría con Luna en actividades como:
 
 - explorar una base de código;
 - generar documentación;
@@ -80,11 +74,11 @@ Empiezo con Luna en actividades como:
 
 Este perfil también tiene sentido en proyectos experimentales o tareas de bajo riesgo donde múltiples intentos ayudan a encontrar la solución.
 
-Luna no tiene que ser el mejor perfil absoluto. Debe ser suficiente para hacer el trabajo cuando el costo, la velocidad y el volumen de ejecuciones importan más que la tasa de éxito más alta posible en un solo intento.
+Luna no tiene que ser el mejor perfil absoluto. Debe ser suficiente para hacer el trabajo cuando el coste, la velocidad y el volumen de ejecuciones importan más que la tasa de éxito más alta posible en un solo intento.
 
-### Terra: Punto de partida orientado a los costos
+### Terra: Punto de partida orientado a los costes
 
-Terra es el perfil más equilibrado en esta comparación. Logra un 70% en DeepSWE, tres puntos por debajo de Sol, con un coste promedio de $ 3.96 por tarea.
+Terra es el perfil más equilibrado en esta comparación. Logra un 70% en DeepSWE, tres puntos por debajo de Sol, con un coste promedio de 3,96 USD por tarea.
 
 Lo usaría como punto de partida para:
 
@@ -122,7 +116,7 @@ DeepSWE utiliza un harness común, el `mini-swe-agent`, con tareas y condiciones
 Esta estandarización es una ventaja para el benchmark, pero deja fuera parte del contexto de un proyecto real. En mi uso de Codex, un agente puede recibir:
 
 - archivos `AGENTS.md`;
-- habilidades específicas;
+- skills específicas;
 - instrucciones por repositorio;
 - herramientas auxiliares;
 - convenciones arquitectónicas;
@@ -159,18 +153,10 @@ Antes de comenzar una tarea, me gustaría hacer estas preguntas:
 
 Las respuestas guían el punto de partida:
 
-| Situación | Inicio perfil | Motivo |
+| Situación | Perfil inicial | Motivo |
 | --- | --- | --- |
-| Exploración, documentación y tareas repetitivas | Luna | Más intentos de bajo costo |
+| Exploración, documentación y tareas repetitivas | Luna | Más intentos de bajo coste |
 | Características, errores y mantenimiento diario | Terra | Equilibrio entre capacidad y coste |
-| Arquitectura, migración y alto riesgo | Sol | Mayor probabilidad de completar una tarea crítica |
+| Arquitectura, migración y alto riesgo | Sol | Mayor tasa de resolución en el conjunto de la prueba |
 
-Esta política no necesita ser corregida. Registraría el perfil utilizado, el costo, el resultado de la validación y la necesidad de revisión. Después de algunas tareas, estos datos le permiten ajustar los límites en función del proyecto en sí.
-
-## Conclusión
-
-DeepSWE por sí sola no responde qué perfil debemos usar, sino que proporciona una referencia externa para comparar la capacidad y el costo, mientras que el contexto del proyecto define cuánta de esa capacidad se necesita.
-
-Con los resultados observados, Terra es mi hipótesis inicial para el trabajo diario cuando el coste pesa en la decisión. Luna puede tener más sentido para la exploración, el volumen y las tareas de bajo riesgo. Sol sigue disponible para la complejidad, los obstáculos y las consecuencias que justifican el coste adicional.
-
-Si hoy estuviera comenzando un proyecto con esta política de costos, probaría Terra como punto de partida, enviaría tareas exploratorias a Luna y escalaría a Sol cuando las pruebas, el riesgo o la complejidad muestren que esto es necesario. Otro equipo podría comenzar con Sol y reducir el modelo o el esfuerzo más adelante. El siguiente paso sería medir el coste y los resultados en el repositorio mismo, porque es esta evidencia la que transforma el punto de referencia en una decisión útil.
+Para el trabajo diario probaría primero Terra. Otro equipo podría empezar con Sol y reducir después el esfuerzo de razonamiento. Para comparar las dos estrategias, registraría el perfil, el coste de todos los intentos, el resultado de las pruebas y el tiempo de revisión hasta aceptar el cambio.

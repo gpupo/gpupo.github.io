@@ -22,7 +22,7 @@ It’s easy to see how fast a team ships. A feature goes live and the task comes
   <figcaption>The speedometer of a Toyota Corolla. Kskhh / <a href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-You can speed up by skipping tests, putting off refactoring, allowing tighter coupling, and treating exceptions as a rule. In some contexts, this works for a period of time. The problem appears when the team transforms the exception into a method.
+You can speed up by skipping tests, putting off refactoring, allowing tighter coupling, and treating exceptions as a rule. That can work for a while. Trouble starts when the shortcut becomes routine.
 
 ## The question changes
 
@@ -52,6 +52,4 @@ To decide where speed pays off, I need to understand the limits of the architect
 
 When regressions, rework, or validation queues limit flow, an analysis of [when quality improves delivery speed](https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/) helps choose the intervention based on the observed bottleneck.
 
-A simple practice is to classify the change before starting: impact, reversibility, dependencies and form of validation. Classification does not need to be bureaucratic. It just needs to prevent a critical change from being treated as a trivial task.
-
-Shipping quickly can be a sign of efficiency. Maturity shows in knowing when we’re just putting work off.
+Before starting, I’d ask who depends on the change, what a mistake would cost, how to test it and how to roll it back. If Friday’s release changes stored data, for example, will reverting the code undo the change?

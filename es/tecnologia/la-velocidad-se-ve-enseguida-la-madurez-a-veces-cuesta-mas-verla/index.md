@@ -37,11 +37,11 @@ Algunos cambios pueden ser rápidos porque son reversibles, bien aislados y fác
 
 Me fijaría en estas señales.
 
-- un pequeño cambio requiere coordinación entre muchas personas
+- un pequeño cambio requiere coordinación entre muchas personas.
 - el equipo tiene miedo de desplegar porque no sabe lo que podría romperse;
 - la estabilización toma más tiempo que la implementación;
 - se retiran las pruebas para cumplir una fecha;
-- el conocimiento de una parte crítica se concentra en una persona
+- el conocimiento de una parte crítica se concentra en una persona.
 - cada urgencia se convierte en una excepción permanente.
 
 Estas señales no prueban que el equipo sea lento, sino que muestran que el sistema está cobrando intereses por decisiones anteriores.
@@ -52,6 +52,4 @@ Para decidir dónde merece la pena acelerar, necesito conocer los límites de la
 
 Cuando las regresiones, tareas que hay que repetir o colas de validación limitan el flujo, un análisis de [cuándo la calidad mejora la velocidad de entrega](https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/) ayuda a elegir la intervención en función del cuello de botella observado.
 
-Una práctica simple es clasificar el cambio antes de comenzar: impacto, reversibilidad, dependencias y forma de validación. La clasificación no necesita ser burocrática. Solo necesita evitar que un cambio crítico sea tratado como una tarea trivial.
-
-Entregar deprisa puede ser señal de eficiencia. La madurez se nota al reconocer cuándo solo estamos aplazando el trabajo.
+Antes de empezar, preguntaría quién depende del cambio, qué consecuencias tendría un error, cómo probar el cambio y cómo deshacerlo. Si la entrega del viernes modifica datos, por ejemplo, ¿bastará con volver a la versión anterior del código?

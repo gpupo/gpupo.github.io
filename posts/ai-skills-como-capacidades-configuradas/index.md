@@ -65,7 +65,4 @@ Eu começaria com poucas skills e observaria:
 
 Também registraria as execuções. Sem histórico, fica difícil saber se a skill melhorou o processo ou apenas produziu respostas mais longas.
 
-O valor de uma skill não está em parecer autônoma. Está em tornar um workflow
-reutilizável, limitado e observável. Com instruções, recursos e critérios de
-conclusão explícitos, o agente deixa de depender de uma única conversa perfeita
-e passa a executar responsabilidades que podem ser testadas.
+Na revisão de um incidente, por exemplo, eu procuraria no histórico quais logs o agente consultou, o que encontrou e em que ponto parou para pedir uma decisão.

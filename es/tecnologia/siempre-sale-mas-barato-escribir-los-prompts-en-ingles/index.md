@@ -43,7 +43,7 @@ Traducir todo al inglés también puede cambiar los términos del dominio. Un no
 
 Antes de cambiar el idioma de los prompts, crearía un conjunto de ejemplos reales y compararía las dos versiones en el mismo modelo. La prueba debería medir:
 
-1. tokens de entrada;
+1. tokens de entrada y de salida, por separado;
 2. latencia;
 3. coste estimado;
 4. tasa de respuestas correctas;
@@ -53,4 +53,4 @@ Se puede usar un tokenizador para estimar el tamaño, pero el precio final debe 
 
 También vale la pena probar prompts en varios idiomas. Los términos técnicos, los nombres de API y los comandos pueden permanecer en el idioma utilizado por la documentación, mientras que la explicación y la salida permanecen en portugués. Esta opción debe cumplir con los mismos criterios de calidad y coste.
 
-Solo cambiaría de idioma si la comparación mostrara un ahorro sin una pérdida apreciable de calidad.
+Solo cambiaría de idioma si la comparación mostrara un ahorro tras incluir el tiempo de revisión, sin una pérdida apreciable de calidad.

@@ -1,4 +1,4 @@
-# Backup offline com PBS, LUKS e dois discos USB rotativos
+# Meu plano de backup offline com PBS, LUKS e dois discos USB
 
 Published: 2026-08-06
 Author: Gilmar Pupo
@@ -14,12 +14,12 @@ Um backup que permanece conectado ao servidor continua exposto ao mesmo incident
 
 <figure class="editorial-photo">
   <img src="/assets/images/backup-offline-pbs-usb-rotativo/pendrive-kingston.webp" alt="Pendrive branco e prata com argola vermelha, deitado sobre fundo claro." width="1500" height="756" loading="lazy" decoding="async">
-  <figcaption>Um pendrive USB. A rotação de backup descrita aqui usa discos externos. Foto: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Kingston_Technology_DataTraveler_G4_USB_flash_drive_USB_3.0_32_Gb.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
+  <figcaption>Um pendrive USB. Para a rotação, planejo usar discos externos. Foto: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Kingston_Technology_DataTraveler_G4_USB_flash_drive_USB_3.0_32_Gb.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
 </figure>
 
-Para reduzir esse risco no meu homelab, estou desenhando uma estratégia com Proxmox Backup Server (PBS), dois discos USB externos criptografados e uma rotação semanal. O objetivo é simples: o disco que recebe o backup não fica conectado depois que o trabalho termina.
+Para reduzir esse risco no meu homelab, estou desenhando uma estratégia com Proxmox Backup Server (PBS), dois discos USB externos criptografados e uma rotação semanal. Enquanto um disco recebe o backup, o outro fica desconectado.
 
-Esta é uma arquitetura planejada, não um relato de um restore já medido em produção. O valor do desenho está em deixar claras as operações, os pontos de falha e o teste que ainda precisa ser feito.
+Ainda preciso testar se consigo restaurar uma VM crítica em menos de 15 minutos. Essa é a meta que orienta o desenho.
 
 ## O desenho da solução
 
@@ -49,7 +49,7 @@ O stack proposto é:
 
 ## Por que dois discos rotativos
 
-Um único disco offline cria uma janela sem cópia quando está conectado para receber o backup. Com dois discos, um pode estar no servidor e o outro guardado em outro lugar enquanto a operação acontece.
+Se eu tiver apenas um disco, enquanto ele estiver conectado para receber o backup vou ficar sem uma cópia offline. Com dois discos, um pode estar no servidor e o outro guardado em outro lugar enquanto a operação acontece.
 
 | Semana | Disco usado no backup | Outro disco |
 | --- | --- | --- |
@@ -59,9 +59,13 @@ Um único disco offline cria uma janela sem cópia quando está conectado para r
 
 A rotação não transforma o backup em uma cópia externa automaticamente. Se os dois discos ficam na mesma gaveta, incêndio, roubo ou um erro físico ainda pode destruir os dois. Para um nível de proteção maior, eu levaria um dos discos para outro local após cada ciclo ou adicionaria uma cópia remota.
 
-## A preparação do disco precisa ser destrutiva e explícita
+## Antes de preparar o disco, confira o destino
 
-O fluxo de preparação é curto:
+> **A preparação apaga o disco**
+>
+> `cryptsetup luksFormat`, `wipefs` e a criação da partição destroem a estrutura anterior. Eu executaria esses comandos somente depois de conferir o modelo, o número de série e o caminho completo do dispositivo. Um erro nessa etapa pode apagar o disco errado.
+
+Antes de particionar, eu conferiria o modelo, o número de série e o caminho em `/dev/disk/by-id` com `lsblk`. O nome `/dev/sdb` pode mudar quando outro disco é conectado.
 
 1. identificar o disco pelo caminho estável em `/dev/disk/by-id`;
 2. criar uma tabela GPT e uma partição que ocupe o disco;
@@ -71,11 +75,6 @@ O fluxo de preparação é curto:
 6. aplicar o label do disco;
 7. montar o filesystem em `/mnt/pbs-usb`;
 8. criar o datastore PBS dentro desse mountpoint.
-
-O ponto mais importante é não usar `/dev/sdb` ou outro nome que possa mudar quando um segundo disco for conectado. O identificador precisa ser conferido com `lsblk` e com o conteúdo de `/dev/disk/by-id` antes de qualquer operação.
-
-> [!warning] A preparação apaga o disco
-> `cryptsetup luksFormat`, `wipefs` e a criação da partição destroem a estrutura anterior. Eu executaria esses comandos somente depois de conferir o modelo, o número de série e o caminho completo do dispositivo. Um erro nessa etapa pode apagar o disco errado.
 
 Depois da criação, o label do filesystem ajuda na leitura, mas não deve substituir a identificação por hardware. O caminho do dispositivo e o nome do container LUKS precisam estar registrados no inventário da infraestrutura.
 
@@ -96,6 +95,8 @@ O procedimento operacional que estou considerando é este:
 10. remover o disco e registrar a rotação
 ```
 
+Antes de desmontar um volume gerenciado manualmente, eu colocaria o datastore em [modo de manutenção offline](https://pbs.proxmox.com/docs/maintenance.html) e esperaria as tarefas em andamento terminarem. Para um [datastore removível gerenciado pelo PBS](https://pbs.proxmox.com/docs/storage.html), usaria a opção de desmontagem do próprio PBS. Se a desmontagem falhar, o disco fica conectado até eu resolver o problema.
+
 O backup só termina quando o disco volta a ficar offline. Deixar o USB montado porque o `verify` terminou transforma uma cópia offline em um volume permanentemente disponível para o host.
 
 Uma automação futura pode chamar o job do PBS e o `verify`, mas eu manteria a conexão física, o desbloqueio e a remoção como passos conscientes até que o procedimento esteja bem testado. A simplicidade aqui é uma característica de segurança, não uma falta de automação.
@@ -109,7 +110,7 @@ Por isso, o plano inclui testes de restore em duas escalas:
 - restore de um arquivo para validar a recuperação granular;
 - restore de um LXC ou de uma VM para validar a recuperação operacional.
 
-A meta inicial é conseguir restaurar uma VM crítica em menos de 15 minutos. Esse número é um objetivo de projeto, não um resultado já medido. Para transformá-lo em evidência, eu registraria o tamanho do backup, o tempo de transferência, o tempo de boot e quais etapas ainda exigem intervenção manual.
+Para saber se o procedimento cabe nos 15 minutos, eu registraria o tamanho do backup, o tempo de transferência, o tempo de boot e quais etapas ainda exigem intervenção manual.
 
 O checklist mensal ficaria assim:
 
@@ -133,7 +134,7 @@ Eu manteria a recovery key em pelo menos dois meios controlados, por exemplo:
 - um gerenciador de senhas;
 - uma cópia física guardada em local seguro.
 
-A chave não deve existir somente no host PBS. Se o host e os discos forem perdidos no mesmo incidente, a cópia que ficou no servidor não ajuda no restore.
+A chave não deve existir somente no host PBS. Se eu perder o servidor, vou precisar desbloquear o disco em outra máquina.
 
 Também separaria a senha de desbloqueio das credenciais usadas pelo PBS. São camadas diferentes: uma protege o volume físico e a outra controla o serviço de backup.
 
@@ -155,15 +156,11 @@ O próximo passo não é comprar mais storage. É executar um ciclo completo com
 1. preparar um dos discos usando um identificador estável;
 2. criar o datastore e realizar um backup;
 3. executar `verify`;
-4. desmontar e fechar o LUKS;
+4. confirmar a desmontagem do sistema de arquivos e fechar o container LUKS;
 5. desconectar o disco;
 6. reconectar depois, desbloquear e restaurar uma VM de teste;
 7. documentar o tempo e as decisões manuais.
 
 Depois desse ensaio, fica mais fácil decidir se a rotação semanal é suficiente, se um dos discos deve permanecer fora da residência ou se uma cópia remota precisa entrar na arquitetura.
 
-## Conclusão
-
-O princípio da estratégia é manter o destino de backup desconectado por padrão e tornar o restore uma operação praticada, não uma promessa. PBS organiza a cópia e a verificação; LUKS reduz a exposição física; os dois discos criam rotação; o teste de restore mostra se o conjunto realmente funciona.
-
-Para o meu contexto, eu começaria com esse ciclo pequeno, documentado e auditável. Só aumentaria a automação depois de provar que consigo recuperar um serviço sem depender de memória ou de comandos improvisados.
+Só automatizaria mais etapas depois de conseguir recuperar o serviço seguindo o procedimento escrito, sem improvisar comandos.

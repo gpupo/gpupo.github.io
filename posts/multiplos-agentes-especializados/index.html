@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -544,24 +544,7 @@ escolha padrão.</p>
   <figcaption>Orquestra Sinfônica de Cincinnati. Quincena Musical / <a href="https://commons.wikimedia.org/wiki/File:Cincinnati_Symphony_Orchestra_Wikivoyage_FTT.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-<p>A distinção mais útil, para mim, está entre executar tudo em uma única etapa e
-separar o trabalho em papéis que possam ser inspecionados. Esses papéis podem
-ser assumidos por um único agente em momentos diferentes ou distribuídos entre
-vários agentes.</p>
-
-<p>Um fluxo possível separa:</p>
-
-<ul>
-  <li>planejamento;</li>
-  <li>definição dos testes;</li>
-  <li>implementação;</li>
-  <li>revisão.</li>
-</ul>
-
-<p>Primeiro vem o plano. Depois, os critérios de aceitação, a implementação e a
-revisão do diff. A separação não determina quantos agentes devem participar;
-ela apenas torna explícito o que precisa ser produzido e verificado em cada
-momento.</p>
+<p>Antes de escolher quantos agentes usar, eu separaria o que quero revisar em cada etapa. Posso pedir ao mesmo agente que planeje a mudança, defina os testes, implemente o código e só então revise o diff. Em que ponto valeria a pena chamar outro?</p>
 <h2 id="o-que-a-divisão-resolve">
   
   
@@ -616,7 +599,7 @@ mesmo quando o mesmo agente executa todas as etapas.</p>
     <tr>
       <td>Implementação</td>
       <td>plano aprovado e testes</td>
-      <td>diff executável</td>
+      <td>alteração que possa ser testada</td>
     </tr>
     <tr>
       <td>Revisão</td>
@@ -1024,6 +1007,8 @@ suposições da implementação.</p>
         
       
         
+      
+        
           
           
             <li><a href="/posts/tdd-no-loop-do-agente/">TDD no loop do agente: talvez estejamos ensinando a IA a trabalhar como humanos</a> </li>
@@ -1062,7 +1047,7 @@ suposições da implementação.</p>
         
           
           
-            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microserviços</a> </li>
+            <li><a href="/posts/pipeline-de-agentes-rede-versionada/">Como versionar uma rede de agentes além dos microsserviços</a> </li>
             
             
           
@@ -1577,6 +1562,8 @@ suposições da implementação.</p>
       
         
       
+        
+      
     
       
         
@@ -1941,7 +1928,11 @@ suposições da implementação.</p>
       
         
       
+        
+      
     
+      
+        
       
         
       

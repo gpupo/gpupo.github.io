@@ -20,22 +20,7 @@ escolha padrão.
   <figcaption>Orquestra Sinfônica de Cincinnati. Quincena Musical / <a href="https://commons.wikimedia.org/wiki/File:Cincinnati_Symphony_Orchestra_Wikivoyage_FTT.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cópia em WebP, sem recorte.</figcaption>
 </figure>
 
-A distinção mais útil, para mim, está entre executar tudo em uma única etapa e
-separar o trabalho em papéis que possam ser inspecionados. Esses papéis podem
-ser assumidos por um único agente em momentos diferentes ou distribuídos entre
-vários agentes.
-
-Um fluxo possível separa:
-
-- planejamento;
-- definição dos testes;
-- implementação;
-- revisão.
-
-Primeiro vem o plano. Depois, os critérios de aceitação, a implementação e a
-revisão do diff. A separação não determina quantos agentes devem participar;
-ela apenas torna explícito o que precisa ser produzido e verificado em cada
-momento.
+Antes de escolher quantos agentes usar, eu separaria o que quero revisar em cada etapa. Posso pedir ao mesmo agente que planeje a mudança, defina os testes, implemente o código e só então revise o diff. Em que ponto valeria a pena chamar outro?
 
 ## O que a divisão resolve
 
@@ -60,7 +45,7 @@ Para o fluxo funcionar, eu definiria uma entrada e uma saída para cada papel. P
 | --- | --- | --- |
 | Planejamento | problema, contexto e restrições | plano com arquivos e riscos |
 | Testes | plano e comportamento esperado | casos de aceitação |
-| Implementação | plano aprovado e testes | diff executável |
+| Implementação | plano aprovado e testes | alteração que possa ser testada |
 | Revisão | diff, testes e contexto | achados e decisão de aprovação |
 
 Com um único agente, há menos coordenação e maior continuidade de contexto, mas

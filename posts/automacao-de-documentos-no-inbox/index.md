@@ -10,7 +10,7 @@ Tags: Automação, IA, OCR, Documentos, Homelab
 
 ---
 
-Uma pasta de entrada cheia de PDFs e imagens transforma tarefas simples em trabalho recorrente: abrir o arquivo, descobrir o que ele é, escolher um nome, decidir o destino e tentar lembrar se aquilo já foi processado.
+Quando abro um PDF na pasta de entrada, às vezes a pergunta que dá mais trabalho é a última. Que documento é esse? Como vou nomeá-lo? Onde vou guardá-lo? E será que já processei esse arquivo antes?
 
 <figure class="editorial-photo">
   <img src="/assets/images/automacao-de-documentos-no-inbox/filing-cabinet.webp" alt="Dois arquivos verticais com gavetas de metal e porta-etiquetas." width="242" height="322" loading="lazy" decoding="async">
@@ -20,8 +20,6 @@ Uma pasta de entrada cheia de PDFs e imagens transforma tarefas simples em traba
 Montei um pequeno fluxo para automatizar essa rotina. Ele extrai o conteúdo, identifica o tipo de documento, sugere um nome com informações relevantes, encaminha o arquivo e gera uma versão em Markdown para busca e histórico.
 
 ## O pipeline
-
-O fluxo pode ser descrito como:
 
 ```text
 entrada → enriquecimento → classificação → nomeação → destino → histórico
@@ -50,4 +48,4 @@ Documentos podem conter dados financeiros, pessoais e informações de contratos
 
 Um nome sugerido não deve ser aplicado silenciosamente quando a confiança é baixa. Eu deixaria os casos ambíguos em uma fila de revisão, com o original, a extração e a sugestão disponíveis no mesmo lugar.
 
-O sucesso da automação não é mover todos os arquivos sem intervenção. É reduzir a quantidade de decisões repetitivas e manter rastreável o que aconteceu com cada documento.
+Se eu encontrar uma fatura na pasta errada, quero conseguir refazer o caminho desde o texto extraído até a decisão de arquivá-la ali.

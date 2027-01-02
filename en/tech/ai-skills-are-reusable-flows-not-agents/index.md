@@ -22,7 +22,7 @@ In Codex, a [skill](https://developers.openai.com/plugins/concepts/skills) is no
   <figcaption>Tools recovered from the Mary Rose. Peter Crossman / Mary Rose Trust / <a href="https://commons.wikimedia.org/wiki/File:MaryRose-carpentry_tools1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-This definition is more useful than treating a skill as a long “knows how to do everything” prompt. A well-defined skill has scope, input, output and criteria for knowing whether the work is finished.
+For each skill, I’d specify the scope, the inputs, the expected output and how to check that the work is complete.
 
 ## The contract of a skill
 
@@ -56,4 +56,4 @@ I would start with a few skills and observe:
 
 I’d also log each run. Without that history, it is difficult to know whether the skill improved the process or just produced longer responses.
 
-With explicit instructions, resources and completion criteria, I can reuse a workflow, limit what the agent can do and check the results without relying on a single perfect conversation.
+When reviewing an incident, for example, I’d look through that history to see which logs the agent checked, what it found and where it stopped to ask for a decision.

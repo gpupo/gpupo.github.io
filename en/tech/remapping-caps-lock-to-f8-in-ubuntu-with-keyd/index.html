@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -599,7 +599,7 @@
 </pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>systemctl disable <span class="nt">--now</span> keyd
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>To remove just the configuration and restart the service:</p>
+<p>The next command deletes the entire file. If <code class="language-plaintext highlighter-rouge">/etc/keyd/default.conf</code> contains other rules, edit out just the Caps Lock mapping and reload the configuration. If this is the only mapping, you can delete the file and restart the service.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -625,7 +625,7 @@
 
 <p>With <code class="language-plaintext highlighter-rouge">keyd</code> running, pressing <strong>Caps Lock</strong> consistently produced an <strong>F8</strong> event in Ubuntu, independently of the display server.</p>
 
-<p>For this type of tuning, a small configuration at the right level of the input stack ends up being more reliable than a solution tied to the desktop environment. And in this case, it also turned a nearly useless key into a shortcut I actually use.</p>
+<p>I ended up with a second F8 where I used to hit Caps Lock by accident.</p>
 
   </div>
 

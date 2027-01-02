@@ -161,7 +161,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -526,7 +526,7 @@
   
 </h2>
     
-    <ul><li><a href="#o-problema-não-era-apenas-gravar-uma-iso">O problema não era apenas gravar uma ISO</a></li><li><a href="#a-tentativa-com-xorriso-não-preservou-a-imagem">A tentativa com xorriso não preservou a imagem</a></li><li><a href="#a-decisão-manter-a-iso-oficial-e-mover-a-automação-para-o-ventoy">A decisão: manter a ISO oficial e mover a automação para o Ventoy</a></li><li><a href="#a-estrutura-do-pendrive">A estrutura do pendrive</a></li><li><a href="#o-que-ficou-automatizado">O que ficou automatizado</a></li><li><a href="#o-que-eu-validei-antes-de-remover-o-pendrive">O que eu validei antes de remover o pendrive</a></li><li><a href="#o-que-essa-experiência-ensinou">O que essa experiência ensinou</a></li><li><a href="#o-que-eu-faria-em-uma-próxima-versão">O que eu faria em uma próxima versão</a></li><li><a href="#conclusão">Conclusão</a></li></ul>
+    <ul><li><a href="#o-problema-não-era-apenas-gravar-uma-iso">O problema não era apenas gravar uma ISO</a></li><li><a href="#a-tentativa-com-xorriso-não-preservou-a-imagem">A tentativa com xorriso não preservou a imagem</a></li><li><a href="#a-decisão-manter-a-iso-oficial-e-mover-a-automação-para-o-ventoy">A decisão: manter a ISO oficial e mover a automação para o Ventoy</a></li><li><a href="#a-estrutura-do-pendrive">A estrutura do pendrive</a></li><li><a href="#o-que-ficou-automatizado">O que ficou automatizado</a></li><li><a href="#o-que-eu-validei-antes-de-remover-o-pendrive">O que eu validei antes de remover o pendrive</a></li><li><a href="#o-que-essa-experiência-ensinou">O que essa experiência ensinou</a></li><li><a href="#o-que-eu-faria-em-uma-próxima-versão">O que eu faria em uma próxima versão</a></li></ul>
   </nav>
   
   
@@ -570,7 +570,7 @@
 
 <p>Minha primeira tentativa foi criar novas ISOs com o arquivo de instalação automatizada embutido usando <code class="language-plaintext highlighter-rouge">xorriso</code>.</p>
 
-<p>O processo falhou porque as imagens oficiais do Windows 11 25H2 usam estruturas de boot El Torito que não foram preservadas corretamente na reconstrução. A ISO resultante deixava de ser um artefato confiável para inicialização.</p>
+<p>Na minha tentativa, a reconstrução não preservou corretamente as estruturas de boot El Torito das imagens oficiais do Windows 11 25H2. Eu já não podia contar com aquela ISO para inicializar a máquina.</p>
 
 <p>Esse erro mudou a decisão. Em vez de insistir em modificar a ISO, passei a separar a mídia original da configuração que a acompanha.</p>
 <h2 id="a-decisão-manter-a-iso-oficial-e-mover-a-automação-para-o-ventoy">
@@ -776,18 +776,8 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
 </ol>
 
 <p>Também documentaria quais etapas são específicas do Windows 11 25H2. Arquivos de resposta dependem da versão da mídia e podem exigir revisão quando o instalador mudar.</p>
-<h2 id="conclusão">
-  
-  
-    <a href="#conclusão" class="anchor-heading" aria-labelledby="conclusão"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusão
-  
-  
-</h2>
-    
 
-<p>O resultado foi um pendrive com duas instalações automatizadas do Windows 11 25H2, sem reconstruir as ISOs oficiais. A parte mais importante não foi o comando do Ventoy, mas a decisão de manter cada responsabilidade no lugar certo.</p>
-
-<p>Quando a mídia original já funciona, eu começaria procurando uma forma de acoplar a automação ao processo de boot. Só modificaria a ISO depois de confirmar que a camada externa não atende ao caso.</p>
+<p>No próximo teste, eu conferiria de novo os dois caminhos a partir do menu. A ISO em português precisa levar ao teclado ABNT2 e a americana, ao US. Se uma dessas associações falhar, posso corrigir o mapeamento sem refazer a mídia.</p>
 
   </div>
 
@@ -1175,6 +1165,8 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
         
       
         
+      
+        
           
           
         
@@ -1542,6 +1534,8 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
         
       
         
+      
+        
           
           
         
@@ -1691,6 +1685,15 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
         
       
     
+      
+        
+          
+          
+            <li><a href="/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/">A capacidade de produzir software não é a capacidade de operar software</a> </li>
+            
+            
+          
+        
       
         
           
@@ -1730,13 +1733,6 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
         
       
         
-          
-          
-            <li><a href="/posts/agentes-de-ia-na-rotina-contabil/">O que acontece quando colocamos agentes de IA na rotina contábil?</a> </li>
-            
-            
-          
-        
       
         
       
@@ -2446,7 +2442,11 @@ A instalação usava uma credencial inicial simples para permitir o primeiro ace
       
         
       
+        
+      
     
+      
+        
       
         
       

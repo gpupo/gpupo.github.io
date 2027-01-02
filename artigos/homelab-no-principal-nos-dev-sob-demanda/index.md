@@ -10,14 +10,14 @@ Tags: Homelab, Proxmox, Nomad, Infraestrutura, DevOps
 
 ---
 
-Eu queria montar um homelab com três máquinas, mas não queria pagar energia e ruído para manter as três ligadas o tempo todo. Ao mesmo tempo, alguns serviços precisavam continuar disponíveis: DNS da rede, repositórios de código, gestão de senhas, automações e os componentes que sustentam o próprio ambiente.
+Eu queria montar um homelab com três máquinas, mas não queria arcar com o consumo de energia e o barulho das três funcionando o tempo todo. Ao mesmo tempo, alguns serviços precisavam continuar disponíveis: DNS da rede, repositórios de código, gestão de senhas, automações e os componentes que sustentam o próprio ambiente.
 
 <figure class="editorial-photo">
   <img src="/assets/images/homelab-no-principal-nos-dev-sob-demanda/rack-de-servidores.webp" alt="Técnico de camisa xadrez ajoelhado diante de um rack aberto." width="1500" height="996" loading="lazy" decoding="async">
   <figcaption>Um rack de servidores em um centro de computação; escala bem maior que a de um homelab, e é esse o ponto. Foto: Derrick Coetzee / <a href="https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br">CC0</a>. Cópia reduzida e otimizada, sem recorte.</figcaption>
 </figure>
 
-Os outros dois nós tinham uma finalidade diferente. Eles existem para levantar ambientes de desenvolvimento, containers mais pesados e tarefas de agentes de código quando há trabalho a executar. Quando não há, podem ficar desligados.
+Reservei uma máquina para esses serviços. As outras duas servem para levantar ambientes de desenvolvimento, containers mais pesados e tarefas de agentes de código quando há trabalho a executar. Quando não há, podem ficar desligados.
 
 Esse detalhe muda a arquitetura. Não se trata de um cluster de alta disponibilidade com três hosts equivalentes. É uma infraestrutura com dois níveis de disponibilidade:
 
@@ -183,7 +183,7 @@ Eu acompanharia no nó principal:
 * número de jobs pendentes por falta de nó `dev`;
 * tempo entre ligar um nó e ele ficar pronto para receber trabalho.
 
-Essas métricas mostram duas coisas diferentes. A primeira é se o nó principal está saudável. A segunda é se ele já não deveria estar assumindo trabalho de desenvolvimento que merece outro host.
+Essas medidas me ajudam a separar dois problemas. O nó principal está sobrecarregado ou há trabalho de desenvolvimento esperando que eu ligue outra máquina?
 
 Por exemplo, um job pendente não é necessariamente falha. Pode significar que a política está funcionando: o ambiente só usa recursos de desenvolvimento quando um nó apropriado estiver disponível. A falha estaria em deixar o job parado sem uma forma clara de pedir capacidade ou sem comunicar o motivo para quem o iniciou.
 
@@ -218,4 +218,4 @@ Os sinais práticos para reavaliar são:
 * dados que precisam estar acessíveis em mais de um host ao mesmo tempo;
 * manutenção do nó principal causando interrupções inaceitáveis.
 
-Não existe mérito em manter uma arquitetura pequena quando o problema cresceu. O mérito está em saber qual pressuposto deixou de ser verdadeiro.
+Se eu precisar ligar os outros dois nós quase todo dia, vale refazer a conta de energia que motivou essa divisão.

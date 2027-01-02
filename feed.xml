@@ -1,4 +1,105 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2027-01-01T09:02:00-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">Produzir mais software não significa operar melhor</title><link href="https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor/" rel="alternate" type="text/html" title="Produzir mais software não significa operar melhor" /><published>2027-01-01T00:00:00-03:00</published><updated>2027-01-01T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor</id><content type="html" xml:base="https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor/"><![CDATA[<p>Um pedido de compra levou três dias para sair. Quanto desses três dias foi trabalho e quanto foi espera?</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.gpupo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.gpupo.com/" rel="alternate" type="text/html" hreflang="pt-BR" /><updated>2027-01-02T08:50:40-03:00</updated><id>https://www.gpupo.com/feed.xml</id><title type="html">Gilmar Pupo</title><subtitle>Ajudo empresas a transformar problemas de tecnologia e inteligência artificial em decisões, sistemas e produtos que funcionam na prática.</subtitle><author><name>Gilmar Pupo</name></author><entry><title type="html">A capacidade de produzir software não é a capacidade de operar software</title><link href="https://www.gpupo.com/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/" rel="alternate" type="text/html" title="A capacidade de produzir software não é a capacidade de operar software" /><published>2027-01-02T00:00:00-03:00</published><updated>2027-01-02T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software</id><content type="html" xml:base="https://www.gpupo.com/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/"><![CDATA[<p>Quando quero registrar uma intenção de compra, posso abrir o Obsidian, escolher a pasta e preencher os campos de uma nota. Também posso pedir a um agente que faça esse registro para mim.</p>
+
+<p>Já experimentei os dois caminhos. Também usei o agente para registrar informações sobre potenciais clientes.</p>
+
+<p>O agente opera localmente e tem acesso aos mesmos <a href="/posts/publicar-parte-do-vault-obsidian/">arquivos Markdown que uso no Obsidian</a>. Um arquivo <code class="language-plaintext highlighter-rouge">AGENTS.md</code> descreve o contexto e as regras de trabalho.</p>
+
+<figure class="editorial-photo">
+  <a href="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/nota-em-markdown.webp">
+    <img src="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/nota-em-markdown.webp" alt="Posso escrever uma nota no Obsidian ou pedir ao agente local que siga as regras do AGENTS.md. Os dois caminhos usam os mesmos arquivos Markdown." width="1440" height="810" loading="eager" decoding="async" />
+  </a>
+  <figcaption>Posso abrir no Obsidian a nota que o agente escreveu e continuar trabalhando nela. <a href="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/nota-em-markdown.webp">Ampliar o diagrama</a>.</figcaption>
+</figure>
+
+<p>O Obsidian continua sendo a interface que uso para trabalhar com as notas. O que construí em torno dele foi uma maneira de admitir dois operadores sobre os mesmos arquivos.</p>
+
+<p>Isso me fez voltar a uma pergunta que deixei em <a href="/posts/a-enchente-de-software/"><em>A enchente de software</em></a>. O que acontece quando a capacidade de produzir software cresce mais depressa que a de absorvê-lo?</p>
+
+<p>Nos meus experimentos, comecei a questionar uma premissa dessa discussão. Se parte do trabalho de operar uma aplicação também puder ser delegada a um agente, até onde conseguimos ampliar a capacidade de operação com a atenção humana de que dispomos?</p>
+
+<h2 id="a-quantos-projetos-conseguimos-voltar">A quantos projetos conseguimos voltar?</h2>
+
+<p>Na palestra <a href="https://www.youtube.com/watch?v=JNexz3Tbiu8"><em>Build the Workshop Before the Software Factory</em></a>, Armin Ronacher apresenta dados das suas sessões de trabalho com o agente de programação Pi.</p>
+
+<figure class="editorial-photo">
+  <a href="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/armin-ronacher.webp">
+    <img src="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/armin-ronacher.webp" alt="Armin Ronacher segura um microfone diante de uma projeção." width="1440" height="1180" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Armin Ronacher na DjangoCon de Berlim, em 2010. Foto de Tim Lossen / <a href="https://commons.wikimedia.org/wiki/File:Armin_Ronacher.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduzida e convertida para WebP, sem recorte.</figcaption>
+</figure>
+
+<p><a href="https://www.youtube.com/watch?v=JNexz3Tbiu8&amp;t=371s">Aos 6min11s</a>, Ronacher estima que fazia de 120 a 190 solicitações por dia, dependendo do mês. Enquanto isso, o tempo de atividade dos agentes cresceu a ponto de somar várias jornadas de trabalho em um dia, contando as sessões em paralelo.</p>
+
+<p><a href="https://www.youtube.com/watch?v=JNexz3Tbiu8&amp;t=406s">Aos 6min46s</a>, ele conta que iniciou 141 projetos em cerca de um ano. Estima que voltava a fazer commits regularmente em 10 a 15 deles.</p>
+
+<p>Esses números são aproximações da fala de Ronacher. Nos <a href="https://ai.engineer/talks/JNexz3Tbiu8-build-workshop-before-software-factory">gráficos da apresentação</a>, a média diária de solicitações chegou a 103 em um dos meses. O número de projetos em que trabalhou pelo menos cinco dias no mês variou de 6 a 13. Os 141 repositórios são o total acumulado no período.</p>
+
+<p>Não sabemos quantos desses projetos precisavam continuar existindo. Um experimento pode cumprir seu propósito e ser encerrado. O que me interessa no <a href="/biblioteca/build-the-workshop-before-the-software-factory-armin-ronacher-earendil/">relato de Ronacher</a> é a diferença entre iniciar um projeto e continuar dedicando atenção a ele.</p>
+
+<p>Há ainda o problema de preservar a coerência interna de cada sistema. Um agente pode implementar uma funcionalidade exatamente como pedimos e, mesmo assim, o resultado pode dificultar a manutenção do conjunto. Ronacher propõe montar um ateliê antes de construir uma fábrica. Usar a capacidade produtiva adicional para fazer software melhor e mais ambicioso.</p>
+
+<figure class="editorial-photo">
+  <a href="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/oficina-de-luteria.webp">
+    <img src="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/oficina-de-luteria.webp" alt="Uma luthier trabalha à bancada, cercada de ferramentas e violinos em diferentes etapas de construção." width="640" height="480" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Ateliê da luthier Hildegard Dodel em Cremona, Itália, em 2007. Foto de Hildegard Dodel / <a href="https://commons.wikimedia.org/wiki/File:Workshop_luthier.jpg">Wikimedia Commons</a>, domínio público. Conversão para WebP, sem recorte.</figcaption>
+</figure>
+
+<h2 id="quem-vai-operar-o-que-construímos">Quem vai operar o que construímos?</h2>
+
+<p>Uma empresa pode entregar mais aplicações e continuar levando o mesmo tempo para atender um cliente, resolver um incidente ou emitir um pedido. Pode até acrescentar trabalho a um processo que já era complicado.</p>
+
+<p>No <a href="/posts/produzir-mais-software-nao-significa-operar-melhor/">exemplo do departamento de compras</a>, a equipe economizava horas preparando solicitações e a fila de aprovação continuava crescendo.</p>
+
+<p>No caso das minhas notas, pude experimentar outra forma de operar um sistema que já existia. Em outros sistemas que venho experimentando, quero levar essa possibilidade para o projeto da própria aplicação. O que preciso decidir hoje se amanhã um agente puder executar parte das operações?</p>
+
+<p>APIs, scripts, filas de mensagens e processos agendados já permitem que um programa opere outro há décadas. Com um agente, posso fazer um pedido menos estruturado e deixar que ele descubra as operações disponíveis e escolha quais executar dentro dos limites que defini.</p>
+
+<p>Continuaria deixando os cálculos, as validações e a aplicação das regras a cargo do software convencional. O agente pode interpretar o pedido e coordenar o trabalho.</p>
+
+<h3 id="o-que-fazer-quando-a-resposta-não-chega">O que fazer quando a resposta não chega?</h3>
+
+<p>Imagine que eu peça ao agente para registrar uma intenção de compra. Ele envia a solicitação e perde a conexão antes de receber a resposta. A nota foi gravada?</p>
+
+<p>Se o agente repetir a operação sem conferir o resultado da primeira tentativa, posso acabar com duas notas para a mesma compra. Se desistir e der o trabalho por concluído, posso ficar sem nenhuma.</p>
+
+<p>Ao projetar essa operação, eu gostaria de poder identificar a solicitação, consultar seu estado e, se a nota já existisse, obter uma referência para ela. Uma opção seria aceitar um identificador único por solicitação e devolver o resultado já registrado quando o mesmo pedido chegasse de novo.</p>
+
+<p>Esse é um exemplo de contrato que eu consideraria ao construir uma aplicação. No experimento com o Obsidian, o que compartilho com o agente são os arquivos e as instruções de trabalho.</p>
+
+<h3 id="quando-preciso-participar">Quando preciso participar?</h3>
+
+<p>Eu poderia autorizar de antemão o registro de uma intenção de compra. Já a emissão de um pedido ao fornecedor exigiria outra decisão. A autorização para escrever a nota termina onde, exatamente?</p>
+
+<p>Essa é uma questão de arquitetura. Em algumas operações, uma política pode definir o que o agente tem permissão para fazer. Em outras, ele precisa parar e pedir uma decisão. Também preciso ter como interromper a execução, conferir o resultado e assumir o trabalho quando necessário.</p>
+
+<figure class="editorial-photo">
+  <a href="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/controle-de-voo-iss.webp">
+    <img src="/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/controle-de-voo-iss.webp" alt="Controladores trabalham em fileiras de consoles diante de grandes telas com mapas e dados de voo." width="1440" height="956" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Sala de controle de voo da Estação Espacial Internacional, em 2006. Foto de Robert Markowitz / NASA, via <a href="https://commons.wikimedia.org/wiki/File:ISS_Flight_Control_Room_2006.jpg">Wikimedia Commons</a>. Domínio público nos Estados Unidos. Reduzida e convertida para WebP, sem recorte.</figcaption>
+</figure>
+
+<p>Se eu tiver que abrir cada nota, conferir todos os campos e corrigir a classificação, quanto tempo economizei ao delegar o registro?</p>
+
+<h2 id="como-pretendo-medir-a-capacidade-de-operação">Como pretendo medir a capacidade de operação</h2>
+
+<p>Para começar, compararia os dois caminhos do diagrama com registros de dificuldade semelhante. Contaria o tempo que levo para escrever a nota e conferi-la. No caminho com o agente, incluiria o tempo de fazer o pedido, responder a dúvidas, verificar a nota e corrigir o que estivesse errado.</p>
+
+<p>Quero acompanhar seis indicadores.</p>
+
+<ul>
+  <li>Tempo de trabalho humano por operação concluída.</li>
+  <li>Proporção de operações que exigem intervenção.</li>
+  <li>Custo total de execução e supervisão.</li>
+  <li>Frequência dos erros e esforço de recuperação.</li>
+  <li>Proporção de operações interrompidas que consigo retomar.</li>
+  <li>Volume de trabalho concluído com a mesma quantidade de atenção humana.</li>
+</ul>
+
+<p>Ainda não tenho medições que me permitam dizer quanto ganhei, ou mesmo se ganhei capacidade operacional nesses experimentos. E o que funcionar para uma nota pessoal pode ser insuficiente para um pedido que compromete o dinheiro de uma empresa.</p>
+
+<p>À proposta de Ronacher de construir um ateliê antes de construir uma fábrica, eu acrescentaria uma pergunta. Enquanto aprendemos a produzir software com agentes, como estamos projetando o software que esses agentes vão operar?</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Arquitetura de software" /><category term="Automação" /><category term="Inteligência Artificial" /><category term="Obsidian" /><category term="Gestão de operações" /><summary type="html"><![CDATA[Posso registrar uma intenção de compra no Obsidian ou pedir a um agente que escreva a nota. Quanto trabalho sobra para mim depois do pedido?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/nota-em-markdown.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/nota-em-markdown.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Produzir mais software não significa operar melhor</title><link href="https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor/" rel="alternate" type="text/html" title="Produzir mais software não significa operar melhor" /><published>2027-01-01T00:00:00-03:00</published><updated>2027-01-01T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor</id><content type="html" xml:base="https://www.gpupo.com/posts/produzir-mais-software-nao-significa-operar-melhor/"><![CDATA[<p>Um pedido de compra levou três dias para sair. Quanto desses três dias foi trabalho e quanto foi espera?</p>
 
 <p>É a primeira pergunta que eu faria se me pedissem para automatizar a emissão de pedidos.</p>
 
@@ -409,9 +510,9 @@
   <p>No lo borres del archivo.</p>
 </blockquote>
 
-<p>Em português, eu dizia que apagar o segredo do arquivo era insuficiente. Em espanhol, eu pedia ao leitor que o deixasse lá. A correção foi pequena. <em>No basta con borrarla del archivo</em>, agora em referência à credencial.</p>
+<p>Em português, eu dizia que apagar o segredo do arquivo era insuficiente. Em espanhol, eu pedia ao leitor que o deixasse lá. Na revisão, a frase ficou <em>No basta con borrarla del archivo</em>. O <em>la</em> agora se refere à credencial.</p>
 
-<p>No mesmo artigo, “Restaure o banco” virou <em>Restore the bank</em>. Essa é fácil de perceber. Já <em>No lo borres del archivo</em> é uma frase perfeitamente natural em espanhol. Eu poderia pedir a um agente de IA que melhorasse a redação daquele parágrafo e receber de volta, em ótimo espanhol, a mesma orientação errada.</p>
+<p>Na edição em inglês do mesmo artigo, “Restaure o banco” virou <em>Restore the bank</em>. Essa é fácil de perceber. Já <em>No lo borres del archivo</em> é uma frase perfeitamente natural em espanhol. Eu poderia pedir a um agente de IA que melhorasse a redação daquele parágrafo e receber de volta, em ótimo espanhol, a mesma orientação errada.</p>
 
 <h2 id="comecei-tentando-melhorar-a-escrita">Comecei tentando melhorar a escrita</h2>
 
@@ -456,7 +557,7 @@
 
 <p>Decidi reunir o que aproveitei das três experiências numa skill minha, a <code class="language-plaintext highlighter-rouge">gpupo-editorial</code>. Criei um repositório para ela, com um guia para cada idioma. As regras sobre o que pode mudar numa revisão ficam num único arquivo, o <code class="language-plaintext highlighter-rouge">SKILL.md</code>.</p>
 
-<p>Por exemplo, quero que o agente volte ao original em português sempre que revisar uma tradução do blog. Mesmo que eu já tenha revisado a edição em inglês e seja tentador usá-la como ponto de partida para a espanhola.</p>
+<p>Mesmo quando já revisei a edição em inglês, quero que o agente confira a espanhola diretamente com o original em português. Essa regra vale para todas as traduções do blog.</p>
 
 <p>Isso me permite fazer dois pedidos diferentes. Posso pedir uma avaliação e receber os trechos que merecem atenção, com os motivos. Quando decido editar, o agente já sabe onde estão as fontes do site em Jekyll, como localizar o original pelo campo <code class="language-plaintext highlighter-rouge">translation_of</code> e o que precisa preservar em cada edição, dos links locais aos exemplos de código.</p>
 
@@ -978,101 +1079,4 @@
 
 <p>Hoje mesmo começou o próximo: um roteiro meu, com melodias em MIDI que compus, virando um game de campanha sobre um sabiá e uma canção que ainda não existe. Em <a href="/musica/nao-quero-que-a-ia-escreva-minha-musica/"><em>Não quero que a IA escreva minha música</em></a>, conto como a busca por repertório e ideias para compor virou a aventura do Sabiá. Se a semana passada foi a de transformar o que eu já tinha escrito, talvez a próxima seja a de escrever já pensando no que pode ser jogado.</p>
 
-<p>Foi divertido.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Muse" /><category term="Vibe Coding" /><category term="Aplicativos" /><category term="Games" /><category term="Aprendizagem" /><summary type="html"><![CDATA[Em uma semana com o Muse, levei exercícios de harmonia, uma dúvida de inglês e ideias de artigos para a tela. O que mudou quando precisei testar os jogos.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa</title><link href="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/" rel="alternate" type="text/html" title="Comprei um livro sobre o futuro do emprego. E aí veio a IA generativa" /><published>2026-12-21T00:00:00-03:00</published><updated>2026-12-21T00:00:00-03:00</updated><id>https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa</id><content type="html" xml:base="https://www.gpupo.com/posts/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/"><![CDATA[<p>Em 23 de setembro de 2019, comprei <em><a data-component="UI-001" class="streaming-track" href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/" data-book-link="" data-title="Os robôs e o futuro do emprego" data-author="Martin Ford" data-query="Os robôs e o futuro do emprego Martin Ford">Os robôs e o futuro do emprego</a></em>, de Martin Ford (<a href="https://www.record.com.br/products/os-robos-e-o-futuro-do-emprego/">Record</a>). Queria tentar prever quais empregos sobreviveriam à automação.</p>
-
-<p>Sete anos depois, <a href="/posts/a-era-dos-aplicativos-feitos-pelo-usuario-final/">meu professor de inglês, Marcel, e eu pedimos a um agente de IA que criasse um jogo sobre verbos auxiliares</a>. Continuamos a aula enquanto ele programava. Antes de a aula terminar, já discutíamos uma resposta que o jogo considerava errada e que o Marcel aceitaria numa conversa.</p>
-
-<p>Desenvolvo software há décadas. Naquela aula, a IA fez um trabalho que eu sei fazer. Algum programador perdeu uma encomenda?</p>
-
-<figure class="editorial-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">
-    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" alt="Martin Ford gesticula atrás de um púlpito transparente, diante de um painel verde e azul." width="565" height="484" fetchpriority="high" decoding="async" />
-  </a>
-  <figcaption>Martin Ford em Ascot, no Reino Unido, em julho de 2016, um ano depois do lançamento do livro. <a href="https://commons.wikimedia.org/wiki/File:Martin_Ford_Speaking_July_2016.jpg">Tata Communications / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Convertida para WebP.</figcaption>
-</figure>
-
-<h2 id="o-que-martin-ford-estava-tentando-prever">O que Martin Ford estava tentando prever</h2>
-
-<p>Um diploma não torna uma tarefa imune à automação. Esse é um dos argumentos de Ford em <a href="https://books.google.com/books?id=ZwCCBgAAQBAJ"><em>Os robôs e o futuro do emprego</em></a>. Um advogado pode passar anos aprendendo a analisar documentos. Se há um padrão nas decisões que ele toma, parte desse trabalho pode ser feita por software.</p>
-
-<p>Uma empresa que automatiza esse serviço pode atender mais clientes sem ampliar a equipe na mesma proporção. Se isso acontecer em muitos setores ao mesmo tempo, haverá novas ocupações em número suficiente para absorver quem perdeu o trabalho? E se os ganhos de produtividade ficarem concentrados nas mãos dos donos das empresas, quem vai ter dinheiro para comprar o que elas produzem?</p>
-
-<p>É por isso que <a href="https://medium.com/@MFordFuture/why-a-universal-basic-income-is-the-answer-to-job-automation-d111d7eac430">Ford defende uma renda básica universal</a>. Na lógica do livro, o trabalhador que perde a renda é também o consumidor que deixa de comprar.</p>
-
-<figure class="editorial-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">
-    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/renda-basica-berna.webp" alt="Um caminhão despeja moedas diante do Parlamento suíço enquanto uma multidão acompanha a ação." width="1320" height="880" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>Em Berna, em 2013, defensores da renda básica despejaram oito milhões de moedas na praça, uma por habitante da Suíça. <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg">Stefan Bohrer / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Basic_Income_Performance_in_Bern,_Oct_2013.jpg#Licensing">domínio público</a>. Reduzida e convertida para WebP.</figcaption>
-</figure>
-
-<h2 id="onde-ford-acertou">Onde Ford acertou</h2>
-
-<p>Em maio de 2015, ano em que saiu a edição original do livro, o jornalista Dave Davies <a href="https://freshairarchive.org/segments/attention-white-collar-workers-robots-are-coming-your-jobs">entrevistou Martin Ford no programa <em>Fresh Air</em></a>. A certa altura, Davies leu uma notícia que Ford havia incluído no livro. Os Angels perdiam por duas corridas na última entrada e viraram o jogo contra o Boston Red Sox. Ganharam por 7 a 6.</p>
-
-<p>Um software havia escrito a notícia.</p>
-
-<p>Ford explicou que, naquela época, esse tipo de automação se concentrava em textos com estrutura previsível, como o relato de uma partida ou a divulgação dos resultados trimestrais de uma empresa.</p>
-
-<figure class="editorial-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">
-    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/redacao-radio-canada.webp" alt="Em uma redação com máquinas de escrever, duas mulheres examinam juntas uma folha de papel." width="766" height="438" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>Redação da rádio CBC em Montreal, em 1944. Na mesa em primeiro plano, duas pessoas conferem o mesmo documento. <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg">Conrad Poirier, acervo BAnQ / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:Radio._CBC_Offices_BAnQ_P48S1P23108_(cropped).jpg#Licensing">domínio público</a>. Recorte do Commons convertido para WebP.</figcaption>
-</figure>
-
-<p>Quando comprei o livro, ainda faltavam pouco mais de três anos para a <a href="https://openai.com/index/chatgpt/">apresentação pública do ChatGPT</a>, em 30 de novembro de 2022.</p>
-
-<p>O acerto de Ford foi perceber que a automação poderia alcançar justamente as tarefas pelas quais se paga a um profissional com formação universitária.</p>
-
-<p>Em 2023, Shakked Noy e Whitney Zhang publicaram um <a href="https://pubmed.ncbi.nlm.nih.gov/37440646/">experimento com 453 profissionais de nível superior</a>. Metade deles, escolhida por sorteio, teve acesso ao ChatGPT para realizar tarefas de redação. Com a ferramenta, o tempo médio caiu 40% e a avaliação da qualidade dos textos subiu 18%.</p>
-
-<p>O que uma empresa faria com as horas que sobraram? Uma redação com uma fila de pautas esperando apuração poderia deslocar parte da equipe para esse trabalho. Outra, com um volume fixo de boletins para entregar, poderia reduzir as encomendas a freelancers. O mesmo ganho de produtividade teria efeitos bem diferentes sobre a renda de quem escreve.</p>
-
-<h2 id="onde-ford-exagerou-e-o-que-continua-em-aberto">Onde Ford exagerou e o que continua em aberto</h2>
-
-<p>Na entrevista ao <em>Fresh Air</em>, Ford disse que, a partir de 1973, os trabalhadores americanos deixaram de receber aumentos e os donos das empresas e investidores ficaram com todos os ganhos.</p>
-
-<p>Os <a href="https://www.bls.gov/opub/ted/2011/ted_20110224.htm">dados do Bureau of Labor Statistics</a> já disponíveis em 2015 mostram a diferença. Entre 2000 e 2009, no setor empresarial não agrícola dos Estados Unidos, a produtividade cresceu em média 2,5% ao ano. A remuneração real por hora, que inclui benefícios, cresceu 1,1% ao ano. Ford acertou ao apontar que a remuneração ficou para trás. Exagerou ao atribuir todo o ganho a um único lado. A média também não diz quanto chegou ao bolso de cada trabalhador.</p>
-
-<figure class="editorial-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">
-    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/produtividade-remuneracao-eua.webp" alt="Nos EUA, a produtividade por hora e a remuneração média sobem juntas até os anos 1970. Depois, a produtividade cresce mais e a remuneração mediana fica ainda mais distante." width="875" height="565" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>A linha roxa mostra a produtividade por hora, a azul mostra a remuneração média e a rosa, a mediana. O gráfico abrange toda a economia dos EUA. As taxas anuais citadas acima se referem ao setor empresarial não agrícola. <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg">David Autor, David Mindell e Elisabeth Reynolds / Wikimedia Commons</a>, <a href="https://commons.wikimedia.org/wiki/File:US_productivity_and_earnings.jpg#Licensing">domínio público</a>. Convertido para WebP sem perdas adicionais.</figcaption>
-</figure>
-
-<p>Para o emprego, Ford chegou a arriscar um prazo. Em <a href="https://phys.org/news/2015-06-martin-ford-robots-job.html">outra entrevista, de junho de 2015</a>, ele disse que poderia faltar trabalho para a maioria das pessoas em dez ou vinte anos.</p>
-
-<p>Dez anos depois, esse cenário estava longe de se concretizar nos Estados Unidos. A <a href="https://www.bls.gov/cps/cpsaat01.htm">taxa de desemprego</a> passou de 5,3% em 2015 para 4,3% em 2025. E a parcela da população civil não institucionalizada de 16 anos ou mais que estava trabalhando ficou praticamente estável, de 59,3% para 59,7%. A média de 2025 cobre onze meses, pois não houve coleta em outubro.</p>
-
-<p>O prazo mais curto se mostrou pessimista demais. O de vinte anos só termina em 2035. E há uma perda que pode passar despercebida na taxa de desemprego. Quem vivia de cinco encomendas por mês e agora recebe duas continua trabalhando.</p>
-
-<h2 id="quando-um-programa-a-mais-significa-uma-encomenda-a-menos">Quando um programa a mais significa uma encomenda a menos?</h2>
-
-<p>Volto ao jogo da aula de inglês. Eu poderia estimar quantas horas levaria para programá-lo e multiplicar pelo valor da minha hora. Só que dificilmente eu reservaria esse tempo para fazer um exercício para uma única aula. Sem a IA, provavelmente teríamos terminado a aula sem o jogo.</p>
-
-<p>Agora imagine uma escola que já encomenda um jogo por semana a um programador. Se os professores passarem a produzir os jogos com IA e a escola encerrar as encomendas, o programador perde uma fonte de renda. A escola pode até terminar o ano com mais jogos.</p>
-
-<figure class="editorial-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">
-    <img src="/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/programacao-em-dupla.webp" alt="Duas pessoas acompanham o código aberto na tela de um único notebook." width="1320" height="881" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>Programação em dupla. Uma hora de trabalho em uma única máquina pode envolver duas pessoas. <a href="https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_61_(25926639341).jpg">WOCinTech Chat / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Reduzida e convertida para WebP.</figcaption>
-</figure>
-
-<p>Se eu contar os jogos produzidos, vejo um aumento nos dois casos. A diferença aparece quando pergunto quem recebia para fazê-los antes.</p>
-
-<p><a href="https://doi.org/10.1287/mnsc.2024.05420">Ozge Demirci, Jonas Hannane e Xinrong Zhu estudaram os anúncios de uma plataforma de trabalho freelancer</a>. Nos oito meses após o lançamento do ChatGPT, os anúncios de trabalhos de redação e programação mais sujeitos à automação caíram 21% em relação aos de trabalhos que exigiam habilidades manuais. É uma queda na oferta de trabalho naquela plataforma. Quantas pessoas ficaram desempregadas é algo que essa contagem não revela.</p>
-
-<h2 id="e-no-brasil-o-que-observar-em-2027">E no Brasil, o que observar em 2027?</h2>
-
-<p>Volto à escola que deixou de encomendar um jogo por semana. Agora os professores querem publicar os jogos no portal da escola e permitir que cada aluno retome a partida de onde parou. Talvez a direção precise contratar alguém para integrar a ferramenta de IA ao portal.</p>
-
-<p>No Brasil, a <a href="https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/">TIC Empresas 2025 estimou que 17% das empresas cobertas pela pesquisa usavam IA</a>. Entre as que usavam, <a href="https://www.cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf#page=5">54% contrataram fornecedores externos para desenvolver ou modificar sistemas de IA</a>. Os dados do Cetic.br abrangem a IA em geral. Fica em aberto se o contrato de integração vai para o mesmo programador que perdeu as encomendas.</p>
-
-<p>Minha hipótese para 2027 é que, em parte das empresas brasileiras, essa troca vai aparecer primeiro nas notas fiscais dos prestadores de serviço. A folha de pagamento da escola pode continuar igual enquanto um programador perde um cliente regular e outro recebe por um projeto pontual.</p>
-
-<p>Para testar essa hipótese, eu compararia as notas fiscais de 2026 e 2027, separando os serviços recorrentes dos projetos pontuais. Depois, perguntaria à equipe o que passou a fazer internamente com IA e por que encerrou cada contrato.</p>
-
-<p><strong>O programador que perdeu as encomendas conseguiu substituir aquela renda?</strong></p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Futuro do Trabalho" /><category term="Automação" /><category term="Agentes de IA" /><summary type="html"><![CDATA[Martin Ford antecipou que a automação alcançaria o trabalho qualificado. O que acontece com o emprego e a renda quando a IA generativa reduz o custo de produzir software?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/comprei-um-livro-sobre-o-futuro-do-emprego-e-ai-veio-a-ia-generativa/martin-ford-2016.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>Foi divertido.</p>]]></content><author><name>Gilmar Pupo</name><uri>https://www.gpupo.com/autores/gilmar-pupo/</uri></author><category term="Tecnologia" /><category term="Inteligência Artificial" /><category term="Agentes de IA" /><category term="Muse" /><category term="Vibe Coding" /><category term="Aplicativos" /><category term="Games" /><category term="Aprendizagem" /><summary type="html"><![CDATA[Em uma semana com o Muse, levei exercícios de harmonia, uma dúvida de inglês e ideias de artigos para a tela. O que mudou quando precisei testar os jogos.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" /><media:content medium="image" url="https://www.gpupo.com/assets/images/semana-games-apps-vibecoding-muse/ilustracao-semana-games-apps-vibecoding.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

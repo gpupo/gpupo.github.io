@@ -15,7 +15,7 @@ Tags: Python, Nomad, DevOps, Despliegue, Homelab
 
 ---
 
-Docker resuelve muchos problemas, pero en un entorno pequeño, también puede introducir problemas que aún no existen: crear imágenes, operar un registro, mantener capas, distribuir artefactos y averiguar dónde se está ejecutando una versión.
+Un `git push` podía actualizar todos los archivos Python del servidor y dejar la versión anterior atendiendo las peticiones. En mi homelab tuve que añadir un paso explícito para que el proceso cargara el código nuevo.
 
 <figure class="editorial-photo">
   <img src="/assets/images/publicando-apps-python-no-nomad-sem-docker/server-computing.webp" alt="Las filas de servidores y cables son visibles a través de puertas abiertas del gabinete." width="1280" height="853" loading="lazy" decoding="async">
@@ -24,7 +24,7 @@ Docker resuelve muchos problemas, pero en un entorno pequeño, también puede in
 
 Tenía que desplegar unas cuantas aplicaciones internas de Python en mi homelab con Nomad, Consul y Traefik. Necesitaban una API, una URL, TLS, comprobaciones de estado y una forma previsible de volver a estar disponibles después de un `git push`. Podía prescindir de la portabilidad entre proveedores y de decenas de réplicas.
 
-Para este contexto, mi decisión fue ejecutar Python directamente a través del controlador `raw_exec` de Nomad. El entorno de la aplicación está aislado en `.venv`, creado por `uv`, y el proceso de publicación sigue este flujo:
+Elegí el [controlador `raw_exec` de Nomad](https://developer.hashicorp.com/nomad/docs/deploy/task-driver/raw_exec). El entorno `.venv` que crea `uv` separa las dependencias de Python. El controlador ejecuta el proceso directamente en el servidor, sin aislamiento, así que reservaría esta configuración para código de confianza.
 
 ```text
 git push
@@ -57,7 +57,7 @@ Una imagen de contenedor resuelve parte del problema, pero tendría que construi
 
 ## Tres fronteras hacen que el despliegue sea más fácil de operar
 
-Mi organización separa el código, los datos y la identidad operativa.
+Separo el código, los datos y la identidad operativa.
 
 ```text
 /home/appuser/minha-aplicacao/
@@ -124,7 +124,7 @@ job "minha-aplicacao" {
 
 Nomad elige el puerto. Consul recibe el registro del servicio y el resultado de la comprobación de estado. Traefik usa esa información para dirigir la petición a una instancia que funciona. La aplicación puede ignorar el puerto externo y me ahorro reconfigurar el proxy a mano en cada despliegue.
 
-El punto final `/health` merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.
+La ruta `/health` merece atención. No debe depender de una llamada lenta o inestable a un servicio externo solo para demostrar que el proceso existe. Comenzaría con una breve comprobación de la aplicación y agregaría dependencias críticas solo cuando la semántica del servicio lo justifique.
 
 ## Por qué `nomad job run` puede dejar el código anterior en ejecución
 
@@ -145,7 +145,7 @@ sudo nomad job run deploy/minha-aplicacao.nomad.hcl
 sudo nomad job restart -on-error=fail minha-aplicacao
 ```
 
-`plan` hace visible un cambio de especificación antes de aplicarlo. `restart` reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro `-on-error=fail` también evita que una ejecución sin TTY deje de esperar una confirmación de que el corredor no puede responder.
+`plan` hace visible un cambio de especificación antes de aplicarlo. `restart` reinicia el proceso dentro de la asignación existente, haciendo que cargue el contenido que acaba de descargar Git. El parámetro `-on-error=fail` también evita que una ejecución sin TTY se quede esperando una confirmación que el runner no puede dar.
 
 Con una sola réplica, el reinicio puede interrumpir el servicio unos instantes. Si la aplicación no admite esa pausa, usaría varias asignaciones, una estrategia de actualización adecuada a la carga y una forma de compartir el estado o guardarlo fuera del proceso.
 
@@ -194,7 +194,7 @@ El modelo ya no es cómodo cuando el servicio necesita escalar horizontalmente c
 
 El flujo ya ofrece aplicaciones, pero aún no es una plataforma terminada.
 
-Yo pondría estas evoluciones antes de aumentar demasiado el número de servicios:
+Antes de añadir muchos más servicios, haría cinco cambios.
 
 1. automatizar la vuelta a una versión anterior tanto del job como de la copia de trabajo de Git;
 2. reemplazar los secretos en las variables de entorno con una integración con Vault o mecanismo equivalente;
@@ -202,10 +202,4 @@ Yo pondría estas evoluciones antes de aumentar demasiado el número de servicio
 4. registrar la versión de Git, la del job y el resultado de la comprobación de estado en cada despliegue;
 5. definir una estrategia para compartir datos antes de agregar réplicas.
 
-Estos puntos no invalidan la elección inicial. Indican dónde la simplicidad comienza a pasar factura. La ventaja de comenzar pequeño es poder ver este momento claramente, en lugar de cargar una plataforma más compleja antes de que la necesite.
-
-## Conclusión
-
-Para este homelab, ejecutar Python directamente en Nomad fue una decisión de reducir la superficie operativa. El resultado no depende de abandonar los contenedores como principio; depende de reconocer que el ciclo de entrega debe ser proporcional al número de aplicaciones, el equipo y el riesgo.
-
-Si tuviera que aplicar esta idea en otro entorno, empezaría por separar el código de los datos, crear un usuario de despliegue limitado, agregar un punto final de salud y reiniciar la nueva versión para que funcione de forma explícita. Solo entonces decidiría si el coste de un registro y las imágenes aportan suficientes beneficios al problema real.
+Para probar el despliegue en otro entorno, haría un pequeño cambio en el código Python sin tocar el HCL. Tras el reinicio, comprobaría que la respuesta de la API refleja el cambio. La versión anterior también podría superar la comprobación de `/health`.

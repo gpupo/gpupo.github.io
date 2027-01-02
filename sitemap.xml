@@ -239,6 +239,12 @@
   
   
   <url>
+    <loc>https://www.gpupo.com/notas/page/2/</loc>
+  </url>
+  
+  
+  
+  <url>
     <loc>https://www.gpupo.com/autores/</loc>
   </url>
   
@@ -308,6 +314,13 @@
     <loc>https://www.gpupo.com/en/authors/rosie/</loc>
   </url>
   
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/posts/a-capacidade-de-produzir-software-nao-e-a-capacidade-de-operar-software/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
   
   
   
@@ -1705,6 +1718,41 @@
   
   
   
+  <url>
+    <loc>https://www.gpupo.com/notas/antipadroes-de-engenharia-agentica/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/ex-machina-dez-anos-depois/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/ferramentas-de-audio-do-virtual-riot/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/ficar-bom-em-usar-agentes/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/notas/tres-acordes-e-uma-banda/</loc>
+    <lastmod>2027-01-02T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
   
   <url>
     <loc>https://www.gpupo.com/escrita/o-que-murakami-mudou-na-minha-escrita/</loc>
@@ -2565,6 +2613,13 @@
   
   
   <url>
+    <loc>https://www.gpupo.com/biblioteca/the-new-trend-modern-worship-is-obsessed-with/</loc>
+    <lastmod>2026-05-01T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
     <loc>https://www.gpupo.com/biblioteca/from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cormac-brick-google/</loc>
     <lastmod>2026-05-20T00:00:00-03:00</lastmod>
   </url>
@@ -2630,6 +2685,13 @@
   <url>
     <loc>https://www.gpupo.com/biblioteca/this-synth-should-not-be-on-stage-fm-1/</loc>
     <lastmod>2026-11-15T00:00:00-03:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://www.gpupo.com/biblioteca/build-the-workshop-before-the-software-factory-armin-ronacher-earendil/</loc>
+    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
   </url>
   
   

@@ -47,11 +47,9 @@ Tags: Homelab, Ansible, Nomad, Observabilidade, Infraestrutura, Agentes
   <figcaption>Captura de tela do Thunderbird mostrando o e-mail do Marvin sobre a atualização do Langfuse para a versão 4.4.0.</figcaption>
 </figure>
 
-Receber esse e-mail é um resultado mais interessante do que receber apenas “deploy concluído”. Ele resume uma mudança de infraestrutura com estado final, evidências, uma limitação aceita e uma pendência operacional.
+As duas linhas que mais me interessam nesse e-mail parecem se contradizer. O Langfuse tinha 466 GiB livres e o disco estava 94% ocupado. Eram volumes diferentes. O primeiro guardava os dados do serviço. O segundo, que quase encheu durante a atualização, era o do sistema.
 
-É assim que tenho procurado administrar meu homelab em 2026: não como uma coleção de máquinas onde entro por SSH para consertar algo, mas como um sistema com estado desejado no Git, aplicação repetível, validação técnica e comunicação explícita depois de mudanças relevantes.
-
-O upgrade do Langfuse para a versão 4.4.0 é um bom exemplo porque reuniu quase todos os componentes dessa prática: Ansible, Nomad, volumes persistentes, migração de dados, backup, storage de objetos, documentação, observabilidade e um agente que transforma a execução em um relatório para revisão humana.
+É por isso que peço mais do que um aviso de deploy concluído. No meu homelab, mantenho o estado desejado no Git, aplico as mudanças com Ansible e Nomad e uso o relatório do Marvin para conferir o resultado e decidir o que ainda precisa de intervenção.
 
 ## O repositório não é só um conjunto de playbooks
 
@@ -213,9 +211,7 @@ capacidade do host reduzida
 inventário e limpeza planejada
 ```
 
-Não como um motivo para declarar o deploy inválido, mas também não como algo que pode ser esquecido. A pendência deve ter um responsável, uma janela de ação e uma validação posterior de espaço livre.
-
-Essa é uma das razões para o relatório ter uma seção de atenção operacional. Uma infraestrutura gerenciável não é aquela que nunca produz pendências. É aquela que não deixa pendências importantes escondidas atrás de uma mensagem verde.
+O alerta não invalida o deploy. Ainda preciso definir quem fará a limpeza, quando ela poderá ser feita e como conferir o espaço livre depois.
 
 ## A gestão de infraestrutura em 2026 é um sistema de evidências
 
@@ -243,10 +239,4 @@ Nem todas as operações precisam desse nível de cuidado. Alterar uma variável
 
 Mas, quanto maior for o impacto em dados, disponibilidade ou segurança, menos eu aceito “funcionou na minha sessão” como critério de conclusão.
 
-## Conclusão
-
-O upgrade do Langfuse terminou com quatro tasks saudáveis, dados históricos preservados, backup restaurado, storage dedicado e documentação atualizada. Isso é o resultado técnico.
-
-O e-mail também registrou o que não terminou: a modernização do LiteLLM para voltar a enviar traces no modo `events_only` e a limpeza planejada do volume de sistema depois dos pulls de migração. Isso é o resultado operacional.
-
-É essa combinação que procuro manter no meu homelab: Git para declarar, Ansible para repetir, Nomad para executar, testes e observabilidade para verificar, documentação para preservar contexto, agentes para acelerar o ciclo e uma pessoa para aceitar as consequências que não devem ser automatizadas.
+Depois desse upgrade, ainda havia duas coisas a conferir. O LiteLLM voltaria a enviar traces ao endpoint `events_only` depois da atualização da integração? Quanto espaço daria para liberar sem descartar uma imagem necessária para o rollback?

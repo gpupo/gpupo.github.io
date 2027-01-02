@@ -163,7 +163,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -534,10 +534,7 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>O Caps Lock já não tinha uma função relevante no meu fluxo de trabalho e ainda
-era acionado acidentalmente de vez em quando. A tecla <strong>F8</strong>, por outro lado,
-é útil com bastante frequência. A solução foi simples: fazer com que qualquer
-pressionamento físico do Caps Lock seja interpretado pelo sistema como F8.</p>
+    <p>Eu quase não usava o Caps Lock, mas ainda esbarrava nele sem querer. Como uso <strong>F8</strong> com frequência, configurei o Ubuntu para interpretar cada toque no Caps Lock como F8.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/remapeando-caps-lock-para-f8-no-ubuntu/caps-lock.webp" alt="Dedo pressiona uma tecla à esquerda do teclado." width="862" height="1150" loading="lazy" decoding="async" />
@@ -760,7 +757,7 @@ automaticamente:</p>
 </pre></td><td class="rouge-code"><pre><span class="nb">sudo </span>systemctl disable <span class="nt">--now</span> keyd
 </pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<p>Para remover apenas a configuração e reiniciar o serviço:</p>
+<p>O comando abaixo apaga o arquivo inteiro. Se houver outras regras em <code class="language-plaintext highlighter-rouge">/etc/keyd/default.conf</code>, remova só a linha do Caps Lock no editor e recarregue a configuração. Se o arquivo contiver apenas este remapeamento, você pode apagá-lo e reiniciar o serviço.</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -788,10 +785,7 @@ automaticamente:</p>
 ativação, a tecla física <strong>Caps Lock</strong> passou a produzir permanentemente o
 evento correspondente à tecla <strong>F8</strong> no Ubuntu.</p>
 
-<p>Para esse tipo de ajuste, uma configuração pequena no nível correto da pilha de
-entrada acaba sendo mais confiável do que uma solução acoplada ao ambiente de
-desktop. E, neste caso, também transformou uma tecla quase inútil em um atalho
-que realmente uso.</p>
+<p>Assim, ganhei um segundo F8 no lugar de uma tecla em que eu só esbarrava por acidente.</p>
 
   </div>
 
@@ -961,6 +955,8 @@ que realmente uso.</p>
     <ul>
       
     
+      
+        
       
         
       
@@ -1342,6 +1338,8 @@ que realmente uso.</p>
         
       
     
+      
+        
       
         
       
@@ -1952,6 +1950,8 @@ que realmente uso.</p>
         
       
         
+      
+        
           
           
         
@@ -2319,6 +2319,8 @@ que realmente uso.</p>
         
       
         
+      
+        
           
           
         
@@ -2456,6 +2458,8 @@ que realmente uso.</p>
         
       
     
+      
+        
       
         
       

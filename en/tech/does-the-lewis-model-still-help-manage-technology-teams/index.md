@@ -15,13 +15,13 @@ Tags: Management, Culture, Technology, Leadership, Teams
 
 ---
 
-A few years ago, I participated in a class about cultural differences in the professional environment. The speaker explained how people from different countries tend to communicate, plan, disagree and build relationships.
+A few years ago, I took a class on cultural differences at work. The speaker explained how people from different countries tend to communicate, plan, disagree and build relationships.
 
 One of the comparisons that struck me most placed Brazilians and Italians at one extreme: expressive communication, gestures, emotion, interruptions and a strong appreciation of personal relationships.
 
 In other cultural contexts, communication could be more objective, sequential, silent, or careful.
 
-At the time, I was introduced to [**Lewis Model**](https://www.crossculture.com/the-lewis-model-dimensions-of-behaviour/), which organizes cultural behaviors into three large groups:
+At the time, I was introduced to the [**Lewis Model**](https://www.crossculture.com/the-lewis-model-dimensions-of-behaviour/), which organizes cultural behaviors into three large groups:
 
 * **Linear-active:** people more oriented towards planning, sequence, facts and direct communication.
 * **Multi-active:** people who are more relational, expressive, flexible and comfortable with multiple conversations happening at the same time.
@@ -38,16 +38,7 @@ Today, I consider this reading to be limited.
 
 ## The problem with using culture as a label
 
-Saying that Brazilians are multiactive, Germans are linear or Japanese are reactive can help as an initial reference.
-
-But it can also create stereotypes that are not very useful for management.
-
-Within the same Brazilian team, for example, it is possible to find:
-
-* an extremely linear architect;
-* a clearly multi-active product person;
-* a more reactive security professional;
-* a manager who changes behavior depending on the situation.
+I run the same risk if I label people by job title instead of nationality. On a Brazilian team, an architect might prefer a fixed agenda, someone in product might think out loud and a security engineer might want time to study the proposal. The same person may respond differently in another situation.
 
 Profession, personality, seniority, company and context also influence the way someone communicates.
 
@@ -63,9 +54,7 @@ A person may immediately disagree with an architectural proposal. Another may ne
 
 A person can understand silence as agreement. Another might just be avoiding a public confrontation.
 
-The problem is not the existence of these differences.
-
-The problem is when we transform a difference in style into a judgment about competence, interest or commitment.
+The risk is mistaking a difference in style for a lack of competence, interest or commitment.
 
 It is common to hear interpretations such as:
 
@@ -81,9 +70,7 @@ In many cases, we are not facing a capacity problem. We are faced with different
 
 ## Practical application
 
-The CTO's main responsibility is not to figure out which category each person fits into.
-
-It's about creating work mechanisms that support different styles.
+As a CTO, I’d make room for different ways of participating.
 
 An important meeting, for example, should not be the only space for a decision. A more inclusive flow might combine:
 
@@ -109,7 +96,7 @@ It is important to make it clear:
 
 * how decisions are made;
 * how disagreements should be presented;
-* what it means to assume a deadline;
+* what it means to commit to a deadline;
 * when a meeting ends with a decision;
 * where this decision will be recorded;
 * how risks can be raised without unnecessary exposure.
@@ -118,16 +105,4 @@ These agreements create a common operating culture above individual or national 
 
 ## My current reading of the Lewis Model
 
-I still find the Lewis Model useful.
-
-But not to define what a person is like based on their passport.
-
-It's helpful to realize that different people can interpret the same conversation in completely different ways.
-
-For a CTO, this is perhaps the main application:
-
-> The objective is not to eliminate cultural differences, but to prevent them from becoming noise, conflict or loss of talent.
-
-A mature team does not require everyone to communicate in the same way.
-
-It creates a system in which different styles can contribute, disagree, decide and execute clearly.
+I still find the model useful when it makes me question how I interpreted a conversation. If nobody challenged the architecture proposal in the meeting, did everyone agree or did they need more time to read it? Before recording the decision, I’d give people a chance to respond in writing.

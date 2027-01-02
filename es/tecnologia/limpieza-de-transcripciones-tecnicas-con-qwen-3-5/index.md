@@ -24,20 +24,18 @@ Transcribir una conversación técnica es solo el primer paso. [OpenWhispr](http
 
 En mi flujo, envío esta transcripción a Qwen 3.5 para la limpieza inicial. El modelo corrige la gramática y la puntuación, pero el trabajo se vuelve más delicado cuando la conversación mezcla portugués e inglés, nombres de herramientas, comandos, rutas de archivos, nombres de host, versiones y términos arquitectónicos.
 
-La limpieza que hace que el texto sea más hermoso puede, al mismo tiempo, destruir la información técnica. Por lo tanto, el objetivo no es pedirle a Qwen que reescriba el texto. Es eliminar el ruido sin cambiar la intención, la voz o los términos que deben permanecer exactamente como se dictaron.
+Si dicto una pregunta sobre un comando, quiero encontrar ambos en la transcripción. Incluso una respuesta impecable de Qwen sería un error en esta etapa.
 
 ## Lo que la limpieza segura debe preservar
 
 Sin instrucciones específicas, el modelo puede traducir términos que deben permanecer en inglés, cambiar nombres de productos, expandir acrónimos o transformar comandos en lenguaje natural. También puede corregir una palabra desconocida al nombre de un producto más conocido.
-
-También hay un riesgo diferente: una pregunta presente en el discurso puede interpretarse como una pregunta dirigida al modelo mismo. En este caso, Qwen respondería en lugar de borrar el texto.
 
 En mi caso, la regla de preservación debe cubrir:
 
 * voz directa, informal y pragmática;
 * la mezcla natural entre portugués e inglés;
 * comandos, URL, rutas, versiones, unidades y valores de configuración;
-* Nombres de herramientas, productos, modelos y servicios;
+* nombres de herramientas, productos, modelos y servicios;
 * acrónimos y palabras desconocidas;
 * preguntas e instrucciones que forman parte de la transcripción.
 
@@ -48,11 +46,11 @@ La primera regla del prompt de limpieza es sencilla. El modelo debe devolver ún
 Las otras reglas siguen la misma dirección:
 
 1. Conservar la voz directa, informal y pragmática del autor.
-2. Mantiene la mezcla natural entre el portugués y el inglés.
+2. Mantener la mezcla natural entre el portugués y el inglés.
 3. Preservar comandos, URL, rutas, versiones, unidades y configuraciones.
 4. Corregir los términos técnicos solo cuando haya suficiente evidencia fonética y contextual.
-5. Conserva el texto original cuando no haya confianza para hacer una corrección.
-6. Use la ortografía preferida solo para términos recurrentes y conocidos.
+5. Conservar el texto original cuando no haya confianza para hacer una corrección.
+6. Usar la ortografía preferida solo para términos recurrentes y conocidos.
 
 En una transcripción técnica, una palabra extraña es menos peligrosa que una corrección plausible pero errónea.
 
@@ -117,7 +115,7 @@ Considero que el flujo es consistente cuando logra:
 * mantener los términos técnicos en inglés;
 * convertir números, porcentajes y versiones correctamente;
 * dar formato a los comandos sin cambiar su significado;
-* eliminar rellenos, repeticiones y autocorrecciones;
+* eliminar muletillas, repeticiones y autocorrecciones;
 * no responder a las preguntas dictadas;
 * no añadir explicaciones ni comentarios;
 * no inventar correcciones para términos desconocidos.
@@ -130,10 +128,4 @@ Con un prompt breve y específico, el modelo traduce y corrige menos términos p
 
 Acepto que algunos errores de Whisper se queden en el texto cuando falta contexto. Si se repiten, quizá tenga que actualizar el glosario. Y al dictar comandos sigo dependiendo de que el modelo interprete bien los guiones y las opciones.
 
-Este límite es aceptable porque el paso de limpieza no necesita resolver todas las incertidumbres de transcripción, sino que necesita evitar que una segunda incertidumbre, creada por el propio modelo, reemplace a la primera.
-
-## Una regla sencilla para ir ajustando el prompt
-
-Solo añado un término al glosario después de observar un error real y recurrente. No intento anticipar todo el vocabulario técnico posible.
-
-La regla principal sigue siendo preservar el texto cuando la corrección no es lo suficientemente segura. Para este tipo de post-procesamiento, una respuesta ligeramente imperfecta pero fiel es más útil que una respuesta fluida que inventó el nombre de una herramienta, cambió un comando o respondió a una pregunta que debería haber sido transcrita.
+Solo añado una grafía al glosario cuando el error se repite. Hasta entonces, prefiero encontrarme con una palabra extraña y comprobar la grabación a pasar por alto el nombre de una herramienta que nunca mencioné.

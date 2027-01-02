@@ -15,19 +15,9 @@ Tags: Investigación, YouTube, Podcasts, Transcripción, IA local, Obsidian, Fas
 
 ---
 
-Durante mucho tiempo, guardé vídeos y podcasts interesantes para verlos más tarde. Cuando finalmente vi uno de ellos, el problema cambió de lugar: unos días después recordé la idea, pero no recordé en qué contenido apareció, en qué sección se discutió o cómo se relacionó con lo que ya estaba estudiando.
+A veces solo me interesan dos minutos de un vídeo de una hora. Días después aún recordaba la idea. ¿En qué vídeo o episodio de podcast la había oído? El enlace que había guardado tampoco me decía qué relación tenía ese pasaje con lo que estaba estudiando.
 
-El enlace guardado no registraba este contexto, solo señalaba algo que yo tenía la intención de consumir.
-
-Fue por esta frustración que `video-data-product` nació, un proyecto para convertir vídeos de YouTube y episodios de podcast en una biblioteca de investigación personal. Al principio, descargó metadatos y transcripciones. Con el uso, comenzó a organizar referencias, generar artefactos de lectura y reducir el esfuerzo para recuperar una idea antigua.
-
-## El problema estaba en la recuperación
-
-Los vídeos y podcasts son buenos formatos para seguir una conversación, demostración o explicación larga. Son menos convenientes cuando necesito hacer referencia a una idea específica.
-
-Un vídeo de una hora puede contener dos minutos relevantes para una decisión. Un episodio de podcast podría mencionar una referencia importante en medio de una conversación que no quiero volver a visitar en su totalidad. Buscar este pasaje en la memoria o arrastrar la línea de tiempo requiere un alto coste para una pequeña pregunta.
-
-Quería responder a tres preguntas sin volver a ver todo:
+Empecé `video-data-product` con una API para descargar metadatos y transcripciones. Poco a poco fui creando una biblioteca personal de investigación para responder a tres preguntas.
 
 - ¿El contenido realmente aborda el tema que estoy investigando?
 - ¿En qué pasaje aparece la idea relevante?
@@ -40,17 +30,17 @@ La biblioteca debe ayudar con esta clasificación y preservar el contexto de lo 
 El proyecto recibe una URL o identificador y realiza un procesamiento asíncrono:
 
 ```text
-URL ou ID
-  → metadados e descrição
-  → legendas ou áudio
-  → transcrição normalizada
-  → resumo e outros artefatos
-  → índice, coleções e referências
+URL o ID
+  → metadatos y descripción
+  → subtítulos o audio
+  → transcripción normalizada
+  → resumen y otros artefactos
+  → índice, colecciones y referencias
 ```
 
 Para YouTube, uso `yt-dlp` para recopilar los metadatos y obtener los subtítulos disponibles. La transcripción se normaliza y se almacena en texto, además de una versión estructurada por segmentos y marcas de tiempo.
 
-Los podcasts requieren otra ruta. Cuando no hay transcripción publicada, el sistema resuelve los datos del episodio, descarga temporalmente el audio, normaliza el archivo con `ffmpeg` y lo envía al servicio ASR de mi homelab. Este servicio utiliza Whisper detrás de un punto final LiteLLM que admite la API OpenAI. Después de eso, el episodio ingresa los mismos pasos semánticos utilizados por los vídeos.
+Los podcasts requieren otra ruta. Cuando no hay transcripción publicada, el sistema resuelve los datos del episodio, descarga temporalmente el audio, normaliza el archivo con `ffmpeg` y lo envía al servicio ASR de mi homelab. Accedo a Whisper a través de LiteLLM con una interfaz compatible con la API de OpenAI. A partir de ahí analizo la transcripción igual que la de un vídeo.
 
 Una vez procesados, el vídeo y el podcast son artículos del mismo catálogo.
 
@@ -67,18 +57,18 @@ Por lo tanto, he añadido artefactos derivados:
 
 - resumen para una primera lectura;
 - idea principal, con una oración y un párrafo de contexto;
-- hoja bibliográfica de Obsidian;
+- ficha bibliográfica para Obsidian;
 - ideas que resaltan puntos menos obvios;
 - mapa conceptual interactivo;
 - segmentos con marcas de tiempo para volver a la fuente original.
 
-Estos artefactos tienen diferentes funciones. El resumen se utiliza para la selección. El registro bibliográfico conserva la referencia. Los segmentos permiten la auditoría. El mapa le ayuda a observar las relaciones entre los sujetos.
+Estos artefactos tienen diferentes funciones. El resumen se utiliza para la selección. El registro bibliográfico conserva la referencia. Los segmentos permiten la auditoría. El mapa le ayuda a observar las relaciones entre temas.
 
 No trato el análisis generado por el modelo como la fuente final. Cuando una declaración parece importante, vuelvo a la transcripción y, si es necesario, al vídeo o episodio original. El modelo reduce el tiempo de lectura inicial; la fuente sigue siendo responsable de la evidencia.
 
 ## La IA local como parte de la arquitectura
 
-La generación de estos artefactos ocurre con la IA local. La aplicación no llama directamente a una API de modelo público: envía solicitudes a través de HTTP a LiteLLM que mantengo en homelab, utilizando una interfaz compatible con la API OpenAI. En la configuración registrada en agosto de 2026, los cinco pasos de análisis se realizan con el modelo `qwen/qwen3.5-9b`.
+La generación de estos artefactos ocurre con la IA local. La aplicación no llama directamente a una API de modelo público: envía solicitudes a través de HTTP a LiteLLM que mantengo en mi homelab, utilizando una interfaz compatible con la API OpenAI. En la configuración registrada en agosto de 2026, los cinco pasos de análisis se realizan con el modelo `qwen/qwen3.5-9b`.
 
 LiteLLM actúa como intermediario entre el backend de FastAPI y la infraestructura de inferencia. Puedo cambiar el modelo o ajustar el enrutamiento sin reescribir el pipeline. Mantengo junto al código un prompt por tarea para resumir, extraer la idea principal, generar la ficha bibliográfica, identificar hallazgos y crear el mapa conceptual.
 
@@ -91,9 +81,9 @@ El mismo principio se aplica a los podcasts sin una transcripción publicada. Wh
   <figcaption>LiteLLM me permite cambiar los modelos sin modificar la aplicación. Dentro del homelab, Whisper transcribe el audio y Qwen 3.5 analiza el texto.</figcaption>
 </figure>
 
-## La interfaz se convirtió en una herramienta de detección
+## La interfaz se convirtió en una herramienta de selección
 
-Hoy uso la aplicación como una combinación de bandeja de entrada, catálogo y herramienta de búsqueda. Envié contenido sin decidir en ese momento si merece una hora de mi atención. Después del procesamiento, encuentro miniatura, estado, descripción, resumen y transcripción en un solo lugar.
+Hoy uso la aplicación como una combinación de bandeja de entrada, catálogo y herramienta de búsqueda. Envío contenido sin decidir en ese momento si merece una hora de mi atención. Después del procesamiento, encuentro miniatura, estado, descripción, resumen y transcripción en un solo lugar.
 
 Mi primera lectura es el resumen, que responde a la decisión más práctica: ¿seguir investigando o dejar el artículo archivado?
 
@@ -111,9 +101,9 @@ Las colecciones reúnen elementos por problema o línea de investigación, y no 
 
 Cuando recuerdo un término, tecnología o ejemplo, busco directamente en el texto y veo las marcas de tiempo asociadas. La misma búsqueda también funciona antes de mirar: puedo confirmar si el tema fue realmente discutido o si solo aparece en el título y la descripción.
 
-## La tarjeta bibliográfica acorta el camino a las notas
+## La ficha bibliográfica acorta el camino a las notas
 
-La tarjeta bibliográfica fue diseñada para entrar en mi sistema de notas. Contiene frontmatter, datos bibliográficos, referencias en formato ABNT, temas, citas y enlaces wiki.
+La ficha bibliográfica fue diseñada para entrar en mi sistema de notas. Contiene frontmatter, datos bibliográficos, referencias en formato ABNT, temas, citas y enlaces wiki.
 
 La ventaja no es solo ahorrar unos minutos de formato, sino reducir la distancia entre encontrar una fuente y relacionarla con una decisión arquitectónica, una nota antigua u otra referencia de biblioteca.
 
@@ -126,7 +116,7 @@ Traté el proyecto como un producto de datos porque cada tipo de información ti
 | Capa | Responsabilidad |
 | --- | --- |
 | Almacenamiento compatible con S3 | Archivos originales y artefactos derivados |
-| PostgreSQL | Índice, estado, reseñas, colecciones y membresías |
+| PostgreSQL | Índice, estado, valoraciones, colecciones y asociaciones |
 | Sistema de archivos local | Caché y archivos de procesamiento temporal |
 | FastAPI | API y coordinación de operaciones |
 | SvelteKit | Interfaz de biblioteca |
@@ -134,13 +124,11 @@ Traté el proyecto como un producto de datos porque cada tipo de información ti
 
 Las transcripciones permanecen disponibles como texto y JSON. Los análisis son archivos Markdown. El mapa conceptual es HTML independiente. Los formatos simples permiten consultar el material fuera de la interfaz actual y reducir el riesgo de vincular la colección a una sola aplicación.
 
-## Asíncrono desde el principio
+## Cuándo dejó de bastarme el script síncrono
 
-La descarga de contenido, la conversión de audio, la transcripción y las plantillas de llamadas son operaciones que consumen mucho tiempo. El procesamiento asíncrono permite que la interfaz siga siendo útil mientras el elemento se mueve por la cola.
+Para la primera prueba me bastó un script síncrono. Cuando empecé a añadir material con frecuencia, quería seguir consultando la biblioteca mientras el sistema descargaba y convertía el audio, transcribía la conversación y llamaba a los modelos.
 
-El sistema mantiene estados explícitos de espera, procesamiento, éxito y error, y durante la inicialización reconcilia los trabajos incompletos para que un reinicio no transforme la cola en un estado desconocido.
-
-Esta decisión solo se hizo evidente cuando el proyecto dejó de procesar un elemento. Un script síncrono era suficiente para la primera prueba. Una biblioteca que recibe elementos continuamente debe decirle qué sucedió con cada trabajo y ofrecer una manera de reprocesarlo.
+Ahora puedo ver qué tareas están en cola, en curso, terminadas o con errores y volver a procesar cada elemento. Al arrancar, el sistema revisa las tareas pendientes de la sesión anterior.
 
 ## Observabilidad y publicación
 
@@ -154,38 +142,22 @@ Estas decisiones serían exageradas para el script inicial, y se volvieron útil
 
 Hay cuatro límites que no escondería de nadie que intente construir algo similar.
 
-Primero, la transcripción depende de la calidad de los subtítulos o audio. Los nombres propios, los términos técnicos y las declaraciones superpuestas pueden generar errores. Las marcas de tiempo ayudan con la corrección de pruebas, pero no eliminan la necesidad de verificar la fuente.
+Primero, la transcripción depende de la calidad de los subtítulos o audio. Los nombres propios, los términos técnicos y las voces que se solapan pueden generar errores. Las marcas de tiempo ayudan con la revisión, pero no eliminan la necesidad de verificar la fuente.
 
 En segundo lugar, los análisis semánticos tienen coste y variabilidad, incluso cuando el modelo se ejecuta localmente. El resumen puede ser útil para la selección y aún omitir un matiz importante. La salida debe tratarse como un índice de lectura, no una edición autorizada del contenido.
 
-En tercer lugar, local no significa sin fronteras. El backend envía audio y texto a servicios separados dentro de Homelab, por lo que mantengo estos componentes en una red controlada y evito grabar transcripciones, mensajes o respuestas en telemetría. Si la puerta de enlace estuviera configurada para usar un proveedor externo, tendría que reevaluar la retención de contenido, los términos de uso y la idoneidad antes de enviar material sensible.
+En tercer lugar, incluso los servicios locales necesitan una red controlada. El backend envía audio y texto a servicios separados dentro de mi homelab, por lo que mantengo estos componentes en una red controlada y evito grabar transcripciones, mensajes o respuestas en telemetría. Si la puerta de enlace estuviera configurada para usar un proveedor externo, tendría que reevaluar la retención de contenido, los términos de uso y la idoneidad antes de enviar material sensible.
 
-Quarto, la descarga y el almacenamiento de medios no resuelven los derechos de autor. La biblioteca es para investigación personal, debe preservar el origen y debe respetar los términos de la plataforma y las reglas aplicables al uso del contenido.
+Cuarto, la descarga y el almacenamiento de medios no resuelven los derechos de autor. La biblioteca es para investigación personal, debe preservar el origen y debe respetar los términos de la plataforma y las reglas aplicables al uso del contenido.
 
-## Lo que cambió en mi proceso
+## Lo que aún quiero medir
 
-Antes, acumulaba enlaces, ahora acumulo artefactos que puedo consultar.
+Ahora empiezo por el resumen o busco una expresión en la transcripción. Todavía quiero medir cuánto tiempo ahorro. Estos son los indicadores que quiero seguir.
 
-Esta diferencia ha cambiado la forma en que consumo contenido. No todos los vídeos deben verse de principio a fin. A veces el resumen resuelve el triaje. A veces la búsqueda encuentra un pasaje específico. En otros casos, el análisis indica que vale la pena verlo cuidadosamente, grabar una nota y relacionar la fuente con otras ideas.
-
-El proyecto no fue creado para aumentar el volumen de consumo, sino que reduce el coste de seleccionar, recuperar y preservar lo que sigue siendo relevante.
-
-## Siguientes mediciones
-
-El siguiente paso es reemplazar las impresiones con mediciones simples:
-
-- tiempo entre el envío de una URL y la transcripción de búsqueda;
+- tiempo entre el envío de una URL y el momento en que se puede buscar en la transcripción;
 - tasa de éxito y reprocesamiento por origen;
 - muestreo de errores de transcripción en términos técnicos;
 - tiempo para encontrar una sección usando la búsqueda, en comparación con la navegación manual;
-- número de artículos que se convirtieron en referencias permanentes después de la clasificación.
+- número de elementos que se convierten en referencias permanentes después de la clasificación.
 
-Estas medidas le ayudan a decidir dónde invertir. Si la ingestión falla, necesito mejorar la cola y los adaptadores. Si la transcripción es correcta pero nadie regresa a los elementos, el problema es probable con la interfaz o los artefactos de detección.
-
-## Conclusión
-
-`video-data-product` comenzó como una API para extraer metadatos y transcripciones. Hoy me ayuda a preservar el contexto de las fuentes que encuentro y decidir cuáles merecen atención continua.
-
-El principio que queda es simple: una biblioteca de investigación necesita registrar más que la dirección de un medio. Debe preservar el contenido consultable, la referencia, las señales de relevancia y el camino de regreso a la fuente original.
-
-Para cualquiera que quiera construir algo similar, comenzaría con una sola fuente, una transcripción con capacidad de búsqueda y un flujo de reprocesamiento explícito. Solo entonces agregaría análisis semánticos, colecciones y mapas conceptuales. La biblioteca se vuelve más útil cuando cada capa resuelve un problema observado en uso, y no cuando la interfaz solo acumula funciones.
+Si volviera a empezar, elegiría una sola fuente y me aseguraría de poder volver a procesar las transcripciones. Antes de añadir mapas y colecciones haría la prueba que más me interesa. ¿Encuentro esos dos minutos más rápido con la búsqueda y las marcas de tiempo que moviendo la barra de reproducción?

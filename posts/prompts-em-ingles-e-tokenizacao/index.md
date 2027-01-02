@@ -52,7 +52,7 @@ precisam fazer parte do mesmo teste.
 
 Antes de mudar a língua dos prompts, eu criaria um conjunto de exemplos reais e compararia as duas versões no mesmo modelo. O teste deveria medir:
 
-1. tokens de entrada;
+1. tokens de entrada e de saída, contados separadamente;
 2. latência;
 3. custo estimado;
 4. taxa de respostas corretas;
@@ -65,6 +65,4 @@ podem permanecer no idioma usado pela documentação, enquanto a explicação e 
 saída ficam em português. Essa opção precisa passar pelos mesmos critérios de
 qualidade e custo.
 
-O ponto não é declarar um idioma vencedor. Tokens são uma unidade de custo, mas
-o idioma só deve ser alterado depois que a comparação mostrar economia sem perda
-relevante de qualidade.
+Eu só mudaria o idioma se a economia se mantivesse depois de incluir o trabalho de revisão, sem perda relevante de qualidade.

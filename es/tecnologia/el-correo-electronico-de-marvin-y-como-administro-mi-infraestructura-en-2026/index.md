@@ -15,6 +15,8 @@ Tags: Homelab, Ansible, Nomad, Observabilidad, Infraestructura, Agentes
 
 ---
 
+*Traducción del correo original en portugués que aparece en la captura.*
+
 > **De:** Marvin<br>
 > **Para:** Gilmar<br>
 > **Asunto:** [Homelab] Langfuse actualizado a 4.4.0
@@ -52,17 +54,15 @@ Tags: Homelab, Ansible, Nomad, Observabilidad, Infraestructura, Agentes
   <figcaption>Captura de pantalla del correo electrónico de Marvin sobre la actualización Langfuse 4.4.0 en Thunderbird.</figcaption>
 </figure>
 
-Recibir este correo electrónico es un resultado más interesante que simplemente recibir “despliegue completado”, resume un cambio de infraestructura con estado final, evidencia, una limitación aceptada y una acumulación operativa.
+Dos líneas del correo de Marvin parecen contradecirse. Langfuse tenía 466 GiB libres y el disco estaba al 94 % de su capacidad. Eran dos volúmenes distintos. Uno guardaba los datos del servicio. El otro, que casi se llenó durante la actualización, era el del sistema.
 
-Así es como he intentado administrar mi homelab en 2026: no como una colección de máquinas en las que SSH para arreglar algo, sino como un sistema con el estado deseado en Git, aplicación repetible, validación técnica y comunicación explícita después de cambios relevantes.
+Por eso pido algo más que una notificación de despliegue. Guardo en Git el estado deseado de mi homelab, aplico los cambios con Ansible y Nomad y uso el informe de Marvin para comprobar el resultado y decidir dónde debo intervenir.
 
-La actualización de Langfuse a la versión 4.4.0 es un buen ejemplo porque reúne casi todos los componentes de esta práctica: Ansible, Nomad, volúmenes persistentes, migración de datos, backup, almacenamiento de objetos, documentación, observabilidad y un agente que transforma la ejecución en un informe para revisión humana.
-
-## El repositorio no es solo un conjunto de libros de jugadas
+## El repositorio no es solo un conjunto de playbooks
 
 El centro operativo de este entorno es el repositorio `homelab-ansible`.
 
-Contiene libros de jugadas de aprovisionamiento e implementación, plantillas de trabajo Nomad, configuraciones de servicios, scripts de verificación, pruebas y documentación que alimenta el Wiki interno. El objetivo no es automatizar todas las acciones posibles. Es registrar el estado que quiero poder reconstruir y la ruta para aplicarlo.
+Contiene playbooks de aprovisionamiento e implementación, plantillas de jobs de Nomad, configuraciones de servicios, scripts de verificación, pruebas y documentación que alimenta la wiki interna. El objetivo no es automatizar todas las acciones posibles. Es registrar el estado que quiero poder reconstruir y la ruta para aplicarlo.
 
 Una vista simplificada de la estructura es la siguiente:
 
@@ -100,7 +100,7 @@ langfuse_clickhouse_image: docker.io/clickhouse/clickhouse-server:25.12.11.4
 langfuse_redis_image: docker.io/library/redis:7.2.10
 ```
 
-La corrección de las versiones no elimina el riesgo de una actualización. Hace que el cambio sea relacionable. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.
+Fijar las versiones me permite rastrear el cambio hasta el playbook. Cuando surge un problema, puedo responder qué conjunto de componentes estaba activo y qué archivo declaró esa decisión.
 
 Lo mismo ocurre con el modo de datos. El estado final usa `events_only`, sin mantener una capa de compatibilidad para rutas heredadas. Esta es una decisión de simplificación, pero tiene una consecuencia: los clientes que aún dependen del SDK anterior pueden dejar de enviar nuevas trazas hasta que se actualicen.
 
@@ -143,7 +143,7 @@ En la práctica, la validación respondió preguntas concretas:
 * ¿Puede ser leído por `pg_restore`?
 * ¿Se puede restaurar el contenido sin errores?
 * ¿Están presentes las tablas esperadas después de la restauración?
-* ¿El archivo no era accesible para ningún usuario en el host?
+* ¿Solo podían leer el archivo los usuarios autorizados del servidor?
 
 Esta atención aumenta el tiempo de implementación, pero reduce en gran medida la incertidumbre. En una actualización de datos, la parte difícil no es ejecutar la migración cuando todo funciona. Es saber qué hacer cuando no funciona como se esperaba.
 
@@ -187,7 +187,7 @@ No quiero tener que buscar mensajes antiguos ni recordar en qué máquina hice u
 
 El correo electrónico de Marvin cierra este ciclo. No reemplaza a Wiki o Git. Comunica que una operación relevante ha terminado, qué evidencia se observó y qué aún necesita atención.
 
-## Ejecutan; la gente acepta las consecuencias
+## Qué ejecuta el agente y qué decisiones me corresponden
 
 Marvin es la identidad operativa que utilizo para los agentes dentro de este entorno. Esto ayuda a distinguir un informe generado después de una ejecución de una decisión humana sobre el riesgo y la prioridad.
 
@@ -196,7 +196,7 @@ El agente puede preparar un plan, modificar un playbook, ejecutar las validacion
 * aceptar el riesgo de que la versión antigua de LiteLLM deje de generar trazas hasta que se actualice la integración;
 * decidir cómo limpiar imágenes antiguas sin quitar algo que el host todavía necesita recuperar o iniciar servicios.
 
-Este borde es importante. Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.
+Un agente puede mostrar que un volumen del sistema ha alcanzado el 94%, pero no debe recibir una autorización general para eliminar todo lo que parece viejo.
 
 En el caso de las imágenes, comenzaría con el inventario: espacio usado, capas sin referencia, trabajos que aún pueden necesitar retroceso y el impacto de eliminar la caché. La recolección de basura de Nomad ayuda, pero no asume la responsabilidad de la limpieza administrativa de las imágenes Docker. La acción debe ser deliberada porque liberar espacio hoy no puede crear un retraso o una falta de disponibilidad inesperada mañana.
 
@@ -218,9 +218,7 @@ capacidade do host reduzida
 inventário e limpeza planejada
 ```
 
-No como una razón para declarar el despliegue inválido, sino como algo que se puede olvidar. La tarea debe tener una persona responsable, una ventana de acción y una validación posterior del espacio libre.
-
-Esta es una de las razones por las que el informe tiene una sección de atención operativa. Una infraestructura manejable no es una que nunca produzca problemas. Es una que no deje importantes problemas pendientes ocultos detrás de un mensaje verde.
+La alerta no invalida el despliegue. Aún tengo que decidir quién se encargará de la limpieza, cuándo hacerla y cómo comprobar el espacio libre después.
 
 ## La gestión de infraestructuras en 2026 es un sistema de pruebas
 
@@ -248,10 +246,4 @@ No todas las operaciones necesitan este nivel de atención. Cambiar una variable
 
 Pero cuanto mayor sea el impacto en los datos, la disponibilidad o la seguridad, menos acepto “funcionó en mi sesión” como criterio de conclusión.
 
-## Conclusión
-
-La actualización de Langfuse terminó con cuatro tareas saludables, datos históricos conservados, copia de seguridad restaurada, almacenamiento dedicado y documentación actualizada. Este es el resultado técnico.
-
-El correo también dejó constancia de dos tareas pendientes. Faltaba actualizar la integración de LiteLLM para volver a enviar trazas en modo `events_only` y hacer la limpieza prevista del volumen del sistema tras descargar las imágenes de la migración.
-
-Es esta combinación la que trato de mantener en mi homelab: Git to declare, Ansible to repeat, Nomad to execution, tests y observabilidad para verificar, documentación para preservar el contexto, agentes para acelerar el ciclo y una persona para aceptar las consecuencias que no deben ser automatizadas.
+Después de la actualización aún me quedaban dos preguntas. ¿Volvería LiteLLM a enviar trazas al endpoint `events_only` una vez actualizada la integración? ¿Cuánto espacio podría liberar sin borrar una imagen necesaria para volver a la versión anterior?

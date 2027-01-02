@@ -15,7 +15,7 @@ Tags: AI, Pensamiento crítico, Trabajo, Conocimiento
 
 ---
 
-Un [estudio publicado en 2011](https://doi.org/10.1126/science.1207745) sugirió que, cuando esperamos tener acceso futuro a la información, tendemos a recordar menos sobre el contenido y más sobre dónde encontrarlo. Utilizo esta observación como punto de partida, no como prueba de que la búsqueda en línea acorte la memoria de todos.
+Un [estudio publicado en 2011](https://doi.org/10.1126/science.1207745) sugirió que, cuando esperamos tener acceso futuro a la información, tendemos a recordar menos sobre el contenido y más sobre dónde encontrarlo. Utilizo esta observación como punto de partida, no como prueba de que la búsqueda en línea perjudique la memoria de todo el mundo.
 
 <figure class="editorial-photo">
   <img src="/assets/images/memoria-delegada-cognicao-delegada/random-access-memory.webp" alt="Dos módulos verdes con filas de chips de memoria sobre un fondo blanco." width="1280" height="668" loading="lazy" decoding="async">
@@ -54,4 +54,4 @@ Intentaría mantener algunas tareas deliberadamente humanas: definir el problema
 
 Primero pediría al modelo una propuesta. Después le preguntaría en qué supuestos se basa y qué datos demostrarían que se equivoca. La fluidez del texto puede ocultar ambas cosas.
 
-Los buscadores cambiaron lo que necesitábamos recordar. La IA generativa cambia cómo planteamos los problemas. ¿Nos ayuda a pensarlos mejor o está haciendo ese esfuerzo por nosotros?
+Si el cliente llega con una lista de requisitos, ¿cuál comprobaría primero?

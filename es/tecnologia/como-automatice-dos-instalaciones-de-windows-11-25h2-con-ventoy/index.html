@@ -172,7 +172,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -396,7 +396,7 @@
   
 </h2>
     
-    <ul><li><a href="#el-problema-no-era-solo-quemar-un-iso">El problema no era solo quemar un ISO</a></li><li><a href="#el-intento-con-xorriso-no-preservó-la-imagen">El intento con xorriso no preservó la imagen</a></li><li><a href="#la-decisión-mantener-la-iso-oficial-y-trasladar-la-automatización-a-ventoy">La decisión: mantener la ISO oficial y trasladar la automatización a Ventoy</a></li><li><a href="#la-estructura-del-pendrive">La estructura del pendrive</a></li><li><a href="#lo-que-se-ha-automatizado">Lo que se ha automatizado</a></li><li><a href="#lo-que-he-validado-antes-de-quitar-el-pendrive">Lo que he validado antes de quitar el pendrive</a></li><li><a href="#lo-que-esta-experiencia-enseñó">Lo que esta experiencia enseñó</a></li><li><a href="#qué-haríamos-en-una-próxima-versión">¿Qué haríamos en una próxima versión?</a></li><li><a href="#conclusión">Conclusión</a></li></ul>
+    <ul><li><a href="#el-problema-no-era-solo-grabar-una-iso">El problema no era solo grabar una ISO</a></li><li><a href="#el-intento-con-xorriso-no-preservó-la-imagen">El intento con xorriso no preservó la imagen</a></li><li><a href="#la-decisión-mantener-la-iso-oficial-y-trasladar-la-automatización-a-ventoy">La decisión: mantener la ISO oficial y trasladar la automatización a Ventoy</a></li><li><a href="#la-estructura-del-pendrive">La estructura del pendrive</a></li><li><a href="#lo-que-se-ha-automatizado">Lo que se ha automatizado</a></li><li><a href="#lo-que-he-validado-antes-de-quitar-el-pendrive">Lo que he validado antes de quitar el pendrive</a></li><li><a href="#lo-que-esta-experiencia-enseñó">Lo que esta experiencia enseñó</a></li><li><a href="#qué-haría-en-una-próxima-versión">¿Qué haría en una próxima versión?</a></li></ul>
   </nav>
   
   
@@ -404,21 +404,21 @@
   <div class="post-body" itemprop="articleBody">
     <p>Necesitaba preparar dos instalaciones de Windows 11 25H2 para el mismo pendrive: una en portugués brasileño, con un teclado ABNT2, y otra en inglés de Estados Unidos, con un teclado estadounidense.</p>
 
-<p>También quería reducir las decisiones tomadas durante la instalación. El equipo solo debía crear un usuario local, aplicar el idioma y la región correctos, configurar el teclado y evitar el paso obligatorio de crear una cuenta de Microsoft. El objetivo no era crear un ISO personalizado para la distribución. Estaba haciendo una instalación repetible que probablemente tendría que rehacer.</p>
+<p>También quería reducir las decisiones tomadas durante la instalación. El equipo solo debía crear un usuario local, aplicar el idioma y la región correctos, configurar el teclado y evitar el paso obligatorio de crear una cuenta de Microsoft. El objetivo no era crear una ISO personalizada para la distribución. Quería poder repetir la instalación en el mismo equipo.</p>
 
 <p>La solución final utilizó las imágenes oficiales intactas, Ventoy y dos archivos <code class="language-plaintext highlighter-rouge">autounattend.xml</code> seleccionados automáticamente de acuerdo con la ISO elegida.</p>
-<h2 id="el-problema-no-era-solo-quemar-un-iso">
+<h2 id="el-problema-no-era-solo-grabar-una-iso">
   
   
-    <a href="#el-problema-no-era-solo-quemar-un-iso" class="anchor-heading" aria-labelledby="el-problema-no-era-solo-quemar-un-iso"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El problema no era solo quemar un ISO
+    <a href="#el-problema-no-era-solo-grabar-una-iso" class="anchor-heading" aria-labelledby="el-problema-no-era-solo-grabar-una-iso"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> El problema no era solo grabar una ISO
   
   
 </h2>
     
 
-<p>Escribir una imagen en el pendrive es sencillo, el trabajo comienza cuando hay dos variantes y cada una necesita una configuración diferente.</p>
+<p>Escribir una imagen en el pendrive es sencillo. El trabajo comienza cuando hay dos variantes y cada una necesita una configuración diferente.</p>
 
-<p>Quería que la elección ISO también determinara:</p>
+<p>Quería que la elección de la ISO también determinara:</p>
 
 <ul>
   <li>el idioma de instalación;</li>
@@ -428,7 +428,7 @@
   <li>pasos de instalación automática.</li>
 </ul>
 
-<p>Hacer esto manualmente con cada instalación aumentaría la posibilidad de elegir el XML incorrecto u olvidar un paso.Incrustar el XML directamente en cada ISO parecía una forma de completar el artefacto, pero creó otro problema: tendría que reconstruir y validar los medios de instalación que ya funcionaban.</p>
+<p>Hacer esto manualmente con cada instalación aumentaría la posibilidad de elegir el XML incorrecto u olvidar un paso. Incrustar el XML directamente en cada ISO parecía una forma de completar el artefacto, pero creó otro problema: tendría que reconstruir y validar los medios de instalación que ya funcionaban.</p>
 <h2 id="el-intento-con-xorriso-no-preservó-la-imagen">
   
   
@@ -440,7 +440,7 @@
 
 <p>Mi primer intento fue crear nuevas ISO con el archivo de instalación automatizado incorporado utilizando <code class="language-plaintext highlighter-rouge">xorriso</code>.</p>
 
-<p>El proceso falló porque las imágenes oficiales de Windows 11 25H2 usan marcos de arranque El Torito que no se conservaron correctamente en la reconstrucción. El ISO resultante ya no era un artefacto confiable para arrancar.</p>
+<p>El proceso falló porque las imágenes oficiales de Windows 11 25H2 usan estructuras de arranque El Torito que no se conservaron correctamente en la reconstrucción. Ya no podía confiar en la ISO resultante para arrancar el equipo.</p>
 
 <p>Este error cambió la decisión, en lugar de insistir en modificar la ISO, empecé a separar los medios originales de la configuración que los acompañaba.</p>
 <h2 id="la-decisión-mantener-la-iso-oficial-y-trasladar-la-automatización-a-ventoy">
@@ -452,13 +452,13 @@
 </h2>
     
 
-<p>Ventoy ya era responsable del menú de arranque del USB stick. El plugin <code class="language-plaintext highlighter-rouge">auto_install</code> le permitió asociar cada ISO con un archivo de respuesta sin cambiar el contenido original de la imagen.</p>
+<p>Ventoy ya era responsable del menú de arranque de la memoria USB. El plugin <code class="language-plaintext highlighter-rouge">auto_install</code> me permitió asociar cada ISO con un archivo de respuesta sin cambiar el contenido original de la imagen.</p>
 
 <figure class="editorial-photo">
   <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">
-    <img src="/assets/images/referencias-wikipedia/ventoy-menu.png" alt="Menú Ventay 1.0.54 con una lista de imágenes ISO y una de ellas seleccionada para el arranque." width="1024" height="768" loading="lazy" decoding="async" />
+    <img src="/assets/images/referencias-wikipedia/ventoy-menu.png" alt="Menú de Ventoy 1.0.54 con una lista de imágenes ISO y una de ellas seleccionada para el arranque." width="1024" height="768" loading="lazy" decoding="async" />
   </a>
-  <figcaption>Menú del historial de Ventoy 1.0.54, 2021. La captura ilustra la selección de ISOs; no muestra la memoria USB ni las imágenes de Windows 11 utilizadas en este informe. Autor: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Copia optimizada.</figcaption>
+  <figcaption>Menú de arranque de Ventoy 1.0.54, 2021. La captura ilustra la selección de ISOs; no muestra la memoria USB ni las imágenes de Windows 11 utilizadas en este informe. Autor: Fedkad. <a href="https://commons.wikimedia.org/wiki/File:Ventoy-1.0.png">Wikimedia Commons</a>, <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>. Copia optimizada.</figcaption>
 </figure>
 
 <p>La configuración se dividió en tres partes:</p>
@@ -514,17 +514,17 @@
   </thead>
   <tbody>
     <tr>
-      <td>Windows 11 25H2 en Portugués</td>
+      <td>Windows 11 25H2 en portugués</td>
       <td><code class="language-plaintext highlighter-rouge">autounattend-25H2-pt-BR-Admin.xml</code></td>
     </tr>
     <tr>
-      <td>Windows 11 25H2 en español</td>
+      <td>Windows 11 25H2 en inglés</td>
       <td><code class="language-plaintext highlighter-rouge">autounattend-25H2-en-US-Admin.xml</code></td>
     </tr>
   </tbody>
 </table></div>
 
-<p><a href="https://www.ventoy.net/es/plugin_autoinstall.html"> <code class="language-plaintext highlighter-rouge">ventoy.json</code></a> contenía ambas asociaciones:</p>
+<p><a href="https://www.ventoy.net/en/plugin_autoinstall.html"><code class="language-plaintext highlighter-rouge">ventoy.json</code></a> contenía ambas asociaciones:</p>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -574,14 +574,14 @@
   <li>hacer el primer inicio de sesión automáticamente;</li>
   <li>aplicar el idioma y la región;</li>
   <li>elegir ABNT2 para la instalación en portugués;</li>
-  <li>elija el teclado de los E.E.U.U. para la instalación inglesa;</li>
+  <li>elegir la distribución US para la instalación en inglés;</li>
   <li>evitar la creación obligatoria de una cuenta Microsoft durante este flujo.</li>
 </ul>
 
 <p>El objetivo era automatizar la ruta inicial, no convertir XML en una política universal para cualquier ordenador. El nombre de usuario, el idioma, los controladores y los pasos del instalador dependen de la versión de la máquina y los medios.</p>
 
 <blockquote>
-  <p>[!advertencia] Configuración de laboratorio
+  <p>[!warning] Configuración de laboratorio
 La instalación utilizaba una credencial inicial simple para permitir el primer acceso. En una máquina de uso real, reemplazaría esta credencial inmediatamente, eliminaría el inicio de sesión automático y evitaría dejar una contraseña reutilizable dentro del XML o en la memoria USB.</p>
 </blockquote>
 <h2 id="lo-que-he-validado-antes-de-quitar-el-pendrive">
@@ -595,9 +595,9 @@ La instalación utilizaba una credencial inicial simple para permitir el primer 
 
 <p>La validación se realizó en dos etapas.</p>
 
-<p>Primero, comprobé que Ventoy mostraba ambas imágenes y que cada selección apuntaba al XML esperado. Luego corrí las instalaciones y confirmé el idioma, el teclado, el usuario local y el primer inicio de sesión.</p>
+<p>Primero, comprobé que Ventoy mostraba ambas imágenes y que cada selección apuntaba al XML esperado. Luego ejecuté las instalaciones y confirmé el idioma, el teclado, el usuario local y el primer inicio de sesión.</p>
 
-<p>Antes de quitar el pendrive, corrí:</p>
+<p>Antes de quitar el pendrive, ejecuté:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-wrapper"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 </pre></td><td class="rouge-code"><pre><span class="nb">sync</span>
@@ -615,7 +615,7 @@ La instalación utilizaba una credencial inicial simple para permitir el primer 
 
 <p>La primera lección fue evitar editar artefactos complejos cuando hay una capa de configuración externa. La ISO oficial ya llevaba una estructura de arranque válida. Modificarla aumentaba el riesgo sin resolver un problema que el Ventoy podía abordar desde el exterior.</p>
 
-<p>El segundo fue separar el contenido del comportamiento:</p>
+<p>La segunda fue separar el contenido del comportamiento:</p>
 
 <ul>
   <li>la ISO contiene el instalador;</li>
@@ -624,13 +624,13 @@ La instalación utilizaba una credencial inicial simple para permitir el primer 
   <li><code class="language-plaintext highlighter-rouge">autounattend.xml</code> describe las decisiones de instalación.</li>
 </ul>
 
-<p>Esta división también facilita el diagnóstico. Si el arranque falla, miro la ISO o la Ventoy. Si el instalador elige el idioma o el teclado incorrectos, miro el XML. Si el archivo aplicado no es lo que esperaba, miro la asignación.</p>
+<p>Esta división también facilita el diagnóstico. Si el arranque falla, miro la ISO o Ventoy. Si el instalador elige el idioma o el teclado incorrectos, miro el XML. Si el archivo aplicado no es lo que esperaba, miro la asignación.</p>
 
 <p>Por último, la automatización de la instalación no elimina las decisiones de seguridad, sino que facilita la repetición. Una cuenta local, un inicio de sesión automático y una credencial inicial pueden ser útiles en un entorno de prueba, pero deben eliminarse o reemplazarse antes de entregar la máquina para el uso diario.</p>
-<h2 id="qué-haríamos-en-una-próxima-versión">
+<h2 id="qué-haría-en-una-próxima-versión">
   
   
-    <a href="#qué-haríamos-en-una-próxima-versión" class="anchor-heading" aria-labelledby="qué-haríamos-en-una-próxima-versión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué haríamos en una próxima versión?
+    <a href="#qué-haría-en-una-próxima-versión" class="anchor-heading" aria-labelledby="qué-haría-en-una-próxima-versión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ¿Qué haría en una próxima versión?
   
   
 </h2>
@@ -639,24 +639,14 @@ La instalación utilizaba una credencial inicial simple para permitir el primer 
 <p>Añadiría tres comprobaciones al proceso:</p>
 
 <ol>
-  <li>calcular y registrar el hash de los ISO antes de copiarlos;</li>
+  <li>calcular y registrar el hash de las ISO antes de copiarlas;</li>
   <li>mantener una copia versionada de los XML y <code class="language-plaintext highlighter-rouge">ventoy.json</code> fuera del pendrive;</li>
-  <li>Pruebe cada combinación de lenguaje, teclado y hardware en una máquina limpia antes de usar los medios en producción.</li>
+  <li>probar cada combinación de idioma, teclado y hardware en una máquina limpia antes de usar los medios en producción.</li>
 </ol>
 
 <p>También documentaría qué pasos son específicos de Windows 11 25H2. Los archivos de respuesta dependen de la versión de medios y pueden requerir revisión cuando cambie el instalador.</p>
-<h2 id="conclusión">
-  
-  
-    <a href="#conclusión" class="anchor-heading" aria-labelledby="conclusión"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Conclusión
-  
-  
-</h2>
-    
 
-<p>El resultado fue un pendrive con dos instalaciones automatizadas de Windows 11 25H2, sin reconstruir los ISO oficiales. La parte más importante no fue comandar Ventoy, sino la decisión de mantener cada responsabilidad en el lugar correcto.</p>
-
-<p>Cuando el medio original ya funciona, empezaría a buscar una manera de acoplar la automatización al proceso de arranque. Solo modificaría el ISO después de confirmar que la capa externa no se ajusta a la carcasa.</p>
+<p>En la próxima prueba volvería a recorrer las dos opciones del menú. La ISO en portugués de Brasil debe seleccionar la distribución ABNT2 y la de inglés estadounidense, la distribución US. Si falla alguna asociación, puedo corregirla sin rehacer el medio de instalación.</p>
 
   </div>
 

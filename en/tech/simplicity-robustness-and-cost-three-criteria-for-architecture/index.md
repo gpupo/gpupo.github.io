@@ -15,7 +15,7 @@ Tags: Architecture, Infrastructure, Costs, Operations
 
 ---
 
-Microservices, serverless, Big Data and web-scale can be excellent choices. The problem begins when technology becomes a prerequisite for a system to appear important.
+If I split an operation across two services and the second one stops responding, can I retry the call without performing the operation twice? When choosing between a monolith and microservices, that question matters more to me than how big I imagine the system might be in a few years.
 
 <figure class="editorial-photo">
   <img src="/assets/images/simplicidade-robustez-e-custo/truss.webp" alt="Metal beams form a series of triangles along a bridge over a river." width="800" height="400" loading="lazy" decoding="async">
@@ -31,14 +31,14 @@ The solution can introduce complexity that the original problem never had. Every
 
 With a simpler design, new team members can contribute sooner, failures are easier to diagnose and a small change touches fewer parts of the system.
 
-Before adding a technology, the question I would ask is: “does this make the system fundamentally simpler in the long run?” If the answer depends on a promise that is difficult to measure, the cost already deserves to be treated as a risk.
+Before adding a technology, I’d pick a change we make often and compare the steps it takes today with those the proposed design would require. If the savings are hard to demonstrate, I already have a cost to investigate.
 
 ## Robustness is not the absence of failures
 {: id="robustness-is-not-the-absence-of-flaws"}
 
 I’d judge robustness by how well the team understands, detects and contains failures.
 
-The more components and connections there are, the more fault combinations appear. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.
+The more components and connections there are, the more ways the system can fail. A well-tested, well-operated monolith on one machine can have more predictable behavior than dozens of distributed services that the team struggles to operate.
 
 I’d check the following.
 
@@ -56,4 +56,4 @@ I’d compare the total cost of cloud and self-hosted options, including operati
 
 When trade-offs also involve domain, team structure and business objectives, the work of [BP STRAT Software Strategy](https://www.bpstrat.com.br/servicos/software-strategy.html) connects these decisions to the technical evolution of the system.
 
-Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. I’d choose the design that makes those trade-offs clear for this project, even if it uses older technology.
+Redundancy can make a system more resilient and more expensive. A managed service may save the team work while raising the bill or making it harder to switch providers. In the two-service example, I’d factor in the work of finding out whether the second service completed its part when the response never arrived.

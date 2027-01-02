@@ -26,8 +26,6 @@ I set up a small workflow to handle that routine. It extracts the contents, iden
 
 ## The pipeline
 
-The flow can be described as:
-
 ```text
 inbox → enrichment → classification → naming → destination → history
 ```
@@ -55,4 +53,4 @@ These documents can contain financial records, personal details and contract ter
 
 If confidence in a suggested name is low, I wouldn’t silently rename the file. I’d put it in a review queue with the original document, the extracted text and the suggested name side by side.
 
-I’d judge the automation by two questions. Do I make fewer repetitive decisions? Can I still trace what happened to each document?
+If I find an invoice in the wrong folder, I want to be able to trace it from the extracted text to the decision to file it there.

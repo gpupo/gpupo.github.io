@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -403,25 +403,14 @@
   
 
   <div class="post-body" itemprop="articleBody">
-    <p>I have been following experiences with subagents and testing ways to separate work into development flows with AI. I see value in sharing responsibilities, but I still don’t think multiple agents should be the default choice.</p>
+    <p>I’ve been following experiments with subagents and trying different ways to divide up software development tasks. I see the value in splitting responsibilities, but I wouldn’t use multiple agents by default.</p>
 
 <figure class="editorial-photo">
   <img src="/assets/images/multiplos-agentes-especializados/orchestra.webp" alt="An orchestra gathers around a conductor on a brightly lit stage." width="1280" height="426" loading="lazy" decoding="async" />
   <figcaption>The Cincinnati Symphony Orchestra. Quincena Musical / <a href="https://commons.wikimedia.org/wiki/File:Cincinnati_Symphony_Orchestra_Wikivoyage_FTT.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>The most useful distinction, for me, is between doing everything in one step and separating the work into papers that can be inspected. These roles can be assumed by a single agent at different times or distributed among several agents.</p>
-
-<p>A possible flow separates:</p>
-
-<ul>
-  <li>planning;</li>
-  <li>definition of tests;</li>
-  <li>implementation;</li>
-  <li>revision.</li>
-</ul>
-
-<p>First comes the plan. Then the acceptance criteria, implementation and review of the diff. Separation does not determine how many agents must participate; it only makes explicit what needs to be produced and verified at each moment.</p>
+<p>Before deciding how many agents to use, I’d work out what I want to review at each stage. I can ask one agent to plan the change, define the tests, implement the code and then review the diff. Where would a second agent help?</p>
 <h2 id="what-division-solves">
   
   
@@ -433,7 +422,7 @@
 
 <p>When everything happens in a single step, the agent needs to interpret the objective, decide the strategy, edit the files and evaluate the result itself. This focuses many decisions on a difficult-to-audit output.</p>
 
-<p>When the papers are separated, each step produces an artifact that can be inspected. The plan can be fixed before the code. Testing can be discussed before implementation creates a false sense of progress. The review receives a concrete change, not just a promise that the task was completed.</p>
+<p>When I separate the roles, each step produces an artifact that can be inspected. The plan can be fixed before the code. Testing can be discussed before implementation creates a false sense of progress. The review receives a concrete change, not just a promise that the task was completed.</p>
 
 <p>Splitting does not automatically create capacity. It creates control points even when the same agent performs all steps.</p>
 <h2 id="a-contract-between-stages">
@@ -451,7 +440,7 @@
   <thead>
     <tr>
       <th>Step</th>
-      <th>Entrance</th>
+      <th>Input</th>
       <th>Expected output</th>
     </tr>
   </thead>
@@ -469,7 +458,7 @@
     <tr>
       <td>Implementation</td>
       <td>approved plan and testing</td>
-      <td>diff executable</td>
+      <td>a change we can test</td>
     </tr>
     <tr>
       <td>Review</td>
@@ -481,7 +470,7 @@
 
 <p>With a single agent, there is less coordination and greater continuity of context, but the review may repeat the same assumptions used in implementation. With multiple agents, you can get a second read or run independent parts in parallel, at the cost of more context, coordination, and consumption.</p>
 
-<p>It is also possible to combine different models. An economic model can explore the repository or prepare a first version. A more capable model can review a critical change. This distribution only makes sense when independence or parallelism compensates for the additional cost.</p>
+<p>It is also possible to combine different models. A lower-cost model can explore the repository or prepare a first version. A more capable model can review a critical change. This distribution only makes sense when independence or parallelism compensates for the additional cost.</p>
 <h2 id="where-to-keep-a-person-in-the-loop">
   
   

@@ -174,7 +174,7 @@
 
 
 
-<script src="/assets/js/ask-my-texts.js?v=f77a35b" defer></script>
+<script src="/assets/js/ask-my-texts.js?v=1aaccb2" defer></script>
 
 
 <script type="application/ld+json">
@@ -410,7 +410,7 @@
   <figcaption>The speedometer of a Toyota Corolla. Kskhh / <a href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Uncropped WebP copy.</figcaption>
 </figure>
 
-<p>You can speed up by skipping tests, putting off refactoring, allowing tighter coupling, and treating exceptions as a rule. In some contexts, this works for a period of time. The problem appears when the team transforms the exception into a method.</p>
+<p>You can speed up by skipping tests, putting off refactoring, allowing tighter coupling, and treating exceptions as a rule. That can work for a while. Trouble starts when the shortcut becomes routine.</p>
 <h2 id="the-question-changes">
   
   
@@ -459,9 +459,7 @@
 
 <p>When regressions, rework, or validation queues limit flow, an analysis of <a href="https://www.bpstrat.com.br/post/a-qualidade-como-acelerador/">when quality improves delivery speed</a> helps choose the intervention based on the observed bottleneck.</p>
 
-<p>A simple practice is to classify the change before starting: impact, reversibility, dependencies and form of validation. Classification does not need to be bureaucratic. It just needs to prevent a critical change from being treated as a trivial task.</p>
-
-<p>Shipping quickly can be a sign of efficiency. Maturity shows in knowing when we’re just putting work off.</p>
+<p>Before starting, I’d ask who depends on the change, what a mistake would cost, how to test it and how to roll it back. If Friday’s release changes stored data, for example, will reverting the code undo the change?</p>
 
   </div>
 
